@@ -45,6 +45,22 @@
   const lienSur = (u) => (/^https?:\/\//i.test(u || "") ? u : null);
   const fmtDate = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" });
   const fmtDateLong = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+  const fmtHeure = new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Africa/Dakar" });
+  // Passages programmés du robot (heure de Dakar = UTC), voir .github/workflows/mise-a-jour.yml
+  function prochainPassage() {
+    const maintenant = new Date();
+    const creneaux = [];
+    for (let h = 0; h < 24; h += 2) creneaux.push([h, 17]);
+    creneaux.push([5, 37], [15, 37]);
+    let meilleur = null;
+    for (let j = 0; j < 2; j++) {
+      creneaux.forEach(([h, m]) => {
+        const t = new Date(Date.UTC(maintenant.getUTCFullYear(), maintenant.getUTCMonth(), maintenant.getUTCDate() + j, h, m));
+        if (t > maintenant && (!meilleur || t < meilleur)) meilleur = t;
+      });
+    }
+    return meilleur;
+  }
   function jour(iso) { if (!iso) return null; const d = new Date(iso + "T12:00:00"); return isNaN(d) ? null : d; }
   function ilYa(iso) {
     const d = jour(iso); if (!d) return "";
@@ -97,8 +113,9 @@
     } else {
       const quand = new Date(d.mis_a_jour);
       const h = Math.round((Date.now() - quand) / 36e5);
-      p.textContent = pluriel(offres.length, "offre") + " trouvées au Sénégal, mises à jour " +
-        (h < 1 ? "il y a moins d'une heure" : h < 48 ? "il y a " + h + " h" : "le " + fmtDateLong.format(quand)) + ".";
+      p.textContent = pluriel(offres.length, "offre") + " trouvées au Sénégal. Dernière mise à jour " +
+        (h < 1 ? "il y a moins d'une heure" : h < 48 ? "il y a " + h + " h" : "le " + fmtDateLong.format(quand)) +
+        " (" + fmtHeure.format(quand) + " à Dakar), prochaine vers " + fmtHeure.format(prochainPassage()) + ".";
     }
     const morceaux = [];
     if (nouveaux.size) morceaux.push(pluriel(nouveaux.size, "nouvelle") + " depuis ta dernière visite.");

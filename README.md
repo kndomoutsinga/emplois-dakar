@@ -1,6 +1,6 @@
 # Radar Emploi Dakar
 
-Une page web gratuite qui rassemble les offres d'emploi du Sénégal en **communication, marketing, design/infographie, gestion/management, relation client/call center** et **petits jobs**, mise à jour toute seule 4 fois par jour.
+Une page web gratuite qui rassemble les offres d'emploi du Sénégal en **communication, marketing, design/infographie, gestion/management, relation client/call center** et **petits jobs**, mise à jour toute seule toutes les 2 heures environ.
 
 - La page : `https://kndomoutsinga.github.io/emplois-dakar/` (une fois les étapes ci-dessous faites)
 - Hébergement : GitHub Pages (gratuit)
@@ -95,8 +95,12 @@ Tester sans internet : `pip install -r requirements.txt pytest` puis `python -m 
 
 ## Bon à savoir
 
-- GitHub met en pause les tâches planifiées d'un dépôt public après 60 jours sans activité. Ici, chaque mise à jour des offres compte comme une activité, donc ça tourne tant qu'il y a des offres nouvelles. Si la page affiche une vieille date, aller dans **Actions** et cliquer sur **Enable workflow**.
+- **Horaires du robot** (heure de Dakar ; heure de Paris = Dakar + 1 h) : toutes les 2 heures à h17 (0h17, 2h17, 4h17, 6h17, 8h17... 22h17), plus 5h37 et 15h37 en renfort. La page affiche l'heure de la dernière mise à jour et celle de la prochaine.
+- GitHub lance ces tâches « au mieux » : un passage peut être retardé (souvent 10 à 60 minutes) ou sauté quand ses serveurs sont chargés. Avec un passage toutes les 2 heures, un raté ne laisse jamais la page longtemps sans mise à jour. Pour forcer une mise à jour : **Actions > Mise à jour des offres > Run workflow**.
+- Si le robot enregistre pendant que tu envoies une modification du code, il récupère d'abord ta modification puis réessaie (3 essais) : la mise à jour n'est plus perdue.
+- GitHub met en pause les tâches planifiées d'un dépôt public après 60 jours sans activité. Ici, chaque mise à jour des offres compte comme une activité. Si la page affiche une vieille date, aller dans **Actions** et cliquer sur **Enable workflow**.
 - Le robot attend 1 seconde entre deux pages d'un même site et ne lit que les pages publiques.
+- Le bouton « Comment ça marche ? » en haut de la page explique l'outil à la personne qui l'utilise.
 
 ## Historique des versions
 
@@ -108,3 +112,4 @@ Tester sans internet : `pip install -r requirements.txt pytest` puis `python -m 
 | 1.3 | 2026-12-08 | Nouveau design inspiré des cars rapides de Dakar : en-tête jaune avec lettrage peint et bandes rouge, bleu, vert ; une couleur par rubrique ; liste d'offres à gauche et fiche détaillée à droite (plein écran sur téléphone) au lieu de cartes identiques ; polices Big Shoulders Display et Instrument Sans. |
 | 1.4 | 2026-12-08 | Les chiffres des onglets appliquent maintenant les mêmes filtres que la liste (avant, ils comptaient aussi les offres cachées, d'où des écarts comme 20 annoncées pour 17 affichées). Sous les filtres, une phrase dit combien d'offres sont affichées, combien sont cachées et pourquoi (vente, hors Dakar, seniors...), avec « Enlever tous les filtres » et « Remettre les offres retirées ». Vérifié sur iPhone XR, petit iPhone, iPad et ordinateur. |
 | 2.0 | 2026-12-08 | Profil de recherche de la sœur (brief du 2026-12-08) : note de correspondance sur 100 avec explications, trois niveaux (80/65/50 %), offres sous 50 % et offres écartées (direction, terrain, commission seule, stage non rémunéré, métier technique, frais à payer) cachées par défaut. Nouveaux onglets Pour toi, Marketing & com, Commercial & clients, Assistanat & admin (le commercial sédentaire n'est plus caché). Détection du contrat, du salaire en FCFA, du télétravail/hybride, de l'anglais avancé et du wolof exigé ; extraction des missions et compétences demandées ; « 2 à 3 ans » compte comme 2 ans. Recherches Emploi Dakar par mots-clés (commercial, assistant, clientèle, marketing, community manager) et Ma Carrière Pro (commercial, marketing). Doublons entre sites mieux repérés. Offres gardées 30 jours au lieu de 45. |
+| 2.1 | 2026-12-08 | Robot toutes les 2 heures (à h17) plus 5h37 et 15h37 heure de Dakar, au lieu de 4 fois par jour (le passage de 12h47 Paris avait été sauté par GitHub). Le robot récupère les modifications envoyées pendant sa collecte avant d'enregistrer (3 essais). La page affiche l'heure de la dernière mise à jour et de la prochaine (heure de Dakar), et un mode d'emploi « Comment ça marche ? » dans l'en-tête. |

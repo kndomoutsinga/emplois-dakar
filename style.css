@@ -334,3 +334,12 @@ main { padding-block: 16px 32px; }
 .puces { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; max-width: 68ch; font-size: .95rem; }
 .texte-complet summary { cursor: pointer; font-weight: 700; color: var(--bleu); padding: 4px 0; }
 .texte-complet .texte-offre { margin-top: 8px; }
+
+/* ---------- mode d'emploi dans l'en-tête ---------- */
+.aide { margin-top: 6px; }
+.aide summary { cursor: pointer; font-weight: 700; color: var(--bleu); text-decoration: underline; width: fit-content; }
+.aide-corps {
+  margin-top: 8px; background: var(--blanc); border-left: 6px solid var(--bleu); padding: 10px 14px;
+  display: grid; gap: 8px; font-size: .94rem; max-width: 62ch;
+}
+.aide-corps p { margin: 0; }
