@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-08T14:52:37Z",
+ "mis_a_jour": "2026-12-08T15:06:10Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal&search_keywords=marketing"
   },
   {
    "nom": "Opportunités du Monde",
@@ -410,8 +410,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "http://rmo-jobcenter.com/fr/senegal/offres-emploi/ntic/4220-assistant-administratif.html",
    "vu_le": "2026-12-08",
+   "lien_postuler": "http://rmo-jobcenter.com/fr/senegal/offres-emploi/ntic/4220-assistant-administratif.html",
    "domaines": [
     "admin"
    ],
@@ -853,8 +853,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSdRkCff_JNSV5kTV80JS3-ljfaGKB6h0wONyfb5AtnpNhvkmA/viewform",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSdRkCff_JNSV5kTV80JS3-ljfaGKB6h0wONyfb5AtnpNhvkmA/viewform",
    "domaines": [
     "admin"
    ],
@@ -1120,6 +1120,61 @@
    "attention": [
     "Le wolof est mentionné : vérifier s'il est obligatoire",
     "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "85517af9a6ed",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/phoenix-consulting-group-sn-dakar-stage-assistante-administrative-juridique-rh/",
+   "titre": "Assistante Administrative, Juridique & RH",
+   "entreprise": "Phoenix Consulting Group SN",
+   "lieu": "Dakar",
+   "date": "2026-11-17",
+   "contrat": "Stage",
+   "description": "Dans le cadre du renforcement de ses équipes à Dakar (sur site), Phoenix Consulting Group SN recrute une Assistante Administrative, Juridique & RH rattachée au Département Ressources Humaines sous la supervision du Responsable Juridique et RH. \n Missions principales \n Appui à la gestion administrative \n Participer au traitement, à la rédaction et au classement des courriers et documents administratifs ; \n Contribuer à l’organisation et à l’archivage physique et numérique des dossiers de l’entreprise ; \n Préparer les correspondances, comptes rendus, rapports administratifs et mettre à jour les tableaux de suivi ; \n Assurer le suivi des dossiers et formalités auprès des administrations et organismes compétents ; \n Contribuer à l’organisation des réunions, rendez-vous, déplacements professionnels et au suivi des fournitures et équipements de bureau ; \n Apporter un appui à la préparation des dossiers administratifs des partenaires, fournisseurs et prestataires. \n Appui à la gestion des Ressources Humaines \n Participer à la constitution, au classement et à la mise à jour des dossiers individuels du personnel ; \n Contribuer au suivi administratif des contrats de travail, conventions de stage, absences, congés et mouvements du personnel ; \n Apporter un appui à la préparation des éléments variables de paie et des documents administratifs du personnel ; \n Participer à la préparation et à la diffusion des offres d’emploi, au traitement des candidatures, à l’organisation des entretiens et aux dossiers d’intégration ; \n Contribuer à la mise à jour des outils et tableaux de suivi RH. \n Appui aux affaires juridiques \n Effectuer des recherches documentaires et juridiques sur les dispositions légales et réglementaires applicables aux secteurs d’activité de PCG SN ; \n Participer à la pr",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "admin"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appui à la gestion administrative",
+    "Participer au traitement, à la rédaction et au classement des courriers et documents administratifs ;",
+    "Contribuer à l’organisation et à l’archivage physique et numérique des dossiers de l’entreprise ;",
+    "Préparer les correspondances, comptes rendus, rapports administratifs et mettre à jour les tableaux de suivi ;",
+    "Assurer le suivi des dossiers et formalités auprès des administrations et organismes compétents ;",
+    "Contribuer à l’organisation des réunions, rendez-vous, déplacements professionnels et au suivi des fournitures et équipements de bureau ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 82,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistante administrative)",
+    "Demande création de contenus, gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
    ],
    "exclu": null
   },
@@ -1432,8 +1487,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter senegindia.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://senegindia.com/offres-demploi/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://senegindia.com/offres-demploi/",
    "domaines": [
     "commercial"
    ],
@@ -1548,8 +1603,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/fr-FR/msf_france_siege/job/DAKAR/Responsable-Rgional-de-la-Communication-Digitale--RFDM--Afrique-de-l-Ouest-et-du-Centre--F-H----base--Dakar_JR117495",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/fr-FR/msf_france_siege/job/DAKAR/Responsable-Rgional-de-la-Communication-Digitale--RFDM--Afrique-de-l-Ouest-et-du-Centre--F-H----base--Dakar_JR117495",
    "domaines": [
     "marketing"
    ],
@@ -1796,8 +1851,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://www.rmo-jobcenter.com/fr/senegal/offres-emploi/achat-logistique-transport/4210-assistant-direction.html",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.rmo-jobcenter.com/fr/senegal/offres-emploi/achat-logistique-transport/4210-assistant-direction.html",
    "domaines": [
     "admin"
    ],
@@ -1952,53 +2007,6 @@
    ],
    "attention": [
     "Condition de nationalité à vérifier"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "85517af9a6ed",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/phoenix-consulting-group-sn-dakar-stage-assistante-administrative-juridique-rh/",
-   "titre": "Assistante Administrative, Juridique & RH",
-   "entreprise": "Phoenix Consulting Group SN",
-   "lieu": "Dakar",
-   "date": "2026-11-17",
-   "contrat": "Stage",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "admin"
-   ],
-   "stage": true,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Stage",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 76,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Intitulé dans tes recherches (assistante administrative)",
-    "Ouvert aux débutants",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Stage : rémunération non précisée"
    ],
    "exclu": null
   },
@@ -2767,6 +2775,71 @@
    "exclu": null
   },
   {
+   "id": "6a8a6dd572b6",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/emcode-dakar-cdd-cdi-vendeuse-vendeur-commercial/",
+   "titre": "Vendeuse / Vendeur Commercial",
+   "entreprise": "EMCODE",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-25",
+   "contrat": "CDD",
+   "description": "À propos de la boutique \n Boutique spécialisée dans le prêt-à-porter située à Dakar. Nous recherchons une personne passionnée par la mode et le service client pour renforcer notre équipe. \n Profil idéal \n Minimum 2 ans d’expérience confirmée en vente en boutique \n Personne sérieuse, fiable, ponctuelle et de bonne moralité \n Présentation soignée et excellente élocution \n Sens du commerce, de l’écoute et du conseil \n Dynamique, souriant(e) et orienté(e) résultats \n Maîtrise du français et du wolof \n Vos responsabilités \n Accueillir, conseiller et accompagner les clients dans leurs choix \n Proposer des tenues complètes et développer les ventes additionnelles \n Assurer la bonne présentation de la boutique (vitrine, rayons) \n Participer à la gestion des stocks, des inventaires et de la caisse \n Fidéliser la clientèle \n Ce que nous recherchons vraiment \n Quelqu’un qui ne se contente pas de vendre, mais qui sait créer une relation de confiance avec le client. \n Quelqu’un qui aime le beau vêtement et qui veut grandir avec la boutique. \n Pour postuler \n Envoyez CV + photo + prétentions salariales à 78 178 79 79 \n Date limite : 15 Janvier 2027.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Accueillir, conseiller et accompagner les clients dans leurs choix",
+    "Proposer des tenues complètes et développer les ventes additionnelles",
+    "Assurer la bonne présentation de la boutique (vitrine, rayons)",
+    "Participer à la gestion des stocks, des inventaires et de la caisse",
+    "Fidéliser la clientèle",
+    "Ce que nous recherchons vraiment"
+   ],
+   "competences": [
+    "Minimum 2 ans d’expérience confirmée en vente en boutique",
+    "Personne sérieuse, fiable, ponctuelle et de bonne moralité",
+    "Présentation soignée et excellente élocution",
+    "Sens du commerce, de l’écoute et du conseil",
+    "Dynamique, souriant(e) et orienté(e) résultats",
+    "Maîtrise du français et du wolof"
+   ],
+   "emails": [],
+   "telephones": [
+    "781787979"
+   ],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office",
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
+   "exclu": null
+  },
+  {
    "id": "1694a6f9493f",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/agent-administratif/",
@@ -2781,8 +2854,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://careers.un.org/jobSearchDescription/287752?language=en",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.un.org/jobSearchDescription/287752?language=en",
    "domaines": [
     "admin"
    ],
@@ -3397,7 +3470,7 @@
    "lieu": "Dakar, Sénégal",
    "date": "2026-11-26",
    "contrat": "CDD",
-   "description": "",
+   "description": "ADCOM recrute ! \n Dans le cadre du développement de ses activités, ADCOM recherche des agents commerciaux terrain pour renforcer son équipe. \n Vous êtes dynamique, motivé(e), doté(e) d’un bon sens du contact et aimez relever des défis commerciaux ? Cette opportunité est faite pour vous ! \n Lieu : Rond-point Yoff \n Candidature : Envoyez votre CV à contact@adcomdigital.com \n Rejoignez ADCOM et participez au développement de nos activités ! \n Voir aussi : Modèle de CV Commercial gratuit à télécharger.",
    "postuler": "",
    "cat_site": [],
    "date_limite": null,
@@ -3421,7 +3494,9 @@
    "salaire_min": null,
    "missions": [],
    "competences": [],
-   "emails": [],
+   "emails": [
+    "contact@adcomdigital.com"
+   ],
    "telephones": [],
    "score": 70,
    "niveau": "interessante",
@@ -3431,52 +3506,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "6a8a6dd572b6",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/emcode-dakar-cdd-cdi-vendeuse-vendeur-commercial/",
-   "titre": "Vendeuse / Vendeur Commercial",
-   "entreprise": "EMCODE",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-25",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 70,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
+   "exclu": "Prospection sur le terrain"
   },
   {
    "id": "38194326f529",
@@ -3487,10 +3517,11 @@
    "lieu": "Dakar, Sénégal",
    "date": "2026-11-25",
    "contrat": "CDD",
-   "description": "",
-   "postuler": "",
+   "description": "Nous recrutons un Chargé des Ventes Indirectes pour un de nos clients qui évolue dans le secteur des solutions de stockage d’énergie. \n Missions \n Développer et gérer le réseau de distribution local au Sénégal (distributeurs, revendeurs et installateurs). \n Mettre en œuvre les stratégies de vente régionales pour atteindre les objectifs de vente de l’entreprise. \n Maintenir les relations avec les partenaires existants, visiter régulièrement les clients et suivre les tendances du marché. \n Collecter et analyser les informations du marché local, les activités des concurrents et faire remonter les retours d’information en temps opportun. \n Coordonner les négociations commerciales, la signature des contrats et l’exécution des commandes. \n Profil \n Expérience avérée dans la vente de produits solaires, de stockage d’énergie ou d’onduleurs, avec un portefeuille de clients/partenaires existant ou une solide expérience de vente B2B dans l’industrie du téléphone mobile. \n La maîtrise de l’ anglais est un atout majeur (le français étant indispensable pour la communication locale). \n Fortes compétences en développement commercial autonome et en négociation. \n Mobilité géographique au Sénégal.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
    "cat_site": [],
    "date_limite": null,
+   "lien_postuler": "https://www.gpf-sn.com/poste/charge-des-ventes-indirectes-channel-sales-specialist/",
    "vu_le": "2026-12-08",
    "domaines": [
     "commercial"
@@ -3509,8 +3540,19 @@
    "type_contrat": "CDD",
    "salaire": "",
    "salaire_min": null,
-   "missions": [],
-   "competences": [],
+   "missions": [
+    "Développer et gérer le réseau de distribution local au Sénégal (distributeurs, revendeurs et installateurs).",
+    "Mettre en œuvre les stratégies de vente régionales pour atteindre les objectifs de vente de l’entreprise.",
+    "Maintenir les relations avec les partenaires existants, visiter régulièrement les clients et suivre les tendances du marché.",
+    "Collecter et analyser les informations du marché local, les activités des concurrents et faire remonter les retours d’information en temps opportun.",
+    "Coordonner les négociations commerciales, la signature des contrats et l’exécution des commandes."
+   ],
+   "competences": [
+    "Expérience avérée dans la vente de produits solaires, de stockage d’énergie ou d’onduleurs, avec un portefeuille de clients/partenaires existant ou une solide expérience de vent…",
+    "La maîtrise de l’ anglais est un atout majeur (le français étant indispensable pour la communication locale).",
+    "Fortes compétences en développement commercial autonome et en négociation.",
+    "Mobilité géographique au Sénégal."
+   ],
    "emails": [],
    "telephones": [],
    "score": 70,
@@ -3538,8 +3580,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38107",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38107",
    "domaines": [
     "admin"
    ],
@@ -3615,51 +3657,6 @@
    "pourquoi": [
     "Poste dans tes domaines",
     "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "0fa2ea09a365",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/dwc-dakar-et-thies-senegal-prestation-de-services-commerciaux-independants-h-f-dw-agro/",
-   "titre": "Commerciaux indépendants",
-   "entreprise": "DWC",
-   "lieu": "Dakar et Thiès, Sénégal",
-   "date": "2026-11-27",
-   "contrat": "Prestation de Services",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 69,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Prestation / mission",
     "À Dakar ou à côté"
    ],
    "attention": [],
@@ -3944,6 +3941,58 @@
    "exclu": "Prospection sur le terrain"
   },
   {
+   "id": "a34c0eabcbf6",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-senegal-prestation-de-services-150-agents-technico-commerciaux-de-terrain/",
+   "titre": "150 Agents Technico-Commerciaux de Terrain",
+   "entreprise": "Sama Mbey (myAgro)",
+   "lieu": "Sénégal",
+   "date": "2026-11-26",
+   "contrat": "Prestation de Services",
+   "description": "Agent de Terrain — Adoption Digitale et Engagement des Producteurs \n Lieu : Sénégal — zones rurales d’intervention myAgro \n Supérieur hiérarchique : Superviseur de Terrain \n Salaire : 270 000 FCFA/mois + avantages (IPM, carburant, communication, maintenance moto, prêt moto possible) \n À propos du poste \n Avec le passage à SamaMbey 3.0, le rôle des équipes de terrain change. Il ne s’agit plus seulement de fournir un service aux producteurs, mais de les aider à utiliser eux-mêmes les outils digitaux de myAgro, en toute confiance. \n L’Agent de Terrain est le représentant principal de myAgro dans les communautés rurales. Il/elle travaille avec les producteurs en milieu rural.. \n L’objectif : aider les producteurs à adopter les outils digitaux de myAgro (Mobile Money, WhatsApp, auto-inscription) à travers des expériences simples et fiables. Le succès ne se mesure plus seulement au nombre d’inscriptions, mais à la capacité des producteurs à devenir autonomes. \n L’Agent de Terrain travaille sous la responsabilité du Superviseur de Terrain, en lien avec le Centre d’Appel et le Back Office. \n Vos missions \n Promouvoir les offres Sama Mbey et atteindre les objectifs commerciaux \n Présenter et promouvoir activement les offres et packages SamaMbey (semences, engrais, formations) auprès des producteurs, en adaptant l’argumentaire aux besoins de chaque exploitation. \n Atteindre les objectifs commerciaux fixés pour sa zone : nombre de producteurs inscrits, montants épargnés et collectés, taux de renouvellement des producteurs d’une campagne à l’autre. \n Relancer les producteurs inscrits pour encourager la régularité des paiements (en autonomie via Mobile Money) et la complétion de leurs plans d’épargne avant les échéances de la campagne. \n Identifier et prospecter de nouveaux producte",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSeQxDjPZ1vH-a9SHhwvzaY23OI7sziLfDsmz7hs-oOjDJqa_Q/viewform",
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "270 000 FCFA",
+   "salaire_min": 270000,
+   "missions": [
+    "Promouvoir les offres Sama Mbey et atteindre les objectifs commerciaux",
+    "Présenter et promouvoir activement les offres et packages SamaMbey (semences, engrais, formations) auprès des producteurs, en adaptant l’argumentaire aux besoins de chaque explo…",
+    "Atteindre les objectifs commerciaux fixés pour sa zone : nombre de producteurs inscrits, montants épargnés et collectés, taux de renouvellement des producteurs d’une campagne à…",
+    "Relancer les producteurs inscrits pour encourager la régularité des paiements (en autonomie via Mobile Money) et la complétion de leurs plans d’épargne avant les échéances de la…",
+    "Identifier et prospecter de nouveaux producte"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 68,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Prestation / mission",
+    "Salaire indiqué : 270 000 FCFA"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "9cd8fa9fbd4d",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/assistante-administratifve-principale-seniore/",
@@ -3958,8 +4007,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://careers.unesco.org/job/Dakar-Senior-Administrative-Assistant/1377416957/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.unesco.org/job/Dakar-Senior-Administrative-Assistant/1377416957/",
    "domaines": [
     "admin"
    ],
@@ -4012,8 +4061,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.fcpcareers.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.fcpcareers.com/jobs/sales-manager-senegal/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.fcpcareers.com/jobs/sales-manager-senegal/",
    "domaines": [
     "commercial"
    ],
@@ -4249,18 +4298,19 @@
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
-   "id": "a34c0eabcbf6",
+   "id": "3b4f40850807",
    "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-senegal-prestation-de-services-150-agents-technico-commerciaux-de-terrain/",
-   "titre": "150 Agents Technico-Commerciaux de Terrain",
-   "entreprise": "Sama Mbey (myAgro)",
-   "lieu": "Sénégal",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-des-ventes-pays/",
+   "titre": "Responsable des ventes pays",
+   "entreprise": "RMO Sénégal",
+   "lieu": "Dakar, Sénégal",
    "date": "2026-11-26",
-   "contrat": "Prestation de Services",
-   "description": "",
-   "postuler": "",
+   "contrat": "CDI",
+   "description": "Mission : \n Le Country Sales Lead Sénégal est responsable du développement commercial, du pilotage de la performance commerciale et de la gestion du portefeuille d’opportunités sur deux verticales prioritaires pour le marché sénégalais : la distribution de produits et solutions solaires, et les projets Asset C&I structurés en leasing, financement ou autres modèles de vente d’énergie ou d’usage selon les règlementations en vigueur. Il pilote également l’équipe locale de sales et de presales afin d’accélérer la génération de pipeline, la qualité des offres et la conversion commerciale sur le territoire sénégalais. \n Le poste combine une logique de chasseur commercial, de coordination d’équipe et de suivi précis de portefeuille, avec une forte interface entre clients, partenaires, équipes techniques et management pays. Sur la verticale Asset, le rôle ne se limite pas à la vente : il suit la maturité des opportunités, la robustesse des business cases et la qualité du portefeuille C&I au Sénégal, en lien avec les fonctions internes concernées. \n Le Sénégal constitue un marché à fort potentiel, notamment sur les segments industriel, tertiaire, agro-industriel et institutionnel. Il bénéficie également d’un écosystème dynamique, porté par des acteurs clés tels que la SENELEC, la CRSE et les bailleurs de fonds présents localement. Le titulaire du poste devra s’appuyer sur cette dynamique pour développer les opportunités commerciales et accélérer la croissance des activités sur le marché sénégalais. \n Responsabilités \n Développement commercial pays Sénégal \n Définir en tandem avec le Directeur de la stratégie et le Directeur Général et exécuter la stratégie commerciale pour le Sénégal sur les segments C&I, B2B, industriels, agro-industriels, logistiques, retail, services et compt",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.rmo-jobcenter.com .",
    "cat_site": [],
    "date_limite": null,
+   "lien_postuler": "https://www.rmo-jobcenter.com/fr/senegal/offres-emploi/industrie-production-mat-1eres/4206-country-sales-lead.html",
    "vu_le": "2026-12-08",
    "domaines": [
     "commercial"
@@ -4274,12 +4324,18 @@
     "extrait": ""
    },
    "grande_orga": false,
-   "dakar": false,
+   "dakar": true,
    "mode": "",
-   "type_contrat": "Prestation / mission",
+   "type_contrat": "CDI",
    "salaire": "",
    "salaire_min": null,
-   "missions": [],
+   "missions": [
+    "Le Country Sales Lead Sénégal est responsable du développement commercial, du pilotage de la performance commerciale et de la gestion du portefeuille d’opportunités sur deux ver…",
+    "Le poste combine une logique de chasseur commercial, de coordination d’équipe et de suivi précis de portefeuille, avec une forte interface entre clients, partenaires, équipes te…",
+    "Le Sénégal constitue un marché à fort potentiel, notamment sur les segments industriel, tertiaire, agro-industriel et institutionnel. Il bénéficie également d’un écosystème dyna…",
+    "Développement commercial pays Sénégal",
+    "Définir en tandem avec le Directeur de la stratégie et le Directeur Général et exécuter la stratégie commerciale pour le Sénégal sur les segments C&I, B2B, industriels, agro-ind…"
+   ],
    "competences": [],
    "emails": [],
    "telephones": [],
@@ -4287,9 +4343,13 @@
    "niveau": "interessante",
    "pourquoi": [
     "Poste dans tes domaines",
-    "Prestation / mission"
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
    ],
-   "attention": [],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
    "exclu": null
   },
   {
@@ -4344,53 +4404,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
-   "id": "3b4f40850807",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-des-ventes-pays/",
-   "titre": "Responsable des ventes pays",
-   "entreprise": "RMO Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-26",
-   "contrat": "CDI",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 63,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
   },
   {
    "id": "449c1cbcd12b",
@@ -4466,8 +4479,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://www.impact-initiatives.org/work-with-us/vacancies/adjoint-e-representant-e-multi-pays-pour-lafrique-de-louest-base-e-a-dakar-candidats-externes/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.impact-initiatives.org/work-with-us/vacancies/adjoint-e-representant-e-multi-pays-pour-lafrique-de-louest-base-e-a-dakar-candidats-externes/",
    "domaines": [
     "admin"
    ],
@@ -4568,10 +4581,11 @@
    "lieu": "Dakar, Sénégal",
    "date": "2026-11-30",
    "contrat": "CDD",
-   "description": "",
-   "postuler": "",
+   "description": "Souhaitez-vous rejoindre une équipe commerciale dynamique et contribuer à accélérer la croissance de notre portefeuille clients dans le secteur des vannes en Afrique subsaharienne (SSA) ? \n Êtes-vous motivé(e) par le développement commercial, la conquête de nouveaux marchés et l’élaboration de stratégies au sein d’une équipe européenne composée de professionnels tout aussi ambitieux ? \n Rejoignez les meilleurs ! \n Notre division Vannes, qui fait partie de Baker Hughes, accompagne depuis plus de 140 ans de nombreux secteurs industriels de premier plan. Au fil des années, nous avons célébré de nombreux succès et réalisé plusieurs innovations parmi les premières sur le marché. \n Notre équipe commerciale veille à ce que nos produits innovants fonctionnent en toute sécurité et avec efficacité pour l’ensemble de nos clients. Nous proposons régulièrement des solutions de pointe, tout en assurant un accompagnement fonctionnel exemplaire et une assistance technique de haut niveau. \n Au sein de BH IET (Industrial & Energy Technology), nous nous engageons à transformer le secteur de l’énergie afin de répondre à la demande mondiale croissante en énergie, tout en satisfaisant les exigences du monde en matière d’énergie plus propre, plus sûre et plus efficace. \n Nos technologies de vannes contribuent à faire progresser l’industrie vers la neutralité carbone et un avenir énergétique durable. \n Donnez libre cours à votre passion \n En tant que Responsable de l’équipe commerciale SSA au sein de la division Vannes de Baker Hughes, vous aurez une occasion exceptionnelle de conquérir de nouveaux marchés et de fidéliser les clients existants. Vous élaborerez des plans opérationnels conformes à la stratégie globale de Baker Hughes Valves, au sein de la région Europe/CEI et Afrique subsaharien",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bakerhughes.wd5.myworkdayjobs.com .",
    "cat_site": [],
    "date_limite": null,
+   "lien_postuler": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/SSA-Sales-Leader---Valves_R170447-1",
    "vu_le": "2026-12-08",
    "domaines": [
     "commercial"
@@ -5056,6 +5070,54 @@
    "exclu": null
   },
   {
+   "id": "2da93759dec2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/expert-commercial/",
+   "titre": "Expert commercial",
+   "entreprise": "COMI",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-24",
+   "contrat": "CDD",
+   "description": "Lieu d’affectation: Dakar (Keur Massar) avec des missions régulières dans la région de Kaffrine \nType et durée de contrat: CDD d’un (1) an renouvelable (selon les modalités contractuelles définitives et la durée du projet) \nDate de prise de poste: Dès que possible \nDate limite de candidature: 12/12/2026 \n Contexte du projet \n L’ONG COMI (Cooperazione per il Mondo in via di Sviluppo) met en œuvre le projet SAFE (Sécurité Alimentaire, Filière et Éco-résilience – AID 013244/11/1) au Sénégal dans la région de Kaffrine, financé par l’Agence Italienne pour la Coopération au Développement (AICS). L’initiative vise à renforcer la sécurité alimentaire, à lutter contre la malnutrition infantile et à améliorer les revenus des petits et moyens producteurs et éleveurs de la zone à travers le renforcement de filières agricoles durables (maraîchage, productions agricoles et valorisation locale), l’appui aux initiatives entrepreneuriales des jeunes et des femmes, et la structuration de la chaîne de valeur. AGRISENERGY STA SARL est le partenaire technique local du projet SAFE. \n Objet du poste \n Le présent contrat a pour objet de définir les conditions de collaboration de la personne recrutée en qualité d’Expert(e) Commercial(e) dans le cadre du projet SAFE. Le/la titulaire s’engage à réaliser les missions et responsabilités définies ci-dessous, conformément aux orientations du projet, aux règles de gestion d’Agrisenergy STA SARL et aux instructions de sa hiérarchie. \n Missions et responsabilités \n Placé(e) sous la coordination directe du/de la Chef(fe) de Projet (COMI) et de la Direction d’Agrisenergy STA SARL, et en collaboration étroite avec l’ensemble des partenaires du projet (ISF-MI, UNIBO, VSF Italia, ARCO-PIN et les organisations locales de producteurs), l’Expert(e) Commercial(e",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Placé(e) sous la coordination directe du/de la Chef(fe) de Projet (COMI) et de la Direction d’Agrisenergy STA SARL, et en collaboration étroite avec l’ensemble des partenaires d…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 58,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "3e4440613f8d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-aada-heritage-animatrice-tiktok-live-liveuse-dakar-session-2026/",
@@ -5163,6 +5225,75 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "9d474ec2b45f",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/grc-immobilier-sn-sacre-coeur-3-pres-de-larret-du-brt-cdd-chef-dagence/",
+   "titre": "Chef d’agence",
+   "entreprise": "GRC Immobilier SN",
+   "lieu": "Sacré-cœur 3, près de l'arrêt du BRT",
+   "date": "2026-11-30",
+   "contrat": "CDD",
+   "description": "Vos missions \n Diriger, motiver et encadrer l’équipe d’agents immobiliers \n Fixer les objectifs de vente et de location, et suivre les résultats \n Développer le portefeuille de biens et la clientèle (propriétaires, investisseurs, diaspora) \n Superviser les visites, les négociations et la conclusion des transactions \n Garantir la conformité des mandats, contrats et procédures \n Recruter et former de nouveaux agents ou stagiaires \n Assurer la qualité de l’accueil et de la relation client \n Piloter la présence commerciale et digitale de l’agence (annonces, réseaux sociaux) \n Rendre compte de l’activité à la direction générale \n Votre profil \n Bac+3 minimum (commerce, gestion, droit, immobilier ou équivalent) \n 3 à 5 ans d’expérience dans l’immobilier, dont 5 ans en management d’équipe \n Excellente connaissance du marché immobilier dakarois et sénégalais \n Sens du leadership, de la négociation et de l’organisation \n Capacité à atteindre des objectifs et à gérer la pression \n Maîtrise des outils bureautiques et des réseaux sociaux professionnels \n Intégrité et sens du service client \n Nous offrons \n Poste en CDD après période d’essai \n Rémunération : fixe + commissions sur les transactions \n Formation continue et perspectives d’évolution \n Cadre de travail dynamique avec une équipe motivée \n Conditions \n Lieu : Sacré-cœur 3 Dakar, Sénégal sur site. \n Prise de poste : immédiatement \n Contrat : CDD \n Pour postuler \n Envoyez votre CV et une lettre de motivation à refuge.sn@gmail.com avec la mention « Chef d’agence » en objet. \n Contacts : \n refuge.sn@gmail.com / grc.immo.sn@gmail.com \n(+221) 78 608 22 22 / 77 729 95 91 (appel et WhatsApp)",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Diriger, motiver et encadrer l’équipe d’agents immobiliers",
+    "Fixer les objectifs de vente et de location, et suivre les résultats",
+    "Développer le portefeuille de biens et la clientèle (propriétaires, investisseurs, diaspora)",
+    "Superviser les visites, les négociations et la conclusion des transactions",
+    "Garantir la conformité des mandats, contrats et procédures",
+    "Recruter et former de nouveaux agents ou stagiaires"
+   ],
+   "competences": [
+    "Bac+3 minimum (commerce, gestion, droit, immobilier ou équivalent)",
+    "3 à 5 ans d’expérience dans l’immobilier, dont 5 ans en management d’équipe",
+    "Excellente connaissance du marché immobilier dakarois et sénégalais",
+    "Sens du leadership, de la négociation et de l’organisation",
+    "Capacité à atteindre des objectifs et à gérer la pression",
+    "Maîtrise des outils bureautiques et des réseaux sociaux professionnels"
+   ],
+   "emails": [
+    "refuge.sn@gmail.com",
+    "grc.immo.sn@gmail.com"
+   ],
+   "telephones": [
+    "786082222",
+    "777299591"
+   ],
+   "score": 56,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office, réseaux sociaux, relation client",
+    "CDD"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Hors de Dakar (Sacré-cœur 3, près de l'arrêt du BRT)"
+   ],
    "exclu": null
   },
   {
@@ -5334,51 +5465,6 @@
    "exclu": null
   },
   {
-   "id": "2da93759dec2",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/expert-commercial/",
-   "titre": "Expert commercial",
-   "entreprise": "COMI",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-24",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 55,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
    "id": "b8b1d50c3c82",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/dynava-senegal-suarl-point-e-cdd-cdi-customer-service-operator/",
@@ -5544,6 +5630,69 @@
     "Salaire sous 150 000 FCFA (100 000 FCFA)"
    ],
    "exclu": null
+  },
+  {
+   "id": "0fa2ea09a365",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/dwc-dakar-et-thies-senegal-prestation-de-services-commerciaux-independants-h-f-dw-agro/",
+   "titre": "Commerciaux indépendants",
+   "entreprise": "DWC",
+   "lieu": "Dakar et Thiès, Sénégal",
+   "date": "2026-11-27",
+   "contrat": "Prestation de Services",
+   "description": "D.W.C recherche des commerciaux indépendants pour sa plateforme DW Agro \n DW Agro est une plateforme web dédiée à la vente directe de récoltes et à la location de matériels agricoles. \n Votre mission consiste à identifier des clients potentiels, les convaincre de l’intérêt de la plateforme et les accompagner jusqu’à la souscription. \n Vos missions \n Prospecter des producteurs, propriétaires de matériels agricoles, coopératives et organismes d’accompagnement. \n Identifier leurs besoins et présenter l’offre adaptée. \n Répondre aux objections et organiser les démonstrations avec notre équipe. \n Assurer les relances jusqu’à la signature du contrat et au premier paiement. \n Tenir à jour le tableau de suivi des prospects et des ventes. \n Conditions de collaboration \n Collaboration indépendante, rémunérée à la commission sur les clients apportés. Les modalités seront présentées lors du premier échange et formalisées dans un accord. \n Supports de présentation et accompagnement aux démonstrations fournis. \n Profil recherché \n Bac minimum. Une formation Bac+2 en commerce, marketing, négociation ou techniques de vente serait appréciée. Les candidats disposant d’une expérience commerciale confirmée peuvent également postuler. \n Sens de la vente et capacité à convaincre, négocier et conclure. \n Autonomie, organisation et régularité dans les relances. \n Aisance avec les outils numériques et le suivi commercial. \n Français courant. La maîtrise du wolof constitue un atout pour la prospection terrain. \n Une expérience dans la vente de services numériques ou un réseau dans le secteur agricole serait apprécié. \n Pour candidater \n Envoyez votre CV ou une courte présentation à contactdwc23@gmail.com , en précisant votre formation, votre expérience commerciale et votre zone de prospection. \n",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Prospecter des producteurs, propriétaires de matériels agricoles, coopératives et organismes d’accompagnement.",
+    "Identifier leurs besoins et présenter l’offre adaptée.",
+    "Répondre aux objections et organiser les démonstrations avec notre équipe.",
+    "Assurer les relances jusqu’à la signature du contrat et au premier paiement.",
+    "Tenir à jour le tableau de suivi des prospects et des ventes."
+   ],
+   "competences": [
+    "Bac minimum. Une formation Bac+2 en commerce, marketing, négociation ou techniques de vente serait appréciée. Les candidats disposant d’une expérience commerciale confirmée peuv…",
+    "Sens de la vente et capacité à convaincre, négocier et conclure.",
+    "Autonomie, organisation et régularité dans les relances.",
+    "Aisance avec les outils numériques et le suivi commercial.",
+    "Français courant. La maîtrise du wolof constitue un atout pour la prospection terrain.",
+    "Une expérience dans la vente de services numériques ou un réseau dans le secteur agricole serait apprécié."
+   ],
+   "emails": [
+    "contactdwc23@gmail.com"
+   ],
+   "telephones": [],
+   "score": 54,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Wolof exigé"
+   ],
+   "exclu": "Prospection sur le terrain"
   },
   {
    "id": "9d531fbee0d7",
@@ -6330,8 +6479,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://careers.unesco.org/job/Dakar-Programme-Specialist-%28Sciences%29/1377180457/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.unesco.org/job/Dakar-Programme-Specialist-%28Sciences%29/1377180457/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -6614,6 +6763,64 @@
    ],
    "attention": [],
    "exclu": null
+  },
+  {
+   "id": "999dd6919644",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/electronicien/",
+   "titre": "Électronicien/ Électrotechnicien",
+   "entreprise": "DMC",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "DMC recrute : Électronicien / Électrotechnicien (H/F). \n Vous maîtrisez l’électronique de puissance et aimez traquer les pannes ? Rejoignez notre équipe technique ! \n Votre rôle \n Diagnostiquer, réparer et assurer la maintenance préventive de postes à souder (inverter, MIG/MAG, TIG, MMA), d’onduleurs et convertisseurs, de monte-charges et d’électroportatifs, en atelier ou sur site client. \n Vos missions \n Identifier l’origine des pannes électriques et électroniques \n Remplacer les composants défectueux et remettre les équipements en état \n Réaliser les essais sous charge et les contrôles avant remise en service \n Rédiger les fiches d’intervention, établir les devis de pièces et conseiller nos clients \n Votre profil \n BT/BTS en électronique, électrotechnique ou maintenance industrielle (ou expérience équivalente confirmée) \n Expérience en maintenance ou réparation d’équipements de puissance \n Maîtrise des schémas et des appareils de mesure (multimètre, oscilloscope…) \n Respect strict des règles de sécurité électrique \n Rigueur, méthode, autonomie et sens du service client \n Envoyez votre CV et votre lettre de motivation à : sav@dmcsen.com \n assistant.administratif@dmcsen.com",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Identifier l’origine des pannes électriques et électroniques",
+    "Remplacer les composants défectueux et remettre les équipements en état",
+    "Réaliser les essais sous charge et les contrôles avant remise en service",
+    "Rédiger les fiches d’intervention, établir les devis de pièces et conseiller nos clients"
+   ],
+   "competences": [
+    "BT/BTS en électronique, électrotechnique ou maintenance industrielle (ou expérience équivalente confirmée)",
+    "Expérience en maintenance ou réparation d’équipements de puissance",
+    "Maîtrise des schémas et des appareils de mesure (multimètre, oscilloscope…)",
+    "Respect strict des règles de sécurité électrique",
+    "Rigueur, méthode, autonomie et sens du service client",
+    "Envoyez votre CV et votre lettre de motivation à : sav@dmcsen.com"
+   ],
+   "emails": [
+    "sav@dmcsen.com",
+    "assistant.administratif@dmcsen.com"
+   ],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "8403ad2816a5",
@@ -6957,8 +7164,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.gpf-sn.com/poste/agent-opener-mbour-h-f/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.gpf-sn.com/poste/agent-opener-mbour-h-f/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -7001,6 +7208,58 @@
     "Hors de Dakar (Mbour, Sénégal)"
    ],
    "exclu": null
+  },
+  {
+   "id": "31ca574e8388",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-comptable-2/",
+   "titre": "Stagiaire comptable",
+   "entreprise": "Marie Stopes",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-03",
+   "contrat": "Stage",
+   "description": "Vous êtes titulaire d’un Bac+3 en comptabilité et souhaitez développer vos compétences professionnelles au sein d’une organisation internationale engagée pour la santé reproductive ? \n MSI Reproductive Choices Sénégal recherche un(e) Stagiaire Comptable pour rejoindre son département Finance. \n Sous la supervision de la Cheffe Comptable, vous contribuerez notamment au traitement des demandes de paiement, au suivi des opérations de trésorerie, aux rapprochements de caisse ainsi qu’au classement des pièces comptables. \n Profil recherché \n Bac+3 en comptabilité (BTS, DUT ou diplôme équivalent) ; \n Bonne maîtrise des fonctions courantes d’Excel ; \n Rigueur, organisation et sens de la confidentialité ; \n Motivation et volonté d’apprendre. \n Date limite de candidature : 11 décembre 2026 à 00h. \n Envoyez votre CV et votre lettre de motivation à : recrutement@msichoices.sn \n Objet : Candidature – Poste de Stagiaire Comptable \n Rejoignez une équipe engagée pour un monde où chacun peut choisir d’avoir des enfants par choix et non par hasard !",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-11",
+   "vu_le": "2026-12-08",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Bac+3 en comptabilité (BTS, DUT ou diplôme équivalent) ;",
+    "Bonne maîtrise des fonctions courantes d’Excel ;",
+    "Rigueur, organisation et sens de la confidentialité ;",
+    "Motivation et volonté d’apprendre."
+   ],
+   "emails": [
+    "recrutement@msichoices.sn"
+   ],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "d51b1fe8da41",
@@ -7080,8 +7339,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.gpf-sn.com/poste/agents-openers-touba-h-f/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.gpf-sn.com/poste/agents-openers-touba-h-f/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -7439,6 +7698,61 @@
    "exclu": null
   },
   {
+   "id": "5e79bdb858d0",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/gpf-dakar-senegal-cdd-adjoint-tresorier-h-f/",
+   "titre": "Adjoint Trésorier",
+   "entreprise": "GPF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-25",
+   "contrat": "CDD",
+   "description": "GPF recrute, pour le compte de l’un de ses clients spécialisé dans la distribution d’équipements et de matériels industriels, un(e) Assistant(e) Trésorier(ère). \n Missions \n Assurer le suivi quotidien des disponibilités bancaires, des encaissements et des décaissements. \n Participer à l’élaboration et à la mise à jour des prévisions de trésorerie à court terme. \n Préparer et assurer le suivi des opérations de paiement et d’encaissement conformément aux procédures internes. \n Réaliser les rapprochements bancaires et assurer le suivi des écarts et des opérations en suspens. \n Participer à la préparation des reportings de trésorerie et à l’analyse des écarts entre les prévisions et les réalisations. \n Contribuer au suivi administratif des relations bancaires et des dossiers de financement. \n Participer au contrôle de la conformité des opérations de trésorerie et à la préparation des audits. \n Assurer la mise à jour des tableaux de bord, ainsi que le classement et l’archivage des documents financiers. \n Apporter un support opérationnel au Trésorier dans la gestion et l’optimisation des flux financiers de l’entreprise. \n Profil \n Bac+2/3 en Banque, Finance , Assurance ou formation équivalente. \n 1 à 3 ans d’expérience à un poste similaire souhaitée.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.gpf-sn.com/poste/adjoint-tresorier-h-f/",
+   "vu_le": "2026-12-08",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 1,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le suivi quotidien des disponibilités bancaires, des encaissements et des décaissements.",
+    "Participer à l’élaboration et à la mise à jour des prévisions de trésorerie à court terme.",
+    "Préparer et assurer le suivi des opérations de paiement et d’encaissement conformément aux procédures internes.",
+    "Réaliser les rapprochements bancaires et assurer le suivi des écarts et des opérations en suspens.",
+    "Participer à la préparation des reportings de trésorerie et à l’analyse des écarts entre les prévisions et les réalisations.",
+    "Contribuer au suivi administratif des relations bancaires et des dossiers de financement."
+   ],
+   "competences": [
+    "Bac+2/3 en Banque, Finance , Assurance ou formation équivalente.",
+    "1 à 3 ans d’expérience à un poste similaire souhaitée."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "1 an d'expérience demandé",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (tresorier)"
+  },
+  {
    "id": "242a9ca144a6",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/charge-de-mission-animation-alimentation-scolaire/",
@@ -7633,10 +7947,11 @@
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-04",
    "contrat": "CDD",
-   "description": "",
-   "postuler": "",
+   "description": "Informations Générales \n AGL (Africa Global Logistics) est l’opérateur logistique multimodal (portuaire, logistique, maritime et ferroviaire) de référence en Afrique. L’entreprise fait désormais partie du Groupe MSC, compagnie maritime et logistique de premier plan. \n Grâce à son expertise développée depuis plus d’un siècle et à plus de 23 000 collaborateurs mobilisés dans 50 pays, AGL fournit à ses clients africains et mondiaux des solutions logistiques globales, sur mesure et innovantes, avec l’ambition de contribuer de façon durable aux transformations de l’Afrique. \nAGL est aussi présente en Haïti et au Timor. \n Vous souhaitez vivre une expérience enrichissante dans un environnement international ? Avoir de l’impact dans une entreprise qui met l’Afrique au cœur de son projet ? \n Rejoignez AGL, l’opérateur de logistique multimodal de référence sur le continent africain ! \n Description de la mission \n L’Agent Comptable trésorerie est chargé d’exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager. \n Responsabilités \n Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ; \n Apurement des suspens sur les rapprochements bancaires ; \n Suivi du fichier d’estimation des agios bancaires ; \n Remises à l’encaissement chèques ou effets ; \n Procéder à la demande de règlement suivant l’échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ; \n Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ; \n Vérification Tickets agios et tous autres frais financiers avant comptabilisation ; \n Suivi portefeuille des effets ; \n Préparation des négociations avec les banquiers : volumes de flux par banque, état des conditions en vigueur, comparatif",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter acareerbyagl.talent-soft.com .",
    "cat_site": [],
    "date_limite": null,
+   "lien_postuler": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-tresorerie_10652.aspx",
    "vu_le": "2026-12-08",
    "domaines": [],
    "stage": false,
@@ -7653,7 +7968,14 @@
    "type_contrat": "CDD",
    "salaire": "",
    "salaire_min": null,
-   "missions": [],
+   "missions": [
+    "Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ;",
+    "Apurement des suspens sur les rapprochements bancaires ;",
+    "Suivi du fichier d’estimation des agios bancaires ;",
+    "Remises à l’encaissement chèques ou effets ;",
+    "Procéder à la demande de règlement suivant l’échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ;",
+    "Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ;"
+   ],
    "competences": [],
    "emails": [],
    "telephones": [],
@@ -7770,48 +8092,6 @@
    "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
-   "id": "999dd6919644",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/electronicien/",
-   "titre": "Électronicien/ Électrotechnicien",
-   "entreprise": "DMC",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 45,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (technicien)"
-  },
-  {
    "id": "1cf2d2aef25c",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/enko-education-dakar-senegal-cdd-professional-development-manager/",
@@ -7826,8 +8106,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://enkoeducation.applytojob.com/apply/job_20261126085347_49KCYRRN7SZNZRXR",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://enkoeducation.applytojob.com/apply/job_20261126085347_49KCYRRN7SZNZRXR",
    "domaines": [
     "marketing"
    ],
@@ -7979,8 +8259,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://eco-afrique.com/job/un-referent-thematique-pays-employabilite-2/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://eco-afrique.com/job/un-referent-thematique-pays-employabilite-2/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -8277,48 +8557,6 @@
    "exclu": null
   },
   {
-   "id": "9b78733bd335",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/arrowhome-rue12malick-symedinadakarsenegal-cdi-technicienne-de-releves-sur-chantier-batiment-finition/",
-   "titre": "Technicien(ne) de relevés sur chantier (Bâtiment & Finition)",
-   "entreprise": "Arrowhome",
-   "lieu": "Rue12 Malick Sy, Médina, Dakar, Sénégal",
-   "date": "2026-11-30",
-   "contrat": "CDI",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 44,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (technicien)"
-  },
-  {
    "id": "0b4940dbf8a7",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-netsysteme-informatique-techniciens-experimentes-en-fibre-optique-dakar-regions-session-2026/",
@@ -8367,48 +8605,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (technicien)"
-  },
-  {
-   "id": "5e79bdb858d0",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/gpf-dakar-senegal-cdd-adjoint-tresorier-h-f/",
-   "titre": "Adjoint Trésorier",
-   "entreprise": "GPF",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-25",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 43,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (tresorier)"
   },
   {
    "id": "3fb159907d70",
@@ -8483,8 +8679,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter hire-r1.mokahr.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://hire-r1.mokahr.com/m/social-recruitment/sunda/100000130?hash=%23%2Fjob%2Fd784543b-01d9-40de-a5ed-daebae940a1d%3Ffrom%3Dqrcode",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://hire-r1.mokahr.com/m/social-recruitment/sunda/100000130?hash=%23%2Fjob%2Fd784543b-01d9-40de-a5ed-daebae940a1d%3Ffrom%3Dqrcode",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -8630,50 +8826,6 @@
    "exclu": null
   },
   {
-   "id": "31ca574e8388",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-comptable-2/",
-   "titre": "Stagiaire comptable",
-   "entreprise": "Marie Stopes",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-03",
-   "contrat": "Stage",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": true,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Stage",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 41,
-   "niveau": "faible",
-   "pourquoi": [
-    "Ouvert aux débutants",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Stage : rémunération non précisée"
-   ],
-   "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
    "id": "a1910a0dd9bd",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/sunda-international-sindia-thies-senegal-cdd-plombier/",
@@ -8738,8 +8890,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://alliance.alima.ngo/jobs/superviseur-suivi-evaluation-projet-ini-siege-dakar-h-f-577",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://alliance.alima.ngo/jobs/superviseur-suivi-evaluation-projet-ini-siege-dakar-h-f-577",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -8986,49 +9138,6 @@
    "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
-   "id": "9d474ec2b45f",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/grc-immobilier-sn-sacre-coeur-3-pres-de-larret-du-brt-cdd-chef-dagence/",
-   "titre": "Chef d’agence",
-   "entreprise": "GRC Immobilier SN",
-   "lieu": "Sacré-cœur 3, près de l'arrêt du BRT",
-   "date": "2026-11-30",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 39,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD"
-   ],
-   "attention": [
-    "Hors de Dakar (Sacré-cœur 3, près de l'arrêt du BRT)"
-   ],
-   "exclu": null
-  },
-  {
    "id": "faa437103f82",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/specialiste-en-agro-industrie/",
@@ -9037,7 +9146,7 @@
    "lieu": "Kaffrine, Fatick et Diourbel, Sénégal",
    "date": "2026-11-26",
    "contrat": "CDD",
-   "description": "",
+   "description": "Contexte \n SDI Inc., organisme spécialisé dans les études socio-économiques en Afrique, recherche avec ses partenaires un(e) Spécialiste en agro-industrie pour la mise en place d’un système interne de gestion, de suivi et de collecte des données pour la prévision et la traçabilité au profit des organisations de producteurs (OP), des PME et des PMI des filières arachide, céréales sèches et sel de l’Agropole Centre, au Sénégal. La mission couvre une plateforme web et mobile, des services d’information (météo, prix, e-shop, e-learning, SIG) et la formation des acteurs, pour 80 000 producteurs bénéficiaires. Le recrutement est soumis à l’attribution du contrat. \n Rôle et tâches \n Le ou la Spécialiste en agro-industrie définit les exigences de qualité et de traçabilité des produits. \n Définir les exigences de qualité des marchés de destination et le référentiel de traçabilité des lots \n Fixer les points de contrôle sur les plateformes d’agrégation et les modules de transformation \n Appuyer la commercialisation et la mise en relation avec les transformateurs \n Former les transformateurs et les gestionnaires des sites à la qualité et à la traçabilité \n Durée et lieu \n La mission s’étend sur trente-six (36) mois. Le travail s’effectue au Sénégal, principalement à Kaolack, avec des déplacements dans les régions de Kaffrine, Fatick et Diourbel. \n Qualifications exigées \n Diplôme Bac+5 minimum en agro-industrie ou en agroalimentaire \n Au moins deux (2) missions comme expert qualité dans l’encadrement et la mise en place de systèmes de contrôle et de gestion de la qualité, notamment de référentiels qualité pour les marchés de destination \n Au moins deux (2) missions d’accompagnement des producteurs et des entreprises dans le développement de solutions numériques \n Expérience des fi",
    "postuler": "",
    "cat_site": [],
    "date_limite": null,
@@ -9057,8 +9166,20 @@
    "type_contrat": "CDD",
    "salaire": "",
    "salaire_min": null,
-   "missions": [],
-   "competences": [],
+   "missions": [
+    "Le ou la Spécialiste en agro-industrie définit les exigences de qualité et de traçabilité des produits.",
+    "Définir les exigences de qualité des marchés de destination et le référentiel de traçabilité des lots",
+    "Fixer les points de contrôle sur les plateformes d’agrégation et les modules de transformation",
+    "Appuyer la commercialisation et la mise en relation avec les transformateurs",
+    "Former les transformateurs et les gestionnaires des sites à la qualité et à la traçabilité",
+    "Durée et lieu"
+   ],
+   "competences": [
+    "Diplôme Bac+5 minimum en agro-industrie ou en agroalimentaire",
+    "Au moins deux (2) missions comme expert qualité dans l’encadrement et la mise en place de systèmes de contrôle et de gestion de la qualité, notamment de référentiels qualité pou…",
+    "Au moins deux (2) missions d’accompagnement des producteurs et des entreprises dans le développement de solutions numériques",
+    "Expérience des fi"
+   ],
    "emails": [],
    "telephones": [],
    "score": 39,
@@ -9383,6 +9504,102 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "a93b2bbd4f65",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-juridique/",
+   "titre": "Responsable juridique",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-30",
+   "contrat": "CDD",
+   "description": "Juriste – Wave Sénégal \n Comment vous contribuerez à notre mission \n Nous recherchons un(e) Juriste chargé(e) de conseiller les entités opérationnelles de Wave au Sénégal sur les questions juridiques, avec une attention particulière portée aux achats et aux contrats commerciaux. Vous travaillerez en étroite collaboration avec les équipes opérationnelles afin de les aider à atteindre leurs objectifs grâce à une gestion rigoureuse des contrats et des risques juridiques. \n À ce poste, vous serez responsable du volet Achats (Procurement), apporterez votre soutien aux volets Développement commercial (Business Development) et Paiements (Payments), et aurez notamment les responsabilités suivantes : \n Gestion des contrats \n Gérer les contrats relatifs à l’achat de biens et de services, notamment les prestations de relations publiques et presse (PR), d’affaires publiques (PA) et de politiques publiques (PP). \n Gérer les contrats portant sur l’ensemble des produits et services essentiels de Wave : paiements, développement commercial, assurance, transferts internationaux d’argent, etc., afin de protéger les intérêts commerciaux et juridiques de l’entreprise et d’en optimiser la valeur. \n Rédiger et négocier les contrats. \n Participer aux négociations de contrats complexes ou à forte valeur financière. \n Contribuer à l’amélioration du processus contractuel : politique de gestion des contrats, logiciels de gestion contractuelle, outils de signature électronique, procédures de réception, d’archivage et autres processus associés. \n Opérations juridiques (Legal Operations) \n Contribuer à la mise en place de la fonction et de la structure des opérations juridiques du groupe. \n Participer à l’élaboration des politiques de l’équipe et proposer des mises à jour périodiques sur la base de l",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.wave.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.wave.com/en/careers/job/6272379004/",
+   "vu_le": "2026-12-08",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "2391865ed246",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/conseiller-ere-responsable-pays/",
+   "titre": "Conseiller.ère – Responsable Pays",
+   "entreprise": "GIZ",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-27",
+   "contrat": "CDD",
+   "description": "Contexte et Mission \n Pour le compte du ministère fédéral allemand de la Coopération économique et du Développement (BMZ), la GIZ met en œuvre, en étroite coopération avec d’autres partenaires, le projet régional « Women Entrepreneuship for Africa (WE4A) ». L’égalité de genre et la transformation écologique sont au cœur du projet. \n L’objectif principal de WE4A est de renforcer l’inclusion et l’autonomisation économiques des femmes et de favoriser la création d’emplois décents dans les économies africaines. Le programme aide les entrepreneures femmes à développer leurs compétences dans des secteurs verts, à accéder aux services financiers formels et à saisir de nouvelles opportunités commerciales. Il les accompagne également dans leur intégration aux chaînes de valeur locales, régionales et internationales. Le projet est mis en œuvre au Cameroun, Kenya, Malawi, Mozambique, Sénégal, Tanzanie, Togo, Uganda. \n Basé·e à Dakar, le ou la titulaire du poste en tant que « Country Lead » appuie la mise en œuvre de la composante deux du projet, dans les domaines de la promotion de l’entrepreneuriat et du renforcement de l’écosystème entrepreneurial, y inclus l’accès au financement en collaboration avec des investisseurs privés qui mettent en œuvre la composante 3 du programme. \n Vos responsabilités principales \n Assurer la coordination opérationnelle entre l’équipe basée à Dakar, l’unité de gestion du projet au siège et les partenaires de mise en œuvre des autres composantes du projet au Sénégal. \n Développer et coordonner des activités avec les organisations d’appui à l’entrepreneuriat et les acteurs clés de l’écosystème entrepreneurial, en vue de renforcer l’accompagnement des entrepreneures. \n Concevoir, coordonner et mettre en œuvre des activités de renforcement des capacités",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.giz-jobs.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=971c7f25-9bac-41bc-bbc1-6caa14db1dbb",
+   "vu_le": "2026-12-08",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la coordination opérationnelle entre l’équipe basée à Dakar, l’unité de gestion du projet au siège et les partenaires de mise en œuvre des autres composantes du projet a…",
+    "Développer et coordonner des activités avec les organisations d’appui à l’entrepreneuriat et les acteurs clés de l’écosystème entrepreneurial, en vue de renforcer l’accompagneme…",
+    "Concevoir, coordonner et mettre en œuvre des activités de renforcement des capacités"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "54e739b06d84",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/expert-en-developpement-organisationnel/",
@@ -9455,8 +9672,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://jobs.plan-international.org/job/Flexible-Supply-Chain-Process-Improvement-and-Compliance-Manager/1463591633/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://jobs.plan-international.org/job/Flexible-Supply-Chain-Process-Improvement-and-Compliance-Manager/1463591633/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -9821,8 +10038,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=42ce3b05-7664-467a-94b1-0aa494655d9d",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=42ce3b05-7664-467a-94b1-0aa494655d9d",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -9945,138 +10162,6 @@
    ],
    "attention": [
     "Condition de nationalité à vérifier"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "a93b2bbd4f65",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-juridique/",
-   "titre": "Responsable juridique",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-30",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 35,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "2391865ed246",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/conseiller-ere-responsable-pays/",
-   "titre": "Conseiller.ère – Responsable Pays",
-   "entreprise": "GIZ",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-27",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 35,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "b4addda02b24",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-grands-comptes/",
-   "titre": "Responsable grands comptes",
-   "entreprise": "Yas Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-26",
-   "contrat": "CDD",
-   "description": "",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 35,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -11113,6 +11198,64 @@
     "Anglais avancé demandé"
    ],
    "exclu": null
+  },
+  {
+   "id": "9b78733bd335",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/arrowhome-rue12malick-symedinadakarsenegal-cdi-technicienne-de-releves-sur-chantier-batiment-finition/",
+   "titre": "Technicien(ne) de relevés sur chantier (Bâtiment & Finition)",
+   "entreprise": "Arrowhome",
+   "lieu": "Rue12 Malick Sy, Médina, Dakar, Sénégal",
+   "date": "2026-11-30",
+   "contrat": "CDI",
+   "description": "À propos de nous \n ArrowHome Group réalise à Dakar des projets de construction, de finition et d’aménagement pour une clientèle locale et internationale. Équipe terrain et bureau d’études basés à Dakar. \n Le poste \n Vous êtes le lien entre le chantier et le bureau d’études : la qualité de vos relevés conditionne la justesse de nos chiffrages. \n Missions \n Réaliser en autonomie des relevés de dimensions précis sur les chantiers de Dakar et sa banlieue (mètre, mètre laser) et des croquis annotés ; \n Échanger avec chefs d’équipe, ouvriers et clients pour cadrer les besoins, confirmer les spécifications et lever les blocages sur site ; \n Transmettre relevés et photos au bureau d’études (WhatsApp / e-mail) le jour même, pour l’établissement des devis et des plans ; \n Contrôler la cohérence des mesures et signaler toute anomalie ou contrainte technique ; \n Tenir à jour les fiches de relevé standardisées. \n Profil recherché Indispensable \n Français parlé et écrit couramment ; lecture de plans et croquis simples ; \n Anglais courant (écrit et parlé) : échanges avec les clients et partenaires internationaux ; \n À l’aise avec un mètre laser et un smartphone (photo, WhatsApp) ; \n Expérience professionnelle d’au moins 1 an dans le bâtiment, la maçonnerie ou les travaux de finition ; \n Rigoureux(se), précis(e), organisé(e), sens des responsabilités ; \n Moto personnelle et permis de conduire valide ; \n Disponible pour des déplacements quotidiens à Dakar et en banlieue. \n Fortement apprécié : \n Pratique du wolof à l’oral (langue courante sur les chantiers). \n Conditions \n Contrat : CDI ; période d’essai de 3 mois, renouvelable une fois dans la limite de 6 mois au total, conformément au Code du travail en vigueur ; \n Rémunération : salaire de base + indemnité de déplacement à moto (carb",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réaliser en autonomie des relevés de dimensions précis sur les chantiers de Dakar et sa banlieue (mètre, mètre laser) et des croquis annotés ;",
+    "Échanger avec chefs d’équipe, ouvriers et clients pour cadrer les besoins, confirmer les spécifications et lever les blocages sur site ;",
+    "Transmettre relevés et photos au bureau d’études (WhatsApp / e-mail) le jour même, pour l’établissement des devis et des plans ;",
+    "Contrôler la cohérence des mesures et signaler toute anomalie ou contrainte technique ;",
+    "Tenir à jour les fiches de relevé standardisées."
+   ],
+   "competences": [
+    "Français parlé et écrit couramment ; lecture de plans et croquis simples ;",
+    "Anglais courant (écrit et parlé) : échanges avec les clients et partenaires internationaux ;",
+    "À l’aise avec un mètre laser et un smartphone (photo, WhatsApp) ;",
+    "Expérience professionnelle d’au moins 1 an dans le bâtiment, la maçonnerie ou les travaux de finition ;",
+    "Rigoureux(se), précis(e), organisé(e), sens des responsabilités ;",
+    "Moto personnelle et permis de conduire valide ;"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 26,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Anglais avancé demandé",
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "86fde4590dab",
