@@ -38,7 +38,7 @@ ENTETES = {
 }
 PAUSE = 1.0              # secondes entre deux requêtes vers un même site (politesse)
 MAX_DETAILS = 45         # pages détail lues au maximum par source et par passage
-GARDER_JOURS = 45        # une offre plus vieille que ça disparaît de la page
+GARDER_JOURS = 30        # une offre plus vieille que ça disparaît de la page (annonces anciennes)
 TAILLE_DESC = 1800       # caractères de description gardés par offre
 
 session = requests.Session()
@@ -129,8 +129,10 @@ def source_emploidakar(deja: set[str]) -> list[dict]:
     """Emploi Dakar (emploidakar.com), site WordPress Job Manager : une requête par domaine."""
     base = "https://www.emploidakar.com"
     vues: dict[str, dict] = {}
-    for domaine, cats in classer.CATEGORIES_EMPLOIDAKAR.items():
-        params = [("search_categories[]", c) for c in cats] + [("per_page", "50"), ("page", "1")]
+    requetes = [(d, [("search_categories[]", c) for c in cats]) for d, cats in classer.CATEGORIES_EMPLOIDAKAR.items()]
+    requetes += [("", [("search_keywords", mot)]) for mot in classer.MOTS_EMPLOIDAKAR]
+    for domaine, filtre in requetes:
+        params = filtre + [("per_page", "50"), ("page", "1")]
         r = get(base + "/jm-ajax/get_listings/", params=params)
         soupe = BeautifulSoup("<ul>" + r.json().get("html", "") + "</ul>", "html.parser")
         for li in soupe.select("li.job_listing"):
@@ -139,7 +141,8 @@ def source_emploidakar(deja: set[str]) -> list[dict]:
                 continue
             url = a["href"]
             if url in vues:
-                vues[url]["cat_site"].append(domaine)
+                if domaine and domaine not in vues[url]["cat_site"]:
+                    vues[url]["cat_site"].append(domaine)
                 continue
             h3 = li.find("h3")
             if h3 and pas_une_offre(h3.get_text(strip=True)):
@@ -155,7 +158,7 @@ def source_emploidakar(deja: set[str]) -> list[dict]:
                 lieu.get_text(" ", strip=True) if lieu else "",
                 temps.get("datetime", "") if temps else "",
                 contrat.get_text(strip=True) if contrat else "",
-                categories_domaine=[domaine],
+                categories_domaine=[domaine] if domaine else [],
             )
     # Détails (description + comment postuler) seulement pour les nouvelles offres
     lus = 0
@@ -220,7 +223,7 @@ def source_concoursn() -> list[dict]:
 def source_macarrierepro() -> list[dict]:
     """Ma Carrière Pro (macarrierepro.net) : flux RSS WordPress Job Manager filtré sur le Sénégal."""
     resultats: dict[str, dict] = {}
-    for mot in ["", "communication", "assistant", "client"]:
+    for mot in ["", "communication", "assistant", "client", "commercial", "marketing"]:
         url = "https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
         if mot:
             url += "&search_keywords=" + mot
@@ -337,7 +340,9 @@ def fusionner(anciennes: list[dict], nouvelles: list[dict], aujourd_hui: date) -
     for o in par_id.values():
         if pas_une_offre(o.get("titre", "")):
             o["_retirer"] = True
-        classer.analyser(o)
+        if not o.get("entreprise") and re.match(r"\s*recrut", o.get("titre", ""), re.I):
+            o["entreprise"], o["titre"] = decouper_titre(o["titre"])  # anciens titres « Recrutement X : Poste »
+        classer.analyser(o, aujourd_hui)
 
     limite = (aujourd_hui - timedelta(days=GARDER_JOURS)).isoformat()
     gardees = []
@@ -349,8 +354,19 @@ def fusionner(anciennes: list[dict], nouvelles: list[dict], aujourd_hui: date) -
         if max(o.get("date", ""), o.get("vu_le", "")) < limite:
             continue  # trop vieille
         gardees.append(o)
-    gardees.sort(key=lambda o: (o.get("date", ""), o.get("vu_le", "")), reverse=True)
-    return gardees
+    # Même annonce vue deux fois (deux sites, ou republiée) : on garde la plus complète
+    gardees.sort(key=lambda o: (bool(o.get("entreprise")), bool(o.get("description")), o.get("vu_le", "")), reverse=True)
+    uniques, cles, titres = [], set(), set()
+    for o in gardees:
+        cle = classer.cle_doublon(o)
+        titre_seul = cle.split("|")[0]
+        if cle in cles or (not o.get("entreprise") and titre_seul in titres):
+            continue
+        cles.add(cle)
+        titres.add(titre_seul)
+        uniques.append(o)
+    uniques.sort(key=lambda o: (o.get("score", 0), o.get("date", "")), reverse=True)
+    return uniques
 
 
 def main() -> int:
@@ -373,7 +389,7 @@ def main() -> int:
     # Même offre publiée sur deux sites : on garde la première vue
     uniques, vus = [], set()
     for o in toutes:
-        cle = classer.sans_accents(o["titre"] + "|" + o["entreprise"])[:120]
+        cle = classer.cle_doublon(o)
         if cle in vus:
             continue
         vus.add(cle)

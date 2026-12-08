@@ -8,13 +8,35 @@ Une page web gratuite qui rassemble les offres d'emploi du Sénégal en **commun
 
 ## Ce que fait la page
 
-- Onglets par domaine, avec le nombre d'offres. Sur ordinateur et tablette : la liste à gauche, le détail de l'offre à droite. Sur téléphone : on touche une offre et le détail s'ouvre en plein écran (bouton « Retour aux offres »).
-- Badge **Nouveau** sur les offres apparues depuis la dernière visite.
-- **Comment postuler** : email, téléphone (avec bouton WhatsApp pour les numéros mobiles) ou lien de candidature quand l'offre les donne.
-- Badges utiles : date limite, stage, années d'expérience demandées, grande organisation, **Nationalité à vérifier** (l'offre parle de nationalité, UEMOA, CEDEAO, ressortissants...).
-- Filtres : nouveautés, Dakar seulement, stages, avec contact direct, petites structures, cacher les postes seniors. La vente (prospection, porte-à-porte, flyers...) est cachée par défaut ; la relation client et les call centers restent visibles dans leur onglet.
-- **J'ai postulé** : la liste des candidatures, la date, le statut et un rappel « à relancer » après 7 jours (onglet « Mes candidatures »). Ces données restent sur le téléphone de la personne qui utilise la page ; le bouton « Sauvegarder » en fait une copie.
-- Onglet **Où chercher aussi** : sites à consulter à la main, annuaires d'agences de com, startups, incubateurs et conseils.
+- **Une note de correspondance sur 100** pour chaque offre, calculée d'après le profil de recherche (voir plus bas), avec en clair « Pourquoi elle te correspond » et « Points d'attention ».
+- Trois niveaux : **Très bonne correspondance** (80 à 100 %), **Correspondance intéressante** (65 à 79 %), **Correspondance à examiner** (50 à 64 %). En dessous de 50 %, l'offre est cachée par défaut.
+- Onglets : **Pour toi** (toutes les offres notées, meilleures d'abord), **Marketing & com**, **Commercial & clients**, **Assistanat & admin**, **Petits jobs** (pas de note minimum), **Toutes**, **Mes candidatures**, **Où chercher aussi**. Tri par correspondance ou par date.
+- Sur ordinateur et tablette : la liste à gauche, la fiche à droite. Sur téléphone : la fiche s'ouvre en plein écran.
+- La fiche reprend les 13 informations du brief : intitulé, entreprise, lieu (et télétravail/hybride), contrat, salaire, expérience demandée, principales missions, compétences demandées, date de publication, date limite, lien vers l'offre, note et explication.
+- **Comment postuler** : email, téléphone (avec bouton WhatsApp pour les mobiles) ou lien de candidature quand l'offre les donne.
+- Filtres : nouveautés, Dakar et environs, CDI ou CDD, stages, salaire indiqué, contact direct, petites structures, nationalité à vérifier, offres déjà postulées, et « Montrer les offres écartées ». Sous les filtres, une phrase dit combien d'offres sont cachées et pourquoi.
+- **J'ai postulé** : la liste des candidatures, la date, le statut et un rappel « à relancer » après 7 jours (onglet « Mes candidatures »). Ces données restent sur l'appareil ; le bouton « Sauvegarder » en fait une copie.
+- Une même annonce publiée sur deux sites n'apparaît qu'une fois.
+
+## Profil de recherche et calcul de la note
+
+Brief du 2026-12-08 (Sénégal, Dakar en priorité ; postes junior ou assistant en administration, commerce, marketing et communication digitale).
+
+| Critère | Points |
+|---|---|
+| Métier : intitulé dans la liste visée (45), dans les domaines (35), missions proches (22), petit job (15) | 45 |
+| Compétences et outils du profil cités dans l'offre (Canva, CapCut, Meta Business Suite, WordPress, Pack Office, réseaux sociaux, prospection, relation client...) : 3 points chacun | 15 |
+| Expérience : 0 à 2 ans ou non précisée (15), 3 ans (9), 4 ans (3) | 15 |
+| Contrat : CDI 6, CDD 5, prestation 4, stage rémunéré 4, stage sans précision 1 | 6 |
+| Salaire : 150 000 FCFA ou plus (4), non précisé ou à négocier (2), moins de 150 000 FCFA (0) | 4 |
+| Lieu : Dakar et environs 10, télétravail 8, Sénégal sans précision 7, autre région 6 | 10 |
+| Publiée depuis 7 jours au plus (5), 21 jours au plus (3) | 5 |
+
+Points retirés : anglais avancé ou offre en anglais (-18), wolof exigé (-18), condition de nationalité (-10), poste de responsable ou superviseur (-8), un peu de terrain dans les missions (-5), recruteur non précisé (-6), compétence technique en plus (-15).
+
+**Écartées** (cachées par défaut, quelle que soit la note) : poste de direction ou 5 ans d'expérience et plus, prospection sur le terrain, rémunération uniquement à la commission, stage non rémunéré, métier technique hors du profil (comptable, développeur, chauffeur...), annonce qui demande de payer des frais. Les offres de plus de 30 jours ou dont la date limite est passée disparaissent.
+
+Limites à connaître : la note est calculée avec des mots-clés, pas par une personne. Elle ne voit pas toujours qu'une compétence est indispensable, ni qu'une offre en apparence « junior » attend en fait beaucoup d'expérience. C'est un tri pour gagner du temps : il faut toujours lire l'offre avant de postuler.
 
 ## Sources lues automatiquement
 
@@ -61,9 +83,11 @@ ReliefWeb publie les offres des ONG et agences humanitaires. Leur API demande un
 Tout est dans `collecteur/classer.py` :
 
 - `DOMAINES` : les mots qui rangent une offre dans un onglet.
-- `COMMERCIAL` : les mots qui marquent une offre comme commerciale (cachée par défaut).
-- `VENTE_PURE` : la vente qui reste cachée même dans l'onglet Relation client & call center.
-- `SENIOR`, `NATIONALITE`, `GRANDES_ORGAS` : les badges.
+- `CIBLES` : les intitulés visés (correspondance forte).
+- `COMPETENCES` : les outils et compétences du profil.
+- `HORS_PROFIL`, `TERRAIN`, `COMMISSION_SEULE`, `NON_REMUNERE`, `ARNAQUE` : ce qui écarte une offre.
+- `ANGLAIS`, `WOLOF_EXIGE`, `NATIONALITE`, `SENIOR` : ce qui retire des points ou signale un problème.
+- `evaluer()` : le barème des points.
 
 Les liens de l'onglet « Où chercher aussi » sont dans `data/annuaire.json`.
 
@@ -83,3 +107,4 @@ Tester sans internet : `pip install -r requirements.txt pytest` puis `python -m 
 | 1.2 | 2026-12-08 | Après la 1re collecte réelle (142 offres) : titres Concours Sénégal nettoyés (« Recrutement X : Poste » → entreprise + poste), récapitulatifs/résultats/formations retirés, « recrutement » ne range plus tout en Gestion, mots-clés relation client élargis (clientèle, télévendeurs, centre d'appels), Ma Carrière Pro moins sollicité et nouvel essai automatique après un refus « trop de requêtes » (429), descriptions manquantes relues aux passages suivants, toutes les offres re-triées à chaque mise à jour. |
 | 1.3 | 2026-12-08 | Nouveau design inspiré des cars rapides de Dakar : en-tête jaune avec lettrage peint et bandes rouge, bleu, vert ; une couleur par rubrique ; liste d'offres à gauche et fiche détaillée à droite (plein écran sur téléphone) au lieu de cartes identiques ; polices Big Shoulders Display et Instrument Sans. |
 | 1.4 | 2026-12-08 | Les chiffres des onglets appliquent maintenant les mêmes filtres que la liste (avant, ils comptaient aussi les offres cachées, d'où des écarts comme 20 annoncées pour 17 affichées). Sous les filtres, une phrase dit combien d'offres sont affichées, combien sont cachées et pourquoi (vente, hors Dakar, seniors...), avec « Enlever tous les filtres » et « Remettre les offres retirées ». Vérifié sur iPhone XR, petit iPhone, iPad et ordinateur. |
+| 2.0 | 2026-12-08 | Profil de recherche de la sœur (brief du 2026-12-08) : note de correspondance sur 100 avec explications, trois niveaux (80/65/50 %), offres sous 50 % et offres écartées (direction, terrain, commission seule, stage non rémunéré, métier technique, frais à payer) cachées par défaut. Nouveaux onglets Pour toi, Marketing & com, Commercial & clients, Assistanat & admin (le commercial sédentaire n'est plus caché). Détection du contrat, du salaire en FCFA, du télétravail/hybride, de l'anglais avancé et du wolof exigé ; extraction des missions et compétences demandées ; « 2 à 3 ans » compte comme 2 ans. Recherches Emploi Dakar par mots-clés (commercial, assistant, clientèle, marketing, community manager) et Ma Carrière Pro (commercial, marketing). Doublons entre sites mieux repérés. Offres gardées 30 jours au lieu de 45. |

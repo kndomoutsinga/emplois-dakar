@@ -14,10 +14,9 @@
   --trait: #d8deea;
 
   /* une couleur par rubrique */
-  --com: var(--rouge);
-  --design: var(--ciel);
-  --gestion: var(--bleu);
-  --client: var(--orange);
+  --marketing: var(--rouge);
+  --commercial: var(--orange);
+  --admin: var(--bleu);
   --petits: var(--vert);
   --autre: var(--gris);
 
@@ -98,11 +97,11 @@ h1 {
 .onglets button b:empty { display: none; }
 .onglets button[aria-selected="true"] { background: var(--c); color: var(--blanc); border-bottom-color: var(--c); }
 .onglets button[aria-selected="true"] b { background: rgba(255,255,255,.22); color: var(--blanc); }
-.o-com { --c: var(--com) !important; }
-.o-design { --c: var(--design) !important; }
-.o-gestion { --c: var(--gestion) !important; }
-.o-client { --c: var(--client) !important; }
-.o-petits { --c: var(--petits) !important; }
+.onglets .o-pourtoi { --c: var(--vert); }
+.onglets .o-marketing { --c: var(--marketing); }
+.onglets .o-commercial { --c: var(--commercial); }
+.onglets .o-admin { --c: var(--admin); }
+.onglets .o-petits { --c: var(--petits); }
 
 main { padding-block: 16px 32px; }
 
@@ -150,7 +149,9 @@ main { padding-block: 16px 32px; }
 .m-alerte { color: var(--rouge); font-weight: 700; }
 .m-fait { color: var(--vert); font-weight: 700; }
 .m-limite { color: var(--gris); }
-.ligne-date { padding-top: 13px; font-size: .8rem; color: var(--gris); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ligne-droite { padding-top: 11px; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.ligne-date { font-size: .78rem; color: var(--gris); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.m-salaire { color: var(--vert); font-weight: 700; }
 .liste li.postulee .ligne-titre { color: var(--gris); }
 .liste .vide { padding: 36px 18px; text-align: center; color: var(--gris); }
 
@@ -169,10 +170,9 @@ main { padding-block: 16px 32px; }
 .tags { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .88rem; font-weight: 600; }
 .tag { display: inline-flex; align-items: center; gap: 6px; }
 .tag::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--autre); }
-.tag.com::before { background: var(--com); }
-.tag.design::before { background: var(--design); }
-.tag.gestion::before { background: var(--gestion); }
-.tag.client::before { background: var(--client); }
+.tag.marketing::before { background: var(--marketing); }
+.tag.commercial::before { background: var(--commercial); }
+.tag.admin::before { background: var(--admin); }
 .tag.petits::before { background: var(--petits); }
 .fiche-titre { font-family: var(--titre); font-weight: 900; font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1; letter-spacing: .005em; overflow-wrap: anywhere; }
 
@@ -286,3 +286,51 @@ main { padding-block: 16px 32px; }
 /* phrase « offres affichées / cachées » */
 .resume { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .resume-btn { border: 0; background: none; padding: 2px 0; color: var(--bleu); font-weight: 700; text-decoration: underline; cursor: pointer; font-size: inherit; }
+
+/* ---------- tri ---------- */
+.tri { display: flex; align-items: center; gap: 6px; margin-top: 10px; font-size: .88rem; color: var(--gris); }
+.tri button { border: 0; background: none; padding: 4px 8px; border-radius: 4px; cursor: pointer; color: var(--gris); font-weight: 600; }
+.tri button[aria-pressed="true"] { background: var(--jaune); color: var(--bleu); }
+
+/* ---------- score de correspondance ---------- */
+.pastille {
+  --p: var(--gris);
+  font-family: var(--titre); font-weight: 900; font-size: 1.05rem; line-height: 1;
+  min-width: 52px; text-align: center; padding: 5px 7px 4px; border-radius: 4px;
+  background: var(--p); color: var(--blanc); font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.pastille.tres-bonne, .note.tres-bonne { --p: var(--vert); }
+.pastille.interessante, .note.interessante { --p: var(--bleu); }
+.pastille.a-examiner, .note.a-examiner { --p: #b7791f; }
+.pastille.faible, .note.faible { --p: var(--gris); }
+.pastille.ecartee { background: var(--blanc); color: var(--rouge); box-shadow: inset 0 0 0 2px var(--rouge); }
+.note.ecartee { --p: var(--rouge); }
+
+.liste .groupe {
+  display: flex; justify-content: space-between; gap: 10px; padding: 9px 14px 7px;
+  background: var(--fond); font-family: var(--titre); font-weight: 700; font-size: 1.05rem; letter-spacing: .01em;
+  border-left: 6px solid var(--g, var(--gris));
+}
+.groupe-n { font-family: var(--texte); font-size: .85rem; color: var(--gris); font-weight: 600; }
+.groupe-tres-bonne { --g: var(--vert); }
+.groupe-interessante { --g: var(--bleu); }
+.groupe-a-examiner { --g: #b7791f; }
+.groupe-ecartee { --g: var(--rouge); }
+
+.note { border-left: 6px solid var(--p); background: #f7f9fd; padding: 12px 14px; display: grid; gap: 10px; }
+.note-chiffre { margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; }
+.note-chiffre strong { font-family: var(--titre); font-weight: 900; font-size: 2.6rem; line-height: .9; color: var(--p); }
+.note-chiffre span { font-weight: 700; }
+.note-exclu { margin: 0; color: #8f1a1f; font-weight: 700; }
+.note-titre { margin: 0 0 2px; font-weight: 700; font-size: .9rem; }
+.note ul { margin: 0; padding-left: 1.15em; display: grid; gap: 2px; font-size: .93rem; }
+.note-pour li::marker { color: var(--vert); }
+.note-contre li::marker { color: var(--rouge); }
+@media (min-width: 1200px) {
+  .note { grid-template-columns: 1fr 1fr; align-items: start; }
+  .note-chiffre, .note-exclu { grid-column: 1 / -1; }
+}
+
+.puces { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; max-width: 68ch; font-size: .95rem; }
+.texte-complet summary { cursor: pointer; font-weight: 700; color: var(--bleu); padding: 4px 0; }
+.texte-complet .texte-offre { margin-top: 8px; }

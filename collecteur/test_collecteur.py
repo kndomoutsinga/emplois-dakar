@@ -71,12 +71,14 @@ def test_emploidakar(monkeypatch):
     offres = {o["titre"]: classer.analyser(o) for o in collecter.source_emploidakar(set())}
     cm = offres["Community manager"]
     assert cm["entreprise"] == "ORCA Sénégal"
-    assert "com" in cm["domaines"]
+    assert "marketing" in cm["domaines"]
+    assert cm["type_contrat"] == "CDD" and cm["niveau"] in ("tres-bonne", "interessante")
     assert cm["emails"] == ["recrutement@orca.sn"]
     assert cm["telephones"] == ["771234567"]
     assert cm["date_limite"] == "2026-12-14"
     assert cm["lien_postuler"] == "https://orca.sn/jobs"
-    assert offres["Superviseur commercial expérimenté FMCG"]["commercial"] is True
+    sup = offres["Superviseur commercial expérimenté FMCG"]
+    assert "commercial" in sup["domaines"] and sup["score"] < cm["score"]
 
 
 def test_concoursn(monkeypatch):
@@ -86,7 +88,7 @@ def test_concoursn(monkeypatch):
     assert o["titre"].startswith("Assistant(e) de Direction")
     assert o["lieu"] == "Dakar, Sénégal"
     assert o["telephones"] == ["338210000"]
-    assert "gestion" in o["domaines"]
+    assert "admin" in o["domaines"]
 
 
 def test_macarrierepro_garde_seulement_le_senegal(monkeypatch):
@@ -94,7 +96,7 @@ def test_macarrierepro_garde_seulement_le_senegal(monkeypatch):
     offres = collecter.source_macarrierepro()
     assert [o["titre"] for o in offres] == ["Stagiaire en Communication & Marketing Digital"]
     o = classer.analyser(offres[0])
-    assert o["stage"] and "com" in o["domaines"] and not o["commercial"]
+    assert o["stage"] and "marketing" in o["domaines"] and o["type_contrat"] == "Stage"
 
 
 def test_fusion_retire_les_offres_closes_et_garde_vu_le():
@@ -108,36 +110,66 @@ def test_fusion_retire_les_offres_closes_et_garde_vu_le():
 
 
 def test_classement_titres_reels():
-    # Titres relevés sur Emploi Dakar le 2026-12-08
+    # Titres relevés sur Emploi Dakar le 2026-12-08 -> onglet attendu
     cas = {
-        "Chargé de communication digitale – ABCA": ("com", False),
-        "Stagiaire en Communication & Marketing Digital": ("com", False),
-        "Community manager / créateur(trice) de contenu": ("design", False),
-        "Assistante de gestion": ("gestion", False),
-        "Assistant RH": ("gestion", False),
-        "Chargé de projets junior": ("gestion", False),
-        "Responsable Grands Comptes": (None, True),
-        "Conseillère de Vente — Parfumerie de Niche": (None, True),
-        "Stage Pré-embauche Assistant(e) Commercial(e) / Chargé(e) de Clientèle": ("client", False),
-        "Conseiller/Conseillère en service client": ("client", False),
-        "02 Prestataires en Contrôle des Données et Relation Client": ("client", False),
-        "Téléconseiller(e) H/F": ("client", False),
-        "Téléconseiller en prospection téléphonique": ("client", True),
-        "Représentant des ventes indépendant, commission seulement": (None, True),
-        "Techniciens de surface": ("petits", False),
+        "Chargé de communication digitale – ABCA": "marketing",
+        "Stagiaire en Communication & Marketing Digital": "marketing",
+        "Community manager / créateur(trice) de contenu": "marketing",
+        "Assistante de gestion": "admin",
+        "Chargé de projets junior": "admin",
+        "Stage Pré-embauche Assistant(e) Commercial(e) / Chargé(e) de Clientèle": "commercial",
+        "Conseiller/Conseillère en service client": "commercial",
+        "Téléconseiller(e) H/F": "commercial",
+        "Business Developer Junior": "commercial",
+        "Techniciens de surface": "petits",
     }
-    for titre, (domaine, commercial) in cas.items():
-        o = classer.analyser({"titre": titre, "description": "", "entreprise": "", "lieu": "Dakar"})
-        if domaine:
-            assert domaine in o["domaines"], (titre, o["domaines"])
-        assert o["commercial"] is commercial, titre
+    for titre, domaine in cas.items():
+        o = classer.analyser({"titre": titre, "description": "", "entreprise": "X", "lieu": "Dakar"})
+        assert domaine in o["domaines"], (titre, o["domaines"])
+        assert not o["exclu"], (titre, o["exclu"])
+
+
+def test_score_et_exclusions():
+    jour = date(2026, 12, 8)
+    bon = classer.analyser({"titre": "Assistant(e) marketing digital", "entreprise": "Kamlin", "lieu": "Dakar",
+                            "date": "2026-12-07", "contrat": "CDI",
+                            "description": "Missions :\n- Animer les réseaux sociaux\n- Créer des visuels sur Canva\n"
+                                           "Profil :\n- 1 an d'expérience\nSalaire : 200 000 FCFA par mois"}, jour)
+    assert bon["score"] >= 80 and bon["niveau"] == "tres-bonne" and not bon["exclu"]
+    assert bon["salaire"] == "200 000 FCFA" and bon["missions"][0] == "Animer les réseaux sociaux"
+    assert bon["competences"] == ["1 an d'expérience"]
+    terrain = classer.analyser({"titre": "Commercial terrain porte-à-porte", "entreprise": "X", "lieu": "Dakar",
+                                "description": ""}, jour)
+    assert terrain["exclu"] == "Prospection sur le terrain"
+    commission = classer.analyser({"titre": "Conseiller commercial", "entreprise": "X", "lieu": "Dakar",
+                                   "description": "Rémunération uniquement à la commission."}, jour)
+    assert commission["exclu"].startswith("Rémunéré seulement")
+    stage = classer.analyser({"titre": "Stage assistant communication", "entreprise": "X", "lieu": "Dakar",
+                              "description": "Stage non rémunéré de 3 mois."}, jour)
+    assert stage["exclu"] == "Stage non rémunéré"
+    langues = classer.analyser({"titre": "Assistant commercial", "entreprise": "X", "lieu": "Dakar", "date": "2026-12-07",
+                                "description": "Anglais courant exigé. Maîtrise du wolof obligatoire."}, jour)
+    assert "Anglais avancé demandé" in langues["attention"] and "Wolof exigé" in langues["attention"]
+    assert langues["score"] <= bon["score"] - 36
+    dev = classer.analyser({"titre": "Développeur web full stack", "entreprise": "X", "lieu": "Dakar", "description": ""}, jour)
+    assert dev["exclu"].startswith("Métier technique")
+    deux_trois = classer.analyser({"titre": "Chargé de clientèle", "entreprise": "X", "lieu": "Dakar",
+                                   "description": "Vous avez 2 à 3 ans d'expérience."}, jour)
+    assert deux_trois["experience_ans"] == 2 and not deux_trois["exclu"]
+
+
+def test_doublons_entre_sites():
+    a = collecter.offre("Emploi Dakar", "https://a/1", "Assistant(e) comptable et commercial(e)", "ATTRANS SUARL", date_pub="2026-12-07")
+    b = collecter.offre("Concours Sénégal", "https://b/2", "Recrutement Attrans SUARL : Assistant(e) Comptable et Commercial(e)", date_pub="2026-12-07")
+    res = collecter.fusionner([], [a, b], date(2026, 12, 8))
+    assert len(res) == 1 and res[0]["entreprise"] == "ATTRANS SUARL"
 
 
 def test_nationalite_et_senior():
     o = classer.analyser({"titre": "Chargé de communication", "entreprise": "BCEAO", "lieu": "Dakar",
                           "description": "Critères : Etre ressortissant d'un Etat membre de l'UMOA ; 7 ans d'expérience."})
     assert o["nationalite"]["alerte"] and "ressortissant" in o["nationalite"]["extrait"]
-    assert o["senior"] and o["experience_ans"] == 7 and o["grande_orga"]
+    assert o["senior"] and o["experience_ans"] == 7 and o["grande_orga"] and o["exclu"]
     p = classer.analyser({"titre": "Assistant de direction", "entreprise": "Kamlin lab", "lieu": "Dakar",
                           "description": "Ouvert à toutes nationalités. 2 ans d'expérience."})
     assert not p["nationalite"]["alerte"] and p["nationalite"]["ouvert"] and not p["senior"]

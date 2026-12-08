@@ -3,17 +3,30 @@
   "use strict";
 
   const CLE = "radarDakar.v1";
-  const NOMS = { com: "Com & marketing", design: "Design & digital", gestion: "Gestion", client: "Relation client", petits: "Petit job" };
-  const DOMAINES = ["com", "design", "gestion", "client", "petits"];
+  const NOMS = { marketing: "Marketing & com", commercial: "Commercial & clients", admin: "Assistanat & admin", petits: "Petit job" };
+  const DOMAINES = ["marketing", "commercial", "admin", "petits"];
+  const ONGLETS = ["pourtoi", "marketing", "commercial", "admin", "petits", "tout", "suivi", "ailleurs"];
+  const NIVEAUX = {
+    "tres-bonne": "Très bonne correspondance",
+    "interessante": "Correspondance intéressante",
+    "a-examiner": "Correspondance à examiner",
+    "faible": "Correspondance faible"
+  };
   const STATUTS = ["Envoyée", "Relancée", "Entretien", "Refus", "Acceptée"];
-  const FILTRES_DEFAUT = { cacherSenior: true, cacherPostulees: true };
+  const FILTRES_DEFAUT = { cacherPostulees: true };
 
   // ---------------------------------------------------------------- état local
   function lire() {
     try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; }
   }
-  const etat = Object.assign({ postulees: {}, masquees: {}, vus: [], filtres: null, onglet: "com" }, lire());
-  if (!etat.filtres) etat.filtres = Object.assign({}, FILTRES_DEFAUT);
+  const etat = Object.assign({ postulees: {}, masquees: {}, vus: [], filtres: null, onglet: "pourtoi", tri: "score" }, lire());
+  if (!etat.filtres || etat.version !== 2) {
+    // version 2.0 : nouveaux onglets et nouveaux filtres, on repart des réglages par défaut
+    etat.filtres = Object.assign({}, FILTRES_DEFAUT);
+    etat.onglet = "pourtoi";
+    etat.version = 2;
+  }
+  if (!ONGLETS.includes(etat.onglet)) etat.onglet = "pourtoi";
   function sauver() {
     try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (e) { /* navigation privée : pas grave */ }
   }
@@ -22,6 +35,7 @@
   let derniereMaj = null;
   let nouveaux = new Set();
   let selection = null;
+  let sansScore = false;
   const grand = window.matchMedia("(min-width: 760px)");
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
@@ -60,6 +74,8 @@
       const r = await fetch("data/offres.json?t=" + Date.now(), { cache: "no-store" });
       const d = await r.json();
       offres = (d.offres || []).filter((o) => o && o.id && o.titre);
+      // Données d'avant la version 2.0 (pas encore de score) : on n'écarte rien en attendant la mise à jour
+      sansScore = offres.length > 0 && !offres.some((o) => typeof o.score === "number");
       const vus = new Set(etat.vus || []);
       const premiereVisite = !(etat.vus && etat.vus.length);
       nouveaux = new Set(premiereVisite ? [] : offres.filter((o) => !vus.has(o.id)).map((o) => o.id));
@@ -103,27 +119,32 @@
   }
 
   // ---------------------------------------------------------------- filtres
-  // Première raison pour laquelle un filtre cache l'offre (null = visible).
-  function raison(o) {
+  // Première raison pour laquelle l'offre est cachée (null = visible).
+  function raison(o, onglet) {
     const f = etat.filtres;
-    if (o.commercial && !f.commercial) return "commercial";
+    if (o.exclu && !f.montrerEcartees) return "ecartee";
+    if (!sansScore && (o.score || 0) < 50 && !f.montrerEcartees && onglet !== "petits") return "faible";
     if (f.nouveau && !nouveaux.has(o.id)) return "nouveau";
     if (f.dakar && !o.dakar) return "dakar";
+    if (f.cdicdd && !["CDI", "CDD"].includes(o.type_contrat)) return "cdicdd";
     if (f.stage && !o.stage) return "stage";
+    if (f.salaire && !o.salaire_min) return "salaire";
     if (f.contact && !((o.emails || []).length || (o.telephones || []).length)) return "contact";
     if (f.petites && o.grande_orga) return "petites";
-    if (f.cacherSenior && o.senior) return "cacherSenior";
     if (f.cacherNat && o.nationalite && o.nationalite.alerte) return "cacherNat";
     if (f.cacherPostulees && etat.postulees[o.id]) return "cacherPostulees";
     return null;
   }
   const RAISONS = {
-    commercial: "de vente", nouveau: "déjà vues", dakar: "hors Dakar", stage: "qui ne sont pas des stages",
-    contact: "sans email ni téléphone", petites: "de grandes organisations", cacherSenior: "pour profils seniors",
+    ecartee: "écartées par tes critères (direction, terrain, commission, stage non payé…)",
+    faible: "sous 50 % de correspondance", nouveau: "déjà vues", dakar: "hors Dakar",
+    cdicdd: "ni CDI ni CDD", stage: "qui ne sont pas des stages", salaire: "sans salaire indiqué",
+    contact: "sans email ni téléphone", petites: "de grandes organisations",
     cacherNat: "avec nationalité à vérifier", cacherPostulees: "où tu as déjà postulé"
   };
   function dansOnglet(o, onglet, q) {
-    if (onglet !== "tout" && !(o.domaines || []).includes(onglet)) return false;
+    if (onglet === "pourtoi") { if ((o.domaines || []).length === 1 && o.domaines[0] === "petits") return false; }
+    else if (onglet !== "tout" && !(o.domaines || []).includes(onglet)) return false;
     if (q) {
       const tout = norm([o.titre, o.entreprise, o.lieu, o.contrat, o.description].join(" "));
       if (!q.split(/\s+/).every((m) => tout.includes(m))) return false;
@@ -131,13 +152,13 @@
     return true;
   }
   function passe(o, onglet, q) {
-    return !etat.masquees[o.id] && dansOnglet(o, onglet, q) && !raison(o);
+    return !etat.masquees[o.id] && dansOnglet(o, onglet, q) && !raison(o, onglet);
   }
 
   // Les chiffres des onglets appliquent les mêmes filtres que la liste.
   function compter() {
     const q = norm($("#q").value.trim());
-    DOMAINES.concat("tout").forEach((d) => {
+    ["pourtoi"].concat(DOMAINES, "tout").forEach((d) => {
       const n = offres.filter((o) => passe(o, d, q)).length;
       $('[data-onglet="' + d + '"] b').textContent = String(n);
     });
@@ -151,7 +172,7 @@
     const rubrique = offres.filter((o) => dansOnglet(o, onglet, q));
     const retirees = rubrique.filter((o) => etat.masquees[o.id]).length;
     const parRaison = {};
-    rubrique.forEach((o) => { if (etat.masquees[o.id]) return; const r = raison(o); if (r) parRaison[r] = (parRaison[r] || 0) + 1; });
+    rubrique.forEach((o) => { if (etat.masquees[o.id]) return; const r = raison(o, onglet); if (r) parRaison[r] = (parRaison[r] || 0) + 1; });
     const cachees = Object.values(parRaison).reduce((a, b) => a + b, 0);
     const nbNouv = liste.filter((o) => nouveaux.has(o.id)).length;
 
@@ -169,7 +190,7 @@
       b.type = "button";
       b.addEventListener("click", () => {
         Object.keys(etat.filtres).forEach((k) => { etat.filtres[k] = false; });
-        etat.filtres.commercial = true;
+        etat.filtres.montrerEcartees = true;
         sauver(); rendre();
       });
       zone.append(b);
@@ -194,10 +215,28 @@
     if (onglet === "suivi") return rendreSuivi();
     if (onglet === "ailleurs") return rendreAilleurs();
 
+    $$("#tri button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tri === etat.tri)));
     const q = norm($("#q").value.trim());
     const liste = offres.filter((o) => passe(o, onglet, q));
+    const parDate = (a, b) => (b.date || "").localeCompare(a.date || "") || (b.score || 0) - (a.score || 0);
+    liste.sort(etat.tri === "date" ? parDate : (a, b) => (b.score || 0) - (a.score || 0) || parDate(a, b));
     const ul = $("#liste");
-    ul.replaceChildren(...liste.slice(0, 300).map(ligne));
+    const items = [];
+    let groupe = null;
+    liste.slice(0, 300).forEach((o) => {
+      const g = o.exclu ? "ecartee" : o.niveau;
+      if (etat.tri === "score" && g !== groupe) {
+        groupe = g;
+        const n = liste.filter((x) => (x.exclu ? "ecartee" : x.niveau) === g).length;
+        const titre = g === "ecartee" ? "Écartées par tes critères" : (NIVEAUX[g] || "Sans note") +
+          ({ "tres-bonne": " (80 à 100 %)", "interessante": " (65 à 79 %)", "a-examiner": " (50 à 64 %)", "faible": " (moins de 50 %)" }[g] || "");
+        const li = el("li", "groupe groupe-" + g);
+        li.append(el("span", null, titre), el("span", "groupe-n", String(n)));
+        items.push(li);
+      }
+      items.push(ligne(o));
+    });
+    ul.replaceChildren(...items);
     if (!liste.length) {
       ul.append(el("li", "vide", offres.length
         ? "Aucune offre avec ces filtres. Enlève un filtre ou change de rubrique."
@@ -229,13 +268,19 @@
     const m = el("span", "ligne-marques");
     if (nouveaux.has(o.id)) m.append(el("span", "m-nouveau", "Nouveau"));
     if (etat.postulees[o.id]) m.append(el("span", "m-fait", "Postulé"));
-    if (o.stage) m.append(el("span", "m-limite", "Stage"));
+    const contratCourt = o.type_contrat || (o.stage ? "Stage" : "");
+    if (contratCourt) m.append(el("span", "m-limite", contratCourt));
+    if (o.salaire_min) m.append(el("span", "m-salaire", o.salaire));
     if (o.date_limite && jour(o.date_limite)) m.append(el("span", "m-limite", "Jusqu'au " + fmtDate.format(jour(o.date_limite))));
     if (o.nationalite && o.nationalite.alerte) m.append(el("span", "m-alerte", "Nationalité à vérifier"));
     if (m.children.length) txt.append(m);
+    const droite = el("span", "ligne-droite");
+    const sc = el("span", "pastille " + (o.exclu ? "ecartee" : o.niveau || "faible"), (o.score != null ? o.score : "?") + " %");
+    sc.title = o.exclu ? "Écartée : " + o.exclu : (NIVEAUX[o.niveau] || "");
     const t = el("time", "ligne-date", ilYa(o.date));
     t.dateTime = o.date || "";
-    b.append(el("span", "barre"), txt, t);
+    droite.append(sc, t);
+    b.append(el("span", "barre"), txt, droite);
     li.append(b);
     return li;
   }
@@ -264,28 +309,51 @@
     ((o.domaines || []).length ? o.domaines : ["autre"]).forEach((d) => tags.append(el("span", "tag " + d, NOMS[d] || "Autre")));
     corps.append(tags, el("h2", "fiche-titre", o.titre));
 
+    // Score de correspondance et explications
+    const note = el("section", "note " + (o.exclu ? "ecartee" : o.niveau || "faible"));
+    const chiffre = el("p", "note-chiffre");
+    chiffre.append(el("strong", null, (o.score != null ? o.score : "?") + " %"), el("span", null, o.exclu ? "Écartée par tes critères" : (NIVEAUX[o.niveau] || "")));
+    note.append(chiffre);
+    if (o.exclu) note.append(el("p", "note-exclu", o.exclu));
+    const listePuces = (titre, items, cls) => {
+      if (!items || !items.length) return;
+      const bloc = el("div", cls);
+      bloc.append(el("p", "note-titre", titre));
+      const ul = el("ul"); items.forEach((x) => ul.append(el("li", null, x))); bloc.append(ul);
+      note.append(bloc);
+    };
+    listePuces("Pourquoi elle te correspond", o.pourquoi, "note-pour");
+    listePuces("Points d'attention", o.attention, "note-contre");
+    corps.append(note);
+
     const dl = el("dl", "infos");
     const info = (k, v) => { if (!v) return; const d = el("div"); d.append(el("dt", null, k), el("dd", null, v)); dl.append(d); };
-    info("Entreprise", o.entreprise);
-    info("Lieu", o.lieu);
-    info("Contrat", o.contrat);
-    info("Publiée", jour(o.date) ? fmtDateLong.format(jour(o.date)) : "");
-    info("Date limite", jour(o.date_limite) ? fmtDateLong.format(jour(o.date_limite)) : "");
-    info("Expérience demandée", o.experience_ans ? o.experience_ans + " ans" : "");
+    info("Entreprise", o.entreprise || "Non précisée");
+    info("Lieu", [o.lieu, o.mode].filter(Boolean).join(", "));
+    info("Contrat", o.type_contrat || o.contrat || "Non précisé");
+    info("Salaire", o.salaire || "Non précisé");
+    info("Expérience demandée", o.experience_ans ? o.experience_ans + " an" + (o.experience_ans > 1 ? "s" : "") : "Non précisée");
+    info("Publiée le", jour(o.date) ? fmtDateLong.format(jour(o.date)) : "");
+    info("Date limite", jour(o.date_limite) ? fmtDateLong.format(jour(o.date_limite)) : "Non précisée");
     info("Trouvée sur", o.source);
-    if (dl.children.length) corps.append(dl);
+    corps.append(dl);
 
     const badges = el("div", "badges");
     const badge = (txt, cls) => badges.append(el("span", "badge " + (cls || ""), txt));
     if (nouveaux.has(o.id)) badge("Nouvelle offre", "nouveau");
     if (etat.postulees[o.id]) badge("Postulé le " + fmtDate.format(new Date(etat.postulees[o.id].date)), "fait");
-    if (o.stage) badge("Stage");
     if (o.nationalite && o.nationalite.alerte) badge("Nationalité à vérifier", "alerte");
     else if (o.nationalite && o.nationalite.ouvert) badge("Ouvert à toutes nationalités", "ok");
     if (o.grande_orga) badge("Grande organisation");
-    if (o.senior) badge("Poste senior");
-    if (o.commercial) badge("Commercial");
     if (badges.children.length) corps.append(badges);
+
+    const section = (titre, items) => {
+      if (!items || !items.length) return;
+      corps.append(el("h3", null, titre));
+      const ul = el("ul", "puces"); items.forEach((x) => ul.append(el("li", null, x))); corps.append(ul);
+    };
+    section("Principales missions", o.missions);
+    section("Compétences demandées", o.competences);
 
     // Comment postuler
     corps.append(el("h3", null, "Comment postuler"));
@@ -307,8 +375,10 @@
     if (!contacts.children.length && !o.postuler) corps.append(el("p", "texte-offre", "Les contacts sont sur la page de l'offre."));
 
     if (o.description) {
-      corps.append(el("h3", null, "L'offre"));
-      corps.append(el("p", "texte-offre", o.description));
+      const det = el("details", "texte-complet");
+      det.append(el("summary", null, "Lire le texte de l'offre"), el("p", "texte-offre", o.description));
+      if (!(o.missions || []).length) det.open = true;
+      corps.append(det);
     }
 
     // Actions
@@ -443,6 +513,10 @@
     const b = e.target.closest("button[data-onglet]"); if (!b) return;
     etat.onglet = b.dataset.onglet; sauver(); rendre();
     b.scrollIntoView({ inline: "nearest", block: "nearest" });
+  });
+  $("#tri").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-tri]"); if (!b) return;
+    etat.tri = b.dataset.tri; sauver(); rendre();
   });
   $("#filtres").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-f]"); if (!b) return;

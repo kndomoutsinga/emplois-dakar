@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radar Emploi Dakar</title>
-<meta name="description" content="Offres d'emploi au Sénégal en communication, marketing, design, gestion, relation client et petits jobs, mises à jour automatiquement.">
+<meta name="description" content="Offres d'emploi au Sénégal en marketing, communication, commercial, relation client et assistanat, notées selon le profil et mises à jour automatiquement.">
 <meta name="theme-color" content="#f6c40e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,10 +27,10 @@
 
 <nav class="onglets" aria-label="Rubriques">
   <div class="onglets-in" role="tablist" id="onglets">
-    <button role="tab" type="button" data-onglet="com" class="o-com">Com &amp; marketing <b></b></button>
-    <button role="tab" type="button" data-onglet="design" class="o-design">Design &amp; digital <b></b></button>
-    <button role="tab" type="button" data-onglet="gestion" class="o-gestion">Gestion <b></b></button>
-    <button role="tab" type="button" data-onglet="client" class="o-client">Relation client <b></b></button>
+    <button role="tab" type="button" data-onglet="pourtoi" class="o-pourtoi">Pour toi <b></b></button>
+    <button role="tab" type="button" data-onglet="marketing" class="o-marketing">Marketing &amp; com <b></b></button>
+    <button role="tab" type="button" data-onglet="commercial" class="o-commercial">Commercial &amp; clients <b></b></button>
+    <button role="tab" type="button" data-onglet="admin" class="o-admin">Assistanat &amp; admin <b></b></button>
     <button role="tab" type="button" data-onglet="petits" class="o-petits">Petits jobs <b></b></button>
     <button role="tab" type="button" data-onglet="tout" class="o-tout">Toutes <b></b></button>
     <button role="tab" type="button" data-onglet="suivi" class="o-suivi">Mes candidatures <b></b></button>
@@ -45,16 +45,22 @@
         <span class="sr">Rechercher une offre</span>
         <input id="q" type="search" placeholder="Rechercher : canva, stage, ONG…" autocomplete="off" spellcheck="false">
       </label>
+      <div class="tri" id="tri" role="group" aria-label="Ordre des offres">
+        <span>Trier par</span>
+        <button type="button" data-tri="score">Correspondance</button>
+        <button type="button" data-tri="date">Plus récentes</button>
+      </div>
       <div class="filtres" id="filtres" role="group" aria-label="Filtres">
         <button type="button" data-f="nouveau">Nouveautés</button>
-        <button type="button" data-f="dakar">Dakar seulement</button>
+        <button type="button" data-f="dakar">Dakar et environs</button>
+        <button type="button" data-f="cdicdd">CDI ou CDD</button>
         <button type="button" data-f="stage">Stages</button>
+        <button type="button" data-f="salaire">Salaire indiqué</button>
         <button type="button" data-f="contact">Avec email ou téléphone</button>
         <button type="button" data-f="petites">Petites structures</button>
-        <button type="button" data-f="cacherSenior">Cacher postes seniors</button>
         <button type="button" data-f="cacherNat">Cacher « nationalité à vérifier »</button>
         <button type="button" data-f="cacherPostulees">Cacher où j'ai postulé</button>
-        <button type="button" data-f="commercial">Montrer le commercial</button>
+        <button type="button" data-f="montrerEcartees">Montrer les offres écartées</button>
       </div>
       <p class="resume" id="resume" aria-live="polite"></p>
     </div>
@@ -92,7 +98,8 @@
     <summary>D'où viennent les offres ?</summary>
     <p>La page relit ces sites 4 fois par jour et garde les offres du Sénégal :</p>
     <ul id="etat-sources"></ul>
-    <p>La vente pure (prospection, porte-à-porte, flyers) est cachée par défaut. Les offres dont la date limite est passée disparaissent toutes seules.</p>
+    <p>Chaque offre reçoit une note de correspondance sur 100 : métier (45 points), compétences et outils demandés (15), expérience demandée (15), contrat (6), salaire (4), lieu (10) et date de publication (5). Des points sont retirés pour l'anglais avancé, le wolof exigé, une condition de nationalité ou un recruteur non précisé.</p>
+    <p>Sont écartées par défaut : les offres sous 50 %, les postes de direction ou demandant 5 ans d'expérience ou plus, la prospection sur le terrain, la rémunération uniquement à la commission, les stages non rémunérés, les métiers techniques hors du profil et les annonces qui demandent de payer des frais. Le bouton « Montrer les offres écartées » les fait réapparaître. Les offres de plus de 30 jours ou dont la date limite est passée disparaissent toutes seules.</p>
   </details>
 </footer>
 
