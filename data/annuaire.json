@@ -1,0 +1,65 @@
+{
+ "sections": [
+  {
+   "titre": "Autres sites d'offres à regarder",
+   "intro": "Ces sites bloquent la lecture automatique ou n'ont pas de flux. Un coup d'œil deux fois par semaine suffit.",
+   "liens": [
+    {"nom": "Emploi Sénégal : marketing et communication", "url": "https://www.emploisenegal.com/emploi-marketing-communication", "note": "Gros site, beaucoup d'offres de cadres. Crée une alerte email gratuite."},
+    {"nom": "Emploi Sénégal : toutes les offres à Dakar", "url": "https://www.emploisenegal.com/recherche-jobs-senegal/Dakar", "note": ""},
+    {"nom": "Emploi.Africa Sénégal", "url": "https://emploi.africa/sn/fr", "note": "Beaucoup de petites entreprises et de CDD. Alerte email hebdomadaire."},
+    {"nom": "GoAfrica : offres d'emploi", "url": "https://www.goafricaonline.com/sn/emploi", "note": ""},
+    {"nom": "Africarrières Sénégal", "url": "https://africarrieres.com/senegal/fr/emplois", "note": ""},
+    {"nom": "Senjob", "url": "https://www.google.com/search?q=senjob+offres+d%27emploi+Dakar", "note": "Site sénégalais connu (recherche Google)."},
+    {"nom": "Expat-Dakar : annonces emploi", "url": "https://www.google.com/search?q=expat-dakar+emploi+offres", "note": "Petites annonces : bon pour les petits jobs (recherche Google)."},
+    {"nom": "LinkedIn : communication à Dakar", "url": "https://www.linkedin.com/jobs/search/?keywords=communication&location=Dakar", "note": "Active les alertes LinkedIn sur cette recherche."},
+    {"nom": "LinkedIn : graphiste à Dakar", "url": "https://www.linkedin.com/jobs/search/?keywords=graphiste&location=Dakar", "note": ""},
+    {"nom": "Facebook : groupes d'offres au Sénégal", "url": "https://www.facebook.com/search/groups/?q=offres%20d%27emploi%20S%C3%A9n%C3%A9gal", "note": "Beaucoup de petites structures publient seulement là. Rejoins 3 ou 4 groupes actifs."}
+   ]
+  },
+  {
+   "titre": "Candidatures spontanées : petites structures",
+   "intro": "Les agences de com, studios et startups recrutent souvent sans publier d'offre. Un mail court + 2 ou 3 visuels de ton travail marche mieux qu'un long CV.",
+   "liens": [
+    {"nom": "Annuaire GoAfrica : agences communication et publicité", "url": "https://www.goafricaonline.com/sn/annuaire/communication-publicite", "note": "Téléphones et adresses des agences de Dakar."},
+    {"nom": "Annuaire GoAfrica : marketing digital", "url": "https://www.goafricaonline.com/sn/directory/marketing-digital-marketing", "note": ""},
+    {"nom": "Annuaire GoAfrica : publicité", "url": "https://www.goafricaonline.com/sn/annuaire/publicite", "note": ""},
+    {"nom": "StartupList : startups du Sénégal", "url": "https://startuplist.africa/countries/senegal", "note": "151 startups listées (12 visibles gratuitement)."},
+    {"nom": "Seedtable : startups de Dakar", "url": "https://seedtable.com/best-startups-in-dakar", "note": ""},
+    {"nom": "StartupBlink : startups de Dakar", "url": "https://www.startupblink.com/top-startups/dakar-sn", "note": ""}
+   ]
+  },
+  {
+   "titre": "Startups de Dakar à suivre",
+   "intro": "Relevées sur StartupList. Regarde leur page LinkedIn ou leur site, rubrique « carrières » ou « nous rejoindre ».",
+   "liens": [
+    {"nom": "Paps (logistique)", "url": "https://www.startuplist.africa/startups/paps", "note": ""},
+    {"nom": "Kera (santé, IA)", "url": "https://www.startuplist.africa/startups/kera", "note": ""},
+    {"nom": "Socium (RH, logiciel)", "url": "https://www.startuplist.africa/startups/socium", "note": ""},
+    {"nom": "LAfricaMobile (communication mobile)", "url": "https://www.startuplist.africa/startups/lafricamobile", "note": ""},
+    {"nom": "Eyone (santé)", "url": "https://www.startuplist.africa/startups/eyone", "note": ""},
+    {"nom": "KaliSpot (fintech)", "url": "https://www.startuplist.africa/startups/kalispot", "note": ""},
+    {"nom": "Oolu (énergie solaire)", "url": "https://www.startuplist.africa/startups/oolu", "note": ""},
+    {"nom": "NeoFleet Capital (financement taxis)", "url": "https://www.startuplist.africa/startups/neofleet-capital", "note": ""}
+   ]
+  },
+  {
+   "titre": "Réseau, incubateurs et accompagnement",
+   "intro": "Les incubateurs connaissent les startups qui recrutent et publient leurs besoins. Leurs événements sont un bon moyen de rencontrer des fondateurs.",
+   "liens": [
+    {"nom": "CTIC Dakar (incubateur tech)", "url": "https://vc4a.com/ctic-dakar", "note": ""},
+    {"nom": "Jokkolabs Dakar", "url": "https://www.google.com/search?q=Jokkolabs+Dakar", "note": "Recherche Google."},
+    {"nom": "Impact Hub Dakar", "url": "https://www.google.com/search?q=Impact+Hub+Dakar", "note": "Recherche Google."},
+    {"nom": "Orange Digital Center Sénégal", "url": "https://www.google.com/search?q=Orange+Digital+Center+S%C3%A9n%C3%A9gal+formations", "note": "Formations gratuites au digital, utiles pour le CV."},
+    {"nom": "ANPEJ (Agence nationale pour la promotion de l'emploi des jeunes)", "url": "https://www.google.com/search?q=ANPEJ+Dakar", "note": "Immeuble Fahd, Point E. Recherche Google."}
+   ]
+  }
+ ],
+ "conseils": [
+  "Commence par les offres marquées « Nouveau » : les premiers CV reçus sont souvent les plus lus.",
+  "Une offre avec un email ou un numéro : envoie ta candidature le jour même, avec un objet clair (ex. « Candidature Chargée de communication, Prénom Nom »).",
+  "Pour un poste en infographie ou en communication digitale, joins 2 ou 3 visuels ou un lien vers ton portfolio (Behance, Canva, Google Drive public).",
+  "Le badge « Nationalité à vérifier » veut dire que l'offre parle de nationalité ou de pays membres (UEMOA, CEDEAO). Lis la phrase avant de postuler.",
+  "Bon à savoir : pour un salarié qui n'est pas ressortissant de la CEDEAO, l'employeur fait viser le contrat par l'administration du travail (2 à 4 semaines selon expat.com). Les petites structures ne le savent pas toujours : avoir ses papiers prêts et savoir l'expliquer simplement rassure.",
+  "Clique sur « J'ai postulé » à chaque candidature : l'onglet « Mes candidatures » garde la liste et la date, pour relancer au bout d'une semaine."
+ ]
+}

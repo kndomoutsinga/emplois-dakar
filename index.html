@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Emploi Dakar</title>
+<meta name="description" content="Offres d'emploi au Sénégal en communication, marketing, design, gestion, relation client et petits jobs, mises à jour automatiquement.">
+<meta name="theme-color" content="#0b7a6e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller aux offres</a>
+<header class="entete">
+  <div class="entete-haut">
+    <div>
+      <h1>Radar Emploi <span>Dakar</span></h1>
+      <p class="maj" id="maj" aria-live="polite">Chargement des offres…</p>
+    </div>
+    <div class="compteurs" id="compteurs" aria-label="Résumé"></div>
+  </div>
+  <nav class="onglets" role="tablist" aria-label="Rubriques" id="onglets">
+    <button role="tab" data-onglet="com" class="c-com">Communication &amp; marketing <b></b></button>
+    <button role="tab" data-onglet="design" class="c-design">Design &amp; digital <b></b></button>
+    <button role="tab" data-onglet="gestion" class="c-gestion">Gestion &amp; management <b></b></button>
+    <button role="tab" data-onglet="client" class="c-client">Relation client &amp; call center <b></b></button>
+    <button role="tab" data-onglet="petits" class="c-petits">Petits jobs <b></b></button>
+    <button role="tab" data-onglet="tout" class="c-tout">Toutes <b></b></button>
+    <button role="tab" data-onglet="suivi" class="c-suivi">Mes candidatures <b></b></button>
+    <button role="tab" data-onglet="ailleurs" class="c-ailleurs">Où chercher aussi</button>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section id="vue-offres">
+    <div class="outils">
+      <label class="recherche">
+        <span class="sr">Rechercher</span>
+        <input id="q" type="search" placeholder="Rechercher : canva, stage, ONG…" autocomplete="off" spellcheck="false">
+      </label>
+      <div class="filtres" id="filtres" role="group" aria-label="Filtres">
+        <button type="button" data-f="nouveau">Nouveautés</button>
+        <button type="button" data-f="dakar">Dakar seulement</button>
+        <button type="button" data-f="stage">Stages</button>
+        <button type="button" data-f="contact">Avec email ou téléphone</button>
+        <button type="button" data-f="petites">Petites structures</button>
+        <button type="button" data-f="cacherSenior">Cacher postes seniors</button>
+        <button type="button" data-f="cacherNat">Cacher « nationalité à vérifier »</button>
+        <button type="button" data-f="cacherPostulees">Cacher où j'ai postulé</button>
+        <button type="button" data-f="commercial">Montrer le commercial</button>
+      </div>
+      <p class="resume" id="resume" aria-live="polite"></p>
+    </div>
+    <div class="grille" id="grille"></div>
+  </section>
+
+  <section id="vue-suivi" hidden>
+    <div class="bloc-entete">
+      <h2>Mes candidatures</h2>
+      <p>Enregistrées sur cet appareil. Pense à faire une sauvegarde de temps en temps.</p>
+      <div class="actions-suivi">
+        <button type="button" class="btn" id="exporter">Sauvegarder (fichier)</button>
+        <label class="btn btn-clair">Restaurer une sauvegarde<input type="file" id="importer" accept="application/json" hidden></label>
+      </div>
+    </div>
+    <div id="liste-suivi" class="liste-suivi"></div>
+  </section>
+
+  <section id="vue-ailleurs" hidden>
+    <div id="conseils" class="conseils"></div>
+    <div id="annuaire" class="annuaire"></div>
+  </section>
+</main>
+
+<footer class="pied">
+  <details>
+    <summary>D'où viennent les offres ?</summary>
+    <p>La page relit automatiquement ces sites 4 fois par jour et garde les offres du Sénégal :</p>
+    <ul id="etat-sources"></ul>
+    <p>Les offres commerciales (vente, prospection, télévente) sont cachées par défaut. Les offres dont la date limite est passée disparaissent seules.</p>
+  </details>
+</footer>
+
+<template id="modele-carte">
+  <article class="carte">
+    <div class="carte-haut">
+      <div class="etiquettes"></div>
+      <time class="quand"></time>
+    </div>
+    <h3 class="titre"></h3>
+    <p class="qui"></p>
+    <div class="badges"></div>
+    <details class="postuler">
+      <summary>Comment postuler</summary>
+      <div class="postuler-corps"></div>
+    </details>
+    <div class="actions">
+      <a class="btn voir" target="_blank" rel="noopener">Voir l'offre</a>
+      <button type="button" class="btn btn-clair postule">J'ai postulé</button>
+      <button type="button" class="btn-icone masquer" aria-label="Masquer cette offre" title="Masquer cette offre">✕</button>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
