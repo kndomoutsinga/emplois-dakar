@@ -48,11 +48,30 @@ session.headers.update(ENTETES)
 # ---------------------------------------------------------------- outils
 
 
-def get(url: str, **kw) -> requests.Response:
-    time.sleep(PAUSE)
-    r = session.get(url, timeout=30, **kw)
+def get(url: str, pause: float = PAUSE, **kw) -> requests.Response:
+    """GET poli : pause avant chaque requête, et si le site dit « trop de requêtes » (429)
+    ou « indisponible » (503), on attend de plus en plus longtemps avant de réessayer."""
+    for essai in range(3):
+        time.sleep(pause if essai == 0 else 20 * essai)
+        r = session.get(url, timeout=30, **kw)
+        if r.status_code in (429, 503) and essai < 2:
+            continue
+        r.raise_for_status()
+        return r
     r.raise_for_status()
     return r
+
+
+# Annonces qui ne sont pas des offres d'emploi (récapitulatifs, résultats de concours, formations payantes...)
+_PAS_UNE_OFFRE = re.compile(
+    r"r[ée]capitulatif|r[ée]sultats?\b|liste des (candidats|admis)|admissibles|"
+    r"^formations?\b|^recrutements\s|appel [àa] projets|^bourses?\b|concours d'entr[ée]e",
+    re.I,
+)
+
+
+def pas_une_offre(titre: str) -> bool:
+    return bool(_PAS_UNE_OFFRE.search(titre or ""))
 
 
 def texte_html(fragment: str) -> str:
@@ -97,7 +116,7 @@ def offre(source, url, titre, entreprise="", lieu="", date_pub="", contrat="",
         "contrat": (contrat or "").strip(),
         "description": (description or "")[:TAILLE_DESC],
         "postuler": (postuler or "")[:400],
-        "categories_domaine": categories_domaine or [],
+        "cat_site": categories_domaine or [],
         "date_limite": date_limite,
     }
 
@@ -106,6 +125,7 @@ def offre(source, url, titre, entreprise="", lieu="", date_pub="", contrat="",
 
 
 def source_emploidakar(deja: set[str]) -> list[dict]:
+    """deja = identifiants des offres dont on a DÉJÀ la description (inutile de les relire)."""
     """Emploi Dakar (emploidakar.com), site WordPress Job Manager : une requête par domaine."""
     base = "https://www.emploidakar.com"
     vues: dict[str, dict] = {}
@@ -119,9 +139,11 @@ def source_emploidakar(deja: set[str]) -> list[dict]:
                 continue
             url = a["href"]
             if url in vues:
-                vues[url]["categories_domaine"].append(domaine)
+                vues[url]["cat_site"].append(domaine)
                 continue
             h3 = li.find("h3")
+            if h3 and pas_une_offre(h3.get_text(strip=True)):
+                continue
             societe = li.select_one(".company strong")
             lieu = li.select_one(".location")
             temps = li.find("time")
@@ -159,17 +181,31 @@ def source_emploidakar(deja: set[str]) -> list[dict]:
     return list(vues.values())
 
 
+def decouper_titre(titre: str) -> tuple[str, str]:
+    """« Recrutement ABC : Assistant(e) » ou « ABC recrute 01 Assistant(e) » -> ("ABC", "Assistant(e)")."""
+    titre = re.sub(r"\s*\((?:[^()]*\s)?session[^()]*\)\s*$", "", titre, flags=re.I)  # « (Dakar – Session 2026) »
+    m = re.match(r"recrutements?\s+(?:au s[ée]n[ée]gal\s*:\s*)?(.+?)\s*:\s*(.+)", titre, re.I)
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    m = re.match(r"(.+?)\s+recrute(?:nt)?\s+(?:\d+\s+)?(.+)", titre, re.I)
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    if " | " in titre:
+        poste, entreprise = titre.split(" | ", 1)
+        return entreprise.strip(), poste.strip()
+    return "", titre
+
+
 def source_concoursn() -> list[dict]:
     """Concours Sénégal (concoursn.com) : API WordPress, catégories Recrutements/Stages/Emploi au Sénégal."""
     url = ("https://concoursn.com/wp-json/wp/v2/posts?categories=48,62,205108,11460"
            "&per_page=60&_fields=id,date_gmt,link,title,content,categories")
     resultats = []
     for p in get(url).json():
-        titre = html.unescape(p["title"]["rendered"])
-        entreprise, poste = "", titre
-        m = re.match(r"(.+?)\s+recrute(?:nt)?\s+(?:\d+\s+)?(.+)", titre, re.I)
-        if m:
-            entreprise, poste = m.group(1), m.group(2)
+        titre = html.unescape(p["title"]["rendered"]).strip()
+        if pas_une_offre(titre):
+            continue
+        entreprise, poste = decouper_titre(titre)
         desc = texte_html(p.get("content", {}).get("rendered", ""))
         lieu = "Sénégal"
         m2 = re.search(r"\b(Dakar|Thi[eè]s|Saint[- ]Louis|Ziguinchor|Kaolack|Touba|Mbour|Kolda|Louga|Diourbel|Tambacounda|Matam|Fatick|K[ée]dougou|S[ée]dhiou|Kaffrine)\b", titre + " " + desc[:400])
@@ -184,15 +220,16 @@ def source_concoursn() -> list[dict]:
 def source_macarrierepro() -> list[dict]:
     """Ma Carrière Pro (macarrierepro.net) : flux RSS WordPress Job Manager filtré sur le Sénégal."""
     resultats: dict[str, dict] = {}
-    for mot in ["", "communication", "marketing", "gestion", "assistant", "design", "stage",
-                "client", "call center"]:
+    for mot in ["", "communication", "assistant", "client"]:
         url = "https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
         if mot:
             url += "&search_keywords=" + mot
-        racine = ET.fromstring(get(url).content)
+        racine = ET.fromstring(get(url, pause=6).content)
         for item in racine.iter("item"):
             lien = enfant(item, "link")
             lieu = enfant(item, "location")
+            if pas_une_offre(enfant(item, "title")):
+                continue
             if not lien or lien in resultats:
                 continue
             if not re.search(r"s[ée]n[ée]gal|dakar", lieu, re.I):
@@ -296,11 +333,17 @@ def fusionner(anciennes: list[dict], nouvelles: list[dict], aujourd_hui: date) -
                     o[champ] = avant[champ]
         else:
             o["vu_le"] = aujourd_hui.isoformat()
-        par_id[o["id"]] = classer.analyser(o)
+        par_id[o["id"]] = o
+    for o in par_id.values():
+        if pas_une_offre(o.get("titre", "")):
+            o["_retirer"] = True
+        classer.analyser(o)
 
     limite = (aujourd_hui - timedelta(days=GARDER_JOURS)).isoformat()
     gardees = []
     for o in par_id.values():
+        if o.pop("_retirer", False):
+            continue
         if o.get("date_limite") and o["date_limite"] < aujourd_hui.isoformat():
             continue  # date limite passée
         if max(o.get("date", ""), o.get("vu_le", "")) < limite:
@@ -313,7 +356,7 @@ def fusionner(anciennes: list[dict], nouvelles: list[dict], aujourd_hui: date) -
 def main() -> int:
     aujourd_hui = datetime.now(timezone.utc).date()
     donnees = charger()
-    deja = {o["id"] for o in donnees.get("offres", [])}
+    deja = {o["id"] for o in donnees.get("offres", []) if o.get("description")}
     toutes, etats = [], []
     for nom, site, fonction in SOURCES:
         print("Source :", nom)

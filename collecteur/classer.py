@@ -13,7 +13,7 @@ from datetime import date
 
 
 def sans_accents(texte: str) -> str:
-    texte = unicodedata.normalize("NFKD", texte or "")
+    texte = unicodedata.normalize("NFKD", (texte or "").replace("’", "'"))
     return "".join(c for c in texte if not unicodedata.combining(c)).lower()
 
 
@@ -32,7 +32,7 @@ DOMAINES = {
         "attache de presse", "contenu", "content", "redacteur", "redactrice", "journalis",
         "evenementiel", "marketing", "brand", "marque", "digital", "numerique", "seo",
         " media", "influence", "editorial", "copywriter", "publicite", "plaidoyer", "advocacy",
-        "chef de produit", "cheffe de produit", "visibilite",
+        "chef de produit", "cheffe de produit", "de produit", "product manager", "product owner", "visibilite",
     ],
     "design": [
         "infograph", "graphiste", "graphic", "design", "directeur artistique",
@@ -46,13 +46,16 @@ DOMAINES = {
         "administratif", "administrative", "administration", "office manager", "secretaire",
         "secretariat", "chef de projet", "cheffe de projet", "chef(fe) de projet",
         "charge de projet", "chargee de projet", "charge(e) de projet", "chargé.e de projet",
-        "projets", "coordinat", "coordonnat", "ressources humaines", " rh ", "recrutement",
+        "projets", "coordinat", "coordonnat", "ressources humaines", " rh ", "charge de recrutement",
+        "chargee de recrutement", "charge(e) de recrutement",
         "talent", "economiste", "analyste", "suivi-evaluation", "suivi evaluation",
         "suivi et evaluation", "programme ", "programmes ", "partenariat", "conformite", "achats",
         "developpement des competences", "cooperation", "planification", "controle de gestion",
+        "partenaires", "operations", "comptab", "office",
     ],
     "client": [
-        "relation client", "relations client", "service client", "conseiller client",
+        "relation client", "relations client", "service client", "conseiller client", "clientele",
+        "televendeu", "teleprospect", "centre d'appels", "centre d'appel",
         "conseillere client", "conseiller(e) client", "conseiller/conseillere en service client",
         "charge de clientele", "chargee de clientele", "charge(e) de clientele",
         "teleconseil", "tele-conseil", "teleoperat", "tele-operat", "call center", "call centre",
@@ -68,7 +71,7 @@ DOMAINES = {
         "temps partiel", "week-end", "vacataire", "technicien de surface", "techniciens de surface",
         "menage", "nettoyage", "aide-menagere", "agent de terrain", "pompiste", "rayonniste",
         "operateur de saisie", "hotesse de caisse", "repasseuse", "cuisinier", "cuisiniere",
-        "commis", "plongeur", "gardien", "prestataire",
+        "commis", "plongeur", "gardien", "prestataire", "gouvernant", "cuisin", "barman",
     ],
 }
 
@@ -239,7 +242,7 @@ def analyser(offre: dict) -> dict:
     """Ajoute à une offre brute toutes les étiquettes utilisées par la page."""
     titre = offre.get("titre", "")
     desc = offre.get("description", "")
-    offre["domaines"] = domaines(titre, desc, offre.pop("categories_domaine", None))
+    offre["domaines"] = domaines(titre, desc, offre.get("cat_site") or offre.pop("categories_domaine", None))
     offre["commercial"] = est_commercial(titre, offre["domaines"])
     offre["stage"] = est_stage(titre, offre.get("contrat", ""))
     offre["senior"] = est_senior(titre, desc)
