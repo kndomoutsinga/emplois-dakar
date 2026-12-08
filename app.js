@@ -4,6 +4,7 @@
 
   const CLE = "radarDakar.v1";
   const NOMS = { com: "Com & marketing", design: "Design & digital", gestion: "Gestion", client: "Relation client", petits: "Petit job" };
+  const DOMAINES = ["com", "design", "gestion", "client", "petits"];
   const STATUTS = ["Envoyée", "Relancée", "Entretien", "Refus", "Acceptée"];
   const FILTRES_DEFAUT = { cacherSenior: true, cacherPostulees: true };
 
@@ -20,6 +21,8 @@
   let offres = [];
   let derniereMaj = null;
   let nouveaux = new Set();
+  let selection = null;
+  const grand = window.matchMedia("(min-width: 760px)");
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
 
@@ -28,13 +31,13 @@
   const lienSur = (u) => (/^https?:\/\//i.test(u || "") ? u : null);
   const fmtDate = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" });
   const fmtDateLong = new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" });
-  function jour(iso) { const d = new Date(iso + "T12:00:00"); return isNaN(d) ? null : d; }
+  function jour(iso) { if (!iso) return null; const d = new Date(iso + "T12:00:00"); return isNaN(d) ? null : d; }
   function ilYa(iso) {
     const d = jour(iso); if (!d) return "";
     const n = Math.round((Date.now() - d) / 864e5);
     if (n <= 0) return "aujourd'hui";
     if (n === 1) return "hier";
-    if (n < 7) return "il y a " + n + " jours";
+    if (n < 7) return "il y a " + n + " j";
     return fmtDate.format(d);
   }
   function el(tag, cls, texte) {
@@ -43,7 +46,13 @@
     if (texte != null) e.textContent = texte;
     return e;
   }
+  function lienExterne(cls, texte, url) {
+    const a = el("a", cls, texte); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a;
+  }
+  const domaine = (o) => ((o.domaines || [])[0]) || "autre";
+  const couleur = (d) => "var(--" + (DOMAINES.includes(d) ? d : "autre") + ")";
   function telAffiche(t) { return t.replace(/(\d{2})(\d{3})(\d{2})(\d{2})/, "$1 $2 $3 $4"); }
+  const pluriel = (n, mot) => n + " " + mot + (n > 1 ? "s" : "");
 
   // ---------------------------------------------------------------- chargement
   async function charger() {
@@ -72,14 +81,14 @@
     } else {
       const quand = new Date(d.mis_a_jour);
       const h = Math.round((Date.now() - quand) / 36e5);
-      p.textContent = "Mis à jour " + (h < 1 ? "il y a moins d'une heure" : h < 48 ? "il y a " + h + " h" : "le " + fmtDateLong.format(quand)) +
-        " · " + offres.length + " offres au Sénégal";
+      p.textContent = pluriel(offres.length, "offre") + " au Sénégal, mises à jour " +
+        (h < 1 ? "il y a moins d'une heure" : h < 48 ? "il y a " + h + " h" : "le " + fmtDateLong.format(quand)) + ".";
     }
-    const c = $("#compteurs");
-    c.replaceChildren();
-    const bloc = (n, label) => { const b = el("div", "compteur"); b.append(el("strong", null, String(n)), document.createTextNode(label)); c.append(b); };
-    bloc(nouveaux.size, "nouvelles");
-    bloc(Object.keys(etat.postulees).length, "postulées");
+    const morceaux = [];
+    if (nouveaux.size) morceaux.push(pluriel(nouveaux.size, "nouvelle") + " depuis ta dernière visite.");
+    const nb = Object.keys(etat.postulees).length;
+    if (nb) morceaux.push(pluriel(nb, "candidature") + " en suivi.");
+    $("#compteurs").textContent = morceaux.join(" ");
   }
 
   function afficherSources(sources) {
@@ -87,8 +96,8 @@
     ul.replaceChildren();
     sources.forEach((s) => {
       const li = el("li", s.ok ? "" : "ko");
-      const a = el("a", null, s.nom); a.href = lienSur(s.site) || "#"; a.target = "_blank"; a.rel = "noopener";
-      li.append(a, document.createTextNode(s.ok ? " : " + s.nombre + " offres lues" : " : indisponible pour le moment (" + (s.erreur || "erreur") + ")"));
+      li.append(lienExterne(null, s.nom, lienSur(s.site) || "#"),
+        document.createTextNode(s.ok ? " : " + pluriel(s.nombre, "offre") + " lues" : " : indisponible pour le moment (" + (s.erreur || "erreur") + ")"));
       ul.append(li);
     });
   }
@@ -116,7 +125,7 @@
 
   function compter() {
     const base = (o) => !etat.masquees[o.id] && (!o.commercial || etat.filtres.commercial);
-    ["com", "design", "gestion", "client", "petits"].forEach((d) => {
+    DOMAINES.forEach((d) => {
       const n = offres.filter((o) => base(o) && (o.domaines || []).includes(d)).length;
       $('[data-onglet="' + d + '"] b').textContent = n || "";
     });
@@ -138,111 +147,203 @@
 
     const q = norm($("#q").value.trim());
     const liste = offres.filter((o) => passe(o, onglet, q));
-    const grille = $("#grille");
-    grille.replaceChildren(...liste.slice(0, 300).map(carte));
+    const ul = $("#liste");
+    ul.replaceChildren(...liste.slice(0, 300).map(ligne));
     if (!liste.length) {
-      const v = el("div", "vide");
-      v.textContent = offres.length
-        ? "Aucune offre avec ces filtres. Essaie d'en enlever un ou de changer d'onglet."
-        : "Pas encore d'offres : elles arriveront à la prochaine mise à jour automatique.";
-      grille.append(v);
+      ul.append(el("li", "vide", offres.length
+        ? "Aucune offre avec ces filtres. Enlève un filtre ou change de rubrique."
+        : "Pas encore d'offres : elles arriveront à la prochaine mise à jour automatique."));
     }
     const nbNouv = liste.filter((o) => nouveaux.has(o.id)).length;
-    $("#resume").textContent = liste.length + " offre" + (liste.length > 1 ? "s" : "") +
-      (nbNouv ? " dont " + nbNouv + " nouvelle" + (nbNouv > 1 ? "s" : "") + " depuis ta dernière visite" : "");
+    $("#resume").textContent = pluriel(liste.length, "offre") +
+      (nbNouv ? ", dont " + pluriel(nbNouv, "nouvelle") : "") + ".";
+
+    if (!liste.some((o) => o.id === selection)) {
+      selection = grand.matches && liste.length ? liste[0].id : null;
+      if (!selection) fermerFiche();
+    }
+    marquerSelection();
+    rendreFiche();
   }
 
-  function carte(o) {
-    const c = $("#modele-carte").content.firstElementChild.cloneNode(true);
-    const etiq = $(".etiquettes", c);
-    const doms = (o.domaines || []).length ? o.domaines : ["autre"];
-    doms.forEach((d) => etiq.append(el("span", "etiq " + d, NOMS[d] || "Autre")));
-    const t = $(".quand", c); t.textContent = ilYa(o.date); t.dateTime = o.date || "";
-    $(".titre", c).textContent = o.titre;
-    const qui = $(".qui", c);
-    if (o.entreprise) qui.append(el("strong", null, o.entreprise), document.createTextNode(" · "));
-    qui.append(document.createTextNode([o.lieu, o.contrat].filter(Boolean).join(" · ")));
+  function ligne(o) {
+    const li = el("li");
+    if (etat.postulees[o.id]) li.classList.add("postulee");
+    const b = el("button", "ligne-offre");
+    b.type = "button";
+    b.dataset.id = o.id;
+    b.style.setProperty("--c", couleur(domaine(o)));
+    const txt = el("span", "ligne-texte");
+    txt.append(el("span", "ligne-titre", o.titre));
+    const sous = el("span", "ligne-sous");
+    if (o.entreprise) sous.append(el("span", "ligne-ent", o.entreprise));
+    if (o.lieu) sous.append(el("span", null, o.lieu));
+    if (sous.children.length) txt.append(sous);
+    const m = el("span", "ligne-marques");
+    if (nouveaux.has(o.id)) m.append(el("span", "m-nouveau", "Nouveau"));
+    if (etat.postulees[o.id]) m.append(el("span", "m-fait", "Postulé"));
+    if (o.stage) m.append(el("span", "m-limite", "Stage"));
+    if (o.date_limite && jour(o.date_limite)) m.append(el("span", "m-limite", "Jusqu'au " + fmtDate.format(jour(o.date_limite))));
+    if (o.nationalite && o.nationalite.alerte) m.append(el("span", "m-alerte", "Nationalité à vérifier"));
+    if (m.children.length) txt.append(m);
+    const t = el("time", "ligne-date", ilYa(o.date));
+    t.dateTime = o.date || "";
+    b.append(el("span", "barre"), txt, t);
+    li.append(b);
+    return li;
+  }
 
-    const b = $(".badges", c);
-    const ajout = (txt, cls) => b.append(el("span", "badge " + (cls || ""), txt));
-    if (nouveaux.has(o.id)) ajout("Nouveau", "nouveau");
-    if (etat.postulees[o.id]) ajout("Postulé le " + fmtDate.format(new Date(etat.postulees[o.id].date)), "fait");
-    if (o.date_limite) ajout("Jusqu'au " + fmtDate.format(jour(o.date_limite)), "limite");
-    if (o.stage) ajout("Stage");
-    if (o.experience_ans) ajout(o.experience_ans + " ans d'exp.");
-    if (o.nationalite && o.nationalite.alerte) ajout("Nationalité à vérifier", "alerte");
-    else if (o.nationalite && o.nationalite.ouvert) ajout("Ouvert à toutes nationalités", "ok");
-    if (o.grande_orga) ajout("Grande organisation");
-    if (o.commercial) ajout("Commercial");
-    ajout(o.source);
+  function marquerSelection() {
+    $$("#liste .ligne-offre").forEach((b) => b.setAttribute("aria-current", String(b.dataset.id === selection)));
+  }
+
+  function rendreFiche() {
+    const fiche = $("#fiche");
+    const corps = $("#fiche-corps");
+    const actions = $("#fiche-actions");
+    corps.replaceChildren();
+    actions.replaceChildren();
+    const o = offres.find((x) => x.id === selection);
+    if (!o) {
+      fiche.style.removeProperty("--c");
+      corps.append(el("p", "fiche-vide", offres.length
+        ? "Choisis une offre dans la liste pour voir le détail et les contacts."
+        : "Les offres s'afficheront ici."));
+      return;
+    }
+    fiche.style.setProperty("--c", couleur(domaine(o)));
+
+    const tags = el("div", "tags");
+    ((o.domaines || []).length ? o.domaines : ["autre"]).forEach((d) => tags.append(el("span", "tag " + d, NOMS[d] || "Autre")));
+    corps.append(tags, el("h2", "fiche-titre", o.titre));
+
+    const dl = el("dl", "infos");
+    const info = (k, v) => { if (!v) return; const d = el("div"); d.append(el("dt", null, k), el("dd", null, v)); dl.append(d); };
+    info("Entreprise", o.entreprise);
+    info("Lieu", o.lieu);
+    info("Contrat", o.contrat);
+    info("Publiée", jour(o.date) ? fmtDateLong.format(jour(o.date)) : "");
+    info("Date limite", jour(o.date_limite) ? fmtDateLong.format(jour(o.date_limite)) : "");
+    info("Expérience demandée", o.experience_ans ? o.experience_ans + " ans" : "");
+    info("Trouvée sur", o.source);
+    if (dl.children.length) corps.append(dl);
+
+    const badges = el("div", "badges");
+    const badge = (txt, cls) => badges.append(el("span", "badge " + (cls || ""), txt));
+    if (nouveaux.has(o.id)) badge("Nouvelle offre", "nouveau");
+    if (etat.postulees[o.id]) badge("Postulé le " + fmtDate.format(new Date(etat.postulees[o.id].date)), "fait");
+    if (o.stage) badge("Stage");
+    if (o.nationalite && o.nationalite.alerte) badge("Nationalité à vérifier", "alerte");
+    else if (o.nationalite && o.nationalite.ouvert) badge("Ouvert à toutes nationalités", "ok");
+    if (o.grande_orga) badge("Grande organisation");
+    if (o.senior) badge("Poste senior");
+    if (o.commercial) badge("Commercial");
+    if (badges.children.length) corps.append(badges);
 
     // Comment postuler
-    const corps = $(".postuler-corps", c);
-    const ligne = el("div", "ligne");
-    (o.emails || []).forEach((m) => {
-      const a = el("a", "contact", "✉ " + m);
-      a.href = "mailto:" + m + "?subject=" + encodeURIComponent("Candidature : " + o.titre);
-      ligne.append(a);
+    corps.append(el("h3", null, "Comment postuler"));
+    const contacts = el("div", "contacts");
+    (o.emails || []).forEach((mail) => {
+      const a = el("a", "contact", mail);
+      a.href = "mailto:" + mail + "?subject=" + encodeURIComponent("Candidature : " + o.titre);
+      contacts.append(a);
     });
     (o.telephones || []).forEach((tel) => {
-      const a = el("a", "contact", "☎ " + telAffiche(tel)); a.href = "tel:+221" + tel; ligne.append(a);
-      if (/^7/.test(tel)) { const w = el("a", "contact", "WhatsApp"); w.href = "https://wa.me/221" + tel; w.target = "_blank"; w.rel = "noopener"; ligne.append(w); }
+      const a = el("a", "contact", "Appeler le " + telAffiche(tel)); a.href = "tel:+221" + tel; contacts.append(a);
+      if (/^7/.test(tel)) contacts.append(lienExterne("contact wa", "WhatsApp", "https://wa.me/221" + tel));
     });
     const lienP = lienSur(o.lien_postuler);
-    if (lienP) { const a = el("a", "contact", "Site de candidature"); a.href = lienP; a.target = "_blank"; a.rel = "noopener"; ligne.append(a); }
-    if (ligne.children.length) corps.append(ligne);
-    if (o.nationalite && o.nationalite.alerte && o.nationalite.extrait) corps.append(el("p", "nat", "« …" + o.nationalite.extrait + "… »"));
-    if (o.postuler) corps.append(el("p", null, o.postuler));
-    if (o.description) corps.append(el("p", "extrait", o.description));
-    if (!corps.children.length) corps.append(el("p", null, "Les détails sont sur la page de l'offre."));
+    if (lienP) contacts.append(lienExterne("contact", "Formulaire de candidature", lienP));
+    if (contacts.children.length) corps.append(contacts);
+    if (o.nationalite && o.nationalite.alerte && o.nationalite.extrait) corps.append(el("p", "nat", "L'offre dit : « …" + o.nationalite.extrait + "… »"));
+    if (o.postuler) corps.append(el("p", "texte-offre", o.postuler));
+    if (!contacts.children.length && !o.postuler) corps.append(el("p", "texte-offre", "Les contacts sont sur la page de l'offre."));
 
-    const voir = $(".voir", c); voir.href = lienSur(o.url) || "#";
-    const bp = $(".postule", c);
+    if (o.description) {
+      corps.append(el("h3", null, "L'offre"));
+      corps.append(el("p", "texte-offre", o.description));
+    }
+
+    // Actions
+    const url = lienSur(o.url);
+    if (url) actions.append(lienExterne("btn", "Voir l'offre", url));
     const fait = !!etat.postulees[o.id];
+    const bp = el("button", "btn btn-clair", fait ? "Postulé" : "J'ai postulé");
+    bp.type = "button";
     bp.setAttribute("aria-pressed", String(fait));
-    bp.textContent = fait ? "✓ Postulé" : "J'ai postulé";
-    if (fait) c.classList.add("postulee");
     bp.addEventListener("click", () => {
       if (etat.postulees[o.id]) delete etat.postulees[o.id];
       else etat.postulees[o.id] = { date: new Date().toISOString(), statut: "Envoyée", titre: o.titre, entreprise: o.entreprise, url: o.url, note: "" };
-      sauver(); rafraichirEntete(); rendre();
+      sauver();
+      rafraichirEntete();
+      compter();
+      const ancien = $('#liste .ligne-offre[data-id="' + CSS.escape(o.id) + '"]');
+      if (ancien) { ancien.parentElement.replaceWith(ligne(o)); marquerSelection(); }
+      rendreFiche();
     });
-    $(".masquer", c).addEventListener("click", () => { etat.masquees[o.id] = 1; sauver(); rendre(); });
-    return c;
+    const bm = el("button", "lien-discret", "Ne plus voir cette offre");
+    bm.type = "button";
+    bm.addEventListener("click", () => { etat.masquees[o.id] = 1; sauver(); fermerFiche(); selection = null; rendre(); });
+    actions.append(bp, bm);
+  }
+
+  // ---------------------------------------------------------------- fiche plein écran (téléphone)
+  function ouvrirFiche() {
+    if (grand.matches) return;
+    const f = $("#fiche");
+    if (f.classList.contains("ouverte")) return;
+    f.classList.add("ouverte");
+    document.body.classList.add("fige");
+    $("#fiche-corps").scrollTop = 0;
+    try { history.pushState({ fiche: 1 }, ""); } catch (e) { /* rien */ }
+    $("#retour").focus();
+  }
+  function fermerFiche(depuisHistorique) {
+    const f = $("#fiche");
+    if (!f.classList.contains("ouverte")) return;
+    f.classList.remove("ouverte");
+    document.body.classList.remove("fige");
+    if (!depuisHistorique && history.state && history.state.fiche) history.back();
+    const b = selection && $('#liste .ligne-offre[data-id="' + CSS.escape(selection) + '"]');
+    if (b) b.focus();
   }
 
   function rafraichirEntete() { if (derniereMaj) afficherMaj(derniereMaj); }
 
+  // ---------------------------------------------------------------- mes candidatures
   function rendreSuivi() {
     const zone = $("#liste-suivi");
     const items = Object.entries(etat.postulees).sort((a, b) => b[1].date.localeCompare(a[1].date));
     zone.replaceChildren();
-    if (!items.length) { zone.append(el("div", "vide", "Aucune candidature notée pour l'instant. Clique sur « J'ai postulé » sous une offre.")); return; }
+    if (!items.length) { zone.append(el("div", "vide", "Aucune candidature notée pour l'instant. Ouvre une offre et appuie sur « J'ai postulé ».")); return; }
     items.forEach(([id, p]) => {
       const box = el("article", "suivi");
+      box.dataset.statut = p.statut;
       box.append(el("h3", null, p.titre || "Offre"));
       const l1 = el("div", "ligne");
       if (p.entreprise) l1.append(el("strong", null, p.entreprise));
       const d = new Date(p.date);
-      l1.append(document.createTextNode("Postulé le " + fmtDateLong.format(d)));
+      l1.append(el("span", null, "Postulé le " + fmtDateLong.format(d)));
       const jours = Math.floor((Date.now() - d) / 864e5);
-      if (jours >= 7 && (p.statut === "Envoyée")) l1.append(el("span", "relance", "· à relancer"));
+      if (jours >= 7 && p.statut === "Envoyée") l1.append(el("span", "relance", "À relancer"));
       box.append(l1);
       const l2 = el("div", "ligne");
-      const sel = el("select"); sel.setAttribute("aria-label", "Statut"); sel.id = "statut-" + id;
+      const sel = el("select"); sel.setAttribute("aria-label", "Statut de la candidature");
       STATUTS.forEach((s) => { const op = el("option", null, s); op.value = s; if (s === p.statut) op.selected = true; sel.append(op); });
       sel.addEventListener("change", () => { p.statut = sel.value; sauver(); rendreSuivi(); });
       l2.append(sel);
-      const a = el("a", null, "Voir l'offre"); a.href = lienSur(p.url) || "#"; a.target = "_blank"; a.rel = "noopener";
-      l2.append(a);
-      const sup = el("button", "btn-icone", "✕"); sup.setAttribute("aria-label", "Retirer de mes candidatures"); sup.title = "Retirer";
-      sup.addEventListener("click", () => { delete etat.postulees[id]; sauver(); rendre(); });
+      const url = lienSur(p.url);
+      if (url) l2.append(lienExterne(null, "Voir l'offre", url));
+      const sup = el("button", "lien-discret", "Retirer");
+      sup.type = "button";
+      sup.addEventListener("click", () => { delete etat.postulees[id]; sauver(); rafraichirEntete(); rendre(); });
       l2.append(sup);
       box.append(l2);
       zone.append(box);
     });
   }
 
+  // ---------------------------------------------------------------- où chercher aussi
   let annuaireCharge = false;
   async function rendreAilleurs() {
     if (annuaireCharge) return;
@@ -258,8 +359,10 @@
         if (s.intro) sec.append(el("p", "intro", s.intro));
         const liste = el("ul");
         (s.liens || []).forEach((l) => {
-          const li = el("li"); const a = el("a", null, l.nom); a.href = lienSur(l.url) || "#"; a.target = "_blank"; a.rel = "noopener";
-          li.append(a); if (l.note) li.append(el("span", null, l.note)); liste.append(li);
+          const li = el("li");
+          li.append(lienExterne(null, l.nom, lienSur(l.url) || "#"));
+          if (l.note) li.append(el("span", null, l.note));
+          liste.append(li);
         });
         sec.append(liste); an.append(sec);
       });
@@ -283,8 +386,8 @@
       const d = JSON.parse(await f.text());
       Object.assign(etat.postulees, d.postulees || {});
       Object.assign(etat.masquees, d.masquees || {});
-      sauver(); rendre();
-    } catch (e) { $("#liste-suivi").prepend(el("p", "nat", "Ce fichier n'est pas une sauvegarde valide.")); }
+      sauver(); rafraichirEntete(); rendre();
+    } catch (e) { $("#liste-suivi").prepend(el("p", "nat", "Ce fichier n'est pas une sauvegarde de Radar Emploi Dakar.")); }
     ev.target.value = "";
   });
 
@@ -292,11 +395,25 @@
   $("#onglets").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-onglet]"); if (!b) return;
     etat.onglet = b.dataset.onglet; sauver(); rendre();
+    b.scrollIntoView({ inline: "nearest", block: "nearest" });
   });
   $("#filtres").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-f]"); if (!b) return;
     etat.filtres[b.dataset.f] = !etat.filtres[b.dataset.f]; sauver(); rendre();
   });
+  $("#liste").addEventListener("click", (e) => {
+    const b = e.target.closest(".ligne-offre"); if (!b) return;
+    selection = b.dataset.id;
+    marquerSelection();
+    rendreFiche();
+    $("#fiche-corps").scrollTop = 0;
+    ouvrirFiche();
+  });
+  $("#retour").addEventListener("click", () => fermerFiche());
+  window.addEventListener("popstate", () => fermerFiche(true));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") fermerFiche(); });
+  const auChangement = () => { if (grand.matches) fermerFiche(); rendre(); };
+  if (grand.addEventListener) grand.addEventListener("change", auChangement); else grand.addListener(auChangement);
   let minuterie;
   $("#q").addEventListener("input", () => { clearTimeout(minuterie); minuterie = setTimeout(rendre, 150); });
 

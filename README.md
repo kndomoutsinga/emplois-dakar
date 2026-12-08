@@ -8,7 +8,7 @@ Une page web gratuite qui rassemble les offres d'emploi du Sénégal en **commun
 
 ## Ce que fait la page
 
-- Onglets par domaine, avec le nombre d'offres.
+- Onglets par domaine, avec le nombre d'offres. Sur ordinateur et tablette : la liste à gauche, le détail de l'offre à droite. Sur téléphone : on touche une offre et le détail s'ouvre en plein écran (bouton « Retour aux offres »).
 - Badge **Nouveau** sur les offres apparues depuis la dernière visite.
 - **Comment postuler** : email, téléphone (avec bouton WhatsApp pour les numéros mobiles) ou lien de candidature quand l'offre les donne.
 - Badges utiles : date limite, stage, années d'expérience demandées, grande organisation, **Nationalité à vérifier** (l'offre parle de nationalité, UEMOA, CEDEAO, ressortissants...).
@@ -81,3 +81,4 @@ Tester sans internet : `pip install -r requirements.txt pytest` puis `python -m 
 | 1.0 | 2026-12-08 | Première version : 4 sources automatiques + ReliefWeb optionnel, onglets par domaine, filtres, contacts, badges nationalité/senior/date limite, suivi des candidatures, annuaire et conseils. |
 | 1.1 | 2026-12-08 | Nouvel onglet « Relation client & call center » visible par défaut (catégorie Centre d'Appels d'Emploi Dakar + mots-clés). Seule la vente pure (prospection, porte-à-porte, flyers, commission seulement) reste cachée. |
 | 1.2 | 2026-12-08 | Après la 1re collecte réelle (142 offres) : titres Concours Sénégal nettoyés (« Recrutement X : Poste » → entreprise + poste), récapitulatifs/résultats/formations retirés, « recrutement » ne range plus tout en Gestion, mots-clés relation client élargis (clientèle, télévendeurs, centre d'appels), Ma Carrière Pro moins sollicité et nouvel essai automatique après un refus « trop de requêtes » (429), descriptions manquantes relues aux passages suivants, toutes les offres re-triées à chaque mise à jour. |
+| 1.3 | 2026-12-08 | Nouveau design inspiré des cars rapides de Dakar : en-tête jaune avec lettrage peint et bandes rouge, bleu, vert ; une couleur par rubrique ; liste d'offres à gauche et fiche détaillée à droite (plein écran sur téléphone) au lieu de cartes identiques ; polices Big Shoulders Display et Instrument Sans. |
