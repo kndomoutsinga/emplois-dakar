@@ -282,3 +282,7 @@ main { padding-block: 16px 32px; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* phrase « offres affichées / cachées » */
+.resume { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.resume-btn { border: 0; background: none; padding: 2px 0; color: var(--bleu); font-weight: 700; text-decoration: underline; cursor: pointer; font-size: inherit; }

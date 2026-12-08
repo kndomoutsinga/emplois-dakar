@@ -81,7 +81,7 @@
     } else {
       const quand = new Date(d.mis_a_jour);
       const h = Math.round((Date.now() - quand) / 36e5);
-      p.textContent = pluriel(offres.length, "offre") + " au Sénégal, mises à jour " +
+      p.textContent = pluriel(offres.length, "offre") + " trouvées au Sénégal, mises à jour " +
         (h < 1 ? "il y a moins d'une heure" : h < 48 ? "il y a " + h + " h" : "le " + fmtDateLong.format(quand)) + ".";
     }
     const morceaux = [];
@@ -103,34 +103,83 @@
   }
 
   // ---------------------------------------------------------------- filtres
-  function passe(o, onglet, q) {
+  // Première raison pour laquelle un filtre cache l'offre (null = visible).
+  function raison(o) {
     const f = etat.filtres;
-    if (etat.masquees[o.id]) return false;
-    if (o.commercial && !f.commercial) return false;
+    if (o.commercial && !f.commercial) return "commercial";
+    if (f.nouveau && !nouveaux.has(o.id)) return "nouveau";
+    if (f.dakar && !o.dakar) return "dakar";
+    if (f.stage && !o.stage) return "stage";
+    if (f.contact && !((o.emails || []).length || (o.telephones || []).length)) return "contact";
+    if (f.petites && o.grande_orga) return "petites";
+    if (f.cacherSenior && o.senior) return "cacherSenior";
+    if (f.cacherNat && o.nationalite && o.nationalite.alerte) return "cacherNat";
+    if (f.cacherPostulees && etat.postulees[o.id]) return "cacherPostulees";
+    return null;
+  }
+  const RAISONS = {
+    commercial: "de vente", nouveau: "déjà vues", dakar: "hors Dakar", stage: "qui ne sont pas des stages",
+    contact: "sans email ni téléphone", petites: "de grandes organisations", cacherSenior: "pour profils seniors",
+    cacherNat: "avec nationalité à vérifier", cacherPostulees: "où tu as déjà postulé"
+  };
+  function dansOnglet(o, onglet, q) {
     if (onglet !== "tout" && !(o.domaines || []).includes(onglet)) return false;
-    if (f.nouveau && !nouveaux.has(o.id)) return false;
-    if (f.dakar && !o.dakar) return false;
-    if (f.stage && !o.stage) return false;
-    if (f.contact && !((o.emails || []).length || (o.telephones || []).length)) return false;
-    if (f.petites && o.grande_orga) return false;
-    if (f.cacherSenior && o.senior) return false;
-    if (f.cacherNat && o.nationalite && o.nationalite.alerte) return false;
-    if (f.cacherPostulees && etat.postulees[o.id]) return false;
     if (q) {
       const tout = norm([o.titre, o.entreprise, o.lieu, o.contrat, o.description].join(" "));
       if (!q.split(/\s+/).every((m) => tout.includes(m))) return false;
     }
     return true;
   }
+  function passe(o, onglet, q) {
+    return !etat.masquees[o.id] && dansOnglet(o, onglet, q) && !raison(o);
+  }
 
+  // Les chiffres des onglets appliquent les mêmes filtres que la liste.
   function compter() {
-    const base = (o) => !etat.masquees[o.id] && (!o.commercial || etat.filtres.commercial);
-    DOMAINES.forEach((d) => {
-      const n = offres.filter((o) => base(o) && (o.domaines || []).includes(d)).length;
-      $('[data-onglet="' + d + '"] b').textContent = n || "";
+    const q = norm($("#q").value.trim());
+    DOMAINES.concat("tout").forEach((d) => {
+      const n = offres.filter((o) => passe(o, d, q)).length;
+      $('[data-onglet="' + d + '"] b').textContent = String(n);
     });
-    $('[data-onglet="tout"] b').textContent = offres.filter(base).length || "";
     $('[data-onglet="suivi"] b').textContent = Object.keys(etat.postulees).length || "";
+  }
+
+  // Phrase sous les filtres : combien d'offres sont affichées, combien sont cachées et pourquoi.
+  function resumer(onglet, q, liste) {
+    const zone = $("#resume");
+    zone.replaceChildren();
+    const rubrique = offres.filter((o) => dansOnglet(o, onglet, q));
+    const retirees = rubrique.filter((o) => etat.masquees[o.id]).length;
+    const parRaison = {};
+    rubrique.forEach((o) => { if (etat.masquees[o.id]) return; const r = raison(o); if (r) parRaison[r] = (parRaison[r] || 0) + 1; });
+    const cachees = Object.values(parRaison).reduce((a, b) => a + b, 0);
+    const nbNouv = liste.filter((o) => nouveaux.has(o.id)).length;
+
+    let phrase = liste.length + (liste.length > 1 ? " offres affichées" : " offre affichée") +
+      (cachees || retirees ? " sur " + rubrique.length : "") +
+      (nbNouv ? ", dont " + pluriel(nbNouv, "nouvelle") : "") + ".";
+    if (cachees) {
+      phrase += " Cachées par les filtres : " + Object.keys(RAISONS).filter((k) => parRaison[k])
+        .map((k) => parRaison[k] + " " + RAISONS[k]).join(", ") + ".";
+    }
+    if (retirees) phrase += " " + (retirees > 1 ? retirees + " retirées par toi." : "1 retirée par toi.");
+    zone.append(el("span", null, phrase));
+    if (cachees) {
+      const b = el("button", "resume-btn", "Enlever tous les filtres");
+      b.type = "button";
+      b.addEventListener("click", () => {
+        Object.keys(etat.filtres).forEach((k) => { etat.filtres[k] = false; });
+        etat.filtres.commercial = true;
+        sauver(); rendre();
+      });
+      zone.append(b);
+    }
+    if (retirees) {
+      const b = el("button", "resume-btn", "Remettre les offres retirées");
+      b.type = "button";
+      b.addEventListener("click", () => { etat.masquees = {}; sauver(); rendre(); });
+      zone.append(b);
+    }
   }
 
   // ---------------------------------------------------------------- rendu
@@ -154,9 +203,7 @@
         ? "Aucune offre avec ces filtres. Enlève un filtre ou change de rubrique."
         : "Pas encore d'offres : elles arriveront à la prochaine mise à jour automatique."));
     }
-    const nbNouv = liste.filter((o) => nouveaux.has(o.id)).length;
-    $("#resume").textContent = pluriel(liste.length, "offre") +
-      (nbNouv ? ", dont " + pluriel(nbNouv, "nouvelle") : "") + ".";
+    resumer(onglet, q, liste);
 
     if (!liste.some((o) => o.id === selection)) {
       selection = grand.matches && liste.length ? liste[0].id : null;
