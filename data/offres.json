@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-09T01:29:10Z",
+ "mis_a_jour": "2026-12-09T01:52:41Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -16,9 +16,8 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal&search_keywords=marketing"
+   "ok": true,
+   "nombre": 42
   },
   {
    "nom": "Opportunités du Monde",
@@ -721,6 +720,53 @@
     "Intitulé dans tes recherches (assistant administratif)",
     "Demande gestion administrative",
     "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "0a49dc66d1d2",
+   "source": "Ma Carrière Pro",
+   "url": "https://macarrierepro.net/poste/freelance-en-marketing-digital-et-gestion-des-reseaux-sociaux/",
+   "titre": "Freelance en marketing digital et gestion des réseaux sociaux",
+   "entreprise": "BM TRAVELS SARL",
+   "lieu": "Rue 2 voies liberte 6, Dakar, Sénégal",
+   "date": "2026-11-28",
+   "contrat": "",
+   "description": "BM TRAVELS SARL is looking for a freelance specialist in digital marketing and social media management to strengthen its online presence and develop its visibility with new clients. As part of the development of its activities, BM TRAVELS wishes to collaborate with an independent, creative and experienced service provider, capable of proposing and implementing a […]",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "admin",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 85,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (marketing digital)",
+    "Demande réseaux sociaux, stratégie digitale",
+    "Prestation / mission",
     "À Dakar ou à côté"
    ],
    "attention": [],
@@ -2078,8 +2124,8 @@
     "commercial"
    ],
    "date_limite": null,
-   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfejRbAYeOtlKB9A1BSJF74uGVdX4YwdsrDEol4sJNzM6bpXQ/viewform",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfejRbAYeOtlKB9A1BSJF74uGVdX4YwdsrDEol4sJNzM6bpXQ/viewform",
    "domaines": [
     "commercial"
    ],
@@ -4624,6 +4670,53 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "82073f1a1215",
+   "source": "Ma Carrière Pro",
+   "url": "https://macarrierepro.net/poste/responsable-controle-qualite-experience-client/",
+   "titre": "Responsable contrôle qualité & expérience client",
+   "entreprise": "Jeyna A.",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-30",
+   "contrat": "",
+   "description": "Une belle opportunité pour les profils organisés, rigoureux et passionnés par l’excellence du service client. Entreprise : Jeyna A – Maison de couture Lieu : Dakar, Sénégal Poste : Responsable Contrôle Qualité & Expérience Client Vos principales missions Accueillir et conseiller les clientes avec distinction. Superviser les essayages et garantir une expérience personnalisée. Contrôler la […]",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 63,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
   },
   {
    "id": "449c1cbcd12b",
