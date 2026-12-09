@@ -1,17 +1,17 @@
 {
- "mis_a_jour": "2026-12-08T15:06:10Z",
+ "mis_a_jour": "2026-12-09T01:29:10Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 146
+   "nombre": 144
   },
   {
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
    "ok": true,
-   "nombre": 55
+   "nombre": 56
   },
   {
    "nom": "Ma Carrière Pro",
@@ -82,7 +82,7 @@
    ],
    "emails": [],
    "telephones": [],
-   "score": 97,
+   "score": 95,
    "niveau": "tres-bonne",
    "pourquoi": [
     "Intitulé dans tes recherches (community manager)",
@@ -504,62 +504,6 @@
    "exclu": null
   },
   {
-   "id": "0d0aa6341120",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/assistant-administratif-6/",
-   "titre": "Assistant administratif",
-   "entreprise": "Mercy Ships",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "Il s’agit d’un poste à temps plein, d’une durée déterminée d’un an, basé à Dakar, au Sénégal. \n Mercy Ships est une organisation internationale confessionnelle qui travaille en partenariat avec les pays africains afin de renforcer les systèmes chirurgicaux et de santé et d’améliorer l’accès à des soins sûrs, rapides et abordables. Grâce à ses navires-hôpitaux, à des partenariats à long terme, à des programmes de formation, au renforcement des systèmes de santé et à d’autres activités, Mercy Ships collabore avec les gouvernements et les partenaires du secteur de la santé afin de produire un impact durable. \n Mercy Ships recherche un(e) assistant(e) administratif(ve) expérimenté(e) au Sénégal pour apporter un soutien administratif et opérationnel au Directeur des opérations pays ainsi qu’au bureau national. \n Le poste sera principalement axé sur la mise en œuvre des activités convenues, la coordination des besoins courants du bureau, le suivi des demandes et la réalisation efficace et professionnelle des tâches confiées. \n La personne retenue sera basée à Dakar, au Sénégal, et apportera son soutien aux opérations depuis le bureau local. \n Missions et responsabilités \n Administration du bureau et opérations quotidiennes \n Coordonner les besoins administratifs quotidiens du bureau. \n Organiser les plannings du bureau, les réunions, les rendez-vous, la correspondance et les activités administratives courantes. \n Veiller à la disponibilité et à la bonne gestion des fournitures de bureau, de la papeterie, des équipements, des services publics et des autres besoins opérationnels courants. \n Tenir à jour les calendriers du bureau, les listes de contacts, les informations organisationnelles et les autres documents administratifs. \n Coordonner la réception et l’envoi du courrier e",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.dayforcehcm.com .",
-   "cat_site": [
-    "admin"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://jobs.dayforcehcm.com/en-US/mercyships/CANDIDATEPORTAL/jobs/894",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Administration du bureau et opérations quotidiennes",
-    "Coordonner les besoins administratifs quotidiens du bureau.",
-    "Organiser les plannings du bureau, les réunions, les rendez-vous, la correspondance et les activités administratives courantes.",
-    "Veiller à la disponibilité et à la bonne gestion des fournitures de bureau, de la papeterie, des équipements, des services publics et des autres besoins opérationnels courants.",
-    "Tenir à jour les calendriers du bureau, les listes de contacts, les informations organisationnelles et les autres documents administratifs.",
-    "Coordonner la réception et l’envoi du courrier e"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 88,
-   "niveau": "tres-bonne",
-   "pourquoi": [
-    "Intitulé dans tes recherches (assistant administratif)",
-    "Demande gestion administrative, gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "672596a57284",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-cdi-chargee-de-ladministration-des-ventes/",
@@ -668,6 +612,62 @@
     "Ouvert aux débutants",
     "CDD",
     "En télétravail"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "0d0aa6341120",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/assistant-administratif-6/",
+   "titre": "Assistant administratif",
+   "entreprise": "Mercy Ships",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "Il s’agit d’un poste à temps plein, d’une durée déterminée d’un an, basé à Dakar, au Sénégal. \n Mercy Ships est une organisation internationale confessionnelle qui travaille en partenariat avec les pays africains afin de renforcer les systèmes chirurgicaux et de santé et d’améliorer l’accès à des soins sûrs, rapides et abordables. Grâce à ses navires-hôpitaux, à des partenariats à long terme, à des programmes de formation, au renforcement des systèmes de santé et à d’autres activités, Mercy Ships collabore avec les gouvernements et les partenaires du secteur de la santé afin de produire un impact durable. \n Mercy Ships recherche un(e) assistant(e) administratif(ve) expérimenté(e) au Sénégal pour apporter un soutien administratif et opérationnel au Directeur des opérations pays ainsi qu’au bureau national. \n Le poste sera principalement axé sur la mise en œuvre des activités convenues, la coordination des besoins courants du bureau, le suivi des demandes et la réalisation efficace et professionnelle des tâches confiées. \n La personne retenue sera basée à Dakar, au Sénégal, et apportera son soutien aux opérations depuis le bureau local. \n Missions et responsabilités \n Administration du bureau et opérations quotidiennes \n Coordonner les besoins administratifs quotidiens du bureau. \n Organiser les plannings du bureau, les réunions, les rendez-vous, la correspondance et les activités administratives courantes. \n Veiller à la disponibilité et à la bonne gestion des fournitures de bureau, de la papeterie, des équipements, des services publics et des autres besoins opérationnels courants. \n Tenir à jour les calendriers du bureau, les listes de contacts, les informations organisationnelles et les autres documents administratifs. \n Coordonner la réception et l’envoi du courrier e",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.dayforcehcm.com .",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://jobs.dayforcehcm.com/en-US/mercyships/CANDIDATEPORTAL/jobs/894",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Administration du bureau et opérations quotidiennes",
+    "Coordonner les besoins administratifs quotidiens du bureau.",
+    "Organiser les plannings du bureau, les réunions, les rendez-vous, la correspondance et les activités administratives courantes.",
+    "Veiller à la disponibilité et à la bonne gestion des fournitures de bureau, de la papeterie, des équipements, des services publics et des autres besoins opérationnels courants.",
+    "Tenir à jour les calendriers du bureau, les listes de contacts, les informations organisationnelles et les autres documents administratifs.",
+    "Coordonner la réception et l’envoi du courrier e"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 86,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant administratif)",
+    "Demande gestion administrative, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
    ],
    "attention": [],
    "exclu": null
@@ -889,7 +889,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 24 jours"
+    "Publiée il y a 25 jours"
    ],
    "exclu": null
   },
@@ -1124,19 +1124,21 @@
    "exclu": null
   },
   {
-   "id": "85517af9a6ed",
+   "id": "2d1fe4b279ee",
    "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/phoenix-consulting-group-sn-dakar-stage-assistante-administrative-juridique-rh/",
-   "titre": "Assistante Administrative, Juridique & RH",
-   "entreprise": "Phoenix Consulting Group SN",
-   "lieu": "Dakar",
-   "date": "2026-11-17",
+   "url": "https://www.emploidakar.com/offre-demploi/bawers-medical-technologies-dakarsacre-coeur-3-stage-offre-de-stage-assistante-administrative/",
+   "titre": "Offre de stage – Assistante administrative",
+   "entreprise": "Bawers Medical Technologies",
+   "lieu": "Sacré-Cœur 3, Dakar Sénégal",
+   "date": "2026-12-08",
    "contrat": "Stage",
-   "description": "Dans le cadre du renforcement de ses équipes à Dakar (sur site), Phoenix Consulting Group SN recrute une Assistante Administrative, Juridique & RH rattachée au Département Ressources Humaines sous la supervision du Responsable Juridique et RH. \n Missions principales \n Appui à la gestion administrative \n Participer au traitement, à la rédaction et au classement des courriers et documents administratifs ; \n Contribuer à l’organisation et à l’archivage physique et numérique des dossiers de l’entreprise ; \n Préparer les correspondances, comptes rendus, rapports administratifs et mettre à jour les tableaux de suivi ; \n Assurer le suivi des dossiers et formalités auprès des administrations et organismes compétents ; \n Contribuer à l’organisation des réunions, rendez-vous, déplacements professionnels et au suivi des fournitures et équipements de bureau ; \n Apporter un appui à la préparation des dossiers administratifs des partenaires, fournisseurs et prestataires. \n Appui à la gestion des Ressources Humaines \n Participer à la constitution, au classement et à la mise à jour des dossiers individuels du personnel ; \n Contribuer au suivi administratif des contrats de travail, conventions de stage, absences, congés et mouvements du personnel ; \n Apporter un appui à la préparation des éléments variables de paie et des documents administratifs du personnel ; \n Participer à la préparation et à la diffusion des offres d’emploi, au traitement des candidatures, à l’organisation des entretiens et aux dossiers d’intégration ; \n Contribuer à la mise à jour des outils et tableaux de suivi RH. \n Appui aux affaires juridiques \n Effectuer des recherches documentaires et juridiques sur les dispositions légales et réglementaires applicables aux secteurs d’activité de PCG SN ; \n Participer à la pr",
-   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
-   "cat_site": [],
+   "description": "BAWERS MEDICAL TECHNOLOGIES recrute \n Offre de stage – Assistante administrative \n BAWERS MEDICAL TECHNOLOGY recherche une stagiaire motivée et organisée pour renforcer son équipe administrative. \n Missions \n Accueillir les visiteurs et répondre aux appels ; \n Gérer le courrier, les documents et les dossiers administratifs ; \n Rédiger et mettre en forme des courriers et autres documents ; \n Saisir et mettre à jour les informations dans les outils de l’entreprise ; \n Utiliser et actualiser les données du CRM ; \n Apporter un appui administratif à l’équipe. \n Profil recherché \n Formation en secrétariat, bureautique ou administration ; \n Bonne maîtrise du français, à l’écrit comme à l’oral ; \n Maîtrise des outils bureautiques et des CRM ; \n Sens de l’organisation, discrétion et bon relationnel ; \n Sérieuse, ponctuelle et désireuse d’apprendre. \n Conditions \n Candidature \n Envoyez votre CV à recrutement@bawers.com ou 76 698 53 16, en indiquant en objet : « Candidature – Stage en Assistante administrative ».",
+   "postuler": "",
+   "cat_site": [
+    "admin"
+   ],
    "date_limite": null,
-   "vu_le": "2026-12-08",
+   "vu_le": "2026-12-09",
    "domaines": [
     "admin"
    ],
@@ -1155,78 +1157,37 @@
    "salaire": "",
    "salaire_min": null,
    "missions": [
-    "Appui à la gestion administrative",
-    "Participer au traitement, à la rédaction et au classement des courriers et documents administratifs ;",
-    "Contribuer à l’organisation et à l’archivage physique et numérique des dossiers de l’entreprise ;",
-    "Préparer les correspondances, comptes rendus, rapports administratifs et mettre à jour les tableaux de suivi ;",
-    "Assurer le suivi des dossiers et formalités auprès des administrations et organismes compétents ;",
-    "Contribuer à l’organisation des réunions, rendez-vous, déplacements professionnels et au suivi des fournitures et équipements de bureau ;"
+    "Accueillir les visiteurs et répondre aux appels ;",
+    "Gérer le courrier, les documents et les dossiers administratifs ;",
+    "Rédiger et mettre en forme des courriers et autres documents ;",
+    "Saisir et mettre à jour les informations dans les outils de l’entreprise ;",
+    "Utiliser et actualiser les données du CRM ;",
+    "Apporter un appui administratif à l’équipe."
    ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 82,
+   "competences": [
+    "Formation en secrétariat, bureautique ou administration ;",
+    "Bonne maîtrise du français, à l’écrit comme à l’oral ;",
+    "Maîtrise des outils bureautiques et des CRM ;",
+    "Sens de l’organisation, discrétion et bon relationnel ;",
+    "Sérieuse, ponctuelle et désireuse d’apprendre."
+   ],
+   "emails": [
+    "recrutement@bawers.com"
+   ],
+   "telephones": [
+    "766985316"
+   ],
+   "score": 81,
    "niveau": "tres-bonne",
    "pourquoi": [
     "Intitulé dans tes recherches (assistante administrative)",
-    "Demande création de contenus, gestion administrative",
+    "Demande gestion administrative",
     "Ouvert aux débutants",
     "À Dakar ou à côté"
    ],
    "attention": [
     "Stage : rémunération non précisée"
    ],
-   "exclu": null
-  },
-  {
-   "id": "69f75d20cda2",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/charge%c2%b7e-de-communication-et-dappui-aux-programmes/",
-   "titre": "Chargé·e de communication et d’appui aux programmes",
-   "entreprise": "Fondation Heinrich Böll",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "La Fondation Heinrich Böll Dakar-Sénégal recrute pour son bureau de Dakar. Vous aimez créer des contenus, animer des communautés en ligne et contribuer à l’organisation de projets ? Rejoignez notre équipe. \n Le poste combine 60 % de communication (réseaux sociaux, site web, newsletter, relations presse) et 40 % d’appui administratif et organisationnel aux programmes Démocratie et Transition écologique. \n Envoyez votre CV et votre lettre de motivation dans un seul PDF à candidatures@sn.boell.org . \n Vous avez jusqu’au dimanche 13 décembre 2026 pour postuler. \n Nous encourageons particulièrement les candidatures des femmes et des personnes issues de groupes sous-représentés ou confrontés à des discriminations.",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter sn.boell.org .",
-   "cat_site": [
-    "marketing"
-   ],
-   "date_limite": "2026-12-13",
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://sn.boell.org/fr/2026/11/29/appel-candidature-charge-de-de-communication",
-   "domaines": [
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [
-    "candidatures@sn.boell.org"
-   ],
-   "telephones": [],
-   "score": 81,
-   "niveau": "tres-bonne",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande réseaux sociaux, création de contenus, gestion administrative",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
    "exclu": null
   },
   {
@@ -1283,70 +1244,6 @@
    ],
    "attention": [
     "Comporte un peu de terrain (recouvrement)"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "c54b72c163db",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/horizon-voyage-keur-massar-stage-agent-commerciale/",
-   "titre": "Agent Commercial",
-   "entreprise": "Horizon Voyages",
-   "lieu": "Keur Massar, Dakar,Sénégal",
-   "date": "2026-12-01",
-   "contrat": "Stage",
-   "description": "Nous recrutons un(e) Agent commercial polyvalent(e) ! \n Dans le cadre du renforcement de son équipe, Horizon Voyage KEUR MASSAR recherche un(e) agent commercial dynamique, motivé(e) et créatif(ve), ayant le sens du contact et une bonne maîtrise des réseaux sociaux, notamment TikTok. \n Vos principales missions : \n Accueillir, informer et accompagner les clients dans leurs différentes demandes. \n Promouvoir les services et offres de l’agence. \n Développer et fidéliser le portefeuille clients. \n Assurer le suivi commercial et contribuer au développement des ventes. \n Créer des vidéos et contenus attractifs pour TikTok et les autres réseaux sociaux. \n Participer à l’animation des réseaux sociaux, notamment à travers les vidéos et les Lives. \n Mettre en valeur l’image, les services et les destinations proposées par l’agence. \n Profil recherché \n Avoir un excellent sens de la communication et du relationnel. \n Être dynamique, accueillant(e), organisé(e) et responsable. \n Avoir une bonne aisance devant la caméra. \n Savoir créer des vidéos courtes et attractives sur TikTok. \n Être créatif(ve), entreprenant(e) et force de proposition. \n Avoir un intérêt pour le tourisme et le secteur du voyage. \n Une expérience commerciale ou dans la création de contenus numériques serait un atout. Les profils débutants, motivés et désireux d’apprendre sont également encouragés à postuler. \n Notre engagement \n Chez Horizon Voyage KEUR MASSAR, nous accordons autant d’importance aux compétences professionnelles qu’aux qualités humaines. \n Nous croyons au respect, à l’esprit d’équipe, à l’apprentissage et à l’épanouissement de chaque collaborateur. Nous souhaitons accueillir une personne qui partage cette vision et qui désire évoluer avec nous. \n Candidature \n Merci de transmettre votre CV à : hori",
-   "postuler": "",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": true,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Stage",
-   "salaire": "À négocier",
-   "salaire_min": null,
-   "missions": [
-    "Accueillir, informer et accompagner les clients dans leurs différentes demandes.",
-    "Promouvoir les services et offres de l’agence.",
-    "Développer et fidéliser le portefeuille clients.",
-    "Assurer le suivi commercial et contribuer au développement des ventes.",
-    "Créer des vidéos et contenus attractifs pour TikTok et les autres réseaux sociaux.",
-    "Participer à l’animation des réseaux sociaux, notamment à travers les vidéos et les Lives."
-   ],
-   "competences": [
-    "Avoir un excellent sens de la communication et du relationnel.",
-    "Être dynamique, accueillant(e), organisé(e) et responsable.",
-    "Avoir une bonne aisance devant la caméra.",
-    "Être créatif(ve), entreprenant(e) et force de proposition.",
-    "Avoir un intérêt pour le tourisme et le secteur du voyage.",
-    "Une expérience commerciale ou dans la création de contenus numériques serait un atout. Les profils débutants, motivés et désireux d’apprendre sont également encouragés à postuler."
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 80,
-   "niveau": "tres-bonne",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande Pack Office, réseaux sociaux, création de contenus, montage vidéo",
-    "Ouvert aux débutants",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Stage : rémunération non précisée"
    ],
    "exclu": null
   },
@@ -1415,6 +1312,161 @@
    "attention": [
     "Condition de nationalité à vérifier"
    ],
+   "exclu": null
+  },
+  {
+   "id": "69f75d20cda2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/charge%c2%b7e-de-communication-et-dappui-aux-programmes/",
+   "titre": "Chargé·e de communication et d’appui aux programmes",
+   "entreprise": "Fondation Heinrich Böll",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "La Fondation Heinrich Böll Dakar-Sénégal recrute pour son bureau de Dakar. Vous aimez créer des contenus, animer des communautés en ligne et contribuer à l’organisation de projets ? Rejoignez notre équipe. \n Le poste combine 60 % de communication (réseaux sociaux, site web, newsletter, relations presse) et 40 % d’appui administratif et organisationnel aux programmes Démocratie et Transition écologique. \n Envoyez votre CV et votre lettre de motivation dans un seul PDF à candidatures@sn.boell.org . \n Vous avez jusqu’au dimanche 13 décembre 2026 pour postuler. \n Nous encourageons particulièrement les candidatures des femmes et des personnes issues de groupes sous-représentés ou confrontés à des discriminations.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter sn.boell.org .",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": "2026-12-13",
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://sn.boell.org/fr/2026/11/29/appel-candidature-charge-de-de-communication",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "candidatures@sn.boell.org"
+   ],
+   "telephones": [],
+   "score": 79,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande réseaux sociaux, création de contenus, gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "85517af9a6ed",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/phoenix-consulting-group-sn-dakar-stage-assistante-administrative-juridique-rh/",
+   "titre": "Assistante Administrative, Juridique & RH",
+   "entreprise": "Phoenix Consulting Group SN",
+   "lieu": "Dakar",
+   "date": "2026-11-17",
+   "contrat": "Stage",
+   "description": "Dans le cadre du renforcement de ses équipes à Dakar (sur site), Phoenix Consulting Group SN recrute une Assistante Administrative, Juridique & RH rattachée au Département Ressources Humaines sous la supervision du Responsable Juridique et RH. \n Missions principales \n Appui à la gestion administrative \n Participer au traitement, à la rédaction et au classement des courriers et documents administratifs ; \n Contribuer à l’organisation et à l’archivage physique et numérique des dossiers de l’entreprise ; \n Préparer les correspondances, comptes rendus, rapports administratifs et mettre à jour les tableaux de suivi ; \n Assurer le suivi des dossiers et formalités auprès des administrations et organismes compétents ; \n Contribuer à l’organisation des réunions, rendez-vous, déplacements professionnels et au suivi des fournitures et équipements de bureau ; \n Apporter un appui à la préparation des dossiers administratifs des partenaires, fournisseurs et prestataires. \n Appui à la gestion des Ressources Humaines \n Participer à la constitution, au classement et à la mise à jour des dossiers individuels du personnel ; \n Contribuer au suivi administratif des contrats de travail, conventions de stage, absences, congés et mouvements du personnel ; \n Apporter un appui à la préparation des éléments variables de paie et des documents administratifs du personnel ; \n Participer à la préparation et à la diffusion des offres d’emploi, au traitement des candidatures, à l’organisation des entretiens et aux dossiers d’intégration ; \n Contribuer à la mise à jour des outils et tableaux de suivi RH. \n Appui aux affaires juridiques \n Effectuer des recherches documentaires et juridiques sur les dispositions légales et réglementaires applicables aux secteurs d’activité de PCG SN ; \n Participer à la pr",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "admin"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appui à la gestion administrative",
+    "Participer au traitement, à la rédaction et au classement des courriers et documents administratifs ;",
+    "Contribuer à l’organisation et à l’archivage physique et numérique des dossiers de l’entreprise ;",
+    "Préparer les correspondances, comptes rendus, rapports administratifs et mettre à jour les tableaux de suivi ;",
+    "Assurer le suivi des dossiers et formalités auprès des administrations et organismes compétents ;",
+    "Contribuer à l’organisation des réunions, rendez-vous, déplacements professionnels et au suivi des fournitures et équipements de bureau ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 79,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistante administrative)",
+    "Demande création de contenus, gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée",
+    "Publiée il y a 22 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "5024d0c869c8",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/grand-bleu-s-a-mole-10-nouveau-quai-de-peche-port-autonome-de-dakar-cdd-chargee-de-gestion-des-equipages-crew-management-officer/",
+   "titre": "Chargé(e) de Gestion des Équipages (Crew Management Officer)",
+   "entreprise": "GRAND BLEU S.A",
+   "lieu": "Mole 10 Nouveau quai de pêche, Port autonome de Dakar",
+   "date": "2026-12-08",
+   "contrat": "CDD",
+   "description": "1. Présentation du poste \n Dans le cadre du renforcement de son département des opérations de pêche, notre société recherche un(e) Chargé(e) de Gestion des Équipages afin d’assurer le suivi administratif, opérationnel et social des marins affectés à ses navires. \n Le candidat retenu contribuera à la mise en place d’une gestion rigoureuse et efficace des équipages, au recrutement de marins qualifiés ainsi qu’au bon déroulement des opérations d’embarquement et de débarquement. \n 2. Missions et responsabilités \n Sous la supervision de sa hiérarchie, le/la titulaire du poste sera chargé(e) de : \n Gestion administrative des marins \n Constituer, vérifier et assurer la mise à jour des dossiers administratifs des marins. \n Veiller à la validité des documents professionnels, certificats, brevets et pièces d’identité. \n Assurer le classement et l’archivage des documents relatifs aux équipages. \n Gestion des équipages et des embarquements \n Participer au recrutement, à la sélection et à l’évaluation des marins. \n Organiser et suivre les affectations des équipages à bord des navires. \n Planifier les embarquements, débarquements et rotations du personnel navigant. \n Assurer la coordination avec les capitaines, les navires et les différents interlocuteurs concernés. \n Gestion financière et reporting \n Préparer et vérifier les éléments nécessaires à l’établissement des salaires et des décomptes des marins. \n Assurer le suivi des paiements et des règlements liés aux équipages. \n Élaborer des rapports périodiques sur la situation et la gestion des effectifs. \n 3. Profil et qualifications requis \n Être titulaire d’un diplôme de niveau Bac +2 minimum (BTS, DUT ou équivalent), idéalement en gestion, ressources humaines, administration ou domaine maritime. \n Avoir une très bonne maîtrise de",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 78,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -1588,6 +1640,70 @@
    "exclu": null
   },
   {
+   "id": "c54b72c163db",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/horizon-voyage-keur-massar-stage-agent-commerciale/",
+   "titre": "Agent Commercial",
+   "entreprise": "Horizon Voyages",
+   "lieu": "Keur Massar, Dakar,Sénégal",
+   "date": "2026-12-01",
+   "contrat": "Stage",
+   "description": "Nous recrutons un(e) Agent commercial polyvalent(e) ! \n Dans le cadre du renforcement de son équipe, Horizon Voyage KEUR MASSAR recherche un(e) agent commercial dynamique, motivé(e) et créatif(ve), ayant le sens du contact et une bonne maîtrise des réseaux sociaux, notamment TikTok. \n Vos principales missions : \n Accueillir, informer et accompagner les clients dans leurs différentes demandes. \n Promouvoir les services et offres de l’agence. \n Développer et fidéliser le portefeuille clients. \n Assurer le suivi commercial et contribuer au développement des ventes. \n Créer des vidéos et contenus attractifs pour TikTok et les autres réseaux sociaux. \n Participer à l’animation des réseaux sociaux, notamment à travers les vidéos et les Lives. \n Mettre en valeur l’image, les services et les destinations proposées par l’agence. \n Profil recherché \n Avoir un excellent sens de la communication et du relationnel. \n Être dynamique, accueillant(e), organisé(e) et responsable. \n Avoir une bonne aisance devant la caméra. \n Savoir créer des vidéos courtes et attractives sur TikTok. \n Être créatif(ve), entreprenant(e) et force de proposition. \n Avoir un intérêt pour le tourisme et le secteur du voyage. \n Une expérience commerciale ou dans la création de contenus numériques serait un atout. Les profils débutants, motivés et désireux d’apprendre sont également encouragés à postuler. \n Notre engagement \n Chez Horizon Voyage KEUR MASSAR, nous accordons autant d’importance aux compétences professionnelles qu’aux qualités humaines. \n Nous croyons au respect, à l’esprit d’équipe, à l’apprentissage et à l’épanouissement de chaque collaborateur. Nous souhaitons accueillir une personne qui partage cette vision et qui désire évoluer avec nous. \n Candidature \n Merci de transmettre votre CV à : hori",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Accueillir, informer et accompagner les clients dans leurs différentes demandes.",
+    "Promouvoir les services et offres de l’agence.",
+    "Développer et fidéliser le portefeuille clients.",
+    "Assurer le suivi commercial et contribuer au développement des ventes.",
+    "Créer des vidéos et contenus attractifs pour TikTok et les autres réseaux sociaux.",
+    "Participer à l’animation des réseaux sociaux, notamment à travers les vidéos et les Lives."
+   ],
+   "competences": [
+    "Avoir un excellent sens de la communication et du relationnel.",
+    "Être dynamique, accueillant(e), organisé(e) et responsable.",
+    "Avoir une bonne aisance devant la caméra.",
+    "Être créatif(ve), entreprenant(e) et force de proposition.",
+    "Avoir un intérêt pour le tourisme et le secteur du voyage.",
+    "Une expérience commerciale ou dans la création de contenus numériques serait un atout. Les profils débutants, motivés et désireux d’apprendre sont également encouragés à postuler."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 78,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, réseaux sociaux, création de contenus, montage vidéo",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": null
+  },
+  {
    "id": "794a579c3e70",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-regional-de-la-communication-digitale/",
@@ -1644,69 +1760,6 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
-  },
-  {
-   "id": "94a40dea5f14",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/structure-de-la-place-dakar-prestation-de-services-commerciaux-terrain/",
-   "titre": "Commerciaux Terrain",
-   "entreprise": "Structure de la Place",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "Prestation de Services",
-   "description": "Dans le cadre du renforcement de ses activités commerciales, notre structure recrute des commerciaux terrain dynamiques et motivés, capables de développer son portefeuille clients auprès d’une clientèle professionnelle et individuelle. \n Missions principales \n Identifier et prospecter de nouveaux clients sur le terrain. \n Développer un portefeuille de clients dans les secteurs formel et informel. \n Présenter les offres et services de l’entreprise aux prospects. \n Convaincre et accompagner les nouveaux clients dans leur processus d’adhésion. \n Assurer le suivi des prospects et des nouveaux clients. \n Atteindre les objectifs commerciaux fixés. \n Produire un reporting régulier des activités terrain. \n Profil recherché \n Formation et expérience \n Niveau Bac minimum souhaité. \n Une expérience en vente, prospection ou relation client serait un atout. \n Les débutants motivés sont également encouragés à postuler. \n Qualités et compétences \n Bonne aisance relationnelle et capacité de communication. \n Dynamisme, persévérance et esprit de persuasion. \n Sens de l’organisation et autonomie. \n Goût du challenge et culture du résultat. \n Capacité à travailler sur le terrain et à atteindre des objectifs. \n Conditions du poste \n Poste : Commercial Terrain. \n Lieu : Selon les zones d’affectation. \n Disponibilité : Immédiate ou à convenir. \n 4. Modalités de candidature \n Les candidats intéressés sont invités à envoyer leur CV à l’adresse suivante : \n Email : veuxxe@gmail.com \n Date limite de candidature : 31 Décembre 2026 \n Votre dynamisme et votre capacité à convaincre seront vos meilleurs atouts !",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": "2026-12-31",
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Identifier et prospecter de nouveaux clients sur le terrain.",
-    "Développer un portefeuille de clients dans les secteurs formel et informel.",
-    "Présenter les offres et services de l’entreprise aux prospects.",
-    "Convaincre et accompagner les nouveaux clients dans leur processus d’adhésion.",
-    "Assurer le suivi des prospects et des nouveaux clients.",
-    "Atteindre les objectifs commerciaux fixés."
-   ],
-   "competences": [
-    "Formation et expérience",
-    "Niveau Bac minimum souhaité.",
-    "Une expérience en vente, prospection ou relation client serait un atout.",
-    "Les débutants motivés sont également encouragés à postuler.",
-    "Bonne aisance relationnelle et capacité de communication.",
-    "Dynamisme, persévérance et esprit de persuasion."
-   ],
-   "emails": [
-    "veuxxe@gmail.com"
-   ],
-   "telephones": [],
-   "score": 77,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande prospection, relation client",
-    "Ouvert aux débutants",
-    "Prestation / mission",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Prospection sur le terrain"
   },
   {
    "id": "61496a663a7b",
@@ -2011,6 +2064,57 @@
    "exclu": null
   },
   {
+   "id": "83e478fcc857",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-cdd-agent-customer-engagement-call-center/",
+   "titre": "Agent Customer Engagement (Call Center)",
+   "entreprise": "Sama Mbey (myAgro)",
+   "lieu": "Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDD",
+   "description": "Lieu : Sénégal \n Rattachement : Superviseur(e) de la fonction assignée – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n L’Agent Customer Engagement assure des interactions de qualité avec les agriculteurs tout au long de leur parcours chez myAgro : inscription, plan de paiement, suivi des paiements, service client, adoption des outils digitaux et fidélisation. Il ou elle est rattaché(e) au superviseur de sa fonction au sein du département Customer Engagement & CRM. \n Selon les besoins opérationnels, l’agent est affecté à l’une des équipes suivantes : Core Operations & Activation VE, Opérations Poultry, Planification financière & Fidélisation, ou Expérience client & Support digital. Des rotations entre fonctions sont possibles selon les priorités de la saison. \n Vos missions \n Traiter les appels entrants et sortants avec professionnalisme, présenter clairement les produits, services et campagnes de myAgro, et escalader les cas complexes. \n Appuyer les campagnes d’inscription : valider les informations des agriculteurs, confirmer les inscriptions réalisées par les équipes terrai",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
+   "cat_site": [
+    "commercial"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfejRbAYeOtlKB9A1BSJF74uGVdX4YwdsrDEol4sJNzM6bpXQ/viewform",
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Traiter les appels entrants et sortants avec professionnalisme, présenter clairement les produits, services et campagnes de myAgro, et escalader les cas complexes.",
+    "Appuyer les campagnes d’inscription : valider les informations des agriculteurs, confirmer les inscriptions réalisées par les équipes terrai"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande relation client, gestion de projet",
+    "CDD"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "a755dc85ac36",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/eventmedia-dakar-cdd-cdi-prestation-de-services-stage-chargee-de-projet-culturel-evenementiel-humanitaire-et-social/",
@@ -2267,6 +2371,69 @@
    ],
    "attention": [],
    "exclu": null
+  },
+  {
+   "id": "94a40dea5f14",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/structure-de-la-place-dakar-prestation-de-services-commerciaux-terrain/",
+   "titre": "Commerciaux Terrain",
+   "entreprise": "Structure de la Place",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "Prestation de Services",
+   "description": "Dans le cadre du renforcement de ses activités commerciales, notre structure recrute des commerciaux terrain dynamiques et motivés, capables de développer son portefeuille clients auprès d’une clientèle professionnelle et individuelle. \n Missions principales \n Identifier et prospecter de nouveaux clients sur le terrain. \n Développer un portefeuille de clients dans les secteurs formel et informel. \n Présenter les offres et services de l’entreprise aux prospects. \n Convaincre et accompagner les nouveaux clients dans leur processus d’adhésion. \n Assurer le suivi des prospects et des nouveaux clients. \n Atteindre les objectifs commerciaux fixés. \n Produire un reporting régulier des activités terrain. \n Profil recherché \n Formation et expérience \n Niveau Bac minimum souhaité. \n Une expérience en vente, prospection ou relation client serait un atout. \n Les débutants motivés sont également encouragés à postuler. \n Qualités et compétences \n Bonne aisance relationnelle et capacité de communication. \n Dynamisme, persévérance et esprit de persuasion. \n Sens de l’organisation et autonomie. \n Goût du challenge et culture du résultat. \n Capacité à travailler sur le terrain et à atteindre des objectifs. \n Conditions du poste \n Poste : Commercial Terrain. \n Lieu : Selon les zones d’affectation. \n Disponibilité : Immédiate ou à convenir. \n 4. Modalités de candidature \n Les candidats intéressés sont invités à envoyer leur CV à l’adresse suivante : \n Email : veuxxe@gmail.com \n Date limite de candidature : 31 Décembre 2026 \n Votre dynamisme et votre capacité à convaincre seront vos meilleurs atouts !",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Identifier et prospecter de nouveaux clients sur le terrain.",
+    "Développer un portefeuille de clients dans les secteurs formel et informel.",
+    "Présenter les offres et services de l’entreprise aux prospects.",
+    "Convaincre et accompagner les nouveaux clients dans leur processus d’adhésion.",
+    "Assurer le suivi des prospects et des nouveaux clients.",
+    "Atteindre les objectifs commerciaux fixés."
+   ],
+   "competences": [
+    "Formation et expérience",
+    "Niveau Bac minimum souhaité.",
+    "Une expérience en vente, prospection ou relation client serait un atout.",
+    "Les débutants motivés sont également encouragés à postuler.",
+    "Bonne aisance relationnelle et capacité de communication.",
+    "Dynamisme, persévérance et esprit de persuasion."
+   ],
+   "emails": [
+    "veuxxe@gmail.com"
+   ],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection, relation client",
+    "Ouvert aux débutants",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Prospection sur le terrain"
   },
   {
    "id": "5dc2bb45f21d",
@@ -2550,56 +2717,6 @@
    "exclu": null
   },
   {
-   "id": "a62f2dd41af3",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/sos-villages-denfants-recrute-01-coordonnateur-projet/",
-   "titre": "Coordonnateur projet",
-   "entreprise": "SOS Villages d’Enfants",
-   "lieu": "Sénégal",
-   "date": "2026-12-03",
-   "contrat": "",
-   "description": "SOS Villages d’Enfants \n Organisation non gouvernementale, laïque, apolitique et à but non lucratif, SOS Villages d’Enfantsest active au Sénégal depuis 1976. L’Association est reconnue d’Utilité Publique par Décret n°87- 1551 du 19 Décembre 1987 et est affiliée à la Fédération Internationale des Villages d’Enfants SOS. \n Dans le cadre de la mise en œuvre de son projet d’ Éducation pour tous dans la région de Kolda, SOS Villages d’Enfants Sénégal lance un appel à candidatures pour le recrutement des profils suivants : \n Coordonnateur(trice) de Projet (01 poste) \n Missions principales \n Assurer la coordination globale du projet, superviser sa mise en œuvre et conduire les actions de plaidoyer et d’éducation en collaboration avec les partenaires et parties prenantes. \n Planifier, coordonner et superviser les activités du projet dans les différentes zones d’intervention; \n Assurer la gestion administrative, financière et budgétaire du projet, notamment l’élaboration des plans de travail et budgets annuels, le suivi de leur exécution et l’utilisation optimale des ressources ; \n Apporter un appui technique aux équipes et aux organisations partenaires afin de garantir la qualité des interventions et l’atteinte des résultats attendus ; \n Assurer le suivi, le contrôle et l’évaluation des performances du projet, notamment à travers le suivi des indicateurs, les missions de supervision sur le terrain et la production des rapports techniques et financiers ; \n Coordonner les relations avec les autorités administratives, locales et les autres parties prenantes, tout en assurant la représentation et la visibilité du projet ; \n Superviser, encadrer et évaluer le personnel du projet, en veillant à la bonne coordination des équipes et à l’efficacité de leur fonctionnement ; \n Veiller au ",
-   "postuler": "",
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "senior": false,
-   "experience_ans": null,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": false,
-   "emails": [],
-   "telephones": [],
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Assurer la coordination globale du projet, superviser sa mise en œuvre et conduire les actions de plaidoyer et d’éducation en collaboration avec les partenaires et parties prena…",
-    "Planifier, coordonner et superviser les activités du projet dans les différentes zones d’intervention;",
-    "Assurer la gestion administrative, financière et budgétaire du projet, notamment l’élaboration des plans de travail et budgets annuels, le suivi de leur exécution et l’utilisati…",
-    "Apporter un appui technique aux équipes et aux organisations partenaires afin de garantir la qualité des interventions et l’atteinte des résultats attendus ;",
-    "Assurer le suivi, le contrôle et l’évaluation des performances du projet, notamment à travers le suivi des indicateurs, les missions de supervision sur le terrain et la producti…",
-    "Coordonner les relations avec les autorités administratives, locales et les autres parties prenantes, tout en assurant la représentation et la visibilité du projet ;"
-   ],
-   "competences": [],
-   "score": 73,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande gestion administrative, gestion de projet"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "92976f82e149",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/la-franco-senegalaise-saly-niakh-niakhal-stage-commercial-h-f/",
@@ -2657,71 +2774,6 @@
    "attention": [
     "Stage : rémunération non précisée",
     "Hors de Dakar (Saly Niakh-niakhal)"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "28eaa72f7c01",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-commercial-et-marketing/",
-   "titre": "Responsable commercial et marketing",
-   "entreprise": "Global Engineering",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "Dans le cadre du développement de ses activités, Un entreprise spécialisée dans les energies renouvelable, Electrification HT / BT, la fourniture et Installations d’équipement solaire recrute pour le poste suivant: \n Responsable commercial et marketing \n Un développeur de croissance, d’opportunités et de partenariats. \n Missions et responsabilités \n Développement Commercial : Prospection, conquête de nouveaux marchés et croissance des ventes. \n Stratégie Marketing : Élaboration et déploiement du plan marketing et de communication. \n Relations Clients : Gestion du portefeuille clients, fidélisation et développement de partenariats. \n Impact Énergétique : Promotion de solutions énergétiques durables au Sénégal et en Afrique. \n Profil recherché \n Bac+5 en commerce, marketing, management ou équivalent. \n Expérience confirmée en développement commercial et gestion de portefeuille clients. \n Capacité à élaborer et déployer une stratégie commerciale et marketing. \n Excellent relationnel, sens de la négociation et culture du résultat. \n Modalités de candidature \n Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn \n Objet obligatoire du mail : Intitulé du poste",
-   "postuler": "",
-   "cat_site": [
-    "marketing"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial",
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Développement Commercial : Prospection, conquête de nouveaux marchés et croissance des ventes.",
-    "Stratégie Marketing : Élaboration et déploiement du plan marketing et de communication.",
-    "Relations Clients : Gestion du portefeuille clients, fidélisation et développement de partenariats.",
-    "Impact Énergétique : Promotion de solutions énergétiques durables au Sénégal et en Afrique."
-   ],
-   "competences": [
-    "Bac+5 en commerce, marketing, management ou équivalent.",
-    "Expérience confirmée en développement commercial et gestion de portefeuille clients.",
-    "Capacité à élaborer et déployer une stratégie commerciale et marketing.",
-    "Excellent relationnel, sens de la négociation et culture du résultat.",
-    "Modalités de candidature",
-    "Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn"
-   ],
-   "emails": [
-    "rh@globalengineering.sn"
-   ],
-   "telephones": [],
-   "score": 73,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande Pack Office, prospection, relation client",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -2886,7 +2938,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 22 jours"
+    "Publiée il y a 23 jours"
    ],
    "exclu": null
   },
@@ -3198,6 +3250,109 @@
    "exclu": null
   },
   {
+   "id": "4b3ee69edc4c",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/coordonnateur-projet/",
+   "titre": "Coordonnateur projet",
+   "entreprise": "SOS Villages d'Enfants",
+   "lieu": "Kolda, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "SOS Villages d’Enfants \n Organisation non gouvernementale, laïque, apolitique et à but non lucratif, SOS Villages d’Enfantsest active au Sénégal depuis 1976. L’Association est reconnue d’Utilité Publique par Décret n°87- 1551 du 19 Décembre 1987 et est affiliée à la Fédération Internationale des Villages d’Enfants SOS. \n Dans le cadre de la mise en œuvre de son projet d’Éducation pour tous dans la région de Kolda, SOS Villages d’Enfants Sénégal lance un appel à candidatures pour le recrutement des profils suivants : \n Coordonnateur(trice) de Projet (01 poste) \n Missions principales \n Assurer la coordination globale du projet, superviser sa mise en œuvre et conduire les actions de plaidoyer et d’éducation en collaboration avec les partenaires et parties prenantes. \n Planifier, coordonner et superviser les activités du projet dans les différentes zones d’intervention; \n Assurer la gestion administrative, financière et budgétaire du projet, notamment l’élaboration des plans de travail et budgets annuels, le suivi de leur exécution et l’utilisation optimale des ressources ; \n Apporter un appui technique aux équipes et aux organisations partenaires afin de garantir la qualité des interventions et l’atteinte des résultats attendus ; \n Assurer le suivi, le contrôle et l’évaluation des performances du projet, notamment à travers le suivi des indicateurs, les missions de supervision sur le terrain et la production des rapports techniques et financiers ; \n Coordonner les relations avec les autorités administratives, locales et les autres parties prenantes, tout en assurant la représentation et la visibilité du projet ; \n Superviser, encadrer et évaluer le personnel du projet, en veillant à la bonne coordination des équipes et à l’efficacité de leur fonctionnement ; \n Veiller au r",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la coordination globale du projet, superviser sa mise en œuvre et conduire les actions de plaidoyer et d’éducation en collaboration avec les partenaires et parties prena…",
+    "Planifier, coordonner et superviser les activités du projet dans les différentes zones d’intervention;",
+    "Assurer la gestion administrative, financière et budgétaire du projet, notamment l’élaboration des plans de travail et budgets annuels, le suivi de leur exécution et l’utilisati…",
+    "Apporter un appui technique aux équipes et aux organisations partenaires afin de garantir la qualité des interventions et l’atteinte des résultats attendus ;",
+    "Assurer le suivi, le contrôle et l’évaluation des performances du projet, notamment à travers le suivi des indicateurs, les missions de supervision sur le terrain et la producti…",
+    "Coordonner les relations avec les autorités administratives, locales et les autres parties prenantes, tout en assurant la représentation et la visibilité du projet ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative, gestion de projet",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Kolda, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "e8cfe93e9133",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-technico-commercial-en-semences-maraicheres/",
+   "titre": "Technico-commercial en Semences Maraîchères",
+   "entreprise": "Téranga Semences",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDD",
+   "description": "Téranga Semences recrute un Technico-Commercial en Semences Maraîchères (H/F) \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du développement de ses activités commerciales au Sénégal, Téranga Semences recherche un Technico-commercial spécialisé en semences maraîchères. \n Nous recherchons avant tout un candidat ayant un véritable tempérament commercial, capable de prospecter, convaincre, négocier et développer un portefeuille de clients. \n La connaissance technique des semences maraîchères est indispensable, mais la capacité à vendre, à développer le chiffre d’affaires et à atteindre des objectifs commerciaux constituera le principal critère de sélection. \n 1. Missions principales \n Sous la responsabilité de la direction commerciale, le Technico-commercial aura notamment pour missions de : \n Prospecter et développer de nouveaux clients sur le marché sénégalais. \n Commercialiser les semences maraîchères auprès des producteurs, distributeurs et revendeurs. \n Développer et fidéliser un portefeuille de clients. \n Animer et développer un réseau de revendeurs. \n Organiser des tournées commerciales dans les différentes régions du Sénégal. \n Présenter les variétés de semences et convaincre les clients de leurs avantages. \n Conseiller techniquement les producteurs sur le choix des variétés et les conditions de culture. \n Assurer le suivi commercial des clients et des prospects. \n Négocier et conclure les ventes. \n Suivre les encaissements et contribuer à la qualité du recouvrement. \n Assurer une veille sur les besoins du marché et les actions de la concurrence. \n Rendre compte régulièrement de ses activités commerciales. \n Atteindre les objectifs de chiffre d’affaires et de développement commercial qui lui seront fixés. \n 2. Profil et qualifications recherchés \n Le candidat d",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "535b8eac4030",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-quality-center-formateur-centre-dappels-dakar-session-2026/",
@@ -3246,6 +3401,71 @@
    "pourquoi": [
     "Poste dans tes domaines",
     "Demande Pack Office, prospection, relation client",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "28eaa72f7c01",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-commercial-et-marketing/",
+   "titre": "Responsable commercial et marketing",
+   "entreprise": "Global Engineering",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "Dans le cadre du développement de ses activités, Un entreprise spécialisée dans les energies renouvelable, Electrification HT / BT, la fourniture et Installations d’équipement solaire recrute pour le poste suivant: \n Responsable commercial et marketing \n Un développeur de croissance, d’opportunités et de partenariats. \n Missions et responsabilités \n Développement Commercial : Prospection, conquête de nouveaux marchés et croissance des ventes. \n Stratégie Marketing : Élaboration et déploiement du plan marketing et de communication. \n Relations Clients : Gestion du portefeuille clients, fidélisation et développement de partenariats. \n Impact Énergétique : Promotion de solutions énergétiques durables au Sénégal et en Afrique. \n Profil recherché \n Bac+5 en commerce, marketing, management ou équivalent. \n Expérience confirmée en développement commercial et gestion de portefeuille clients. \n Capacité à élaborer et déployer une stratégie commerciale et marketing. \n Excellent relationnel, sens de la négociation et culture du résultat. \n Modalités de candidature \n Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn \n Objet obligatoire du mail : Intitulé du poste",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Développement Commercial : Prospection, conquête de nouveaux marchés et croissance des ventes.",
+    "Stratégie Marketing : Élaboration et déploiement du plan marketing et de communication.",
+    "Relations Clients : Gestion du portefeuille clients, fidélisation et développement de partenariats.",
+    "Impact Énergétique : Promotion de solutions énergétiques durables au Sénégal et en Afrique."
+   ],
+   "competences": [
+    "Bac+5 en commerce, marketing, management ou équivalent.",
+    "Expérience confirmée en développement commercial et gestion de portefeuille clients.",
+    "Capacité à élaborer et déployer une stratégie commerciale et marketing.",
+    "Excellent relationnel, sens de la négociation et culture du résultat.",
+    "Modalités de candidature",
+    "Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn"
+   ],
+   "emails": [
+    "rh@globalengineering.sn"
+   ],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, prospection, relation client",
+    "CDD",
     "À Dakar ou à côté"
    ],
    "attention": [
@@ -4235,6 +4455,61 @@
    "exclu": null
   },
   {
+   "id": "3b4f40850807",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-des-ventes-pays/",
+   "titre": "Responsable des ventes pays",
+   "entreprise": "RMO Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-26",
+   "contrat": "CDI",
+   "description": "Mission : \n Le Country Sales Lead Sénégal est responsable du développement commercial, du pilotage de la performance commerciale et de la gestion du portefeuille d’opportunités sur deux verticales prioritaires pour le marché sénégalais : la distribution de produits et solutions solaires, et les projets Asset C&I structurés en leasing, financement ou autres modèles de vente d’énergie ou d’usage selon les règlementations en vigueur. Il pilote également l’équipe locale de sales et de presales afin d’accélérer la génération de pipeline, la qualité des offres et la conversion commerciale sur le territoire sénégalais. \n Le poste combine une logique de chasseur commercial, de coordination d’équipe et de suivi précis de portefeuille, avec une forte interface entre clients, partenaires, équipes techniques et management pays. Sur la verticale Asset, le rôle ne se limite pas à la vente : il suit la maturité des opportunités, la robustesse des business cases et la qualité du portefeuille C&I au Sénégal, en lien avec les fonctions internes concernées. \n Le Sénégal constitue un marché à fort potentiel, notamment sur les segments industriel, tertiaire, agro-industriel et institutionnel. Il bénéficie également d’un écosystème dynamique, porté par des acteurs clés tels que la SENELEC, la CRSE et les bailleurs de fonds présents localement. Le titulaire du poste devra s’appuyer sur cette dynamique pour développer les opportunités commerciales et accélérer la croissance des activités sur le marché sénégalais. \n Responsabilités \n Développement commercial pays Sénégal \n Définir en tandem avec le Directeur de la stratégie et le Directeur Général et exécuter la stratégie commerciale pour le Sénégal sur les segments C&I, B2B, industriels, agro-industriels, logistiques, retail, services et compt",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.rmo-jobcenter.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.rmo-jobcenter.com/fr/senegal/offres-emploi/industrie-production-mat-1eres/4206-country-sales-lead.html",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le Country Sales Lead Sénégal est responsable du développement commercial, du pilotage de la performance commerciale et de la gestion du portefeuille d’opportunités sur deux ver…",
+    "Le poste combine une logique de chasseur commercial, de coordination d’équipe et de suivi précis de portefeuille, avec une forte interface entre clients, partenaires, équipes te…",
+    "Le Sénégal constitue un marché à fort potentiel, notamment sur les segments industriel, tertiaire, agro-industriel et institutionnel. Il bénéficie également d’un écosystème dyna…",
+    "Développement commercial pays Sénégal",
+    "Définir en tandem avec le Directeur de la stratégie et le Directeur Général et exécuter la stratégie commerciale pour le Sénégal sur les segments C&I, B2B, industriels, agro-ind…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 66,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "2f94f70de661",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/assistant-rh-6/",
@@ -4286,8 +4561,8 @@
    ],
    "emails": [],
    "telephones": [],
-   "score": 66,
-   "niveau": "interessante",
+   "score": 64,
+   "niveau": "a-examiner",
    "pourquoi": [
     "Poste dans tes domaines",
     "Demande Pack Office, création de contenus, gestion administrative",
@@ -4296,61 +4571,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
-  },
-  {
-   "id": "3b4f40850807",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-des-ventes-pays/",
-   "titre": "Responsable des ventes pays",
-   "entreprise": "RMO Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-26",
-   "contrat": "CDI",
-   "description": "Mission : \n Le Country Sales Lead Sénégal est responsable du développement commercial, du pilotage de la performance commerciale et de la gestion du portefeuille d’opportunités sur deux verticales prioritaires pour le marché sénégalais : la distribution de produits et solutions solaires, et les projets Asset C&I structurés en leasing, financement ou autres modèles de vente d’énergie ou d’usage selon les règlementations en vigueur. Il pilote également l’équipe locale de sales et de presales afin d’accélérer la génération de pipeline, la qualité des offres et la conversion commerciale sur le territoire sénégalais. \n Le poste combine une logique de chasseur commercial, de coordination d’équipe et de suivi précis de portefeuille, avec une forte interface entre clients, partenaires, équipes techniques et management pays. Sur la verticale Asset, le rôle ne se limite pas à la vente : il suit la maturité des opportunités, la robustesse des business cases et la qualité du portefeuille C&I au Sénégal, en lien avec les fonctions internes concernées. \n Le Sénégal constitue un marché à fort potentiel, notamment sur les segments industriel, tertiaire, agro-industriel et institutionnel. Il bénéficie également d’un écosystème dynamique, porté par des acteurs clés tels que la SENELEC, la CRSE et les bailleurs de fonds présents localement. Le titulaire du poste devra s’appuyer sur cette dynamique pour développer les opportunités commerciales et accélérer la croissance des activités sur le marché sénégalais. \n Responsabilités \n Développement commercial pays Sénégal \n Définir en tandem avec le Directeur de la stratégie et le Directeur Général et exécuter la stratégie commerciale pour le Sénégal sur les segments C&I, B2B, industriels, agro-industriels, logistiques, retail, services et compt",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.rmo-jobcenter.com .",
-   "cat_site": [],
-   "date_limite": null,
-   "lien_postuler": "https://www.rmo-jobcenter.com/fr/senegal/offres-emploi/industrie-production-mat-1eres/4206-country-sales-lead.html",
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Le Country Sales Lead Sénégal est responsable du développement commercial, du pilotage de la performance commerciale et de la gestion du portefeuille d’opportunités sur deux ver…",
-    "Le poste combine une logique de chasseur commercial, de coordination d’équipe et de suivi précis de portefeuille, avec une forte interface entre clients, partenaires, équipes te…",
-    "Le Sénégal constitue un marché à fort potentiel, notamment sur les segments industriel, tertiaire, agro-industriel et institutionnel. Il bénéficie également d’un écosystème dyna…",
-    "Développement commercial pays Sénégal",
-    "Définir en tandem avec le Directeur de la stratégie et le Directeur Général et exécuter la stratégie commerciale pour le Sénégal sur les segments C&I, B2B, industriels, agro-ind…"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 66,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
   },
   {
    "id": "7baf1938a3ff",
@@ -4459,7 +4679,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 29 jours"
+    "Publiée il y a 30 jours"
    ],
    "exclu": null
   },
@@ -4585,8 +4805,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bakerhughes.wd5.myworkdayjobs.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/SSA-Sales-Leader---Valves_R170447-1",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/SSA-Sales-Leader---Valves_R170447-1",
    "domaines": [
     "commercial"
    ],
@@ -4731,67 +4951,6 @@
     "Condition de nationalité à vérifier"
    ],
    "exclu": null
-  },
-  {
-   "id": "03602e02fa87",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-marketing/",
-   "titre": "Responsable marketing",
-   "entreprise": "ILIOS Groupe",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "ILIOS Groupe est un promoteur immobilier premium dont le siège est à Dakar, actif au Sénégal, en Côte d’Ivoire, en Gambie et en Guinée. Le groupe réunit trois métiers : la promotion, la construction et la gestion locative. Ses clients sont des acquéreurs résidents et une diaspora africaine exigeante, qui achète souvent à distance et sur plan. \n Dans le cadre de son développement, ILIOS Groupe lance un appel à candidatures pour le recrutement d’un(e) Head of Marketing. \n Caractéristiques du poste \n Intitulé du poste : Head of Marketing \n Rattachement hiérarchique : Président Directeur Général \n Lieu de travail : Dakar, Sénégal– Afrique de l’Ouest \n Périmètre géographique : Sénégal, Côte d’Ivoire, Gambie, Guinée \n Type de contrat : CDI – temps plein \n Missions principales \n Le/La Head of Marketing aura pour mission de construire et piloter un dispositif marketing structuré, générant en continu des leads qualifiés et des ventes pour les projets du Groupe. À ce titre, il/elle sera notamment chargé(e) de : \n Définir et piloter la stratégie marketing du Groupe et de chaque projet ; \n Construire et optimiser la génération de leads : campagnes payantes (Meta, Google, YouTube), contenus, événements et partenariats ; \n mettre en place et animer le CRM et le marketing automation (e-mail, WhatsApp) ; \n Piloter les lancements commerciaux des nouveaux programmes ; \n Manager l’équipe marketing et coordonner les agences et prestataires ; \n Gérer le budget marketing par projet et par pays et en rendre compte à la Direction. \n Profil recherché \n Plus de 5 ans d’expérience en marketing, dont une expérience confirmée en management d’équipe ; \n Expérience idéalement acquise dans l’immobilier, le luxe ou les offres à forte valeur unitaire, en Afrique ou sur des marchés émergents ; \n Maîtrise",
-   "postuler": "",
-   "cat_site": [
-    "marketing"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": 5,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Le/La Head of Marketing aura pour mission de construire et piloter un dispositif marketing structuré, générant en continu des leads qualifiés et des ventes pour les projets du G…",
-    "Définir et piloter la stratégie marketing du Groupe et de chaque projet ;",
-    "Construire et optimiser la génération de leads : campagnes payantes (Meta, Google, YouTube), contenus, événements et partenariats ;",
-    "mettre en place et animer le CRM et le marketing automation (e-mail, WhatsApp) ;",
-    "Piloter les lancements commerciaux des nouveaux programmes ;",
-    "Manager l’équipe marketing et coordonner les agences et prestataires ;"
-   ],
-   "competences": [
-    "Plus de 5 ans d’expérience en marketing, dont une expérience confirmée en management d’équipe ;",
-    "Expérience idéalement acquise dans l’immobilier, le luxe ou les offres à forte valeur unitaire, en Afrique ou sur des marchés émergents ;",
-    "Maîtrise"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 60,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande création de contenus",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
    "id": "59fb5d1eabd0",
@@ -4957,60 +5116,6 @@
    "exclu": "Prospection sur le terrain"
   },
   {
-   "id": "d2b988884df9",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/chargee-de-conformite/",
-   "titre": "Chargé(e) de Conformité",
-   "entreprise": "Baobab Groupe",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "Baobab Groupe a sa société Holding à Paris, où se trouve son Comité de Direction, et compte également un centre de services partagés à Dakar. Ces deux entités regroupent les fonctions stratégiques et supports pour le Groupe, composé de sept filiales à l’étranger.Au sein de l’équipe Conformité Groupe et sous la responsabilité du Responsable Conformité Groupe, le/la Chargé(e) de Conformité pour mission de renforcer la capacité de pilotage du risque de non-conformité au niveau du Groupe et des filiales, à travers la veille réglementaire, l’évaluation des risques, les contrôles de conformité et le suivi des recommandations et plans de remédiation. \n Responsabilités \n Auprès du Responsable Conformité Groupe, vous contribuerez à : \n Assurer la veille et la conformité réglementaire \n Assurer la veille réglementaire pour l’ensemble du Groupe et de ses filiales \n Identifier et analyser les nouvelles exigences réglementaires \n Suivre les recommandations des régulateurs \n Suivre les obligations et ratios prudentiels \n Suivre les écarts de conformité et les plans de remédiation \n Suivre les reportings réglementaires et de conformité \n Suivi la mise en oeuvre des exigences FATCA \n Contribuer à la mise en conformité des entités du Groupe avec les exigences légales et réglementaires en matière de protection des données à caractère personnel. \n Piloter le risque de non-conformité : \n Renforcer la capacité de pilotage du risque de non-conformité au niveau Groupe et dans les filiales \n Élaborer et mettre en œuvre les points de contrôle des risques de non-conformité \n Réaliser les contrôles de conformité sur le périmètre et assurer le suivi des recommandations et plans de remédiation \n Contribuer au cadre normatif et à la gouvernance : \n Contribuer à l’élaboration, la mise à jour et le dé",
-   "postuler": "",
-   "cat_site": [
-    "admin"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Auprès du Responsable Conformité Groupe, vous contribuerez à :",
-    "Assurer la veille et la conformité réglementaire",
-    "Assurer la veille réglementaire pour l’ensemble du Groupe et de ses filiales",
-    "Identifier et analyser les nouvelles exigences réglementaires",
-    "Suivre les recommandations des régulateurs",
-    "Suivre les obligations et ratios prudentiels"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 59,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Missions proches de tes domaines",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "6f03fc4bd7b1",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/premium-trade-et-services-ngor-senegal-stage-stagiaire-en-bureautique-et-archivage-h-f/",
@@ -5070,6 +5175,67 @@
    "exclu": null
   },
   {
+   "id": "03602e02fa87",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-marketing/",
+   "titre": "Responsable marketing",
+   "entreprise": "ILIOS Groupe",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "ILIOS Groupe est un promoteur immobilier premium dont le siège est à Dakar, actif au Sénégal, en Côte d’Ivoire, en Gambie et en Guinée. Le groupe réunit trois métiers : la promotion, la construction et la gestion locative. Ses clients sont des acquéreurs résidents et une diaspora africaine exigeante, qui achète souvent à distance et sur plan. \n Dans le cadre de son développement, ILIOS Groupe lance un appel à candidatures pour le recrutement d’un(e) Head of Marketing. \n Caractéristiques du poste \n Intitulé du poste : Head of Marketing \n Rattachement hiérarchique : Président Directeur Général \n Lieu de travail : Dakar, Sénégal– Afrique de l’Ouest \n Périmètre géographique : Sénégal, Côte d’Ivoire, Gambie, Guinée \n Type de contrat : CDI – temps plein \n Missions principales \n Le/La Head of Marketing aura pour mission de construire et piloter un dispositif marketing structuré, générant en continu des leads qualifiés et des ventes pour les projets du Groupe. À ce titre, il/elle sera notamment chargé(e) de : \n Définir et piloter la stratégie marketing du Groupe et de chaque projet ; \n Construire et optimiser la génération de leads : campagnes payantes (Meta, Google, YouTube), contenus, événements et partenariats ; \n mettre en place et animer le CRM et le marketing automation (e-mail, WhatsApp) ; \n Piloter les lancements commerciaux des nouveaux programmes ; \n Manager l’équipe marketing et coordonner les agences et prestataires ; \n Gérer le budget marketing par projet et par pays et en rendre compte à la Direction. \n Profil recherché \n Plus de 5 ans d’expérience en marketing, dont une expérience confirmée en management d’équipe ; \n Expérience idéalement acquise dans l’immobilier, le luxe ou les offres à forte valeur unitaire, en Afrique ou sur des marchés émergents ; \n Maîtrise",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le/La Head of Marketing aura pour mission de construire et piloter un dispositif marketing structuré, générant en continu des leads qualifiés et des ventes pour les projets du G…",
+    "Définir et piloter la stratégie marketing du Groupe et de chaque projet ;",
+    "Construire et optimiser la génération de leads : campagnes payantes (Meta, Google, YouTube), contenus, événements et partenariats ;",
+    "mettre en place et animer le CRM et le marketing automation (e-mail, WhatsApp) ;",
+    "Piloter les lancements commerciaux des nouveaux programmes ;",
+    "Manager l’équipe marketing et coordonner les agences et prestataires ;"
+   ],
+   "competences": [
+    "Plus de 5 ans d’expérience en marketing, dont une expérience confirmée en management d’équipe ;",
+    "Expérience idéalement acquise dans l’immobilier, le luxe ou les offres à forte valeur unitaire, en Afrique ou sur des marchés émergents ;",
+    "Maîtrise"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 58,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande création de contenus",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
    "id": "2da93759dec2",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/expert-commercial/",
@@ -5116,6 +5282,60 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "d2b988884df9",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/chargee-de-conformite/",
+   "titre": "Chargé(e) de Conformité",
+   "entreprise": "Baobab Groupe",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "Baobab Groupe a sa société Holding à Paris, où se trouve son Comité de Direction, et compte également un centre de services partagés à Dakar. Ces deux entités regroupent les fonctions stratégiques et supports pour le Groupe, composé de sept filiales à l’étranger.Au sein de l’équipe Conformité Groupe et sous la responsabilité du Responsable Conformité Groupe, le/la Chargé(e) de Conformité pour mission de renforcer la capacité de pilotage du risque de non-conformité au niveau du Groupe et des filiales, à travers la veille réglementaire, l’évaluation des risques, les contrôles de conformité et le suivi des recommandations et plans de remédiation. \n Responsabilités \n Auprès du Responsable Conformité Groupe, vous contribuerez à : \n Assurer la veille et la conformité réglementaire \n Assurer la veille réglementaire pour l’ensemble du Groupe et de ses filiales \n Identifier et analyser les nouvelles exigences réglementaires \n Suivre les recommandations des régulateurs \n Suivre les obligations et ratios prudentiels \n Suivre les écarts de conformité et les plans de remédiation \n Suivre les reportings réglementaires et de conformité \n Suivi la mise en oeuvre des exigences FATCA \n Contribuer à la mise en conformité des entités du Groupe avec les exigences légales et réglementaires en matière de protection des données à caractère personnel. \n Piloter le risque de non-conformité : \n Renforcer la capacité de pilotage du risque de non-conformité au niveau Groupe et dans les filiales \n Élaborer et mettre en œuvre les points de contrôle des risques de non-conformité \n Réaliser les contrôles de conformité sur le périmètre et assurer le suivi des recommandations et plans de remédiation \n Contribuer au cadre normatif et à la gouvernance : \n Contribuer à l’élaboration, la mise à jour et le dé",
+   "postuler": "",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Auprès du Responsable Conformité Groupe, vous contribuerez à :",
+    "Assurer la veille et la conformité réglementaire",
+    "Assurer la veille réglementaire pour l’ensemble du Groupe et de ses filiales",
+    "Identifier et analyser les nouvelles exigences réglementaires",
+    "Suivre les recommandations des régulateurs",
+    "Suivre les obligations et ratios prudentiels"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 57,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "3e4440613f8d",
@@ -5356,7 +5576,7 @@
    ],
    "attention": [
     "Hors de Dakar (Sindia)",
-    "Publiée il y a 25 jours"
+    "Publiée il y a 26 jours"
    ],
    "exclu": null
   },
@@ -5465,6 +5685,57 @@
    "exclu": null
   },
   {
+   "id": "88cb4a33c7b4",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-caissiere/",
+   "titre": "Caissière",
+   "entreprise": "Téranga Semences",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDD",
+   "description": "Téranga Semences recrute une Caissière. \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du renforcement de son équipe commerciale et administrative, Téranga Semences recrute une Caissière pour assurer les opérations d’encaissement et le suivi quotidien des transactions commerciales. \n 1. Missions principales \n Sous la responsabilité de son supérieur hiérarchique, la Caissière sera chargée de : \n Accueillir les clients et procéder à l’encaissement de leurs achats. \n Enregistrer correctement les opérations de vente et les règlements reçus. \n Délivrer les reçus et justificatifs de paiement. \n Assurer la gestion quotidienne de la caisse. \n Vérifier la concordance entre les encaissements et les pièces justificatives. \n Effectuer les arrêtés de caisse journaliers. \n Signaler immédiatement toute anomalie ou tout écart de caisse. \n Assurer le classement et la conservation des justificatifs d’encaissement. \n Produire les états récapitulatifs des recettes journalières. \n Veiller à la bonne tenue et à la sécurisation des fonds encaissés. \n 2. Profil et qualifications recherchés \n La candidate devra remplir au moins l’une des conditions suivantes : \n Être titulaire d’un BEP en Comptabilité ou d’un diplôme équivalent. \n Ou justifier d’au moins deux années d’expérience professionnelle en qualité de caissière. \n Une expérience dans une entreprise commerciale ou de distribution constituera un avantage. \n 3. Compétences techniques \n La candidate devra : \n Avoir une bonne maîtrise des opérations de caisse. \n Savoir utiliser Microsoft Excel pour enregistrer et suivre les encaissements. \n Être capable d’effectuer des calculs et des contrôles de caisse. \n Savoir utiliser une messagerie électronique. \n Avoir une bonne maîtrise de la lecture, de l’écriture et du calcul. \n 4. Qualités perso",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Être capable d’effectuer des calculs et des contrôles de caisse.",
+    "Avoir une bonne maîtrise de la lecture, de l’écriture et du calcul.",
+    "4. Qualités perso"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 54,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office, gestion administrative",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "b8b1d50c3c82",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/dynava-senegal-suarl-point-e-cdd-cdi-customer-service-operator/",
@@ -5512,58 +5783,6 @@
    "attention": [
     "Offre en anglais"
    ],
-   "exclu": null
-  },
-  {
-   "id": "21e15db0eb94",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/ove-residence-dakar-senegal-prestation-de-services-stage-gerant-residence-hoteliere/",
-   "titre": "Gérant Résidence Hotêlière",
-   "entreprise": "Ove Résidence",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "Prestation de Services",
-   "description": "Nous sommes à la recherche de personnel pour le poste de gérant dans une résidence hôtelière. \n Candidature : ovecompagnie@gmail.com \n Voir aussi : Modèle de CV Word gratuits à télécharger.",
-   "postuler": "",
-   "cat_site": [
-    "marketing",
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "marketing",
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [
-    "ovecompagnie@gmail.com"
-   ],
-   "telephones": [],
-   "score": 54,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Demande Pack Office",
-    "Prestation / mission",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
    "exclu": null
   },
   {
@@ -5967,87 +6186,24 @@
    "exclu": null
   },
   {
-   "id": "14e35380ac8d",
+   "id": "21e15db0eb94",
    "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-administratif-financier-et-comptable/",
-   "titre": "Responsable administratif, financier et comptable",
-   "entreprise": "Global Engineering",
+   "url": "https://www.emploidakar.com/offre-demploi/ove-residence-dakar-senegal-prestation-de-services-stage-gerant-residence-hoteliere/",
+   "titre": "Gérant Résidence Hotêlière",
+   "entreprise": "Ove Résidence",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "Un partenaire stratégique de la performance et de la gouvernance. \n Missions et responsabilités \n Gestion Financière : Supervision de la comptabilité, de la trésorerie, du budget et du reporting. \n Administration Générale : Structuration de l’organisation, des processus et des services supports. \n Gestion des Ressources Humaines : Administration du personnel et suivi de la conformité sociale. \n Conformité & Contrôle : Suivi réglementaire, contrôle interne et gestion des risques. \n Profil recherché \n Bac+5 en finance, comptabilité , gestion, audit ou contrôle de gestion. \n Expérience confirmée en gestion financière, comptable et administrative. \n Maîtrise du SYSCOHADA, de la trésorerie, du reporting et du contrôle interne. \n Rigueur, intégrité et sens élevé des responsabilités. \n Modalités de candidature \n Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn \n Objet obligatoire du mail : Intitulé du poste",
+   "contrat": "Prestation de Services",
+   "description": "Nous sommes à la recherche de personnel pour le poste de gérant dans une résidence hôtelière. \n Candidature : ovecompagnie@gmail.com \n Voir aussi : Modèle de CV Word gratuits à télécharger.",
    "postuler": "",
    "cat_site": [
-    "admin"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Gestion Financière : Supervision de la comptabilité, de la trésorerie, du budget et du reporting.",
-    "Administration Générale : Structuration de l’organisation, des processus et des services supports.",
-    "Gestion des Ressources Humaines : Administration du personnel et suivi de la conformité sociale.",
-    "Conformité & Contrôle : Suivi réglementaire, contrôle interne et gestion des risques."
-   ],
-   "competences": [
-    "Bac+5 en finance, comptabilité , gestion, audit ou contrôle de gestion.",
-    "Expérience confirmée en gestion financière, comptable et administrative.",
-    "Maîtrise du SYSCOHADA, de la trésorerie, du reporting et du contrôle interne.",
-    "Rigueur, intégrité et sens élevé des responsabilités.",
-    "Modalités de candidature",
-    "Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn"
-   ],
-   "emails": [
-    "rh@globalengineering.sn"
-   ],
-   "telephones": [],
-   "score": 52,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande gestion administrative",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Demande aussi des compétences en comptable",
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "90defb6f0d24",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/gouvernante/",
-   "titre": "Gouvernante",
-   "entreprise": "SEDIMA",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "Nous recherchons actuellement : U ne gouvernante. \n Vous êtes intéressé(e) ? Envoyez votre candidature à : recrutement@sedima.com \n Voir aussi : 11 Modèles de CV professionnels gratuits à télécharger.",
-   "postuler": "",
-   "cat_site": [
+    "marketing",
     "petits"
    ],
    "date_limite": null,
    "vu_le": "2026-12-08",
    "domaines": [
+    "marketing",
     "petits"
    ],
    "stage": false,
@@ -6061,20 +6217,21 @@
    "grande_orga": false,
    "dakar": true,
    "mode": "",
-   "type_contrat": "CDD",
+   "type_contrat": "Prestation / mission",
    "salaire": "",
    "salaire_min": null,
    "missions": [],
    "competences": [],
    "emails": [
-    "recrutement@sedima.com"
+    "ovecompagnie@gmail.com"
    ],
    "telephones": [],
    "score": 52,
    "niveau": "a-examiner",
    "pourquoi": [
     "Petit job sans expérience particulière",
-    "CDD",
+    "Demande Pack Office",
+    "Prestation / mission",
     "À Dakar ou à côté"
    ],
    "attention": [],
@@ -6188,68 +6345,6 @@
     "Stage : rémunération non précisée"
    ],
    "exclu": null
-  },
-  {
-   "id": "2f402fe6dcba",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/global-engineering-dakar-senegal-cdi-directeur-technique-responsable-administratif-financier-et-comptable-responsable-commercial-et-marketing/",
-   "titre": "Directeur technique — Énergie Solaire & Électricité",
-   "entreprise": "Global Engineering",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDI",
-   "description": "Un leader technique au service de l’excellence opérationnelle. \n Missions et responsabilités \n Expertise Technique : Pilotage et supervision des activités en énergie solaire et électricité. \n Leadership & Innovation : Conduite et coordination de projets techniques d’envergure. \n Engagement Qualité : Application stricte des normes de sécurité, de fiabilité et de durabilité. \n Impact Local : Contribution active au développement énergétique du Sénégal. \n Profil recherché \n Bac+5 en génie électrique, électrotechnique, énergies renouvelables ou équivalent. \n Solide expérience en conduite et supervision de projets. \n Maîtrise des installations électriques et solaires, des normes et de la sécurité. \n Leadership affirmé, rigueur et sens de l’innovation. \n Modalités de candidature \n Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn \n Objet obligatoire du mail : Intitulé du poste",
-   "postuler": "",
-   "cat_site": [
-    "marketing"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Expertise Technique : Pilotage et supervision des activités en énergie solaire et électricité.",
-    "Leadership & Innovation : Conduite et coordination de projets techniques d’envergure.",
-    "Engagement Qualité : Application stricte des normes de sécurité, de fiabilité et de durabilité.",
-    "Impact Local : Contribution active au développement énergétique du Sénégal."
-   ],
-   "competences": [
-    "Bac+5 en génie électrique, électrotechnique, énergies renouvelables ou équivalent.",
-    "Solide expérience en conduite et supervision de projets.",
-    "Maîtrise des installations électriques et solaires, des normes et de la sécurité.",
-    "Leadership affirmé, rigueur et sens de l’innovation.",
-    "Modalités de candidature",
-    "Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn"
-   ],
-   "emails": [
-    "rh@globalengineering.sn"
-   ],
-   "telephones": [],
-   "score": 51,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Missions proches de tes domaines",
-    "Demande Pack Office, gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "d2fe1f8e03f1",
@@ -6407,6 +6502,120 @@
    "exclu": null
   },
   {
+   "id": "14e35380ac8d",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-administratif-financier-et-comptable/",
+   "titre": "Responsable administratif, financier et comptable",
+   "entreprise": "Global Engineering",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "Un partenaire stratégique de la performance et de la gouvernance. \n Missions et responsabilités \n Gestion Financière : Supervision de la comptabilité, de la trésorerie, du budget et du reporting. \n Administration Générale : Structuration de l’organisation, des processus et des services supports. \n Gestion des Ressources Humaines : Administration du personnel et suivi de la conformité sociale. \n Conformité & Contrôle : Suivi réglementaire, contrôle interne et gestion des risques. \n Profil recherché \n Bac+5 en finance, comptabilité , gestion, audit ou contrôle de gestion. \n Expérience confirmée en gestion financière, comptable et administrative. \n Maîtrise du SYSCOHADA, de la trésorerie, du reporting et du contrôle interne. \n Rigueur, intégrité et sens élevé des responsabilités. \n Modalités de candidature \n Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn \n Objet obligatoire du mail : Intitulé du poste",
+   "postuler": "",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gestion Financière : Supervision de la comptabilité, de la trésorerie, du budget et du reporting.",
+    "Administration Générale : Structuration de l’organisation, des processus et des services supports.",
+    "Gestion des Ressources Humaines : Administration du personnel et suivi de la conformité sociale.",
+    "Conformité & Contrôle : Suivi réglementaire, contrôle interne et gestion des risques."
+   ],
+   "competences": [
+    "Bac+5 en finance, comptabilité , gestion, audit ou contrôle de gestion.",
+    "Expérience confirmée en gestion financière, comptable et administrative.",
+    "Maîtrise du SYSCOHADA, de la trésorerie, du reporting et du contrôle interne.",
+    "Rigueur, intégrité et sens élevé des responsabilités.",
+    "Modalités de candidature",
+    "Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn"
+   ],
+   "emails": [
+    "rh@globalengineering.sn"
+   ],
+   "telephones": [],
+   "score": 50,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en comptable",
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "90defb6f0d24",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/gouvernante/",
+   "titre": "Gouvernante",
+   "entreprise": "SEDIMA",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "Nous recherchons actuellement : U ne gouvernante. \n Vous êtes intéressé(e) ? Envoyez votre candidature à : recrutement@sedima.com \n Voir aussi : 11 Modèles de CV professionnels gratuits à télécharger.",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "recrutement@sedima.com"
+   ],
+   "telephones": [],
+   "score": 50,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "60dcdb834450",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-calinounou-group-cuisiniers-a-domicile-dakar-session-2026-2027/",
@@ -6463,6 +6672,68 @@
     "3 ans d'expérience demandés"
    ],
    "exclu": null
+  },
+  {
+   "id": "2f402fe6dcba",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/global-engineering-dakar-senegal-cdi-directeur-technique-responsable-administratif-financier-et-comptable-responsable-commercial-et-marketing/",
+   "titre": "Directeur technique — Énergie Solaire & Électricité",
+   "entreprise": "Global Engineering",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDI",
+   "description": "Un leader technique au service de l’excellence opérationnelle. \n Missions et responsabilités \n Expertise Technique : Pilotage et supervision des activités en énergie solaire et électricité. \n Leadership & Innovation : Conduite et coordination de projets techniques d’envergure. \n Engagement Qualité : Application stricte des normes de sécurité, de fiabilité et de durabilité. \n Impact Local : Contribution active au développement énergétique du Sénégal. \n Profil recherché \n Bac+5 en génie électrique, électrotechnique, énergies renouvelables ou équivalent. \n Solide expérience en conduite et supervision de projets. \n Maîtrise des installations électriques et solaires, des normes et de la sécurité. \n Leadership affirmé, rigueur et sens de l’innovation. \n Modalités de candidature \n Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn \n Objet obligatoire du mail : Intitulé du poste",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Expertise Technique : Pilotage et supervision des activités en énergie solaire et électricité.",
+    "Leadership & Innovation : Conduite et coordination de projets techniques d’envergure.",
+    "Engagement Qualité : Application stricte des normes de sécurité, de fiabilité et de durabilité.",
+    "Impact Local : Contribution active au développement énergétique du Sénégal."
+   ],
+   "competences": [
+    "Bac+5 en génie électrique, électrotechnique, énergies renouvelables ou équivalent.",
+    "Solide expérience en conduite et supervision de projets.",
+    "Maîtrise des installations électriques et solaires, des normes et de la sécurité.",
+    "Leadership affirmé, rigueur et sens de l’innovation.",
+    "Modalités de candidature",
+    "Adresse d’envoi des CV à l’adresse suivante: rh@globalengineering.sn"
+   ],
+   "emails": [
+    "rh@globalengineering.sn"
+   ],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office, gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "20f0a2992e38",
@@ -6887,6 +7158,50 @@
     "3 ans d'expérience demandés"
    ],
    "exclu": null
+  },
+  {
+   "id": "afe296fc79a7",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-comptable/",
+   "titre": "Comptable",
+   "entreprise": "Téranga Semences",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDD",
+   "description": "Téranga Semences recrute un Comptable H/F. \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du renforcement de son équipe administrative et financière, Téranga Semences recrute un Comptable pour assurer la gestion comptable quotidienne de sa structure basée à Thiès. \n 1. Missions principales \n Sous la supervision périodique de la coordination comptable du groupe, le Comptable sera chargé notamment de : \n Assurer la tenue quotidienne de la comptabilité générale. \n Effectuer la saisie et le contrôle des factures clients et fournisseurs. \n Assurer le suivi des comptes clients et fournisseurs. \n Enregistrer et suivre les opérations de caisse et de banque. \n Effectuer les rapprochements bancaires. \n Assurer le suivi des règlements et des encaissements. \n Participer au contrôle et au suivi comptable des stocks. \n Effectuer les travaux de clôture comptable périodique. \n Préparer les éléments nécessaires aux déclarations fiscales et sociales. \n Veiller au classement et à l’archivage des pièces comptables. \n Produire les états et rapports comptables demandés par la coordination. \n 2. Profil et qualifications recherchés \n Le candidat devra remplir les conditions suivantes : \n Être titulaire au minimum d’un BTS en Comptabilité et Gestion ou d’un diplôme équivalent. \n Une Licence en Comptabilité, Finance ou Gestion constituera un avantage. \n Justifier d’une expérience professionnelle de 1 à 2 ans minimum dans une entreprise commerciale ou de distribution. \n Avoir une bonne connaissance des principes de comptabilité générale. \n Être capable de tenir de manière autonome l’ensemble de la comptabilité d’une filiale. \n 3. Compétences techniques indispensables \n Le candidat devra impérativement maîtriser : \n Sage 100 Gestion commerciale : expérience pratique dans la gestion des opérati",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative, gestion de projet",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "6674f3876347",
@@ -7710,8 +8025,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.gpf-sn.com/poste/adjoint-tresorier-h-f/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.gpf-sn.com/poste/adjoint-tresorier-h-f/",
    "domaines": [],
    "stage": false,
    "experience_ans": 1,
@@ -7951,8 +8266,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter acareerbyagl.talent-soft.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-tresorerie_10652.aspx",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-tresorerie_10652.aspx",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -8243,6 +8558,50 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "8fde2d2dd3ff",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-magasinier/",
+   "titre": "Magasinier",
+   "entreprise": "Téranga Semences",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDD",
+   "description": "Téranga Semences recrute un Magasinier (H/F). \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du renforcement de son dispositif logistique et commercial, TERANGA SEMENCES recrute un Magasinier pour assurer la réception, le rangement, le suivi et la gestion des stocks de semences maraîchères. \n Nous recherchons une personne organisée, rigoureuse et physiquement apte à participer aux opérations courantes de manutention et de gestion du magasin. \n 1. Missions principales \n Sous la responsabilité de son supérieur hiérarchique, le Magasinier sera chargé de : \n Réceptionner les marchandises et contrôler les quantités livrées. \n Vérifier la conformité des produits reçus. \n Assurer le rangement et le classement des produits dans le magasin. \n Enregistrer et suivre les entrées et sorties de marchandises. \n Tenir à jour les fiches et tableaux de mouvements de stocks. \n Préparer les commandes des clients. \n Mettre les marchandises à disposition de la caisse pour les opérations de vente. \n Participer aux inventaires physiques périodiques. \n Signaler les écarts de stocks et les éventuelles anomalies. \n Veiller à la bonne conservation des semences et au respect des conditions de stockage. \n Assurer la propreté et la bonne organisation du magasin. \n Participer aux opérations ponctuelles de manutention et de déplacement des cartons. \n 2. Profil et qualifications recherchés \n Le candidat devra impérativement : \n Être titulaire au minimum d’un BEP en Comptabilité. \n Avoir une bonne capacité de lecture, d’écriture et de compréhension des documents. \n Justifier d’une expérience professionnelle de 1 à 2 ans minimum. \n Avoir idéalement une expérience dans un magasin de distribution, de commerce ou de produits agricoles. \n Un BAC Comptabilité ou un diplôme supérieur constituera un avantage",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (magasinier)"
   },
   {
    "id": "83a3f1c47b93",
@@ -8665,6 +9024,49 @@
     "Demande aussi des compétences en chauffeur"
    ],
    "exclu": null
+  },
+  {
+   "id": "8f161d248229",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-chauffeur-livreur/",
+   "titre": "Chauffeur-livreur",
+   "entreprise": "Téranga Semences",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDD",
+   "description": "Téranga Semences recrute un Chauffeur-livreur. \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du développement de ses activités de distribution sur le territoire sénégalais, Chauffeur-livreur recrute un Chauffeur-livreur chargé d’assurer le transport et la livraison des marchandises auprès de ses clients et partenaires commerciaux. \n Nous recherchons un candidat expérimenté, sérieux, prudent et ayant une bonne connaissance du réseau routier et des différentes régions du Sénégal. \n 1. Missions principales \n Sous la responsabilité de son supérieur hiérarchique, le Chauffeur-livreur sera chargé de : \n Assurer le transport et la livraison des marchandises auprès des clients et distributeurs. \n Effectuer les déplacements professionnels dans les différentes régions du Sénégal. \n Respecter les itinéraires et les délais de livraison communiqués. \n Vérifier les marchandises avant chaque départ et s’assurer de leur conformité avec les documents de livraison. \n Veiller à la bonne manutention et à la sécurité des marchandises transportées. \n Faire signer les bons de livraison et récupérer les justificatifs nécessaires. \n Assurer le retour des documents de livraison au service concerné. \n Veiller à la propreté et au bon état général du véhicule. \n Contrôler régulièrement l’état des pneus, les niveaux et les éléments essentiels de sécurité du véhicule. \n Signaler immédiatement toute panne, anomalie ou difficulté rencontrée pendant les déplacements. \n Respecter strictement le Code de la route et les consignes de sécurité. \n Rendre compte régulièrement de ses déplacements et des livraisons effectuées. \n 2. Profil et qualifications recherchés \n Le candidat devra : \n Être âgé de 20 à 37 ans. \n Être titulaire d’un permis de conduire valide correspondant à la catégorie du véhicule util",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
   },
   {
    "id": "99b4d3eeb613",
@@ -9516,8 +9918,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.wave.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.wave.com/en/careers/job/6272379004/",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.wave.com/en/careers/job/6272379004/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -9562,8 +9964,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.giz-jobs.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=971c7f25-9bac-41bc-bbc1-6caa14db1dbb",
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=971c7f25-9bac-41bc-bbc1-6caa14db1dbb",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -10067,6 +10469,51 @@
    ],
    "attention": [
     "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "505b6d5f4fa3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-stagiaire-saf-rh-ecpat-360/",
+   "titre": "Recrutement Stagiaire SAF-RH – ECPAT 360",
+   "entreprise": "",
+   "lieu": "Sénégal",
+   "date": "2026-12-08",
+   "contrat": "",
+   "description": "Fiche de poste — Stagiaire SAF-RH ECPAT 360 \n Intitulé du poste :  Stagiaire Service Administratif, Financier et Ressources Humaines (SAF-RH) \n Organisation :  ECPAT 360 \n Durée :  6 mois \n Type :  Stage conventionné à temps plein \n Service :   Service Administratif, Financier et Ressources Humaines \n Encadrement :   Responsable Administratif, Financier et Ressources Humaines (RAF-RH) \n Présentation d’ECPAT 360 (anciennement ECPAT France) \n Fondée en 1997, ECPAT 360 est une ONG française de protection de l’enfance, membre du réseau, non fédératif, ECPAT International, composé de plus d’une centaine d’organisations présentes dans plus d’une centaine de pays. Sa vocation est la protection de tous les enfants, sans exclusion, et la lutte contre leur exploitation sexuelle et leur traite, sous toutes les formes. \n ECPAT 360 initie, pilote et accompagne des programmes pluriannuels en France, en Europe, en Afrique et au Moyen Orient. Pour réaliser ces programmes, elle s’appuie sur un Secrétariat Général à Paris, 3 hubs sous régionaux et plusieurs antennes locales ainsi que sur des partenariats avec des organisations localisées au cœur des territoires d’interventions et qui rayonnent à une échelle nationale et régionale. \n L’association a défini 4 contextes prioritaires d’intervention : \n Les lieux de tourisme, de voyage et de grands événements \n Les routes de mobilité et de migration \n Les environnements numériques \n Les territoires et populations particulièrement précaires et exclues. \n La mission d’ECPAT 360 est de répondre concrètement aux besoins continus de renforcement des capacités individuelles, collectives et sociétales des enfants, des parents, des communautés, des organisations et des services d’Etats qui protègent les enfants et luttent contre l’exploitation sexuel",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "Ouvert aux débutants"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée",
+    "Recruteur non précisé"
    ],
    "exclu": null
   },
