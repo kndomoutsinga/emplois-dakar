@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-09T14:56:49Z",
+ "mis_a_jour": "2026-12-09T19:26:19Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 153
+   "nombre": 154
   },
   {
    "nom": "Concours Sénégal",
@@ -18,7 +18,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal&search_keywords=client"
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal&search_keywords=communication"
   },
   {
    "nom": "Opportunités du Monde",
@@ -2462,8 +2462,8 @@
     "marketing"
    ],
    "date_limite": null,
-   "lien_postuler": "https://recrutement.dakarmobilite.sn/o/charge-de-production-multimedia-hf-3",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://recrutement.dakarmobilite.sn/o/charge-de-production-multimedia-hf-3",
    "domaines": [
     "marketing"
    ],
@@ -2509,8 +2509,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.rmo-jobcenter.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.rmo-jobcenter.com/fr/senegal/offres-emploi/finance-audit-assur-banques/4221-commercial-en-assurance.html",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://www.rmo-jobcenter.com/fr/senegal/offres-emploi/finance-audit-assur-banques/4221-commercial-en-assurance.html",
    "domaines": [
     "commercial"
    ],
@@ -2563,8 +2563,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter burnmanufacturing.applytojob.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://burnmanufacturing.applytojob.com/apply/KWP1Ab8qzB/Sales-Operations-Officer-Senegal",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://burnmanufacturing.applytojob.com/apply/KWP1Ab8qzB/Sales-Operations-Officer-Senegal",
    "domaines": [
     "commercial"
    ],
@@ -3558,8 +3558,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://jobs.rodekruis.be/job/Project-Manager-S%C3%A9n%C3%A9gal/6844-nl_NL",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://jobs.rodekruis.be/job/Project-Manager-S%C3%A9n%C3%A9gal/6844-nl_NL",
    "domaines": [
     "admin"
    ],
@@ -4002,6 +4002,59 @@
     "Hors de Dakar (Thiès, Sénégal)"
    ],
    "exclu": "Prospection sur le terrain"
+  },
+  {
+   "id": "fb0c069f52ea",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/global-talent-hr-dakar-prestation-de-services-commerciaux-destockeur-h-f/",
+   "titre": "Commerciaux Destockeur",
+   "entreprise": "Global Talent HR",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-09",
+   "contrat": "Prestation de Services",
+   "description": "Présentation de l’entreprise \n Notre client est une entreprise agroalimentaire sénégalaise qui fabrique des assaisonnements naturels à base de légumes, d’herbes et d’épices. Sa mission : changer la façon d’assaisonner au Sénégal et en Afrique. \n Production locale : les récoltes d’une dizaine de producteurs partenaires sénégalais sont séchées au soleil, puis transformées dans sa propre usine, du champ au pot ; \n Produits naturels : sans glutamate ajouté, conservateurs, colorants ni arômes artificiels ; \n Distribution : grandes surfaces, grands marchés de Dakar et de sa banlieue, vente en ligne, et une offre dédiée aux restaurants, hôtels et commerces. \n Mission principale \n Le Commercial Déstockeur écoule les stocks de l’entreprise auprès des grossistes, demi-grossistes et autres revendeurs de sa zone. Il place les produits dans leurs points de vente, conclut les commandes et entretient avec eux une relation de confiance. Les zones d’affectation sont les suivantes : Gueule Tapée, Keur Massar, Tilène, Guédiawaye, Castors. \n Activités principales \n Prospecter les grossistes, demi-grossistes et autres revendeurs de sa zone d’affectation ; \n Présenter la gamme de produits, négocier et conclure les commandes ; \n Placer les produits chez les revendeurs et suivre leur réapprovisionnement ; \n Fidéliser les revendeurs et développer les volumes vendus ; \n Atteindre les objectifs de vente fixés ; \n Gérer avec rigueur les encaissements et le stock confiés ; \n Rendre compte de son activité : ventes du jour, stock restant, retours des revendeurs. \n Nous cherchons avant tout une attitude : des vendeurs dans l’âme, chaleureux et dignes de confiance. \n Âme de vendeur : le goût du contact et l’envie de conclure chaque vente ; \n Amabilité et sourire : un accueil chaleureux, constant tout a",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter zurl.to .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://zurl.to/da7J",
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le Commercial Déstockeur écoule les stocks de l’entreprise auprès des grossistes, demi-grossistes et autres revendeurs de sa zone. Il place les produits dans leurs points de ven…",
+    "Prospecter les grossistes, demi-grossistes et autres revendeurs de sa zone d’affectation ;",
+    "Présenter la gamme de produits, négocier et conclure les commandes ;",
+    "Placer les produits chez les revendeurs et suivre leur réapprovisionnement ;",
+    "Fidéliser les revendeurs et développer les volumes vendus ;",
+    "Atteindre les objectifs de vente fixés ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "535b8eac4030",
@@ -5219,6 +5272,61 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "26b66e1ef307",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-senegal-cdd-superviseure-call-center/",
+   "titre": "Superviseur(e) Call Center",
+   "entreprise": "Sama Mbey (myAgro)",
+   "lieu": "Sénégal",
+   "date": "2026-12-09",
+   "contrat": "CDD",
+   "description": "Lieu : Sénégal \n Rattachement : Call Center Operations Lead – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n Rattaché(e) au Call Center Operations Lead, le ou la Superviseur(e) Call Center manage une équipe d’environ 15 conseillers clients qui accompagnent les agriculteurs myAgro par téléphone : inscription, paiements, service client et fidélisation. \n Vous êtes responsable de la performance de votre équipe, de la qualité des appels et de la continuité de la production. Vous participez au recrutement et à la formation des agents, puis vous les suivez au quotidien par le coaching, l’écoute d’appels et l’analyse des indicateurs. \n Vos missions \n Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité. \n Vous assurer du respect des processus, des scripts et des normes qualité de myAgro. \n Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable. \n Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
+   "cat_site": [
+    "commercial"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSft3tNnDuQGTzlRAVf-rbYS60SvkE5Fwb3i3Ah0nxD5Yn0BcQ/viewform",
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité.",
+    "Vous assurer du respect des processus, des scripts et des normes qualité de myAgro.",
+    "Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable.",
+    "Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 64,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande relation client",
+    "CDD"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
    "exclu": null
   },
   {
@@ -7770,8 +7878,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24371",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24371",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -9148,8 +9256,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/fr-FR/msf_france_siege/job/DAKAR/Rfrente-Technique-Rgional-Biomdical--F-H----base--Dakar_JR117542",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/fr-FR/msf_france_siege/job/DAKAR/Rfrente-Technique-Rgional-Biomdical--F-H----base--Dakar_JR117542",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -9198,8 +9306,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.gpf-sn.com/poste/charge-de-facturation-et-recouvrement-h-f/",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://www.gpf-sn.com/poste/charge-de-facturation-et-recouvrement-h-f/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -9794,8 +9902,8 @@
     "autres"
    ],
    "date_limite": "2026-12-28",
-   "lien_postuler": "http://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/Integrated-Programs-Director_JR54553",
    "vu_le": "2026-12-09",
+   "lien_postuler": "http://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/Integrated-Programs-Director_JR54553",
    "domaines": [
     "admin"
    ],
@@ -12375,7 +12483,7 @@
    "id": "60e28644af9e",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/trois-3-ingenieurs-statisticiens-economistes-ise-senior/",
-   "titre": "Trois (3) Ingénieurs statisticiens-économistes (ISE) senior",
+   "titre": "Trois (3) Ingénieurs statisticiens-économistes (ISE) sénior",
    "entreprise": "ANSD",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-09",
@@ -12433,8 +12541,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/DIRECTEUR-TRICE--DE-PROJET-FCI-SNGAL_JR54562",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/DIRECTEUR-TRICE--DE-PROJET-FCI-SNGAL_JR54562",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -12479,8 +12587,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=5cab8c15-8997-4dc6-9385-ed356fd99ab3",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=5cab8c15-8997-4dc6-9385-ed356fd99ab3",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
