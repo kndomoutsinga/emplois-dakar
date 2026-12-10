@@ -1,17 +1,17 @@
 {
- "mis_a_jour": "2026-12-10T06:18:35Z",
+ "mis_a_jour": "2026-12-10T21:20:49Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 150
+   "nombre": 160
   },
   {
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
    "ok": true,
-   "nombre": 56
+   "nombre": 57
   },
   {
    "nom": "Ma Carrière Pro",
@@ -35,6 +35,66 @@
   }
  ],
  "offres": [
+  {
+   "id": "fb28cc079aad",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-amd-corporate-group-interimaire-webmaster-createur-de-contenus-audiovisuels-dakar-session-2026/",
+   "titre": "Intérimaire Webmaster & Créateur de Contenus Audiovisuels",
+   "entreprise": "AMD Corporate Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Le cabinet AMD Corporate Group recrute un(e) Intérimaire Webmaster (H/F) pour venir en renforcement d’une équipe de communication dynamique à Dakar . \n Ce poste s’adresse à un(e) professionnel(le) polyvalent(e) du digital, maîtrisant la gestion de sites web, le webmastering, ainsi que la production et le montage de contenus vidéo et audiovisuels pour le web et les réseaux sociaux. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : AMD Corporate Group (pour le compte de son client partenaire) \n Intitulé du poste : Intérimaire Webmaster & Créateur de Contenus Audiovisuels (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Type de contrat : Intérim (Mission temporaire de renforcement) \n Secteur d’activité : Webmastering / Communication Digitale / Audiovisuel & Montage Vidéo \n Missions principales : \n Assurer la gestion, la mise à jour et la maintenance technique du ou des sites web de l’entreprise. \n Produire, tourner et monter des contenus vidéo dynamiques et professionnels pour les canaux digitaux. \n Veiller à la cohérence visuelle et à l’intégration des contenus audiovisuels sur les plateformes web. \n Collaborer avec l’équipe de communication pour optimiser l’engagement et la visibilité en ligne. \n Profil recherché : \n Compétences clés : Webmastering, gestion de CMS (WordPress, Drupal, etc.), production et montage vidéo (Suite Adobe Premiere, After Effects, DaVinci, etc.), création de contenus audiovisuels. \n Qualités : Créativité, réactivité, autonomie, sens du détail et esprit d’équipe. \n Date de publication : 10 Décembre 2026 \n Modalités de candidature : Transmettre votre CV par e-mail à : cv@amdcorporate.net \n Missions Principales & Responsabilités \n Rattaché(e) à l’équipe de communication, l’Intérimaire Webmaster aura pour responsabilités : \n Webmastering & Adminis",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la gestion, la mise à jour et la maintenance technique du ou des sites web de l’entreprise.",
+    "Produire, tourner et monter des contenus vidéo dynamiques et professionnels pour les canaux digitaux.",
+    "Veiller à la cohérence visuelle et à l’intégration des contenus audiovisuels sur les plateformes web.",
+    "Collaborer avec l’équipe de communication pour optimiser l’engagement et la visibilité en ligne.",
+    "Rattaché(e) à l’équipe de communication, l’Intérimaire Webmaster aura pour responsabilités :",
+    "Webmastering & Adminis"
+   ],
+   "competences": [
+    "Compétences clés : Webmastering, gestion de CMS (WordPress, Drupal, etc.), production et montage vidéo (Suite Adobe Premiere, After Effects, DaVinci, etc.), création de contenus…",
+    "Qualités : Créativité, réactivité, autonomie, sens du détail et esprit d’équipe.",
+    "Date de publication : 10 Décembre 2026",
+    "Modalités de candidature : Transmettre votre CV par e-mail à : cv@amdcorporate.net"
+   ],
+   "emails": [
+    "cv@amdcorporate.net"
+   ],
+   "telephones": [],
+   "score": 95,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (createur de contenu)",
+    "Demande WordPress, Photoshop / Illustrator, réseaux sociaux, création de contenus",
+    "Intérim",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
   {
    "id": "6e3d1dc24e17",
    "source": "Emploi Dakar",
@@ -681,6 +741,58 @@
    "exclu": null
   },
   {
+   "id": "8388dbac6428",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-aruo-group-assistante-commerciale-et-marketing-dakar-session-2026/",
+   "titre": "Assistant(e) Commercial(e) et Marketing",
+   "entreprise": "ARUO Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "ARUO Group , entreprise spécialisée dans l’accompagnement et la gestion des systèmes d’information pour les PME sénégalaises ( institutions financières, cliniques, écoles, cabinets, commerces ), recrute un(e) Assistant(e) Commercial(e) et Marketing (H/F) en stage de pré-embauche à Dakar . \n Ce poste s’adresse à des jeunes diplômé(e)s ou étudiant(e)s en fin d’études ( Bac+2 à Bac+3 en Commerce, Marketing ou Communication ), dynamiques, tenaces et doté(e)s d’une excellente aisance relationnelle par téléphone. Aucune compétence technique en informatique n’est requise : une formation complète aux offres, à la prospection B2B et à l’outil HubSpot est assurée dès la prise de poste prévues pour début janvier 2027 . \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : ARUO Group (Services IT & Transformation Digitale des PME) \n Intitulé du poste : Assistant(e) Commercial(e) et Marketing (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Type de contrat : Stage de 3 mois renouvelable à plein temps ( avec opportunité réelle d’embauche définitive si les objectifs sont atteints ) \n Prise de poste : Début Janvier 2027 \n Avantages & Remunération : Formation complète aux offres B2B + Prime attractive sur les rendez-vous obtenus et les contrats signés \n Secteur d’activité : Informatique & Services Numériques aux PME / Prospection B2B & CRM HubSpot \n Missions principales : \n Prospecter les entreprises cibles (cliniques, écoles, cabinets, commerces, finance) et décrocher des rendez-vous avec leurs dirigeants. \n Assurer la qualification et le rappel réactif des demandes entrantes en moins de 2 heures . \n Administrer le suivi des contacts et opportunités dans le CRM HubSpot et appuyer les opérations marketing. \n Profil recherché : \n Formation : Bac+2 à Bac+3 en Commerce , Marketing , Négo",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Prospecter les entreprises cibles (cliniques, écoles, cabinets, commerces, finance) et décrocher des rendez-vous avec leurs dirigeants.",
+    "Assurer la qualification et le rappel réactif des demandes entrantes en moins de 2 heures .",
+    "Administrer le suivi des contacts et opportunités dans le CRM HubSpot et appuyer les opérations marketing."
+   ],
+   "competences": [
+    "Formation : Bac+2 à Bac+3 en Commerce , Marketing , Négo"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 86,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant(e) commercial)",
+    "Demande Pack Office, prospection",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "0dc602c482fc",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-agence-de-publicite-tekkipeople-content-manager-dakar-session-2026/",
@@ -899,6 +1011,66 @@
    "pourquoi": [
     "Intitulé dans tes recherches (assistant administratif)",
     "Demande gestion administrative, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "2a0b0194d394",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/assistante-commerciale-et-marketing/",
+   "titre": "Assistant(e) commercial(e) et marketing",
+   "entreprise": "ARUO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "ARUO recrute : Assistant(e) commercial(e) et marketing. \n Vous aimez convaincre, le téléphone ne vous fait pas peur et un « non » ne vous décourage pas ? Ce poste est fait pour vous. \n ARUO Group accompagne les PME sénégalaises qui n’ont pas d’équipe informatique : institutions financières, cliniques, écoles, cabinets, commerces. Pour soutenir notre croissance, nous cherchons la personne qui ouvrira les portes de nos futurs clients. \n Votre rôle \n Prospecter les entreprises de nos secteurs cibles et décrocher des rendez-vous avec leurs dirigeants \n Rappeler chaque demande entrante en moins de 2 heures \n Suivre vos contacts dans HubSpot et appuyer nos actions marketing \n Votre profil \n Bac+2 à Bac+3 en commerce, marketing ou communication, jeune diplômé(e) ou en fin d’études \n À l’aise à l’oral, rigoureux(se) et persévérant(e) \n Pas besoin d’être technicien : nos experts vous forment \n Ce que nous offrons \n Un stage de 3 mois renouvelable, à plein temps, à Dakar \n Une formation complète à nos offres, à la prospection B2B et à HubSpot \n Une prime liée aux rendez-vous obtenus et aux contrats signés \n Une embauche possible si les objectifs sont atteints \n Envoyez votre CV et quelques lignes de motivation à recrutement@aruogroup.com , avec l’objet « Candidature – Assistant(e) commercial(e) et marketing », avant le 15 décembre 2026. \n Prise de poste début janvier 2027.",
+   "postuler": "",
+   "cat_site": [
+    "marketing",
+    "admin"
+   ],
+   "date_limite": "2026-12-15",
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Bac+2 à Bac+3 en commerce, marketing ou communication, jeune diplômé(e) ou en fin d’études",
+    "À l’aise à l’oral, rigoureux(se) et persévérant(e)",
+    "Pas besoin d’être technicien : nos experts vous forment",
+    "Ce que nous offrons",
+    "Un stage de 3 mois renouvelable, à plein temps, à Dakar",
+    "Une formation complète à nos offres, à la prospection B2B et à HubSpot"
+   ],
+   "emails": [
+    "recrutement@aruogroup.com"
+   ],
+   "telephones": [],
+   "score": 85,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant(e) commercial)",
+    "Demande prospection",
+    "Ouvert aux débutants",
     "CDD",
     "À Dakar ou à côté"
    ],
@@ -1457,6 +1629,55 @@
    "exclu": null
   },
   {
+   "id": "13c1662d6a3d",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/dekk-dakar-cdd-commerciale-terrain-developpement-accompagnement-clients-dekk-dakar/",
+   "titre": "Commercial(e) terrain – Développement & accompagnement clients | DEKK – Dakar",
+   "entreprise": "Dekk",
+   "lieu": "Dakar",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "DEKK recrute un(e) Commercial(e) – Dakar \n Participez à la digitalisation de la gestion locative au Sénégal ! \n DEKK est une solution digitale qui simplifie la gestion locative pour les propriétaires et les professionnels de l’immobilier au Sénégal. \n Notre ambition : permettre aux propriétaires de mieux gérer leurs biens, leurs locataires, leurs loyers et leurs paiements grâce à un outil simple et accessible. \n Pour accompagner notre développement à Dakar, nous recherchons un(e) Commercial(e) motivé(e), dynamique et doté(e) d’un excellent sens du contact. \n Votre mission \n Vous serez un acteur essentiel du développement de DEKK au Sénégal. Votre objectif : faire connaître notre solution, convaincre de nouveaux clients et les accompagner dans leurs premiers pas. \n Prospection commerciale \n Contacter des propriétaires par téléphone et leur présenter DEKK. \n Prospecter sur le terrain auprès des propriétaires et professionnels de l’immobilier. \n Développer un réseau de partenaires : agences immobilières, courtiers et gestionnaires de biens. \n Identifier de nouvelles opportunités commerciales et organiser des rendez-vous. \n Démonstration et commercialisation \n Présenter DEKK et ses fonctionnalités aux prospects. \n Réaliser des démonstrations de la plateforme. \n Comprendre les besoins des propriétaires et leur proposer une solution adaptée. \n Transformer les prospects en clients abonnés. \n 3. Accompagnement et onboarding \n Accompagner les nouveaux clients dans la création de leur espace DEKK. \n Les aider à renseigner leurs bâtiments, logements et locataires. \n Les former à l’utilisation de la plateforme. \n Assurer un suivi régulier pour favoriser leur satisfaction et leur fidélisation. \n Le profil recherché \n Nous recherchons avant tout une personnalité ! \n Vous aimez le con",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nous recherchons avant tout une personnalité !",
+    "Vous aimez le con"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 81,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, prospection, relation client",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "2d1fe4b279ee",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/bawers-medical-technologies-dakarsacre-coeur-3-stage-offre-de-stage-assistante-administrative/",
@@ -1755,13 +1976,75 @@
    "exclu": null
   },
   {
+   "id": "75f00c120274",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-senegal-cdd-chargee-rh-administration-du-personnel-et-paie/",
+   "titre": "Chargé(e) RH – Administration du personnel et paie",
+   "entreprise": "Sunda International",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "SUNSTEEL SN LIMITED renforce son département des Ressources Humaines à Dakar et recrute un(e) Chargé(e) RH – Administration du personnel et paie. \n Missions principales \n Le Chargé RH assure la bonne gestion administrative des salariés et la fiabilité de la paie, de l’embauche jusqu’au départ. \n Administration du personnel \n Gérer les dossiers d’entrée, de mutation et de départ des salariés. \n Préparer les contrats, avenants et documents administratifs. \n Tenir à jour les dossiers et les données du personnel. \n Paie et rémunération \n Fixer les salaires à l’embauche selon la grille en vigueur. \n Traiter les révisions et ajustements de salaire. \n Préparer et contrôler le versement mensuel des salaires. \n Suivi des présences \n Suivre les présences, absences et congés des salariés. \n Transmettre les éléments variables pour la paie. \n Profil recherché \n Bac+3 minimum en ressources humaines, gestion ou équivalent. \n 2 ans d’expérience au moins en administration du personnel, paie ou gestion des présences. \n Rigueur, discrétion et sens de l’organisation. \n Maîtrise d’Excel.",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "admin",
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Le Chargé RH assure la bonne gestion administrative des salariés et la fiabilité de la paie, de l’embauche jusqu’au départ.",
+    "Administration du personnel",
+    "Gérer les dossiers d’entrée, de mutation et de départ des salariés.",
+    "Préparer les contrats, avenants et documents administratifs.",
+    "Tenir à jour les dossiers et les données du personnel.",
+    "Paie et rémunération"
+   ],
+   "competences": [
+    "Bac+3 minimum en ressources humaines, gestion ou équivalent.",
+    "2 ans d’expérience au moins en administration du personnel, paie ou gestion des présences.",
+    "Rigueur, discrétion et sens de l’organisation.",
+    "Maîtrise d’Excel."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 78,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, gestion administrative",
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "5024d0c869c8",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/grand-bleu-s-a-mole-10-nouveau-quai-de-peche-port-autonome-de-dakar-cdd-chargee-de-gestion-des-equipages-crew-management-officer/",
    "titre": "Chargé(e) de Gestion des Équipages MARINS (Crew Management Officer)",
    "entreprise": "GRAND BLEU S.A",
    "lieu": "Mole 10 Nouveau quai de pêche, Port autonome de Dakar",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "contrat": "CDD",
    "description": "1. Présentation du poste \n Dans le cadre du renforcement de son département des opérations de pêche, notre société recherche un(e) Chargé(e) de Gestion des Équipages afin d’assurer le suivi administratif, opérationnel et social des marins affectés à ses navires. \n Le candidat retenu contribuera à la mise en place d’une gestion rigoureuse et efficace des équipages, au recrutement de marins qualifiés ainsi qu’au bon déroulement des opérations d’embarquement et de débarquement. \n 2. Missions et responsabilités \n Sous la supervision de sa hiérarchie, le/la titulaire du poste sera chargé(e) de : \n Gestion administrative des marins \n Constituer, vérifier et assurer la mise à jour des dossiers administratifs des marins. \n Veiller à la validité des documents professionnels, certificats, brevets et pièces d’identité. \n Assurer le classement et l’archivage des documents relatifs aux équipages. \n Gestion des équipages et des embarquements \n Participer au recrutement, à la sélection et à l’évaluation des marins. \n Organiser et suivre les affectations des équipages à bord des navires. \n Planifier les embarquements, débarquements et rotations du personnel navigant. \n Assurer la coordination avec les capitaines, les navires et les différents interlocuteurs concernés. \n Gestion financière et reporting \n Préparer et vérifier les éléments nécessaires à l’établissement des salaires et des décomptes des marins. \n Assurer le suivi des paiements et des règlements liés aux équipages. \n Élaborer des rapports périodiques sur la situation et la gestion des effectifs. \n 3. Profil et qualifications requis \n Être titulaire d’un diplôme de niveau Bac +2 minimum (BTS, DUT ou équivalent), idéalement en gestion, ressources humaines, administration ou domaine maritime. \n Avoir une très bonne maîtrise de",
    "postuler": "Formulaire de candidature directement sur la page de l'offre.",
@@ -2037,6 +2320,64 @@
    "exclu": null
   },
   {
+   "id": "58bc1e784e46",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-assistant-e-commercial-e/",
+   "titre": "Stagiaire – Assistant (e) Commercial (e)",
+   "entreprise": "Comité National de Suivi du Contenu Local (CNSCL)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "Stage",
+   "description": "Direction : Technique et Commerciale \n Domaine : Commerce, marketing et développement commercial \n Type de contrat : Stage \n Missions principales \n Sous la supervision du Responsable commercial, le/la stagiaire Assistant(e) Commercial(e) participe au développement commercial de l’entreprise, à la prospection de nouveaux clients et au suivi du portefeuille existant. \n Il/Elle contribue à la promotion des prestations de la société, à l’identification des besoins des clients, au suivi des offres commerciales et à l’amélioration de la satisfaction client, en collaboration avec les équipes techniques et administratives. \n Principales responsabilités \n Prospection et développement commercial \n Identifier et rechercher de nouveaux clients et partenaires potentiels. \n Participer aux actions de prospection téléphonique, physique et digitale. \n Contribuer à la présentation des offres et services de l’entreprise : ingénierie géotechnique, investigations, laboratoire, environnement, topographie, etc. \n Identifier les avis à manifestation d’intérêt (AMI), appels d’offres et autres opportunités commerciales. \n Participer à la préparation des réponses aux consultations et appels d’offres. \n Suivi et fidélisation de la clientèle \n Assurer le suivi des prospects et du portefeuille clients. \n Participer à la transmission et aux relances des devis et propositions commerciales. \n Contribuer au suivi des prestations vendues, en lien avec les équipes techniques. \n Participer au suivi de la satisfaction client et au traitement des réclamations. \n Contribuer aux actions de fidélisation et de relance des clients. \n Assistance administrative et commerciale \n Participer à la préparation et au suivi des offres commerciales. \n Assurer le classement et l’archivage des documents commerciaux. \n Contri",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter capital-humain.cnscl.sn .",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://capital-humain.cnscl.sn/trouver_un_emploi/227",
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la supervision du Responsable commercial, le/la stagiaire Assistant(e) Commercial(e) participe au développement commercial de l’entreprise, à la prospection de nouveaux cli…",
+    "Il/Elle contribue à la promotion des prestations de la société, à l’identification des besoins des clients, au suivi des offres commerciales et à l’amélioration de la satisfacti…",
+    "Prospection et développement commercial",
+    "Identifier et rechercher de nouveaux clients et partenaires potentiels.",
+    "Participer aux actions de prospection téléphonique, physique et digitale.",
+    "Contribuer à la présentation des offres et services de l’entreprise : ingénierie géotechnique, investigations, laboratoire, environnement, topographie, etc."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 77,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection, relation client, gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": null
+  },
+  {
    "id": "794a579c3e70",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-regional-de-la-communication-digitale/",
@@ -2156,6 +2497,120 @@
     "Hors de Dakar (Thiès, Sénégal)"
    ],
    "exclu": null
+  },
+  {
+   "id": "5cab1f193ade",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-communication-et-developpement/",
+   "titre": "Responsable Communication et Développement",
+   "entreprise": "Profil SN",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses effectifs, une grande université privée implantée au Sénégal lance un appel à candidatures en vue du recrutement d’un Responsable Communication et Développement (H/F). \n Missions \n Le Responsable Communication et Développement a pour missions de concevoir et mettre en œuvre des stratégies de recrutement efficaces pour booster les effectifs de la formation initiale et de la formation continue. \nIl a également en charge la conception des supports de communication et leur diffusion. \n Principales activités \n Communication \n Élaborer et suivre le plan de communication de l’école ; \n Prendre les dispositions nécessaires pour atteindre les objectifs fixés ; \n Assurer une gestion efficace de la prospection ; \n Concevoir tous les visuels d’événement et d’activités de l’établissement ; \n Gérer la communication de l’école (interne et externe) ; \n Organiser des évènements (journées portes ouvertes, foires, salons, journées thématiques, conférences…) ; \n Gérer la communication institutionnelle de l’établissement. \n Recrutement \n Gérer et actualiser les bases de données prospects \n Organiser et participer aux différentes activités permettant d’acquérir de nouveaux prospects ; Gérer le \n recrutement des étudiants ; \n Organiser les tests et entretiens ; \n Favoriser une relation dynamique avec les décideurs et prescripteurs ; \n Coordonner les différentes activités du bureau des étudiants. \n Digital (Social Média) \n Stratégie de médias sociaux : Élaborer une stratégie de médias sociaux alignée sur les objectifs de l’établissement, en déterminant les plateformes les plus appropriées pour toucher le public cible ; \n Création de contenu : Développer du contenu attractif et pertinent pour les médias sociaux, y compris des publications, des images, des vi",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job.profil-sn.com .",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://job.profil-sn.com/job-offer/view?id=56",
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Le Responsable Communication et Développement a pour missions de concevoir et mettre en œuvre des stratégies de recrutement efficaces pour booster les effectifs de la formation…",
+    "Il a également en charge la conception des supports de communication et leur diffusion.",
+    "Communication",
+    "Élaborer et suivre le plan de communication de l’école ;",
+    "Prendre les dispositions nécessaires pour atteindre les objectifs fixés ;",
+    "Assurer une gestion efficace de la prospection ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 76,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande réseaux sociaux, création de contenus, prospection, stratégie digitale",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "65eb98e49d72",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-tamaris2-general-trade-representants-commerciaux-vente-gros-b2b-cosmetiques-dakar-session-2026/",
+   "titre": "Représentants Commerciaux Vente Gros B2B Cosmétiques",
+   "entreprise": "Tamaris2 General Trade",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Tamaris2 General Trade , entreprise spécialisée dans le négoce, la distribution et le commerce de gros de produits cosmétiques et de soins de beauté au Sénégal, recrute des Représentants Commerciaux (H/F) pour accélérer son développement commercial B2B à Dakar . \n Ce poste s’adresse à des vendeurs de terrain expérimentés, orientés résultats et justifiant d’une expérience avérée dans la vente en gros (B2B) de produits cosmétiques , maîtrisant le réseau des revendeurs, boutiques, instituts et grossistes du secteur de la beauté. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Tamaris2 General Trade \n Intitulé du poste : Représentants Commerciaux – Vente en Gros B2B Cosmétiques (H/F) \n Lieu d’affectation : Dakar (Sénégal) – Vente terrain et prospection B2B \n Secteur d’activité : Cosmétique & Produits de Beauté / Commerce de Gros (B2B) / Vente & Négociation \n Missions principales : \n Prospecter et démarcher le réseau de grossistes, demi-grossistes, parapharmacies, boutiques et instituts de beauté. \n Commercialiser les gammes de produits cosmétiques en gros et négocier les volumes de commande. \n Développer, animer et fidéliser un portefeuille de revendeurs professionnels. \n Assurer le suivi des commandes, des livraisons et le recouvrement des créances. \n Effectuer une veille concurrentielle permanente sur le marché des produits de beauté à Dakar. \n Profil recherché : \n Expérience exigeante : Expérience professionnelle avérée dans la vente B2B de produits cosmétiques en gros. \n Compétences clés : Solide connaissance des réseaux de distribution cosmétique à Dakar, maîtrise des techniques de prospection B2B et de négociation commerciale. \n Qualités : Tempérament de vendeur/chasseur, excellente aisance relationnelle, autonomie, persuasion et intégrité. \n Date de publica",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Prospecter et démarcher le réseau de grossistes, demi-grossistes, parapharmacies, boutiques et instituts de beauté.",
+    "Commercialiser les gammes de produits cosmétiques en gros et négocier les volumes de commande.",
+    "Développer, animer et fidéliser un portefeuille de revendeurs professionnels.",
+    "Assurer le suivi des commandes, des livraisons et le recouvrement des créances.",
+    "Effectuer une veille concurrentielle permanente sur le marché des produits de beauté à Dakar."
+   ],
+   "competences": [
+    "Expérience exigeante : Expérience professionnelle avérée dans la vente B2B de produits cosmétiques en gros.",
+    "Compétences clés : Solide connaissance des réseaux de distribution cosmétique à Dakar, maîtrise des techniques de prospection B2B et de négociation commerciale.",
+    "Qualités : Tempérament de vendeur/chasseur, excellente aisance relationnelle, autonomie, persuasion et intégrité.",
+    "Date de publica"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 76,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, prospection",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Prospection sur le terrain"
   },
   {
    "id": "6664632ef2be",
@@ -2397,13 +2852,70 @@
    "exclu": null
   },
   {
+   "id": "6fa1df7cf98a",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-intouch-group-superviseurs-support-client-niveau-1-cote-divoire-senegal-session-2026/",
+   "titre": "Superviseurs Support Client Niveau 1",
+   "entreprise": "InTouch Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "InTouch Group , leader des solutions de paiement électronique, de monétique et d’agrégation de services en Afrique, recrute des Superviseurs Support Client Niveau 1 (H/F) pour renforcer ses équipes opérationnelles basées au Sénégal (Dakar) et en Côte d’Ivoire (Abidjan) . \n Ce poste s’adresse à des professionnel(le)s de la relation client disposant d’une expérience confirmée en supervision d’équipe , d’un solide sens de l’organisation et d’une réelle orientation vers la satisfaction client au sein d’un environnement FinTech dynamique. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : InTouch Group (FinTech & Services Financiers Digitaux) \n Intitulé du poste : Superviseurs Support Client Niveau 1 (H/F) \n Lieux d’affectation : Sénégal (Dakar) & Côte d’Ivoire (Abidjan) \n Secteur d’activité : FinTech / Monétique & Paiement Électronique / Centre de Contacts & Support Client N1 \n Missions principales : \n Encadrer, animer et piloter au quotidien l’équipe des chargés de support client Niveau 1. \n Veiller au traitement efficace et conforme des demandes, réclamations et incidents clients. \n Garantir le respect des indicateurs de performance et des normes de qualité de service (SLA, Taux de résolution, Temps de réponse). \n Accompagner le développement des compétences des collaborateurs et assurer le suivi opérationnel. \n Proposer des améliorations continues des processus de support client. \n Profil recherché : \n Expérience : Expérience professionnelle avérée en supervision ou management de proximité d’équipe support client / call center. \n Compétences clés : Sens aigu de l’organisation, gestion des priorités, leadership, orientation client et maîtrise des outils de relation client/ticketing. \n Qualités : Rigueur, dynamisme, réactivité, aisance relationnelle et capacité d’ad",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Encadrer, animer et piloter au quotidien l’équipe des chargés de support client Niveau 1.",
+    "Veiller au traitement efficace et conforme des demandes, réclamations et incidents clients.",
+    "Garantir le respect des indicateurs de performance et des normes de qualité de service (SLA, Taux de résolution, Temps de réponse).",
+    "Accompagner le développement des compétences des collaborateurs et assurer le suivi opérationnel.",
+    "Proposer des améliorations continues des processus de support client."
+   ],
+   "competences": [
+    "Expérience : Expérience professionnelle avérée en supervision ou management de proximité d’équipe support client / call center.",
+    "Compétences clés : Sens aigu de l’organisation, gestion des priorités, leadership, orientation client et maîtrise des outils de relation client/ticketing.",
+    "Qualités : Rigueur, dynamisme, réactivité, aisance relationnelle et capacité d’ad"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (support client)",
+    "Demande relation client",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "83e478fcc857",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-cdd-agent-customer-engagement-call-center/",
    "titre": "Agent Customer Engagement (Call Center)",
    "entreprise": "Sama Mbey (myAgro)",
    "lieu": "Sénégal",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "contrat": "CDD",
    "description": "Lieu : Sénégal \n Rattachement : Superviseur(e) de la fonction assignée – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n L’Agent Customer Engagement assure des interactions de qualité avec les agriculteurs tout au long de leur parcours chez myAgro : inscription, plan de paiement, suivi des paiements, service client, adoption des outils digitaux et fidélisation. Il ou elle est rattaché(e) au superviseur de sa fonction au sein du département Customer Engagement & CRM. \n Selon les besoins opérationnels, l’agent est affecté à l’une des équipes suivantes : Core Operations & Activation VE, Opérations Poultry, Planification financière & Fidélisation, ou Expérience client & Support digital. Des rotations entre fonctions sont possibles selon les priorités de la saison. \n Vos missions \n Traiter les appels entrants et sortants avec professionnalisme, présenter clairement les produits, services et campagnes de myAgro, et escalader les cas complexes. \n Appuyer les campagnes d’inscription : valider les informations des agriculteurs, confirmer les inscriptions réalisées par les équipes terrai",
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
@@ -2924,6 +3436,122 @@
    "exclu": "Prospection sur le terrain"
   },
   {
+   "id": "fcfaec69e606",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/assistant-paie/",
+   "titre": "Assistant paie",
+   "entreprise": "International Staffing Company",
+   "lieu": "Saint-Louis, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "Votre mission \n Rattaché(e) au Responsable Paie, vous lui apportez un support opérationnel et administratif au quotidien. Vous veillez à la fiabilité des données, au respect des échéances et à la confidentialité des informations. \n Vos responsabilités \n Collecter, vérifier et intégrer les éléments variables de paie : absences, heures supplémentaires, primes, avantages \n Participer à la préparation et au contrôle des bulletins de paie \n Contrôler les calculs de cotisations sociales et les éléments de rémunération \n Contribuer à l’établissement et à l’envoi des déclarations sociales \n Assurer le suivi administratif des collaborateurs : entrées, sorties, contrats, avenants, visites médicales \n Mettre à jour les dossiers individuels et les bases de données Sage/paie \n Répondre aux demandes courantes des collaborateurs sur la paie et l’administration du personnel \n Préparer les éléments nécessaires aux contrôles et aux clôtures de paie \n Classer et archiver les documents dans le respect des obligations légales \n Votre profil \n Formation et expérience \n Bac +3 minimum en RH, paie, comptabilité ou gestion \n 2 à 3 ans d’expérience sur un poste similaire appréciée \n Compétences \n Bonnes connaissances en paie et en législation sociale \n Maîtrise des logiciels de paie (Sage, etc.) et d’ Excel \n Connaissance des déclarations sociales \n Notions en administration du personnel et en droit du travail \n Qualités \n Discrétion et sens de la confidentialité \n Organisation, rigueur et sens des priorités \n Bon relationnel et sens du service \n Respect des échéances, attention aux détails et esprit d’analyse",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job221.istaffingcompany.net .",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://job221.istaffingcompany.net/emploi/48/assistante-paie",
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Collecter, vérifier et intégrer les éléments variables de paie : absences, heures supplémentaires, primes, avantages",
+    "Participer à la préparation et au contrôle des bulletins de paie",
+    "Contrôler les calculs de cotisations sociales et les éléments de rémunération",
+    "Contribuer à l’établissement et à l’envoi des déclarations sociales",
+    "Assurer le suivi administratif des collaborateurs : entrées, sorties, contrats, avenants, visites médicales",
+    "Mettre à jour les dossiers individuels et les bases de données Sage/paie"
+   ],
+   "competences": [
+    "Formation et expérience",
+    "Bac +3 minimum en RH, paie, comptabilité ou gestion",
+    "2 à 3 ans d’expérience sur un poste similaire appréciée",
+    "Bonnes connaissances en paie et en législation sociale",
+    "Maîtrise des logiciels de paie (Sage, etc.) et d’ Excel",
+    "Connaissance des déclarations sociales"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, gestion administrative",
+    "2 ans d'expérience demandés",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Saint-Louis, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "2cf66debe1a2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/superviseurs-support-client-niveau-1/",
+   "titre": "Superviseurs Support Client Niveau 1",
+   "entreprise": "InTouch",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "InTouch recrute des Superviseurs Support Client Niveau 1 (H/F) en Côte d’Ivoire et au Sénégal ! \n Vous avez une expérience en supervision d’équipe, un bon sens de l’organisation et une réelle orientation client ? \n Vous souhaitez relever de nouveaux défis dans un environnement dynamique et contribuer à la qualité de notre service client ? \n Rejoignez nos équipes et donnez un nouvel élan à votre carrière ! \n Envoyez votre candidature à : candidatures@intouchgroup.net \n Voir aussi: 11 Modèles de CV professionnels gratuits.",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "candidatures@intouchgroup.net"
+   ],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (support client)",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "5cc1cf7d25c5",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-aruo-group-office-manager-dakar-session-2026/",
@@ -3102,6 +3730,53 @@
    ],
    "attention": [],
    "exclu": "Prospection sur le terrain"
+  },
+  {
+   "id": "4d23c59a6f0a",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/tamaris2-general-trade-keurmassar-dakar-cdi-represents-commercial/",
+   "titre": "Représentant commercial",
+   "entreprise": "Tamaris2 general trade",
+   "lieu": "Keur-massar, Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDI",
+   "description": "Nous recherchons des représentants commerciaux avec expérience de vente des produits cosmétiques en gros B2B. \n Pour postulez envoyez votre candidature à : tamarisgeneraltrade@gmail.com \n Voir aussi : Modèle de CV Commercial gratuit à télécharger.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "tamarisgeneraltrade@gmail.com"
+   ],
+   "telephones": [],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "4259785eb855",
@@ -3957,6 +4632,174 @@
    "exclu": null
   },
   {
+   "id": "5042eb233b1b",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-assistant-e-gestion-logistique-et-materiel/",
+   "titre": "Stagiaire – Assistant (e) Gestion logistique et matériel",
+   "entreprise": "Comité National de Suivi du Contenu Local (CNSCL)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "Stage",
+   "description": "Direction : Technique \n Domaine : Logistique et équipements \n Lieu d’affectation : À préciser par l’entreprise \n Disponibilité : Immédiate \n Missions principales \n Sous la supervision de la Direction Technique, l’Assistant(e) Logistique assure le suivi administratif et opérationnel des activités logistiques de l’entreprise. \n Il/Elle contribue à la bonne gestion des approvisionnements, des stocks, des équipements, des livraisons et des moyens logistiques, dans le respect des procédures internes, des délais et des exigences de qualité et de sécurité. \n Principales responsabilités \n Gestion du matériel et des équipements \n Assurer le suivi du parc matériel : engins, véhicules, équipements techniques et outillage. \n Planifier et suivre les opérations de maintenance préventive et corrective. \n Superviser les réparations et contrôler les interventions techniques. \n Tenir à jour l’inventaire du matériel et assurer le suivi de son utilisation. \n Identifier les besoins de renouvellement des équipements. \n Veiller au respect des consignes de sécurité liées à l’utilisation du matériel. \n Gestion logistique et approvisionnement \n Organiser l’approvisionnement des chantiers et des services. \n Coordonner les livraisons et le transport des équipements et matériaux. \n Assurer la gestion des stocks et prévenir les ruptures ou les surstocks. \n Optimiser les coûts liés au transport, au stockage, au carburant et à l’entretien. \n Coordonner les activités des magasiniers et des équipes logistiques. \n Suivi administratif et reporting \n Participer à l’élaboration et au suivi du budget logistique et matériel. \n Contrôler les factures des fournisseurs liées aux activités logistiques. \n Produire des rapports périodiques sur l’état du matériel, les consommations de carburant et les coûts d’entret",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter capital-humain.cnscl.sn .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://capital-humain.cnscl.sn/trouver_un_emploi/228",
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "admin"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la supervision de la Direction Technique, l’Assistant(e) Logistique assure le suivi administratif et opérationnel des activités logistiques de l’entreprise.",
+    "Il/Elle contribue à la bonne gestion des approvisionnements, des stocks, des équipements, des livraisons et des moyens logistiques, dans le respect des procédures internes, des…",
+    "Gestion du matériel et des équipements",
+    "Assurer le suivi du parc matériel : engins, véhicules, équipements techniques et outillage.",
+    "Planifier et suivre les opérations de maintenance préventive et corrective.",
+    "Superviser les réparations et contrôler les interventions techniques."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "8fd75690033d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-epices-du-maroc-commerciaux-de-terrain-dakar-session-2026/",
+   "titre": "Commerciaux de Terrain",
+   "entreprise": "Épices du Maroc",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Dans le cadre du développement de ses activités de vente d’épices marocaines au Sénégal, la structure Épices du Maroc recrute des Commerciaux de Terrain (H/F) motivés et dynamiques pour renforcer sa présence commerciale à Dakar . \n Ce poste s’adresse à des personnes sérieuses, ayant le sens du contact, de la négociation et de la prospection terrain, résidant idéalement à proximité des zones de Parcelles Assainies, Yoff, Nord Foire et Grand-Yoff . \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Épices du Maroc \n Intitulé du poste : Commerciaux de Terrain (H/F) \n Lieu d’affectation : Dakar (Sénégal) – Zones privilégiées : Parcelles Assainies, Yoff, Nord Foire, Grand-Yoff \n Secteur d’activité : Agroalimentaire / Épices & Condiments / Commerce & Vente Terrain \n Conditions du poste : \n Salaire de base fixe : 60 000 FCFA net / mois \n Rémunération variable : Commissions supplémentaires attractives selon les résultats de vente \n Jours de travail : Du mardi au samedi \n Horaires de travail : De 10h00 à 18h00 \n Missions principales : \n Prospecter et démarcher de nouveaux clients (particuliers, commerçants, restaurants, ménages). \n Promouvoir et commercialiser la gamme d’épices marocaines de haute qualité. \n Développer et fidéliser un portefeuille de clients réguliers. \n Négocier les ventes et atteindre les objectifs commerciaux fixés. \n Profil recherché : \n Attitude : Dynamique, sérieux, autonome et fortement motivé. \n Aptitudes : Aisance relationnelle, sens aigu du contact humain et techniques de négociation. \n Expérience : Une première expérience professionnelle en vente terrain constitue un avantage. \n Résidence : Candidatures résidant à Parcelles Assainies, Yoff, Nord Foire ou Grand-Yoff privilégiées. \n Date de publication : 10 Décembre 2026 \n Modalités de candidatur",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "60 000 FCFA",
+   "salaire_min": 60000,
+   "missions": [
+    "Prospecter et démarcher de nouveaux clients (particuliers, commerçants, restaurants, ménages).",
+    "Promouvoir et commercialiser la gamme d’épices marocaines de haute qualité.",
+    "Développer et fidéliser un portefeuille de clients réguliers.",
+    "Négocier les ventes et atteindre les objectifs commerciaux fixés."
+   ],
+   "competences": [
+    "Attitude : Dynamique, sérieux, autonome et fortement motivé.",
+    "Aptitudes : Aisance relationnelle, sens aigu du contact humain et techniques de négociation.",
+    "Expérience : Une première expérience professionnelle en vente terrain constitue un avantage.",
+    "Résidence : Candidatures résidant à Parcelles Assainies, Yoff, Nord Foire ou Grand-Yoff privilégiées.",
+    "Date de publication : 10 Décembre 2026",
+    "Modalités de candidatur"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Salaire sous 150 000 FCFA (60 000 FCFA)"
+   ],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
+   "id": "4e525d9cbead",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-global-talent-hr-commerciaux-destockeurs-agroalimentaire-dakar-session-2026/",
+   "titre": "Commerciaux Déstockeurs Agroalimentaire",
+   "entreprise": "Global Talent HR",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Le cabinet Global Talent HR recrute des Commerciaux Déstockeurs (H/F) pour le compte d’une entreprise agroalimentaire sénégalaise en pleine expansion, spécialisée dans la fabrication d’assaisonnements 100% naturels (sans glutamate ajouté, conservateurs ni colorants artificiels). \n Ces postes s’adressent à des vendeurs de terrain dynamiques, enthousiastes et intègres, ayant le sens du contact et de la négociation commerciale, pour couvrir les zones stratégiques de Dakar et sa banlieue ( Gueule Tapée, Keur Massar, Tilène, Guédiawaye, Castors ). \n Fiche Synthétique de l’Offre \n Recruteur / Employeur : Global Talent HR (pour une entreprise agroalimentaire sénégalaise) \n Intitulé du poste : Commercial Déstockeur / Commercial Vente Terrain (H/F) \n Zones d’affectation (Dakar & Banlieue) : Gueule Tapée, Keur Massar, Tilène, Guédiawaye, Castors \n Secteur d’activité : Agroalimentaire / Épices & Assaisonnements / Vente & Distribution Terrain (B2B / Retail) \n Type de contrat : Contrat d’indépendant renouvelable (avec opportunités d’évolution pour les profils performants) \n Rémunération : Salaire de base fixe + Primes d’objectifs liées au volume des ventes \n Missions principales : \n Prospecter et démarcher les grossistes, demi-grossistes et revendeurs de la zone d’affectation. \n Présenter la gamme d’assaisonnements naturels, négocier et conclure les commandes de déstockage. \n Placer les produits dans les points de vente et assurer le suivi des réapprovisionnements. \n Gérer avec rigueur les encaissements d’argent et les stocks de marchandises confiés. \n Rendre compte quotidiennement de son activité (ventes, état du stock, retours clients). \n Profil recherché : \n Attitude & Savoir-être : Vendeur dans l’âme, sourire constant, amabilité, intelligence émotionnelle et intégrité morale irr",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Prospecter et démarcher les grossistes, demi-grossistes et revendeurs de la zone d’affectation.",
+    "Présenter la gamme d’assaisonnements naturels, négocier et conclure les commandes de déstockage.",
+    "Placer les produits dans les points de vente et assurer le suivi des réapprovisionnements.",
+    "Gérer avec rigueur les encaissements d’argent et les stocks de marchandises confiés.",
+    "Rendre compte quotidiennement de son activité (ventes, état du stock, retours clients)."
+   ],
+   "competences": [
+    "Attitude & Savoir-être : Vendeur dans l’âme, sourire constant, amabilité, intelligence émotionnelle et intégrité morale irr"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "e8cfe93e9133",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-technico-commercial-en-semences-maraicheres/",
@@ -4176,6 +5019,63 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "7b21949bc1ed",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-profil-sn-responsable-communication-et-developpement-universite-privee-dakar-session-2026/",
+   "titre": "Responsable Communication et Développement – Université Privée",
+   "entreprise": "Profil SN",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Le cabinet Profil SN recrute un(e) Responsable Communication et Développement (H/F) pour le compte d’une grande université privée de renom implantée au Sénégal ( Dakar ). \n Ce poste de cadre s’adresse à un(e) professionnel(le) chevronné(e), titulaire d’un Bac+4 / Bac+5 en École de Commerce ou Université , justifiant d’au moins 5 ans d’expérience dans la communication institutionnelle, la stratégie digitale (Social Media) et le recrutement d’étudiants (formation initiale et continue). \n Fiche Synthétique de l’Offre \n Recruteur / Employeur : Profil SN (pour une grande université privée partenaire au Sénégal) \n Intitulé du poste : Responsable Communication et Développement (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Enseignement Supérieur / Université Privée / Communication, Marketing Digital & Recrutement Étudiant \n Missions principales : \n Concevoir et déployer la stratégie globale de communication et les campagnes de recrutement d’étudiants. \n Élaborer le plan de communication interne, externe, événementiel et institutionnel de l’université. \n Piloter la stratégie sur les réseaux sociaux (création de contenus, calendrier éditorial, social ads). \n Gérer la prospection, l’acquisition d’étudiants, l’organisation des tests/entretiens et l’animation de la vie étudiante (BDE). \n Profil recherché : \n Diplôme : Bac+4 / Bac+5 (École de Commerce, Université en Communication, Marketing ou Gestion). \n Expérience : Minimum 5 ans d’expérience professionnelle confirmée dans le développement commercial/communication et la gestion des médias sociaux. \n Compétences clés : Maîtrise experte des réseaux sociaux et outils digitaux, capacités managériales, aisance relationnelle, événementiel. \n Qualités : Proactivité, ténacité, rigueur, ponctualité, excellente présenta",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Concevoir et déployer la stratégie globale de communication et les campagnes de recrutement d’étudiants.",
+    "Élaborer le plan de communication interne, externe, événementiel et institutionnel de l’université.",
+    "Piloter la stratégie sur les réseaux sociaux (création de contenus, calendrier éditorial, social ads).",
+    "Gérer la prospection, l’acquisition d’étudiants, l’organisation des tests/entretiens et l’animation de la vie étudiante (BDE)."
+   ],
+   "competences": [
+    "Diplôme : Bac+4 / Bac+5 (École de Commerce, Université en Communication, Marketing ou Gestion).",
+    "Expérience : Minimum 5 ans d’expérience professionnelle confirmée dans le développement commercial/communication et la gestion des médias sociaux.",
+    "Compétences clés : Maîtrise experte des réseaux sociaux et outils digitaux, capacités managériales, aisance relationnelle, événementiel.",
+    "Proactivité, ténacité, rigueur, ponctualité, excellente présenta"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 70,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, réseaux sociaux, création de contenus, prospection",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
    "id": "756c2e4dd42c",
@@ -5029,6 +5929,62 @@
    "exclu": null
   },
   {
+   "id": "82fa7863ff32",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/epices-du-maroc-cite-keur-damel-cdd-agent-commercial-de-terrain/",
+   "titre": "Agent commercial de terrain",
+   "entreprise": "Épices du Maroc",
+   "lieu": "Cité Keur Damel",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "Dans le cadre du développement de notre activité de vente d’épices marocaines, nous recherchons des commerciaux de terrain motivés et dynamiques. \n Conditions proposées \n Salaire de base : 60 000 FCFA/mois \n Commission supplémentaire selon les résultats \n Jours de travail : du mardi au samedi \n Horaires : de 10h à 18h \n Profil recherché \n Dynamique, sérieux et motivé. \n Avoir le sens du contact et de la négociation. \n Être capable de prospecter et de développer un portefeuille clients. \n Une expérience en vente serait un atout. \n Localisation privilégiée : \nNous privilégions les candidatures de personnes résidant à proximité de : \n Parcelles Assainies \n Yoff \n Nord Foire \n Grand-Yoff \n Contact : 77 811 80 83 \n Merci de nous contacter directement pour toute candidature ou information complémentaire. \n Voir aussi Modèle de CV Commercial gratuit.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "60 000 FCFA",
+   "salaire_min": 60000,
+   "missions": [],
+   "competences": [
+    "Dynamique, sérieux et motivé.",
+    "Avoir le sens du contact et de la négociation.",
+    "Être capable de prospecter et de développer un portefeuille clients.",
+    "Une expérience en vente serait un atout.",
+    "Localisation privilégiée :",
+    "Nous privilégions les candidatures de personnes résidant à proximité de :"
+   ],
+   "emails": [],
+   "telephones": [
+    "778118083"
+   ],
+   "score": 66,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD"
+   ],
+   "attention": [
+    "Salaire sous 150 000 FCFA (60 000 FCFA)",
+    "Hors de Dakar (Cité Keur Damel)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "259aac1d20e7",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/groupe-rubis-sacre-coeur-2-dakar-cdi-responsable-commercial-rubis-creation/",
@@ -5214,6 +6170,235 @@
    "exclu": null
   },
   {
+   "id": "ff5e602600b6",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/interimaire-webmaster/",
+   "titre": "Intérimaire Webmaster",
+   "entreprise": "AMD Corporate Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "AMD Corporate Group recherche un(e) Intérimaire Webmaster pour renforcer une équipe de communication. \n Vous avez des compétences en production et montage vidéo, webmastering , gestion de sites web et création de contenus audiovisuels ? Cette opportunité est faite pour vous ! \n Envoyez votre CV à : cv@amdcorporate.net",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "cv@amdcorporate.net"
+   ],
+   "telephones": [],
+   "score": 65,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande création de contenus, montage vidéo",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "203cd6e1b2ce",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/huining-groupe-huining-dakar-senegal-cdd-cdi-stage-assistante-de-traduction-chinois-francais/",
+   "titre": "Assistant(e) de traduction chinois-français",
+   "entreprise": "HUINING – Groupe Huining",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "HUINING est la marque internationale du groupe chinois Huining, dont le siège en Chine gère plus de 500 supérettes de la marque. Nous développons actuellement notre activité de franchise locale à Dakar et renforçons notre équipe locale. \n Missions \n Interprétation : négociations et échanges avec les propriétaires, franchisés, fournisseurs et administrations \n Traduction : contrats, devis, documents logistiques et de dédouanement, avec classement \n Relations externes : accompagner les visites de locaux, assurer le lien avec les fournisseurs et la logistique, gérer appels et rendez-vous \n Profil recherché \n Candidat(e) de nationalité sénégalaise \n Maîtrise du chinois et du français à l’oral et à l’écrit obligatoire ; l’anglais est un plus \n Minutie et sens de la confidentialité ; vocabulaire des affaires ou de la logistique apprécié \n Disponible pour les visites de locaux et les rendez-vous \n Rémunération compétitive. Le recrutement est entièrement gratuit : HUINING ne demande jamais de frais aux candidats. \n Candidature \n En ligne : https://huiningglobal.com/fr/careers.html \n Ou par e-mail : hr@huiningglobal.com (objet : « Candidature : Assistant(e) de traduction »)",
+   "postuler": "",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "r appels et rendez-vous   Profil recherché   Candidat(e) de nationalité sénégalaise   Maîtrise du chinois et du français à l’oral et à l’écrit obligatoire ; l’anglais est"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Interprétation : négociations et échanges avec les propriétaires, franchisés, fournisseurs et administrations",
+    "Traduction : contrats, devis, documents logistiques et de dédouanement, avec classement",
+    "Relations externes : accompagner les visites de locaux, assurer le lien avec les fournisseurs et la logistique, gérer appels et rendez-vous"
+   ],
+   "competences": [
+    "Candidat(e) de nationalité sénégalaise",
+    "Maîtrise du chinois et du français à l’oral et à l’écrit obligatoire ; l’anglais est un plus",
+    "Minutie et sens de la confidentialité ; vocabulaire des affaires ou de la logistique apprécié",
+    "Disponible pour les visites de locaux et les rendez-vous",
+    "Rémunération compétitive. Le recrutement est entièrement gratuit : HUINING ne demande jamais de frais aux candidats."
+   ],
+   "emails": [
+    "hr@huiningglobal.com"
+   ],
+   "telephones": [],
+   "score": 65,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "9da1a098a212",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sodiluxe-dakar-senegal-cdd-vendeur-se-dans-une-boutique-de-luxe/",
+   "titre": "Vendeur/se dans une boutique de luxe",
+   "entreprise": "Sodiluxe",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "Dans le cadre du développement de ses activités, notre boutique spécialisée dans la vente de produits haut de gamme recherche une vendeuse dynamique, présentable et motivée, ayant le sens du service et de la satisfaction client. \n La candidate retenue sera chargée d’accueillir, de conseiller et d’accompagner les clients tout au long de leur expérience d’achat, en veillant à offrir un service personnalisé et à maintenir l’image prestigieuse de la boutique. \n Missions principales \n Accueillir les clients avec courtoisie et professionnalisme. \n Conseiller et orienter les clients dans leurs choix. \n Assurer la présentation et la mise en valeur des produits. \n Maîtriser les caractéristiques des produits commercialisés. \n Assurer les opérations de vente et d’encaissement. \n Veiller à la propreté, au rangement et à la bonne tenue de la boutique. \n Participer à la gestion des stocks et au réapprovisionnement. \n Fidéliser la clientèle et contribuer à l’atteinte des objectifs de vente. \n Profil recherché \n Être titulaire au minimum du Bac. \n Avoir une expérience dans la vente, idéalement dans le secteur du luxe, de la beauté ou de la parfumerie. \n Avoir une excellente présentation et une bonne élocution. \n Être accueillante, souriante, dynamique et organisée. \n Avoir un excellent sens relationnel et commercial. \n Être honnête, ponctuelle et rigoureuse. \n Avoir une bonne capacité de communication et de persuasion. \n La maîtrise du français est indispensable ; l’anglais serait un atout. \n Candidature \n Les candidates intéressées sont invitées à envoyer leur CV accompagné d’une photo récente à l’adresse suivante : rh@sodilux.com",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Accueillir les clients avec courtoisie et professionnalisme.",
+    "Conseiller et orienter les clients dans leurs choix.",
+    "Assurer la présentation et la mise en valeur des produits.",
+    "Maîtriser les caractéristiques des produits commercialisés.",
+    "Assurer les opérations de vente et d’encaissement.",
+    "Veiller à la propreté, au rangement et à la bonne tenue de la boutique."
+   ],
+   "competences": [
+    "Être titulaire au minimum du Bac.",
+    "Avoir une expérience dans la vente, idéalement dans le secteur du luxe, de la beauté ou de la parfumerie.",
+    "Avoir une excellente présentation et une bonne élocution.",
+    "Être accueillante, souriante, dynamique et organisée.",
+    "Avoir un excellent sens relationnel et commercial.",
+    "Être honnête, ponctuelle et rigoureuse."
+   ],
+   "emails": [
+    "rh@sodilux.com"
+   ],
+   "telephones": [],
+   "score": 65,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office, relation client",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "26b66e1ef307",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-senegal-cdd-superviseure-call-center/",
+   "titre": "Superviseur(e) Call Center",
+   "entreprise": "Sama Mbey (myAgro)",
+   "lieu": "Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "Lieu : Sénégal \n Rattachement : Call Center Operations Lead – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n Rattaché(e) au Call Center Operations Lead, le ou la Superviseur(e) Call Center manage une équipe d’environ 15 conseillers clients qui accompagnent les agriculteurs myAgro par téléphone : inscription, paiements, service client et fidélisation. \n Vous êtes responsable de la performance de votre équipe, de la qualité des appels et de la continuité de la production. Vous participez au recrutement et à la formation des agents, puis vous les suivez au quotidien par le coaching, l’écoute d’appels et l’analyse des indicateurs. \n Vos missions \n Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité. \n Vous assurer du respect des processus, des scripts et des normes qualité de myAgro. \n Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable. \n Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
+   "cat_site": [
+    "commercial"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSft3tNnDuQGTzlRAVf-rbYS60SvkE5Fwb3i3Ah0nxD5Yn0BcQ/viewform",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité.",
+    "Vous assurer du respect des processus, des scripts et des normes qualité de myAgro.",
+    "Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable.",
+    "Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 64,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande relation client",
+    "CDD"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "b135f9a2aa52",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/stars-investment-group-dakar-prestation-de-services-analyste-en-generation-de-leads-et-intelligence-de-marche/",
@@ -5272,61 +6457,6 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "26b66e1ef307",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-senegal-cdd-superviseure-call-center/",
-   "titre": "Superviseur(e) Call Center",
-   "entreprise": "Sama Mbey (myAgro)",
-   "lieu": "Sénégal",
-   "date": "2026-12-09",
-   "contrat": "CDD",
-   "description": "Lieu : Sénégal \n Rattachement : Call Center Operations Lead – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n Rattaché(e) au Call Center Operations Lead, le ou la Superviseur(e) Call Center manage une équipe d’environ 15 conseillers clients qui accompagnent les agriculteurs myAgro par téléphone : inscription, paiements, service client et fidélisation. \n Vous êtes responsable de la performance de votre équipe, de la qualité des appels et de la continuité de la production. Vous participez au recrutement et à la formation des agents, puis vous les suivez au quotidien par le coaching, l’écoute d’appels et l’analyse des indicateurs. \n Vos missions \n Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité. \n Vous assurer du respect des processus, des scripts et des normes qualité de myAgro. \n Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable. \n Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
-   "cat_site": [
-    "commercial"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-09",
-   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSft3tNnDuQGTzlRAVf-rbYS60SvkE5Fwb3i3Ah0nxD5Yn0BcQ/viewform",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité.",
-    "Vous assurer du respect des processus, des scripts et des normes qualité de myAgro.",
-    "Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable.",
-    "Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 64,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande relation client",
-    "CDD"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
    "exclu": null
   },
   {
@@ -5390,6 +6520,122 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "ff25804f67aa",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-restaurant-a-dakar-livreur-coursier-dakar-session-2026/",
+   "titre": "Livreur / Coursier",
+   "entreprise": "Restaurant à Dakar",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Un Restaurant basé à Dakar recrute un Livreur / Coursier (H/F) sérieux, motivé et correct pour assurer le service de livraison des commandes repas auprès de sa clientèle à Dakar . \n Ce poste s’adresse à un candidat courtois, ponctuel, connaissant parfaitement les quartiers de la capitale et disposant d’une bonne aisance dans la conduite et la relation client. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Restaurant (Dakar) \n Intitulé du poste : Livreur / Coursier (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Restauration / Services de Livraison / Transport de Proximité & Logistique \n Missions principales : \n Assurer l’acheminement rapide, soigné et sécurisé des livraisons de repas auprès des clients à Dakar. \n Réceptionner et contrôler les commandes en cuisine avant le départ. \n Gérer la relation client lors de la remise des repas et effectuer les encaissements si nécessaire. \n Maintenir le moyen de transport propre et en bon état de fonctionnement. \n Profil recherché : \n Qualités personnelles : Personne sérieuse, motivée, polie, respectueuse (“correcte”) et ponctuelle. \n Connaissances terrain : Excellente connaissance de la géographie urbaine, des itinéraires et des quartiers de Dakar. \n Conduite : Maîtrise de la conduite de deux-roues (moto) ou véhicule de livraison et possession des pièces administratives afférentes. \n Date de publication : 10 Décembre 2026 \n Modalités de candidature / Contact direct : Contact uniquement par WhatsApp au 77 287 16 33 (ou 772871633 ). \n Missions Principales & Responsabilités \n Rattaché(e) au responsable de salle / gérant du restaurant, le/la Livreur(se) aura pour responsabilités : \n Préparation & Acheminement des Livraisons : \n Récupérer les paquets et commandes repas au niveau du restaurant. \n Planifi",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer l’acheminement rapide, soigné et sécurisé des livraisons de repas auprès des clients à Dakar.",
+    "Réceptionner et contrôler les commandes en cuisine avant le départ.",
+    "Gérer la relation client lors de la remise des repas et effectuer les encaissements si nécessaire.",
+    "Maintenir le moyen de transport propre et en bon état de fonctionnement.",
+    "Rattaché(e) au responsable de salle / gérant du restaurant, le/la Livreur(se) aura pour responsabilités :",
+    "Préparation & Acheminement des Livraisons :"
+   ],
+   "competences": [
+    "Qualités personnelles : Personne sérieuse, motivée, polie, respectueuse (“correcte”) et ponctuelle.",
+    "Connaissances terrain : Excellente connaissance de la géographie urbaine, des itinéraires et des quartiers de Dakar.",
+    "Conduite : Maîtrise de la conduite de deux-roues (moto) ou véhicule de livraison et possession des pièces administratives afférentes.",
+    "Date de publication : 10 Décembre 2026",
+    "Modalités de candidature / Contact direct : Contact uniquement par WhatsApp au 77 287 16 33 (ou 772871633 )."
+   ],
+   "emails": [],
+   "telephones": [
+    "772871633"
+   ],
+   "score": 63,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office, relation client",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "b3ba7564ac92",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-groupe-huining-assistante-de-traduction-interprete-chinois-francais-dakar-session-2026/",
+   "titre": "Assistant(e) de Traduction & Interprète Chinois-Français",
+   "entreprise": "Groupe HUINING",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Le Groupe HUINING , marque internationale chinoise exploitant plus de 500 supérettes à travers le monde, recrute un(e) Assistant(e) de Traduction / Interprète (H/F) pour accompagner le développement rapide de son réseau de franchises à Dakar . \n Ce poste s’adresse à un(e) candidat(e) de nationalité sénégalaise , maîtrisant parfaitement le chinois et le français (à l’oral comme à l’écrit), minutieux(se), disponible pour des déplacements terrain et possédant idéalement des connaissances du vocabulaire des affaires et de la logistique. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Groupe HUINING (Grande Distribution & Franchise) \n Intitulé du poste : Assistant(e) de Traduction & Interprète Chinois-Français (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Nationalité exigée : Nationalité sénégalaise obligatoire. \n Secteur d’activité : Grande Distribution / Commerce & Franchise / Traduction & Interprétariat \n Rémunération : Attractive et compétitive ( Recrutement 100% gratuit, aucun frais demandé ). \n Missions principales : \n Assurer l’interprétation orale lors des négociations avec les propriétaires, franchisés, fournisseurs et administrations. \n Traduire et classer les documents administratifs, contrats, devis, documents logistiques et de dédouanement. \n Accompagner les visites de locaux professionnels, gérer les appels, rendez-vous et le suivi de la logistique. \n Profil recherché : \n Langues obligatoires : Maîtrise bilingue du Chinois et du Français (oral et écrit). L’ Anglais constitue un plus. \n Compétences clés : Rigueur, discrétion absolue, minutie et vocabulaire professionnel (affaires, logistique, commerce). \n Disponibilité : Grande mobilité pour effectuer des visites de sites et des rendez-vous extérieurs. \n Date de publication : 10 Décembre 2026 \n Modali",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "hises à Dakar .   Ce poste s’adresse à un(e) candidat(e) de nationalité sénégalaise , maîtrisant parfaitement le chinois et le français (à l’oral comme à l’écrit), minuti"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer l’interprétation orale lors des négociations avec les propriétaires, franchisés, fournisseurs et administrations.",
+    "Traduire et classer les documents administratifs, contrats, devis, documents logistiques et de dédouanement.",
+    "Accompagner les visites de locaux professionnels, gérer les appels, rendez-vous et le suivi de la logistique."
+   ],
+   "competences": [
+    "Langues obligatoires : Maîtrise bilingue du Chinois et du Français (oral et écrit). L’ Anglais constitue un plus.",
+    "Compétences clés : Rigueur, discrétion absolue, minutie et vocabulaire professionnel (affaires, logistique, commerce).",
+    "Disponibilité : Grande mobilité pour effectuer des visites de sites et des rendez-vous extérieurs.",
+    "Date de publication : 10 Décembre 2026"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 63,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
   },
   {
    "id": "7baf1938a3ff",
@@ -6556,6 +7802,62 @@
    "exclu": null
   },
   {
+   "id": "2856f3bd53fa",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-grand-bleu-s-a-chargee-de-gestion-des-equipages-dakar-session-2026/",
+   "titre": "Chargé(e) de Gestion des Équipages",
+   "entreprise": "GRAND BLEU S.A",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "GRAND BLEU S.A , société spécialisée dans les opérations de pêche maritime et l’armement au Sénégal, recrute un(e) Chargé(e) de Gestion des Équipages (H/F) pour assurer le suivi administratif, opérationnel, financier et social des marins affectés à sa flotte de navires. \n Ce poste s’adresse à un(e) professionnel(le) rigoureux(se) et organisé(e), titulaire d’un diplôme de niveau Bac+2 minimum (gestion, RH, administration ou domaine maritime), maîtrisant parfaitement la langue anglaise (CV et entretien entièrement en anglais), disponible pour des déplacements professionnels à l’étranger et possédant idéalement une première expérience dans le secteur halieutique ou le maritime. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : GRAND BLEU S.A (Pêche Maritime & Armement) \n Intitulé du poste : Chargé(e) de Gestion des Équipages / Crew Management Officer (H/F) \n Lieu d’affectation : Dakar (Sénégal) – avec déplacements professionnels à l’étranger \n Secteur d’activité : Pêche Maritime / Industrie Halieutique / Consignation & Agence Maritime / Gestion RH Navigants \n Missions principales : \n Constituer, contrôler et maintenir à jour les dossiers administratifs, pièces d’identité, brevets et certificats des marins. \n Participer au recrutement, à la sélection et à l’évaluation du personnel navigant. \n Planifier et coordonner les affectations, embarquements, débarquements et rotations d’équipages sur les navires. \n Préparer les éléments de paie, contrôler les décomptes/règlements et élaborer les rapports de gestion des effectifs. \n Profil recherché : \n Diplôme : Bac+2 minimum (BTS, DUT ou équivalent) en Gestion , Ressources Humaines , Administration ou Domaine Maritime . \n Langue obligatoire : Très bonne maîtrise de l’Anglais (écrit et oral) – CV en anglais et entretien entiè",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Constituer, contrôler et maintenir à jour les dossiers administratifs, pièces d’identité, brevets et certificats des marins.",
+    "Participer au recrutement, à la sélection et à l’évaluation du personnel navigant.",
+    "Planifier et coordonner les affectations, embarquements, débarquements et rotations d’équipages sur les navires.",
+    "Préparer les éléments de paie, contrôler les décomptes/règlements et élaborer les rapports de gestion des effectifs."
+   ],
+   "competences": [
+    "Diplôme : Bac+2 minimum (BTS, DUT ou équivalent) en Gestion , Ressources Humaines , Administration ou Domaine Maritime .",
+    "Langue obligatoire : Très bonne maîtrise de l’Anglais (écrit et oral) – CV en anglais et entretien entiè"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 55,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Anglais avancé demandé"
+   ],
+   "exclu": null
+  },
+  {
    "id": "7411e4f67d4a",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-international-staffing-company-pompistes-caissiers-caissieres-secteur-oil-gas-keur-massar-dakar-session-2026/",
@@ -6937,6 +8239,60 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Hors de Dakar (Sacré cœur 3 , centre des affaires bin Abdallah)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "873e71c5e69b",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/agents-bceao/",
+   "titre": "Agents BCEAO",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "Rejoignez la BCEAO et contribuez au développement des Etats membres de l’UMOA \n La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) est un établissement public international dont le siège est situé à Dakar, au Sénégal. Elle est l’Institut d’émission commun aux Etats membres de l’Union Monétaire Ouest Africaine (UMOA) que sont le Bénin, le Burkina, la Côte d’Ivoire, la Guinée-Bissau, le Mali, le Niger, le Sénégal et le Togo. \n Pour l’exercice de ses missions et de ses activités, la BCEAO recrute des Agents qualifiés dans divers domaines (Banque et services financiers, Économie et politique monétaire, Recherche économique, Statistiques et modélisation économique, Finance, comptabilité et audit, Juridique et conformité, Informatique et technologies de l’information, Ressources humaines et gestion des talents, Infrastructures et logistique, Communication et relations institutionnelles, etc.). \n Intégrer la BCEAO, c’est rejoindre une Institution d’excellence, offrant des défis majeurs dans des domaines structurants et des perspectives de carrière enrichissantes dans un environnement multiculturel. \n Les principaux critères d’éligibilité à un emploi à la BCEAO sont les suivants : \n être ressortissant d’un Etat membre de l’UMOA ; \n jouir de ses droits civiques et être de bonne moralité ; \n être âgé de 18 ans au moins et de 40 ans au plus ; \n être titulaire du diplôme requis pour l’emploi postulé ; \n avoir une expérience professionnelle pertinente (hors stage) dans le domaine de l’emploi, dont la durée est fonction du poste à pourvoir. \n Pour postuler, les candidats doivent produire un curriculum vitae indiquant notamment : \n la date de naissance ; \n la nationalité ; \n les périodes exactes des expériences professionnelles (date début et date fin) ainsi qu’un résumé des",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.bceao.int .",
+   "cat_site": [
+    "marketing",
+    "admin",
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://www.bceao.int/fr/content/avis-de-recrutement",
+   "vu_le": "2026-12-10",
+   "domaines": [
+    "admin",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "igibilité à un emploi à la BCEAO sont les suivants :   être ressortissant d’un Etat membre de l’UMOA ;   jouir de ses droits civiques et être de bonne moralité ;   être â"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
    ],
    "exclu": null
   },
@@ -7642,6 +8998,59 @@
    "pourquoi": [
     "Petit job sans expérience particulière",
     "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "3461909fe00a",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-pulse-axian-group-nouvelles-opportunites-de-carriere-senegal-madagascar-session-fin-2026/",
+   "titre": "Nouvelles Opportunités de Carrière",
+   "entreprise": "PULSE (AXIAN Group)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "PULSE , entité dynamique intégrée au Groupe AXIAN (groupe panafricain majeur leader dans les télécommunications, les services financiers digitaux, l’énergie et l’innovation), lance une campagne de recrutement de fin d’année pour renforcer ses équipes au Sénégal (Dakar) et à Madagascar . \n À la recherche de nouveaux talents pour aborder l’année 2027 avec de beaux défis opérationnels et stratégiques, PULSE invite les professionnels passionnés et motivés à rejoindre ses équipes multiculturelles. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : PULSE (Groupe AXIAN) \n Intitulé des postes : Opportunités de Carrière & Profils Multidisciplinaires (FinTech, Télécoms, Digital, Opérations & Management) \n Lieux d’affectation : Sénégal (Dakar) & Madagascar \n Secteur d’activité : Télécommunications / Services Financiers Digitaux (FinTech) / Innovation & Technologies / Services aux Entreprises \n Missions principales : \n Relever de nouveaux défis stratégiques et opérationnels au sein des filiales de PULSE et du Groupe AXIAN. \n Contribuer au développement des services digitaux, télécoms et à fort impact en Afrique de l’Ouest et dans l’Océan Indien. \n Piloter et exécuter des projets d’envergure adaptés aux besoins des marchés locaux et régionaux. \n Profil recherché : \n Professionnels motivés, créatifs, autonomes et désireux de construire des projets structurants. \n Solide expertise métier dans les domaines du digital, de la relation client, des télécoms, de la gestion de projet, du marketing ou de la finance. \n Période de recrutement : Session Fin d’Année 2026 / Prise de poste 2027 \n Modalités de candidature : Inscription et postulation directement sur le portail RH officiel du Groupe AXIAN : axian-group.csod.com \n Présentation de PULSE & Perspectives de Carrière \n Rejoindre PUL",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Relever de nouveaux défis stratégiques et opérationnels au sein des filiales de PULSE et du Groupe AXIAN.",
+    "Contribuer au développement des services digitaux, télécoms et à fort impact en Afrique de l’Ouest et dans l’Océan Indien.",
+    "Piloter et exécuter des projets d’envergure adaptés aux besoins des marchés locaux et régionaux."
+   ],
+   "competences": [
+    "Professionnels motivés, créatifs, autonomes et désireux de construire des projets structurants.",
+    "Solide expertise métier dans les domaines du digital, de la relation client, des télécoms, de la gestion de projet, du marketing ou de la finance.",
+    "Période de recrutement : Session Fin d’Année 2026 / Prise de poste 2027",
+    "Modalités de candidature : Inscription et postulation directement sur le portail RH officiel du Groupe AXIAN : axian-group.csod.com",
+    "Présentation de PULSE & Perspectives de Carrière",
+    "Rejoindre PUL"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande relation client, gestion de projet",
     "À Dakar ou à côté"
    ],
    "attention": [],
@@ -10250,6 +11659,59 @@
    "exclu": null
   },
   {
+   "id": "b3b5b3b0d1ee",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-gbg-global-business-gbg-technicien-support-maintenance-curative-fibre-optique-saint-louis-session-2026/",
+   "titre": "Technicien Support Maintenance Curative Fibre Optique",
+   "entreprise": "GBG (Global Business GBG)",
+   "lieu": "Saint-Louis, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Le cabinet GBG (Global Business GBG) recrute un(e) Technicien(ne) Support Maintenance Curative Fibre Optique (H/F) pour intervenir dans le périmètre du centre d’intervention de Saint-Louis . \n Ce poste s’adresse à un(e) professionnel(le) de la maintenance des réseaux de télécommunications et de la fibre optique, rigoureux(se) et réactif(ve), capable de piloter les interventions terrain, d’analyser les dérangements à J-1, de contrôler les prestations des sous-traitants et de maîtriser les outils cartographiques et de gestion d’infrastructures ( AutoCAD, SONIS ). \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : GBG (Global Business GBG) \n Intitulé du poste : Technicien(ne) Support Maintenance Curative Fibre Optique (H/F) \n Lieu d’affectation : Saint-Louis (Sénégal) – Centre d’intervention \n Secteur d’activité : Télécommunications / Fibre Optique / Maintenance Curative & Infrastructures Réseaux \n Missions principales : \n Assurer le support et la réalisation des interventions de maintenance curative fibre optique sur le périmètre de Saint-Louis. \n Analyser quotidiennement tous les dérangements traités à J-1 (identification des causes et mise en place d’actions préventives). \n Contrôler la qualité des interventions terrain et valider les volumes mensuels réalisés par les entreprises sous-traitantes. \n Assurer la tenue des reportings d’activité (quotidiens et hebdomadaires) et la mise à jour des bases de données. \n Exploiter et mettre à jour les plans de réseau sous les serveurs AutoCAD et SONIS . \n Veiller à l’application stricte des exigences Qualité, Sécurité, Hygiène et Environnement (QSE). \n Profil recherché : \n Compétences clés : Expertise en maintenance curative fibre optique, contrôle de sous-traitance, rédaction de reportings, maîtrise d’AutoCAD et du logici",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le support et la réalisation des interventions de maintenance curative fibre optique sur le périmètre de Saint-Louis.",
+    "Analyser quotidiennement tous les dérangements traités à J-1 (identification des causes et mise en place d’actions préventives).",
+    "Contrôler la qualité des interventions terrain et valider les volumes mensuels réalisés par les entreprises sous-traitantes.",
+    "Assurer la tenue des reportings d’activité (quotidiens et hebdomadaires) et la mise à jour des bases de données.",
+    "Exploiter et mettre à jour les plans de réseau sous les serveurs AutoCAD et SONIS .",
+    "Veiller à l’application stricte des exigences Qualité, Sécurité, Hygiène et Environnement (QSE)."
+   ],
+   "competences": [
+    "Compétences clés : Expertise en maintenance curative fibre optique, contrôle de sous-traitance, rédaction de reportings, maîtrise d’AutoCAD et du logici"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Hors de Dakar (Saint-Louis, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
    "id": "3eba573ae889",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-chnpt-10-agents-de-securite-thiaroye-dakar-session-2026/",
@@ -10459,6 +11921,59 @@
     "Demande aussi des compétences en chauffeur"
    ],
    "exclu": null
+  },
+  {
+   "id": "bfee4b6c6380",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/technicien-dintervention/",
+   "titre": "Technicien d’intervention",
+   "entreprise": "GBG",
+   "lieu": "Saint-Louis, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDD",
+   "description": "Description du poste \n Missions \n Assurer le support sur les activités de maintenance curative dans le périmètre du centre d’intervention de Saint Louis \n Tenir des reportings réguliers sur les activités quotidiennes et hebdo de la position \n Analyser tous les dérangements traités à J-1 (Causes, actions préventives…) \n Faire le contrôle des interventions et le traitement des volumes mensuels des sous-traitants \n Activités principales \n Effectuer des interventions de qualité sur la Maintenance curative fibre optique \n Participer aux réunions de travail internes et externes \n Supporter les autres collaborateurs sur les cas complexes \n Réaliser et diffuser les reportings sur la Maintenance \n Sauvegarder et mettre à jour les bases de données \n Respecter les plannings d’astreinte établis \n Effectuer l’entretien et la maintenance des appareils et outils d’intervention \n Coordonner sur le terrain la bonne exécution des tâches \n Veiller à la bonne tenue de la logistique et des spares \n Coordonner avec les différents acteurs internes et externes la bonne conduite des activités. \n Exploiter les résultats des maintenances et faire des recommandations permettant d’améliorer la qualité des interventions et processus \n Recenser et suivre la correction des écarts constatés lors des maintenances \n Participer au déploiement et à la mise en œuvre effective des exigences QSE \n Contribuer à garantir le respect de l’environnement, la sécurité, l’hygiène et la santé \n Assurer le suivi et la bonne tenue des véhicules \n Assurer une bonne exploitation des plans dans les serveurs autocad et SONIS \n Effectuer toutes autres tâches confiées par son N+1 \n Voir aussi: 11 Modèles de CV professionnels gratuits.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.globalbusiness-gbg.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://www.globalbusiness-gbg.com/candidat/offre-emploi-detail/1520",
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le support sur les activités de maintenance curative dans le périmètre du centre d’intervention de Saint Louis",
+    "Tenir des reportings réguliers sur les activités quotidiennes et hebdo de la position",
+    "Analyser tous les dérangements traités à J-1 (Causes, actions préventives…)",
+    "Faire le contrôle des interventions et le traitement des volumes mensuels des sous-traitants",
+    "Effectuer des interventions de qualité sur la Maintenance curative fibre optique",
+    "Participer aux réunions de travail internes et externes"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Saint-Louis, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "8f161d248229",
@@ -10714,6 +12229,106 @@
    "attention": [
     "Hors de Dakar (Diass, Thiès, Sénégal)"
    ],
+   "exclu": null
+  },
+  {
+   "id": "8d5eac77db37",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-lfsecurite-controleur-de-nuit-en-zone-rurale-senegal-session-2026/",
+   "titre": "Contrôleur de Nuit en Zone Rurale",
+   "entreprise": "LFSécurité",
+   "lieu": "Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "L’entreprise LFSécurité , spécialisée dans la sécurité privée, le gardiennage et la surveillance de sites au Sénégal, recrute un Contrôleur de Nuit en Zone Rurale (H/F) pour le renforcement de ses équipes d’intervention et de contrôle sur le terrain. \n Ce poste s’adresse à un candidat rigoureux, intègre et responsable, titulaire au minimum du BFEM , sachant lire et écrire correctement le français, disposant d’un permis de conduire valide , maîtrisant la conduite de moto et disponible pour assurer des missions d’inspection nocturne en milieu rural. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : LFSécurité (Sécurité Privée & Gardiennage) \n Intitulé du poste : Contrôleur de Nuit en Zone Rurale (H/F) \n Lieu d’affectation : Zones Rurales (Sénégal) – Mobilité terrain nocturne \n Secteur d’activité : Sécurité Privée / Contrôle de Nuit / Surveillance & Protection de Sites \n Missions principales : \n Effectuer des rondes de contrôle et des inspections nocturnes auprès des agents de sécurité en poste en zone rurale. \n Contrôler la présence effective des gardiens, le respect des consignes et la tenue des registres de main-courante. \n Se déplacer à moto d’un site à un autre en toute autonomie et sécurité. \n Signaler sans délai toute anomalie, absence ou incident majeur survenu durant la nuit. \n Profil recherché : \n Niveau d’études : Titulaire du BFEM minimum (Brevet d’Études du Premier Cycle). \n Permis & Conduite : Titulaire d’un permis de conduire valide et maîtrise obligatoire de la conduite de moto . \n Savoirs fondamentaux : Savoir lire et écrire correctement en français. \n Disponibilité : Disponibilité totale pour le travail de nuit et grande mobilité en zone rurale. \n Qualités personnelles : Rigueur, intégrité irréprochable, autonomie et grand sens des responsabilités",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Effectuer des rondes de contrôle et des inspections nocturnes auprès des agents de sécurité en poste en zone rurale.",
+    "Contrôler la présence effective des gardiens, le respect des consignes et la tenue des registres de main-courante.",
+    "Se déplacer à moto d’un site à un autre en toute autonomie et sécurité.",
+    "Signaler sans délai toute anomalie, absence ou incident majeur survenu durant la nuit."
+   ],
+   "competences": [
+    "Niveau d’études : Titulaire du BFEM minimum (Brevet d’Études du Premier Cycle).",
+    "Permis & Conduite : Titulaire d’un permis de conduire valide et maîtrise obligatoire de la conduite de moto .",
+    "Savoir lire et écrire correctement en français.",
+    "Disponibilité : Disponibilité totale pour le travail de nuit et grande mobilité en zone rurale.",
+    "Qualités personnelles : Rigueur, intégrité irréprochable, autonomie et grand sens des responsabilités"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "84285b1ec397",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-lfsecurite-agents-de-securite-senegal-session-2026/",
+   "titre": "Agents de Sécurité",
+   "entreprise": "LFSécurité",
+   "lieu": "Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "L’entreprise LFSécurité , structure spécialisée dans la sécurité privée, le gardiennage et la protection des biens et des personnes au Sénégal, recrute des Agents de Sécurité (H/F) sérieux, dynamiques et ponctuels. \n Ce recrutement s’adresse à des personnes de bonne moralité, sachant lire et écrire le français , vigilantes et aptes physiquement à assurer des missions de surveillance et de sécurisation de sites. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : LFSécurité (Sécurité Privée & Gardiennage) \n Intitulé du poste : Agents de Sécurité (H/F) \n Lieu d’affectation : Dakar & Régions (Sénégal) \n Secteur d’activité : Sécurité Privée / Gardiennage / Surveillance & Protection de Sites \n Missions principales : \n Assurer la surveillance générale, le contrôle d’accès et la sécurisation des locaux et équipements. \n Veiller à la prévention des vols, intrusions, dégradations et risques d’incendie. \n Accueillir, filtrer et orienter les visiteurs et usagers des sites gardés. \n Effectuer des rondes de sécurité régulières et rendre compte des anomalies constatées. \n Profil recherché : \n Savoirs de base : Savoir lire et écrire correctement en français. \n Aptitudes physiques & morales : Bonnes aptitudes physiques, vigilance, honnêteté et moralité irréprochable. \n Qualités personnelles : Rigueur, ponctualité, dynamisme, sens du devoir et discipline. \n Dossier de candidature (Pièces à fournir) : \n Photocopie de la pièce d’identité nationale (CNI) en cours de validité ; \n Deux (02) photos d’identité récentes ou numériques ; \n Un certificat de résidence. \n Date de publication : 10 Décembre 2026 \n Modalités de candidature / Contact direct : Téléphonez directement au 77 795 98 55 pour plus d’informations et le dépôt de votre dossier. \n Missions Principales & Responsabilités \n Rat",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la surveillance générale, le contrôle d’accès et la sécurisation des locaux et équipements.",
+    "Veiller à la prévention des vols, intrusions, dégradations et risques d’incendie.",
+    "Accueillir, filtrer et orienter les visiteurs et usagers des sites gardés.",
+    "Effectuer des rondes de sécurité régulières et rendre compte des anomalies constatées."
+   ],
+   "competences": [
+    "Savoir lire et écrire correctement en français.",
+    "Aptitudes physiques & morales : Bonnes aptitudes physiques, vigilance, honnêteté et moralité irréprochable.",
+    "Qualités personnelles : Rigueur, ponctualité, dynamisme, sens du devoir et discipline."
+   ],
+   "emails": [],
+   "telephones": [
+    "777959855"
+   ],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
    "exclu": null
   },
   {
@@ -11242,9 +12857,7 @@
    "contrat": "CDI",
    "description": "ArrowHome Group | Dakar, Sénégal | CDI | Rémunération à négocier selon profil \n À propos de nous \n ArrowHome Group réalise à Dakar des projets de construction, de finition et d’aménagement pour une clientèle locale et internationale. Équipe terrain et bureau d’études basés à Dakar. \n Le poste \n Vous êtes le garant de la conformité sociale de l’entreprise et le lien entre la direction et les équipes locales : vous sécurisez nos embauches, nos contrats et notre paie, et vous prévenez les litiges avant qu’ils ne coûtent. \n Missions \n Recruter le personnel local et ouvrier : annonces, présélection, entretiens, intégration ; \n Rédiger et suivre les contrats de travail (CDI, CDD, engagement à l’essai) conformément au Code du travail en vigueur et à la convention collective interprofessionnelle ; \n Gérer la paie, les déclarations sociales (CSS / IPRES) et le suivi des cotisations ; \n Tenir les registres et dossiers du personnel ; suivre les périodes d’essai, congés, absences et fins de contrat ; \n Assurer les relations avec l’inspection du travail et les organismes sociaux ; prévenir et traiter les litiges individuels ; \n Conseiller la direction sur le droit du travail sénégalais et mettre à jour les pratiques internes, notamment à la lumière du nouveau Code du travail de 2026. \n Profil recherché \n Indispensable \n Expérience confirmée en ressources humaines, idéalement dans le BTP, l’industrie ou une entreprise internationale ; \n Maîtrise du droit du travail sénégalais et des procédures sociales (CSS, IPRES, inspection du travail) ; \n Français courant (écrit et oral) ; anglais niveau B1 minimum (intermédiaire) — échanges directs avec la direction internationale ; \n Rigueur, discrétion, sens de l’organisation, fermeté diplomatique. \n Fortement apprécié \n Pratique du wolof ; \n E",
    "postuler": "",
-   "cat_site": [
-    "autres"
-   ],
+   "cat_site": [],
    "date_limite": null,
    "vu_le": "2026-12-08",
    "domaines": [],
@@ -11596,6 +13209,62 @@
     "Publiée il y a 22 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "1180ad15f3bc",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ansd-ingenieur-statisticien-economiste-ise-junior-comptabilite-nationale-session-2026/",
+   "titre": "Ingénieur Statisticien Économiste (ISE) Junior – Comptabilité Nationale",
+   "entreprise": "ANSD",
+   "lieu": "Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "L’ Agence Nationale de la Statistique et de la Démographie (ANSD) du Sénégal, avec le soutien du Groupe de la Banque Africaine de Développement (BAD), lance un appel à candidatures pour le recrutement d’un Consultant Individuel – Ingénieur Statisticien Économiste (ISE) Junior (H/F) . \n Le candidat retenu intégrera la Division de la Comptabilité Nationale pour participer aux travaux majeurs de changement de l’année de base des comptes nationaux ( Base 2021 ) à Dakar . \n Fiche Synthétique de l’Offre \n Structure / Employeur : Agence Nationale de la Statistique et de la Démographie (ANSD) \n Intitulé du poste : Consultant Individuel – Ingénieur Statisticien Économiste (ISE) Junior (H/F) \n Lieu d’affectation : Dakar (Sénégal) – Division de la Comptabilité Nationale \n Secteur d’activité : Statistique Publique / Économie / Comptabilité Nationale & Analyse de Données \n Missions principales : \n Collecter et traiter les données pour la confection des comptes courants (base 2021). \n Réaliser les équilibres ressources-emplois (ERE) des produits et élaborer les comptes de branche. \n Participer aux travaux de synthèse des comptes nationaux et à la rédaction des notes d’analyse économique. \n Contribuer aux travaux de rétropolation, d’alignement des comptes trimestriels et régionaux (base 2021). \n Participer à la mise en place d’un outil d’évaluation d’impacts économiques et à l’élaboration de comptes satellites. \n Profil recherché : \n Diplôme : Diplôme d’ Ingénieur Statisticien Économiste (ISE) délivré par une école de statistique reconnue ou diplôme équivalent. \n Nationalité : Nationalité sénégalaise obligatoire. \n Compétences clés : Maîtrise du Système de Comptabilité Nationale ( SCN 2008 ), logiciels statistiques ( Excel, SPSS, STATA, CSPro, R ), rédaction économique. \n Atout majeur",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "statistique reconnue ou diplôme équivalent.   Nationalité : Nationalité sénégalaise obligatoire.   Compétences clés : Maîtrise du Système de Comptabilité Nationale ( SCN"
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Collecter et traiter les données pour la confection des comptes courants (base 2021).",
+    "Réaliser les équilibres ressources-emplois (ERE) des produits et élaborer les comptes de branche.",
+    "Participer aux travaux de synthèse des comptes nationaux et à la rédaction des notes d’analyse économique.",
+    "Contribuer aux travaux de rétropolation, d’alignement des comptes trimestriels et régionaux (base 2021).",
+    "Participer à la mise en place d’un outil d’évaluation d’impacts économiques et à l’élaboration de comptes satellites."
+   ],
+   "competences": [
+    "Diplôme : Diplôme d’ Ingénieur Statisticien Économiste (ISE) délivré par une école de statistique reconnue ou diplôme équivalent.",
+    "Nationalité : Nationalité sénégalaise obligatoire.",
+    "Compétences clés : Maîtrise du Système de Comptabilité Nationale ( SCN 2008 ), logiciels statistiques ( Excel, SPSS, STATA, CSPro, R ), rédaction économique.",
+    "Atout majeur"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, création de contenus",
+    "Ouvert aux débutants",
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "ab734d005ff5",
@@ -11971,6 +13640,56 @@
    "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
+   "id": "08fa95468560",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-recrutement-general-dagents-qualifies-dans-divers-domaines-dakar-zone-umoa-session-2026/",
+   "titre": "Recrutement Général d’Agents Qualifiés dans Divers Domaines",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) , établissement public international dont le siège est basé à Dakar (Sénégal) , lance un appel à candidatures pour le recrutement d’ Agents qualifiés (H/F) dans de multiples domaines d’expertise pour soutenir le développement des 8 États membres de l’UMOA ( Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo ). \n Publiée ce 10 Décembre 2026 , cette opportunité s’adresse aux ressortissants de l’UMOA âgés de 18 à 40 ans , titulaires des diplômes requis et justifiant d’une expérience professionnelle pertinente dans les secteurs de la banque, finance, économie, statistiques, IT, droit, ressources humaines, logistique et communication . \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé des postes : Agents Qualifiés (Profils Multidisciplinaires) \n Lieu d’affectation : Dakar (Sénégal – Siège) et Implantation régionale dans les États membres de l’UMOA \n Type de contrat : CDD (avec opportunités de carrière au sein de l’institution) \n Domaines & Spécialités concernés : \n Banque et Services Financiers ; \n Économie, Politique Monétaire & Recherche Économique ; \n Statistiques et Modélisation Économique ; \n Finance, Comptabilité et Audit ; \n Juridique et Conformité ; \n Informatique et Technologies de l’Information (IT) ; \n Ressources Humaines et Gestion des Talents ; \n Infrastructures et Logistique ; \n Communication et Relations Institutionnelles. \n Critères d’éligibilité principaux : \n Être ressortissant(e) d’un État membre de l’UMOA ; \n Être âgé(e) de 18 ans au moins et de 40 ans au plus ; \n Jouir de ses droits civiques et être de bonne moralité ; \n Être titulaire du diplôme requis pour l’emploi postulé ; \n Justifier d’",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "bliée ce 10 Décembre 2026 , cette opportunité s’adresse aux ressortissants de l’UMOA âgés de 18 à 40 ans , titulaires des diplômes requis et justifiant d’une expérience p"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Être ressortissant(e) d’un État membre de l’UMOA ;",
+    "Être âgé(e) de 18 ans au moins et de 40 ans au plus ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Être titulaire du diplôme requis pour l’emploi postulé ;",
+    "Justifier d’"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
    "id": "e8e97e6c2db5",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/conseiller-ere-en-mobilite-electrique/",
@@ -12156,6 +13875,111 @@
     "Condition de nationalité à vérifier"
    ],
    "exclu": null
+  },
+  {
+   "id": "dd3365f869f6",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-senegal-ingenieur-directeur-de-travaux-routiers-genie-civil-dakar-session-2026/",
+   "titre": "Ingénieur / Directeur de Travaux Routiers & Génie Civil",
+   "entreprise": "Topwork Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Topwork Sénégal recrute un(e) Ingénieur / Directeur de Travaux Routiers et de Génie Civil (H/F) en contrat à durée indéterminée ( CDI ) pour piloter et superviser de grands chantiers d’infrastructures à Dakar et à travers le Sénégal. \n Ce poste de haut niveau s’adresse à un(e) Ingénieur en Génie Civil, Travaux Publics ou Géotechnique , justifiant d’une expérience solide et confirmée dans la direction de chantiers routiers, le management de Conducteurs de travaux, la gestion budgétaire et la maîtrise des logiciels métiers ( AutoCAD, MS Project, PROGAP, ALIZE ). \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : Topwork Sénégal \n Intitulé du poste : Ingénieur / Directeur de Travaux Routiers & Génie Civil (H/F) \n Lieu d’affectation : Dakar (Sénégal) – Chantiers BTP & Infrastructures \n Type de contrat : CDI (Contrat à Durée Indéterminée) \n Secteur d’activité : BTP / Génie Civil / Travaux Publics / Construction Routière \n Nombre de poste(s) : 01 poste disponible \n Date d’expiration de l’offre : 30 Décembre 2026 ( Délai de rigueur ) \n Missions principales : \n Piloter et superviser l’exécution des travaux routiers et d’ouvrages de génie civil. \n Encadrer et manager les Conducteurs / Conductrices de Travaux et les équipes de chantier. \n Assurer la préparation technique, l’analyse des plans d’exécution et la planification des ressources. \n Veiller au suivi budgétaire, à l’établissement des décomptes/situations mensuelles et au respect des engagements contractuels. \n Garantir le respect strict des normes de qualité, des exigences QHSE et du calendrier d’avancement. \n Profil recherché : \n Diplôme : Diplôme d’ Ingénieur en Génie Civil , Travaux Publics ou Géotechnique (ou diplôme équivalent). \n Expérience : Expérience professionnelle confirmée dans le secteur du BTP, la conduit",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter et superviser l’exécution des travaux routiers et d’ouvrages de génie civil.",
+    "Encadrer et manager les Conducteurs / Conductrices de Travaux et les équipes de chantier.",
+    "Assurer la préparation technique, l’analyse des plans d’exécution et la planification des ressources.",
+    "Veiller au suivi budgétaire, à l’établissement des décomptes/situations mensuelles et au respect des engagements contractuels.",
+    "Garantir le respect strict des normes de qualité, des exigences QHSE et du calendrier d’avancement."
+   ],
+   "competences": [
+    "Diplôme : Diplôme d’ Ingénieur en Génie Civil , Travaux Publics ou Géotechnique (ou diplôme équivalent).",
+    "Expérience : Expérience professionnelle confirmée dans le secteur du BTP, la conduit"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
+  },
+  {
+   "id": "a4c48e0ae5ba",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ansd-02-ingenieurs-des-travaux-statistiques-its-comptabilite-nationale-session-2026/",
+   "titre": "02 Ingénieurs des Travaux Statistiques (ITS) – Comptabilité Nationale",
+   "entreprise": "ANSD",
+   "lieu": "Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Recrutement ANSD : 02 Ingénieurs des Travaux Statistiques (ITS) – Comptabilité Nationale (Session 2026) \n L’ Agence Nationale de la Statistique et de la Démographie (ANSD) du Sénégal, dans le cadre des projets financés par le Groupe de la Banque Africaine de Développement (BAD), lance un appel à candidatures pour le recrutement de deux (02) Consultants Individuels – Ingénieurs des Travaux Statistiques (ITS) (H/F) . \n Les experts recrutés intégreront la Division de la Comptabilité Nationale à Dakar pour apporter leur appui technique aux travaux stratégiques de changement de l’année de base des comptes nationaux du Sénégal ( Base 2021 ). \n Fiche Synthétique de l’Offre \n Structure / Employeur : Agence Nationale de la Statistique et de la Démographie (ANSD) \n Intitulé des postes : 02 Consultants Individuels – Ingénieurs des Travaux Statistiques (ITS) (H/F) \n Lieu d’affectation : Dakar (Sénégal) – Division de la Comptabilité Nationale \n Secteur d’activité : Statistique Publique / Traitement de Données / Comptabilité Nationale & Enquêtes \n Missions principales : \n Assurer la collecte, l’apurement et le traitement informatique des bases de données d’enquêtes économiques. \n Participer à l’élaboration des équilibres ressources-emplois (ERE) et des comptes de branche. \n Appuyer la confection des comptes nationaux annuels, trimestriels et régionaux sous la base 2021. \n Exploiter le logiciel ERETES et les outils statistiques pour l’analyse et la synthèse des données. \n Profil recherché : \n Diplôme : Diplôme d’ Ingénieur des Travaux Statistiques (ITS) délivré par une école de statistique reconnue ou diplôme équivalent. \n Nationalité : Nationalité sénégalaise obligatoire. \n Compétences clés : Maîtrise du SCN 2008 , exécution d’enquêtes, pratique des logiciels statistiques ( Excel, ST",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "statistique reconnue ou diplôme équivalent.   Nationalité : Nationalité sénégalaise obligatoire.   Compétences clés : Maîtrise du SCN 2008 , exécution d’enquêtes, pratiqu"
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la collecte, l’apurement et le traitement informatique des bases de données d’enquêtes économiques.",
+    "Participer à l’élaboration des équilibres ressources-emplois (ERE) et des comptes de branche.",
+    "Appuyer la confection des comptes nationaux annuels, trimestriels et régionaux sous la base 2021.",
+    "Exploiter le logiciel ERETES et les outils statistiques pour l’analyse et la synthèse des données."
+   ],
+   "competences": [
+    "Diplôme : Diplôme d’ Ingénieur des Travaux Statistiques (ITS) délivré par une école de statistique reconnue ou diplôme équivalent.",
+    "Nationalité : Nationalité sénégalaise obligatoire.",
+    "Compétences clés : Maîtrise du SCN 2008 , exécution d’enquêtes, pratique des logiciels statistiques ( Excel, ST"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "ef8e0e9b12d9",
@@ -13339,6 +15163,58 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "7a991752dea4",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-groupe-locasen-chauffeurs-et-chauffeuses-bilingues-francais-anglais-senegal-session-2026/",
+   "titre": "Chauffeurs et Chauffeuses Bilingues Français-Anglais",
+   "entreprise": "Groupe LOCASEN",
+   "lieu": "Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de ses équipes opérationnelles, le Groupe LOCASEN , acteur majeur des services de transport et de mobilité au Sénégal, recrute des Chauffeurs et Chauffeuses Bilingues (Français – Anglais) . \n Ce recrutement s’adresse à des professionnels de la conduite expérimentés, rigoureux et dotés d’un excellent sens du service, titulaires d’un permis de conduire de catégorie B ou D , justifiant d’au moins 5 ans d’expérience et maîtrisant impérativement le français et l’anglais (à l’oral comme à l’écrit). (Structure engagée en faveur de la mixité : les candidatures féminines et masculines sont vivement encouragées). \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Groupe LOCASEN \n Intitulé du poste : Chauffeurs et Chauffeuses Bilingues (Français – Anglais) (H/F) \n Lieu d’affectation : Dakar & Régions (Sénégal) \n Secteur d’activité : Transport de Personnes / Location de Véhicules & Service Chauffeur / Logistique & Mobilité \n Missions principales : \n Assurer des prestations de transport de personnes (clients, collaborateurs, VIP) dans des conditions optimales de sécurité, de ponctualité et de confort. \n Respecter scrupuleusement les exigences de qualité de service et les consignes de sécurité routière. \n Maintenir le véhicule attribué dans un état de propreté et de fonctionnement irréprochable. \n Communiquer avec aisance avec des clients francophones et anglophones. \n Profil recherché : \n Expérience : Minimum 5 ans d’expérience professionnelle confirmée en conduite automobile. \n Permis de conduire : Permis valide de catégorie B ou D . \n Langues obligatoires : Maîtrise parfaite du Français et de l’ Anglais (écrit et oral). \n Qualités personnelles : Sens élevé des responsabilités, discrétion absolue, ponctualité, présentation soignée et professionn",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer des prestations de transport de personnes (clients, collaborateurs, VIP) dans des conditions optimales de sécurité, de ponctualité et de confort.",
+    "Respecter scrupuleusement les exigences de qualité de service et les consignes de sécurité routière.",
+    "Maintenir le véhicule attribué dans un état de propreté et de fonctionnement irréprochable.",
+    "Communiquer avec aisance avec des clients francophones et anglophones."
+   ],
+   "competences": [
+    "Expérience : Minimum 5 ans d’expérience professionnelle confirmée en conduite automobile.",
+    "Permis de conduire : Permis valide de catégorie B ou D .",
+    "Langues obligatoires : Maîtrise parfaite du Français et de l’ Anglais (écrit et oral).",
+    "Qualités personnelles : Sens élevé des responsabilités, discrétion absolue, ponctualité, présentation soignée et professionn"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Prestation / mission"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
    "id": "9d51777e702c",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-dynava-senegal-suarl-conseillers-clients-anglophones-formation-en-suedois-dakar-session-decembre-2026/",
@@ -13603,6 +15479,59 @@
     "Hors de Dakar (Saint Louis, Kolda, Sénégal)"
    ],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "765c987f81a8",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ansd-03-ingenieurs-statisticiens-economistes-ise-senior-comptabilite-nationale-session-2026/",
+   "titre": "03 Ingénieurs Statisticiens Économistes (ISE) Senior – Comptabilité Nationale",
+   "entreprise": "ANSD",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "",
+   "description": "L’ Agence Nationale de la Statistique et de la Démographie (ANSD) du Sénégal, avec le concours du Groupe de la Banque Africaine de Développement (BAD), lance un appel à candidatures pour le recrutement de trois (03) Consultants Individuels – Ingénieurs Statisticiens Économistes (ISE) Senior (H/F) . \n Les experts retenus intégreront la Division de la Comptabilité Nationale à Dakar pour piloter et encadrer les travaux majeurs de changement de l’année de base des comptes nationaux du Sénégal ( Base 2021 ). \n Fiche Synthétique de l’Offre \n Structure / Employeur : Agence Nationale de la Statistique et de la Démographie (ANSD) \n Intitulé des postes : 03 Consultants Individuels – Ingénieurs Statisticiens Économistes (ISE) Senior (H/F) \n Lieu d’affectation : Dakar (Sénégal) – Division de la Comptabilité Nationale \n Secteur d’activité : Statistique Publique / Économie / Comptabilité Nationale & Analyse Macroéconomique \n Missions principales : \n Encadrer et exécuter la collecte, le traitement et la synthèse des comptes nationaux selon la base 2021. \n Réaliser les équilibres ressources-emplois (ERE), les comptes de branche et les travaux de rétropolation. \n Participer à l’alignement des comptes trimestriels, des comptes régionaux et des comptes satellites. \n Mettre en place des outils d’évaluation d’impacts économiques et apporter une expertise sur le logiciel ERETES. \n Profil recherché : \n Diplôme : Diplôme d’ Ingénieur Statisticien Économiste (ISE) délivré par le réseau des Écoles de Statistique ou diplôme équivalent (Critère d’éligibilité). \n Nationalité : Nationalité sénégalaise obligatoire. \n Expérience requise : Au moins 05 ans d’expérience professionnelle , dont au moins 02 ans d’expérience pratique dans la comptabilité nationale , et avoir réalisé au moins un changement d’",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-10",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "diplôme équivalent (Critère d’éligibilité).   Nationalité : Nationalité sénégalaise obligatoire.   Expérience requise : Au moins 05 ans d’expérience professionnelle , don"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Encadrer et exécuter la collecte, le traitement et la synthèse des comptes nationaux selon la base 2021.",
+    "Réaliser les équilibres ressources-emplois (ERE), les comptes de branche et les travaux de rétropolation.",
+    "Participer à l’alignement des comptes trimestriels, des comptes régionaux et des comptes satellites.",
+    "Mettre en place des outils d’évaluation d’impacts économiques et apporter une expertise sur le logiciel ERETES."
+   ],
+   "competences": [
+    "Diplôme : Diplôme d’ Ingénieur Statisticien Économiste (ISE) délivré par le réseau des Écoles de Statistique ou diplôme équivalent (Critère d’éligibilité).",
+    "Nationalité : Nationalité sénégalaise obligatoire.",
+    "Expérience requise : Au moins 05 ans d’expérience professionnelle , dont au moins 02 ans d’expérience pratique dans la comptabilité nationale , et avoir réalisé au moins un chan…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 19,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "ef7e2fc199d5",
