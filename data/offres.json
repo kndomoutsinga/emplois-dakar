@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-09T19:26:19Z",
+ "mis_a_jour": "2026-12-10T06:18:35Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 154
+   "nombre": 150
   },
   {
    "nom": "Concours Sénégal",
@@ -18,7 +18,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal&search_keywords=communication"
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
@@ -1222,7 +1222,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 25 jours"
+    "Publiée il y a 26 jours"
    ],
    "exclu": null
   },
@@ -1750,7 +1750,7 @@
    ],
    "attention": [
     "Stage : rémunération non précisée",
-    "Publiée il y a 22 jours"
+    "Publiée il y a 23 jours"
    ],
    "exclu": null
   },
@@ -3539,7 +3539,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 23 jours"
+    "Publiée il y a 24 jours"
    ],
    "exclu": null
   },
@@ -4016,8 +4016,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter zurl.to .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://zurl.to/da7J",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://zurl.to/da7J",
    "domaines": [
     "commercial"
    ],
@@ -5289,8 +5289,8 @@
     "commercial"
    ],
    "date_limite": null,
-   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSft3tNnDuQGTzlRAVf-rbYS60SvkE5Fwb3i3Ah0nxD5Yn0BcQ/viewform",
    "vu_le": "2026-12-09",
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSft3tNnDuQGTzlRAVf-rbYS60SvkE5Fwb3i3Ah0nxD5Yn0BcQ/viewform",
    "domaines": [
     "commercial"
    ],
@@ -5545,7 +5545,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 30 jours"
+    "Publiée il y a 31 jours"
    ],
    "exclu": null
   },
@@ -6551,7 +6551,7 @@
    ],
    "attention": [
     "Hors de Dakar (Sindia)",
-    "Publiée il y a 26 jours"
+    "Publiée il y a 27 jours"
    ],
    "exclu": null
   },
@@ -7161,63 +7161,6 @@
    "exclu": null
   },
   {
-   "id": "79ef1248c4bd",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/regard-global-services-dakar-cite-fadia-cdd-recrutement-techniciens-de-surface-2/",
-   "titre": "Techniciens de surface",
-   "entreprise": "Regard Global services",
-   "lieu": "Dakar, Cité Fadia",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "Regard Global service recrute des stagiaires en qualité de techniciens de surface, des agents disponibles, réactifs, passionnés capables de faire le nettoyage, la désinfection, désinsectisation, dératisation, déreptilisation et la fumigation des locaux. \n Missions \n Se conformer au règlement intérieur de l’entreprise \n Faire un rapport journalier après chaque prestation \n Entretenir les locaux et les matériels de l’entrepris \n Minimum niveau BFEM \n Expérience dans le Nettoyage et en pulvérisation serait un atout \n Veuillez envoyer votre CV à l’adresse suivante recrutementrgs4@gmail.com",
-   "postuler": "",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Se conformer au règlement intérieur de l’entreprise",
-    "Faire un rapport journalier après chaque prestation",
-    "Entretenir les locaux et les matériels de l’entrepris",
-    "Minimum niveau BFEM",
-    "Expérience dans le Nettoyage et en pulvérisation serait un atout",
-    "Veuillez envoyer votre CV à l’adresse suivante recrutementrgs4@gmail.com"
-   ],
-   "competences": [],
-   "emails": [
-    "recrutementrgs4@gmail.com"
-   ],
-   "telephones": [],
-   "score": 52,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Ouvert aux débutants",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "21e15db0eb94",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/ove-residence-dakar-senegal-prestation-de-services-stage-gerant-residence-hoteliere/",
@@ -7528,6 +7471,63 @@
    "pourquoi": [
     "Petit job sans expérience particulière",
     "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "79ef1248c4bd",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/regard-global-services-dakar-cite-fadia-cdd-recrutement-techniciens-de-surface-2/",
+   "titre": "Techniciens de surface",
+   "entreprise": "Regard Global services",
+   "lieu": "Dakar, Cité Fadia",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "Regard Global service recrute des stagiaires en qualité de techniciens de surface, des agents disponibles, réactifs, passionnés capables de faire le nettoyage, la désinfection, désinsectisation, dératisation, déreptilisation et la fumigation des locaux. \n Missions \n Se conformer au règlement intérieur de l’entreprise \n Faire un rapport journalier après chaque prestation \n Entretenir les locaux et les matériels de l’entrepris \n Minimum niveau BFEM \n Expérience dans le Nettoyage et en pulvérisation serait un atout \n Veuillez envoyer votre CV à l’adresse suivante recrutementrgs4@gmail.com",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Se conformer au règlement intérieur de l’entreprise",
+    "Faire un rapport journalier après chaque prestation",
+    "Entretenir les locaux et les matériels de l’entrepris",
+    "Minimum niveau BFEM",
+    "Expérience dans le Nettoyage et en pulvérisation serait un atout",
+    "Veuillez envoyer votre CV à l’adresse suivante recrutementrgs4@gmail.com"
+   ],
+   "competences": [],
+   "emails": [
+    "recrutementrgs4@gmail.com"
+   ],
+   "telephones": [],
+   "score": 50,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Ouvert aux débutants",
+    "CDD",
     "À Dakar ou à côté"
    ],
    "attention": [],
@@ -8060,214 +8060,6 @@
    "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
-   "id": "490e442fe256",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/chargee-des-affaires-humanitaires/",
-   "titre": "Chargé(e) des affaires humanitaires",
-   "entreprise": "Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA)",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "Chargé(e) des affaires humanitaires (Approche anticipatoire) – P3; \n Cadre organisationnel et rattachement hiérarchique \n Ce poste est basé au Bureau régional pour l’Afrique de l’Ouest et du Centre (ROWCA) du Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA), à Dakar, au Sénégal. Il vise à soutenir le développement à grande échelle et l’intégration systématique de l’approche anticipatoire dans les interventions humanitaires. \n OCHA est l’entité du Secrétariat des Nations Unies chargée de coordonner les acteurs humanitaires afin de garantir une réponse cohérente aux situations d’urgence. \n La mission d’OCHA consiste à mobiliser et à coordonner une action humanitaire efficace, fondée sur des principes, en partenariat avec les acteurs nationaux et internationaux, afin d’atténuer les souffrances humaines lors des catastrophes et des situations d’urgence. L’organisation œuvre également à défendre les droits des personnes dans le besoin, à promouvoir la préparation et la prévention des crises et à faciliter la mise en place de solutions durables. \n Le présent avis de recrutement concerne le poste de Chargé(e) des affaires humanitaires (Approche anticipatoire), basé à Dakar, au Sénégal. \n Le/la titulaire du poste sera placé(e) sous la responsabilité du/de la Chef(fe) du Bureau régional pour l’Afrique de l’Ouest et du Centre (ROWCA), avec un rattachement hiérarchique complémentaire auprès de la Section Climat et Innovation (CIS) de la Division du financement et de la mobilisation (FOD) d’OCHA. \n Responsabilités \n Dans le cadre des pouvoirs qui lui sont délégués, le/la Chargé(e) des affaires humanitaires (Approche anticipatoire) sera chargé(e) des missions suivantes : \n Soutenir le développement à grande échelle et l’intégration systématique de l’appro",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.un.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://careers.un.org/jobSearchDescription/289064?language=en",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Dans le cadre des pouvoirs qui lui sont délégués, le/la Chargé(e) des affaires humanitaires (Approche anticipatoire) sera chargé(e) des missions suivantes :",
-    "Soutenir le développement à grande échelle et l’intégration systématique de l’appro"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 48,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "1d4708fe4935",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/ridwan-group-ziguichor-kaolacksaint-louis-cdd-appel-a-candidature-conseillerere-pedagogique/",
-   "titre": "Conseillers(ères) pédagogiques",
-   "entreprise": "Ridwan Group",
-   "lieu": "Ziguichor, Kaolack, Saint-Louis",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "Dans le cadre d’un mandat de recrutement pour le compte de son client, Ridwan International Group lance un appel à candidatures pour le recrutement de Conseillers(ères) pédagogiques dans les régions de Kaolack, Saint-Louis et Ziguinchor. \n Nous recherchons des profils motivés, rigoureux et dotés d’un bon sens de l’accompagnement pour contribuer à l’orientation et au suivi des candidats dans leurs projets d’études en France. \n Candidature : Envoyez votre CV et votre lettre de motivation aux adresses suivantes : \n recrutement@ridwangroup.com \n fatouniang.fall@ridwangroup.com \nMerci de préciser la localité souhaitée dans l’objet de votre candidature. \n N’hésitez pas à partager cette opportunité avec les personnes susceptibles d’être intéressées.",
-   "postuler": "",
-   "cat_site": [
-    "gestion",
-    "client",
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "admin",
-    "commercial",
-    "petits"
-   ],
-   "stage": false,
-   "senior": false,
-   "experience_ans": null,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "emails": [
-    "recrutement@ridwangroup.com",
-    "fatouniang.fall@ridwangroup.com"
-   ],
-   "telephones": [],
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "score": 48,
-   "niveau": "faible",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "CDD"
-   ],
-   "attention": [
-    "Hors de Dakar (Ziguichor, Kaolack, Saint-Louis)"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "2cb478f24761",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/specialiste-programme/",
-   "titre": "Spécialiste Programme",
-   "entreprise": "UNESCO",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "Contexte organisationnel \n Sous l’autorité générale du Sous-Directeur général pour les sciences (SCS) et sous la supervision directe du Directeur du Bureau régional de l’UNESCO à Dakar, le titulaire du poste travaillera en étroite collaboration avec le Secteur des sciences au Siège, ainsi qu’en coordination étroite avec les responsables de programmes et de projets intervenant dans les différents domaines du SCS et les autres secteurs de programme au sein du Bureau de Dakar, ainsi qu’avec les Bureaux nationaux de la région, afin de faire progresser la mise en œuvre des activités du SCS en Afrique de l’Ouest. \n Le titulaire du poste sera chargé de promouvoir et de mettre en œuvre les programmes d’action et les plans internationaux et régionaux relevant des domaines de compétence de l’UNESCO en matière de sciences, notamment les sciences de l’eau, les sciences écologiques et de la Terre, les systèmes de savoirs locaux et autochtones, l’action climatique ainsi que la réduction des risques de catastrophe et la préparation aux situations d’urgence. \n En outre, il veillera à promouvoir et à mettre en œuvre les politiques et la coopération en matière de sciences, de technologie et d’innovation (STI), l’enseignement des sciences, de la technologie, de l’ingénierie et des mathématiques (STEM), ainsi que le renforcement des capacités dans les sciences fondamentales et les sciences de l’ingénieur, grâce au développement de réseaux de recherche, d’initiatives de partage des connaissances et de programmes de formation. \n Présentation générale des fonctions du poste \n Le titulaire du poste exercera ses fonctions dans le cadre de la Stratégie à moyen terme de l’UNESCO, du Programme et budget approuvés (C/5), ainsi que des programmes mondiaux et régionaux pertinents en matière de dévelo",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.unesco.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://careers.unesco.org/job/Dakar-Programme-Specialist-%28Sciences%29/1377180457/",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 48,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "999dd6919644",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/electronicien/",
-   "titre": "Électronicien/ Électrotechnicien",
-   "entreprise": "DMC",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "DMC recrute : Électronicien / Électrotechnicien (H/F). \n Vous maîtrisez l’électronique de puissance et aimez traquer les pannes ? Rejoignez notre équipe technique ! \n Votre rôle \n Diagnostiquer, réparer et assurer la maintenance préventive de postes à souder (inverter, MIG/MAG, TIG, MMA), d’onduleurs et convertisseurs, de monte-charges et d’électroportatifs, en atelier ou sur site client. \n Vos missions \n Identifier l’origine des pannes électriques et électroniques \n Remplacer les composants défectueux et remettre les équipements en état \n Réaliser les essais sous charge et les contrôles avant remise en service \n Rédiger les fiches d’intervention, établir les devis de pièces et conseiller nos clients \n Votre profil \n BT/BTS en électronique, électrotechnique ou maintenance industrielle (ou expérience équivalente confirmée) \n Expérience en maintenance ou réparation d’équipements de puissance \n Maîtrise des schémas et des appareils de mesure (multimètre, oscilloscope…) \n Respect strict des règles de sécurité électrique \n Rigueur, méthode, autonomie et sens du service client \n Envoyez votre CV et votre lettre de motivation à : sav@dmcsen.com \n assistant.administratif@dmcsen.com",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Identifier l’origine des pannes électriques et électroniques",
-    "Remplacer les composants défectueux et remettre les équipements en état",
-    "Réaliser les essais sous charge et les contrôles avant remise en service",
-    "Rédiger les fiches d’intervention, établir les devis de pièces et conseiller nos clients"
-   ],
-   "competences": [
-    "BT/BTS en électronique, électrotechnique ou maintenance industrielle (ou expérience équivalente confirmée)",
-    "Expérience en maintenance ou réparation d’équipements de puissance",
-    "Maîtrise des schémas et des appareils de mesure (multimètre, oscilloscope…)",
-    "Respect strict des règles de sécurité électrique",
-    "Rigueur, méthode, autonomie et sens du service client",
-    "Envoyez votre CV et votre lettre de motivation à : sav@dmcsen.com"
-   ],
-   "emails": [
-    "sav@dmcsen.com",
-    "assistant.administratif@dmcsen.com"
-   ],
-   "telephones": [],
-   "score": 48,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion administrative",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (technicien)"
-  },
-  {
    "id": "8403ad2816a5",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-senegal-cdi-gouvernante-aide-gouvernante/",
@@ -8751,129 +8543,6 @@
    "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
-   "id": "d51b1fe8da41",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/calinounou-group-dakar-prestation-de-services-cuisinier-professionnel/",
-   "titre": "Cuisinier professionnel",
-   "entreprise": "Calinounou Group",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "Prestation de Services",
-   "description": "Cuisiniers à domicile (temps plein) – Dakar. \n Vos missions \n Préparer des repas variés et équilibrés selon les menus choisis \n Organiser votre travail pour tenir les délais à chaque séance \n Respecter strictement les règles d’hygiène et de conservation des aliments \n Laisser la cuisine propre et rangée \n Vous adapter aux goûts et aux besoins de chaque famille (enfants, régimes particuliers) \n Profil recherché \n Au moins 3 ans d’expérience en cuisine (famille, restaurant, hôtel) \n Maîtrise de la cuisine européenne et étrangère \n Bonne organisation et capacité à cuisiner plusieurs plats en même temps \n Sérieux(se), ponctuel(le), loyal(e) et discret(e) \n Capacité à vous déplacer dans Dakar \n Références vérifiables d’anciens employeurs \n Ce que nous offrons \n Un contrat de travail à temps plein \n Un salaire de 150 000 à 250 000 FCFA par mois, selon l’expérience \n Une formation aux procédures \n Un cadre de travail professionnel et la possibilité d’évoluer \n Prise de poste : janvier 2027 \n Pour postuler \n Envoyez votre CV et les contacts de deux références à recrutement@calinounou.com , avec en objet « \n Candidature Cuisinier», avant le 15 Décembre 2026. \n Les candidats retenus seront invités à un entretien puis à un essai pratique.",
-   "postuler": "",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": "2026-12-15",
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": 3,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "250 000 FCFA",
-   "salaire_min": 250000,
-   "missions": [
-    "Préparer des repas variés et équilibrés selon les menus choisis",
-    "Organiser votre travail pour tenir les délais à chaque séance",
-    "Respecter strictement les règles d’hygiène et de conservation des aliments",
-    "Laisser la cuisine propre et rangée",
-    "Vous adapter aux goûts et aux besoins de chaque famille (enfants, régimes particuliers)"
-   ],
-   "competences": [
-    "Au moins 3 ans d’expérience en cuisine (famille, restaurant, hôtel)",
-    "Maîtrise de la cuisine européenne et étrangère",
-    "Bonne organisation et capacité à cuisiner plusieurs plats en même temps",
-    "Sérieux(se), ponctuel(le), loyal(e) et discret(e)",
-    "Capacité à vous déplacer dans Dakar",
-    "Références vérifiables d’anciens employeurs"
-   ],
-   "emails": [
-    "recrutement@calinounou.com"
-   ],
-   "telephones": [],
-   "score": 47,
-   "niveau": "faible",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Prestation / mission",
-    "Salaire indiqué : 250 000 FCFA",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "3 ans d'expérience demandés"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "f5ed07dc6b51",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/gpf-touba-senegal-cdd-agents-openers-h-f/",
-   "titre": "Agent Opener",
-   "entreprise": "GPF",
-   "lieu": "Touba, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "GPF recrute un agent opener H/F pour le compte de l’un de ses clients du secteur Fintech. \n Poste basé à Touba. \n Missions \n Prospecter et identifier de nouveaux clients potentiels sur le terrain. \n Promouvoir et commercialiser les cartes auprès des prospects. \n Accompagner les prospects dans le processus de souscription et vérifier le respect des conditions d’ouverture de compte. \n Assurer un reporting journalier auprès de son chef d’équipe ou superviseur. \n Remonter les informations pertinentes collectées sur le terrain. \n Profil \n Bonne expression orale \n Bon sens du relationnel \n Forte capacité à tenir une argumentation et à convaincre \n Forte appétence pour le métier de Commercial (e) \n Bonne maitrise des activités terrain ou l’envie d’en apprendre \n Solide expérience dans la définition d’objectifs de vente \n Sens de l’écoute et de la communication \n Voir aussi : Modèles de CV Word gratuits à télécharger.",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://www.gpf-sn.com/poste/agents-openers-touba-h-f/",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Prospecter et identifier de nouveaux clients potentiels sur le terrain.",
-    "Promouvoir et commercialiser les cartes auprès des prospects.",
-    "Accompagner les prospects dans le processus de souscription et vérifier le respect des conditions d’ouverture de compte.",
-    "Assurer un reporting journalier auprès de son chef d’équipe ou superviseur.",
-    "Remonter les informations pertinentes collectées sur le terrain."
-   ],
-   "competences": [
-    "Bonne expression orale",
-    "Bon sens du relationnel",
-    "Forte capacité à tenir une argumentation et à convaincre",
-    "Forte appétence pour le métier de Commercial (e)",
-    "Bonne maitrise des activités terrain ou l’envie d’en apprendre",
-    "Solide expérience dans la définition d’objectifs de vente"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 47,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande Pack Office, prospection",
-    "CDD"
-   ],
-   "attention": [
-    "Hors de Dakar (Touba, Sénégal)"
-   ],
-   "exclu": null
-  },
-  {
    "id": "22128a6e8abd",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/bceao-dakar-senegal-cdi-charge-du-developpement-des-competences/",
@@ -9074,24 +8743,172 @@
    "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
-   "id": "2923c0aadf80",
+   "id": "490e442fe256",
    "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/importante-societe-de-la-place-dakar-senegal-cdd-responsable-commercial-logistique-manutention-activites-portuaires-h-f/",
-   "titre": "Responsable Commercial — Logistique, Manutention & Activités Portuaires (H/F)",
-   "entreprise": "Importante Société de la Place",
+   "url": "https://www.emploidakar.com/offre-demploi/chargee-des-affaires-humanitaires/",
+   "titre": "Chargé(e) des affaires humanitaires",
+   "entreprise": "Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA)",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-02",
    "contrat": "CDD",
-   "description": "Intitulé du poste : Responsable Commercial — Logistique, Manutention & Activités Portuaires (H/F) \n Lieu d’affectation : Dakar, Sénégal (Zone Portuaire) \n Type de contrat: CDD \n À propos de l’entreprise \n Acteur dynamique spécialisé dans la manutention portuaire, nous recherchons un(e) Responsable Commercial(e) expérimenté(e). \n Vos missions principales \n Définir et déployer la stratégie commerciale de l’entreprise afin de développer le portefeuille clients (armateurs, transitaires, chargeurs, importateurs/exportateurs, sociétés minières et industrielles). \n Prospecter de nouveaux marchés et répondre aux appels d’offres nationaux et internationaux liés aux opérations portuaires et de manutention. \n Négocier les contrats de prestations (manutention bord/terre, entreposage, transit, logistique) dans le respect des marges définies par la Direction. \n Assurer le suivi et la fidélisation des comptes clés en veillant à la qualité de service en lien étroit avec les équipes d’exploitation. \n Assurer une veille concurrentielle permanente sur l’écosystème maritime et portuaire de la sous-région. \n Profil recherché \n Formation : Bac +4 / Bac +5 en Commerce International, Transport & Logistique, Gestion ou École de Commerce. \n Expérience : Minimum 3 à 5 ans d’expérience confirmée sur un poste similaire dans le secteur maritime, portuaire, la manutention ou le transit au Sénégal. \n Compétences clés : Maîtrise de l’écosystème portuaire (PAD), excellentes capacités de négociation, maîtrise des Incoterms et de la tarification portuaire. \n Langues : Français courant indispensable ; bonne maîtrise de l’anglais professionnel (écrit et oral) exigée pour les échanges avec les armateurs et partenaires internationaux. \n Modalités de candidature \n Envoyez votre CV et votre lettre de motivation",
+   "description": "Chargé(e) des affaires humanitaires (Approche anticipatoire) – P3; \n Cadre organisationnel et rattachement hiérarchique \n Ce poste est basé au Bureau régional pour l’Afrique de l’Ouest et du Centre (ROWCA) du Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA), à Dakar, au Sénégal. Il vise à soutenir le développement à grande échelle et l’intégration systématique de l’approche anticipatoire dans les interventions humanitaires. \n OCHA est l’entité du Secrétariat des Nations Unies chargée de coordonner les acteurs humanitaires afin de garantir une réponse cohérente aux situations d’urgence. \n La mission d’OCHA consiste à mobiliser et à coordonner une action humanitaire efficace, fondée sur des principes, en partenariat avec les acteurs nationaux et internationaux, afin d’atténuer les souffrances humaines lors des catastrophes et des situations d’urgence. L’organisation œuvre également à défendre les droits des personnes dans le besoin, à promouvoir la préparation et la prévention des crises et à faciliter la mise en place de solutions durables. \n Le présent avis de recrutement concerne le poste de Chargé(e) des affaires humanitaires (Approche anticipatoire), basé à Dakar, au Sénégal. \n Le/la titulaire du poste sera placé(e) sous la responsabilité du/de la Chef(fe) du Bureau régional pour l’Afrique de l’Ouest et du Centre (ROWCA), avec un rattachement hiérarchique complémentaire auprès de la Section Climat et Innovation (CIS) de la Division du financement et de la mobilisation (FOD) d’OCHA. \n Responsabilités \n Dans le cadre des pouvoirs qui lui sont délégués, le/la Chargé(e) des affaires humanitaires (Approche anticipatoire) sera chargé(e) des missions suivantes : \n Soutenir le développement à grande échelle et l’intégration systématique de l’appro",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.un.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.un.org/jobSearchDescription/289064?language=en",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Dans le cadre des pouvoirs qui lui sont délégués, le/la Chargé(e) des affaires humanitaires (Approche anticipatoire) sera chargé(e) des missions suivantes :",
+    "Soutenir le développement à grande échelle et l’intégration systématique de l’appro"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "1d4708fe4935",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/ridwan-group-ziguichor-kaolacksaint-louis-cdd-appel-a-candidature-conseillerere-pedagogique/",
+   "titre": "Conseillers(ères) pédagogiques",
+   "entreprise": "Ridwan Group",
+   "lieu": "Ziguichor, Kaolack, Saint-Louis",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "Dans le cadre d’un mandat de recrutement pour le compte de son client, Ridwan International Group lance un appel à candidatures pour le recrutement de Conseillers(ères) pédagogiques dans les régions de Kaolack, Saint-Louis et Ziguinchor. \n Nous recherchons des profils motivés, rigoureux et dotés d’un bon sens de l’accompagnement pour contribuer à l’orientation et au suivi des candidats dans leurs projets d’études en France. \n Candidature : Envoyez votre CV et votre lettre de motivation aux adresses suivantes : \n recrutement@ridwangroup.com \n fatouniang.fall@ridwangroup.com \nMerci de préciser la localité souhaitée dans l’objet de votre candidature. \n N’hésitez pas à partager cette opportunité avec les personnes susceptibles d’être intéressées.",
+   "postuler": "",
+   "cat_site": [
+    "gestion",
+    "client",
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "admin",
+    "commercial",
+    "petits"
+   ],
+   "stage": false,
+   "senior": false,
+   "experience_ans": null,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "emails": [
+    "recrutement@ridwangroup.com",
+    "fatouniang.fall@ridwangroup.com"
+   ],
+   "telephones": [],
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Ziguichor, Kaolack, Saint-Louis)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "2cb478f24761",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/specialiste-programme/",
+   "titre": "Spécialiste Programme",
+   "entreprise": "UNESCO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "Contexte organisationnel \n Sous l’autorité générale du Sous-Directeur général pour les sciences (SCS) et sous la supervision directe du Directeur du Bureau régional de l’UNESCO à Dakar, le titulaire du poste travaillera en étroite collaboration avec le Secteur des sciences au Siège, ainsi qu’en coordination étroite avec les responsables de programmes et de projets intervenant dans les différents domaines du SCS et les autres secteurs de programme au sein du Bureau de Dakar, ainsi qu’avec les Bureaux nationaux de la région, afin de faire progresser la mise en œuvre des activités du SCS en Afrique de l’Ouest. \n Le titulaire du poste sera chargé de promouvoir et de mettre en œuvre les programmes d’action et les plans internationaux et régionaux relevant des domaines de compétence de l’UNESCO en matière de sciences, notamment les sciences de l’eau, les sciences écologiques et de la Terre, les systèmes de savoirs locaux et autochtones, l’action climatique ainsi que la réduction des risques de catastrophe et la préparation aux situations d’urgence. \n En outre, il veillera à promouvoir et à mettre en œuvre les politiques et la coopération en matière de sciences, de technologie et d’innovation (STI), l’enseignement des sciences, de la technologie, de l’ingénierie et des mathématiques (STEM), ainsi que le renforcement des capacités dans les sciences fondamentales et les sciences de l’ingénieur, grâce au développement de réseaux de recherche, d’initiatives de partage des connaissances et de programmes de formation. \n Présentation générale des fonctions du poste \n Le titulaire du poste exercera ses fonctions dans le cadre de la Stratégie à moyen terme de l’UNESCO, du Programme et budget approuvés (C/5), ainsi que des programmes mondiaux et régionaux pertinents en matière de dévelo",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.unesco.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.unesco.org/job/Dakar-Programme-Specialist-%28Sciences%29/1377180457/",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "999dd6919644",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/electronicien/",
+   "titre": "Électronicien/ Électrotechnicien",
+   "entreprise": "DMC",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "DMC recrute : Électronicien / Électrotechnicien (H/F). \n Vous maîtrisez l’électronique de puissance et aimez traquer les pannes ? Rejoignez notre équipe technique ! \n Votre rôle \n Diagnostiquer, réparer et assurer la maintenance préventive de postes à souder (inverter, MIG/MAG, TIG, MMA), d’onduleurs et convertisseurs, de monte-charges et d’électroportatifs, en atelier ou sur site client. \n Vos missions \n Identifier l’origine des pannes électriques et électroniques \n Remplacer les composants défectueux et remettre les équipements en état \n Réaliser les essais sous charge et les contrôles avant remise en service \n Rédiger les fiches d’intervention, établir les devis de pièces et conseiller nos clients \n Votre profil \n BT/BTS en électronique, électrotechnique ou maintenance industrielle (ou expérience équivalente confirmée) \n Expérience en maintenance ou réparation d’équipements de puissance \n Maîtrise des schémas et des appareils de mesure (multimètre, oscilloscope…) \n Respect strict des règles de sécurité électrique \n Rigueur, méthode, autonomie et sens du service client \n Envoyez votre CV et votre lettre de motivation à : sav@dmcsen.com \n assistant.administratif@dmcsen.com",
    "postuler": "",
    "cat_site": [],
    "date_limite": null,
    "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial"
-   ],
+   "domaines": [],
    "stage": false,
-   "experience_ans": 3,
+   "experience_ans": null,
    "senior": false,
    "nationalite": {
     "alerte": false,
@@ -9105,36 +8922,33 @@
    "salaire": "",
    "salaire_min": null,
    "missions": [
-    "Définir et déployer la stratégie commerciale de l’entreprise afin de développer le portefeuille clients (armateurs, transitaires, chargeurs, importateurs/exportateurs, sociétés…",
-    "Prospecter de nouveaux marchés et répondre aux appels d’offres nationaux et internationaux liés aux opérations portuaires et de manutention.",
-    "Négocier les contrats de prestations (manutention bord/terre, entreposage, transit, logistique) dans le respect des marges définies par la Direction.",
-    "Assurer le suivi et la fidélisation des comptes clés en veillant à la qualité de service en lien étroit avec les équipes d’exploitation.",
-    "Assurer une veille concurrentielle permanente sur l’écosystème maritime et portuaire de la sous-région."
+    "Identifier l’origine des pannes électriques et électroniques",
+    "Remplacer les composants défectueux et remettre les équipements en état",
+    "Réaliser les essais sous charge et les contrôles avant remise en service",
+    "Rédiger les fiches d’intervention, établir les devis de pièces et conseiller nos clients"
    ],
    "competences": [
-    "Formation : Bac +4 / Bac +5 en Commerce International, Transport & Logistique, Gestion ou École de Commerce.",
-    "Expérience : Minimum 3 à 5 ans d’expérience confirmée sur un poste similaire dans le secteur maritime, portuaire, la manutention ou le transit au Sénégal.",
-    "Compétences clés : Maîtrise de l’écosystème portuaire (PAD), excellentes capacités de négociation, maîtrise des Incoterms et de la tarification portuaire.",
-    "Langues : Français courant indispensable ; bonne maîtrise de l’anglais professionnel (écrit et oral) exigée pour les échanges avec les armateurs et partenaires internationaux.",
-    "Modalités de candidature",
-    "Envoyez votre CV et votre lettre de motivation"
+    "BT/BTS en électronique, électrotechnique ou maintenance industrielle (ou expérience équivalente confirmée)",
+    "Expérience en maintenance ou réparation d’équipements de puissance",
+    "Maîtrise des schémas et des appareils de mesure (multimètre, oscilloscope…)",
+    "Respect strict des règles de sécurité électrique",
+    "Rigueur, méthode, autonomie et sens du service client",
+    "Envoyez votre CV et votre lettre de motivation à : sav@dmcsen.com"
    ],
-   "emails": [],
+   "emails": [
+    "sav@dmcsen.com",
+    "assistant.administratif@dmcsen.com"
+   ],
    "telephones": [],
    "score": 46,
    "niveau": "faible",
    "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande Pack Office, relation client",
+    "Demande gestion administrative",
     "CDD",
     "À Dakar ou à côté"
    ],
-   "attention": [
-    "3 ans d'expérience demandés",
-    "Poste de responsable : expérience souvent attendue",
-    "Anglais avancé demandé"
-   ],
-   "exclu": null
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "13ee9784a18a",
@@ -9641,19 +9455,85 @@
    "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
-   "id": "c812f85c0ecb",
+   "id": "d51b1fe8da41",
    "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/keblink-dakar-cdd-technicienne-installation-et-maintenance-dequipements-connectes/",
-   "titre": "Technicien(ne) installation et maintenance d’équipements connectés",
-   "entreprise": "KebLink",
-   "lieu": "Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/calinounou-group-dakar-prestation-de-services-cuisinier-professionnel/",
+   "titre": "Cuisinier professionnel",
+   "entreprise": "Calinounou Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "Prestation de Services",
+   "description": "Cuisiniers à domicile (temps plein) – Dakar. \n Vos missions \n Préparer des repas variés et équilibrés selon les menus choisis \n Organiser votre travail pour tenir les délais à chaque séance \n Respecter strictement les règles d’hygiène et de conservation des aliments \n Laisser la cuisine propre et rangée \n Vous adapter aux goûts et aux besoins de chaque famille (enfants, régimes particuliers) \n Profil recherché \n Au moins 3 ans d’expérience en cuisine (famille, restaurant, hôtel) \n Maîtrise de la cuisine européenne et étrangère \n Bonne organisation et capacité à cuisiner plusieurs plats en même temps \n Sérieux(se), ponctuel(le), loyal(e) et discret(e) \n Capacité à vous déplacer dans Dakar \n Références vérifiables d’anciens employeurs \n Ce que nous offrons \n Un contrat de travail à temps plein \n Un salaire de 150 000 à 250 000 FCFA par mois, selon l’expérience \n Une formation aux procédures \n Un cadre de travail professionnel et la possibilité d’évoluer \n Prise de poste : janvier 2027 \n Pour postuler \n Envoyez votre CV et les contacts de deux références à recrutement@calinounou.com , avec en objet « \n Candidature Cuisinier», avant le 15 Décembre 2026. \n Les candidats retenus seront invités à un entretien puis à un essai pratique.",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": "2026-12-15",
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "250 000 FCFA",
+   "salaire_min": 250000,
+   "missions": [
+    "Préparer des repas variés et équilibrés selon les menus choisis",
+    "Organiser votre travail pour tenir les délais à chaque séance",
+    "Respecter strictement les règles d’hygiène et de conservation des aliments",
+    "Laisser la cuisine propre et rangée",
+    "Vous adapter aux goûts et aux besoins de chaque famille (enfants, régimes particuliers)"
+   ],
+   "competences": [
+    "Au moins 3 ans d’expérience en cuisine (famille, restaurant, hôtel)",
+    "Maîtrise de la cuisine européenne et étrangère",
+    "Bonne organisation et capacité à cuisiner plusieurs plats en même temps",
+    "Sérieux(se), ponctuel(le), loyal(e) et discret(e)",
+    "Capacité à vous déplacer dans Dakar",
+    "Références vérifiables d’anciens employeurs"
+   ],
+   "emails": [
+    "recrutement@calinounou.com"
+   ],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Prestation / mission",
+    "Salaire indiqué : 250 000 FCFA",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "f5ed07dc6b51",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/gpf-touba-senegal-cdd-agents-openers-h-f/",
+   "titre": "Agent Opener",
+   "entreprise": "GPF",
+   "lieu": "Touba, Sénégal",
    "date": "2026-12-02",
    "contrat": "CDD",
-   "description": "Keblink recrute un(e) technicien(ne) pour installer, mettre en service et maintenir des équipements électroniques connectés chez ses clients, en priorité des boîtiers de géolocalisation sur véhicules. Prise de poste dès que possible. \n L’entreprise \n Keblink est une entreprise sénégalaise basée à Dakar (Cité Keur Gorgui), spécialisée dans l’Internet des objets (IoT). Elle conçoit et déploie des solutions de suivi et de supervision à distance : géolocalisation et gestion de flottes de véhicules, surveillance de chambres froides, d’équipements, de bâtiments et de sites agricoles ou événementiels. Tous ses produits sont développés en interne. \n Mission principale \n Le ou la technicien(ne) installe, met en service, entretient et dépanne les équipements connectés de l’entreprise chez ses clients, sur véhicules comme sur sites fixes. Il ou elle garantit que chaque équipement installé fonctionne et remonte correctement ses données. La priorité à la prise de poste est l’équipement de flottes de véhicules en boîtiers de géolocalisation (GPS). \n Activités \n Installation sur véhicules (voitures, utilitaires, poids lourds, engins) \n Pose et câblage de boîtiers de géolocalisation, en 12 V et 24 V. \n Pose de sondes de niveau de carburant, de caméras embarquées, de lecteurs d’identification chauffeur et d’accessoires associés. \n Installation sur sites fixes (chambres froides, cuisines, entrepôts, bâtiments d’élevage, sites temporaires) \n Pose de capteurs : température, humidité, ouverture de porte, niveau, consommation d’énergie. \n Pose de passerelles de communication et câblage dans les coffrets électriques. \n Mise en service \n Configuration des équipements (carte SIM, paramètres de connexion), étalonnage des capteurs. \n Vérification sur la plateforme que les données remontent, puis ",
-   "postuler": "",
+   "description": "GPF recrute un agent opener H/F pour le compte de l’un de ses clients du secteur Fintech. \n Poste basé à Touba. \n Missions \n Prospecter et identifier de nouveaux clients potentiels sur le terrain. \n Promouvoir et commercialiser les cartes auprès des prospects. \n Accompagner les prospects dans le processus de souscription et vérifier le respect des conditions d’ouverture de compte. \n Assurer un reporting journalier auprès de son chef d’équipe ou superviseur. \n Remonter les informations pertinentes collectées sur le terrain. \n Profil \n Bonne expression orale \n Bon sens du relationnel \n Forte capacité à tenir une argumentation et à convaincre \n Forte appétence pour le métier de Commercial (e) \n Bonne maitrise des activités terrain ou l’envie d’en apprendre \n Solide expérience dans la définition d’objectifs de vente \n Sens de l’écoute et de la communication \n Voir aussi : Modèles de CV Word gratuits à télécharger.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.gpf-sn.com .",
    "cat_site": [],
    "date_limite": null,
    "vu_le": "2026-12-08",
+   "lien_postuler": "https://www.gpf-sn.com/poste/agents-openers-touba-h-f/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -9664,30 +9544,38 @@
     "extrait": ""
    },
    "grande_orga": false,
-   "dakar": true,
+   "dakar": false,
    "mode": "",
    "type_contrat": "CDD",
    "salaire": "",
    "salaire_min": null,
    "missions": [
-    "Le ou la technicien(ne) installe, met en service, entretient et dépanne les équipements connectés de l’entreprise chez ses clients, sur véhicules comme sur sites fixes. Il ou el…",
-    "Installation sur véhicules (voitures, utilitaires, poids lourds, engins)",
-    "Pose et câblage de boîtiers de géolocalisation, en 12 V et 24 V.",
-    "Pose de sondes de niveau de carburant, de caméras embarquées, de lecteurs d’identification chauffeur et d’accessoires associés.",
-    "Installation sur sites fixes (chambres froides, cuisines, entrepôts, bâtiments d’élevage, sites temporaires)",
-    "Pose de capteurs : température, humidité, ouverture de porte, niveau, consommation d’énergie."
+    "Prospecter et identifier de nouveaux clients potentiels sur le terrain.",
+    "Promouvoir et commercialiser les cartes auprès des prospects.",
+    "Accompagner les prospects dans le processus de souscription et vérifier le respect des conditions d’ouverture de compte.",
+    "Assurer un reporting journalier auprès de son chef d’équipe ou superviseur.",
+    "Remonter les informations pertinentes collectées sur le terrain."
    ],
-   "competences": [],
+   "competences": [
+    "Bonne expression orale",
+    "Bon sens du relationnel",
+    "Forte capacité à tenir une argumentation et à convaincre",
+    "Forte appétence pour le métier de Commercial (e)",
+    "Bonne maitrise des activités terrain ou l’envie d’en apprendre",
+    "Solide expérience dans la définition d’objectifs de vente"
+   ],
    "emails": [],
    "telephones": [],
    "score": 45,
    "niveau": "faible",
    "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
+    "Demande Pack Office, prospection",
+    "CDD"
    ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (technicien)"
+   "attention": [
+    "Hors de Dakar (Touba, Sénégal)"
+   ],
+   "exclu": null
   },
   {
    "id": "1cf2d2aef25c",
@@ -10299,6 +10187,69 @@
    "exclu": null
   },
   {
+   "id": "2923c0aadf80",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/importante-societe-de-la-place-dakar-senegal-cdd-responsable-commercial-logistique-manutention-activites-portuaires-h-f/",
+   "titre": "Responsable Commercial — Logistique, Manutention & Activités Portuaires (H/F)",
+   "entreprise": "Importante Société de la Place",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "Intitulé du poste : Responsable Commercial — Logistique, Manutention & Activités Portuaires (H/F) \n Lieu d’affectation : Dakar, Sénégal (Zone Portuaire) \n Type de contrat: CDD \n À propos de l’entreprise \n Acteur dynamique spécialisé dans la manutention portuaire, nous recherchons un(e) Responsable Commercial(e) expérimenté(e). \n Vos missions principales \n Définir et déployer la stratégie commerciale de l’entreprise afin de développer le portefeuille clients (armateurs, transitaires, chargeurs, importateurs/exportateurs, sociétés minières et industrielles). \n Prospecter de nouveaux marchés et répondre aux appels d’offres nationaux et internationaux liés aux opérations portuaires et de manutention. \n Négocier les contrats de prestations (manutention bord/terre, entreposage, transit, logistique) dans le respect des marges définies par la Direction. \n Assurer le suivi et la fidélisation des comptes clés en veillant à la qualité de service en lien étroit avec les équipes d’exploitation. \n Assurer une veille concurrentielle permanente sur l’écosystème maritime et portuaire de la sous-région. \n Profil recherché \n Formation : Bac +4 / Bac +5 en Commerce International, Transport & Logistique, Gestion ou École de Commerce. \n Expérience : Minimum 3 à 5 ans d’expérience confirmée sur un poste similaire dans le secteur maritime, portuaire, la manutention ou le transit au Sénégal. \n Compétences clés : Maîtrise de l’écosystème portuaire (PAD), excellentes capacités de négociation, maîtrise des Incoterms et de la tarification portuaire. \n Langues : Français courant indispensable ; bonne maîtrise de l’anglais professionnel (écrit et oral) exigée pour les échanges avec les armateurs et partenaires internationaux. \n Modalités de candidature \n Envoyez votre CV et votre lettre de motivation",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir et déployer la stratégie commerciale de l’entreprise afin de développer le portefeuille clients (armateurs, transitaires, chargeurs, importateurs/exportateurs, sociétés…",
+    "Prospecter de nouveaux marchés et répondre aux appels d’offres nationaux et internationaux liés aux opérations portuaires et de manutention.",
+    "Négocier les contrats de prestations (manutention bord/terre, entreposage, transit, logistique) dans le respect des marges définies par la Direction.",
+    "Assurer le suivi et la fidélisation des comptes clés en veillant à la qualité de service en lien étroit avec les équipes d’exploitation.",
+    "Assurer une veille concurrentielle permanente sur l’écosystème maritime et portuaire de la sous-région."
+   ],
+   "competences": [
+    "Formation : Bac +4 / Bac +5 en Commerce International, Transport & Logistique, Gestion ou École de Commerce.",
+    "Expérience : Minimum 3 à 5 ans d’expérience confirmée sur un poste similaire dans le secteur maritime, portuaire, la manutention ou le transit au Sénégal.",
+    "Compétences clés : Maîtrise de l’écosystème portuaire (PAD), excellentes capacités de négociation, maîtrise des Incoterms et de la tarification portuaire.",
+    "Langues : Français courant indispensable ; bonne maîtrise de l’anglais professionnel (écrit et oral) exigée pour les échanges avec les armateurs et partenaires internationaux.",
+    "Modalités de candidature",
+    "Envoyez votre CV et votre lettre de motivation"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, relation client",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Poste de responsable : expérience souvent attendue",
+    "Anglais avancé demandé"
+   ],
+   "exclu": null
+  },
+  {
    "id": "3eba573ae889",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-chnpt-10-agents-de-securite-thiaroye-dakar-session-2026/",
@@ -10395,6 +10346,55 @@
    "score": 43,
    "niveau": "faible",
    "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "c812f85c0ecb",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/keblink-dakar-cdd-technicienne-installation-et-maintenance-dequipements-connectes/",
+   "titre": "Technicien(ne) installation et maintenance d’équipements connectés",
+   "entreprise": "KebLink",
+   "lieu": "Dakar",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "Keblink recrute un(e) technicien(ne) pour installer, mettre en service et maintenir des équipements électroniques connectés chez ses clients, en priorité des boîtiers de géolocalisation sur véhicules. Prise de poste dès que possible. \n L’entreprise \n Keblink est une entreprise sénégalaise basée à Dakar (Cité Keur Gorgui), spécialisée dans l’Internet des objets (IoT). Elle conçoit et déploie des solutions de suivi et de supervision à distance : géolocalisation et gestion de flottes de véhicules, surveillance de chambres froides, d’équipements, de bâtiments et de sites agricoles ou événementiels. Tous ses produits sont développés en interne. \n Mission principale \n Le ou la technicien(ne) installe, met en service, entretient et dépanne les équipements connectés de l’entreprise chez ses clients, sur véhicules comme sur sites fixes. Il ou elle garantit que chaque équipement installé fonctionne et remonte correctement ses données. La priorité à la prise de poste est l’équipement de flottes de véhicules en boîtiers de géolocalisation (GPS). \n Activités \n Installation sur véhicules (voitures, utilitaires, poids lourds, engins) \n Pose et câblage de boîtiers de géolocalisation, en 12 V et 24 V. \n Pose de sondes de niveau de carburant, de caméras embarquées, de lecteurs d’identification chauffeur et d’accessoires associés. \n Installation sur sites fixes (chambres froides, cuisines, entrepôts, bâtiments d’élevage, sites temporaires) \n Pose de capteurs : température, humidité, ouverture de porte, niveau, consommation d’énergie. \n Pose de passerelles de communication et câblage dans les coffrets électriques. \n Mise en service \n Configuration des équipements (carte SIM, paramètres de connexion), étalonnage des capteurs. \n Vérification sur la plateforme que les données remontent, puis ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le ou la technicien(ne) installe, met en service, entretient et dépanne les équipements connectés de l’entreprise chez ses clients, sur véhicules comme sur sites fixes. Il ou el…",
+    "Installation sur véhicules (voitures, utilitaires, poids lourds, engins)",
+    "Pose et câblage de boîtiers de géolocalisation, en 12 V et 24 V.",
+    "Pose de sondes de niveau de carburant, de caméras embarquées, de lecteurs d’identification chauffeur et d’accessoires associés.",
+    "Installation sur sites fixes (chambres froides, cuisines, entrepôts, bâtiments d’élevage, sites temporaires)",
+    "Pose de capteurs : température, humidité, ouverture de porte, niveau, consommation d’énergie."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
     "À Dakar ou à côté"
    ],
    "attention": [],
@@ -10717,56 +10717,6 @@
    "exclu": null
   },
   {
-   "id": "a1910a0dd9bd",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/sunda-international-sindia-thies-senegal-cdd-plombier/",
-   "titre": "Plombier",
-   "entreprise": "Sunda International",
-   "lieu": "Sindia, Thiès, Sénégal .",
-   "date": "2026-11-18",
-   "contrat": "CDD",
-   "description": "Intitulé du poste : Plombier \n Service : Administration \n Supérieur hiérarchique : Responsable administratif. \n Lieu de travail : Usine des Métaux, Sindia dans la région de Thiès \n 1. Mission principale \n Assurer l’installation, l’entretien, le dépannage et la réparation des installations de plomberie et des équipements sanitaires afin de garantir leur bon fonctionnement et leur conformité aux normes de sécurité. \n 2. Activités et responsabilités principales \n Installer les réseaux de distribution d’eau froide et d’eau chaude. \n Poser et raccorder les équipements sanitaires (lavabos, WC, douches, robinets, chauffe-eau, etc.). \n Réaliser les travaux de réparation des canalisations et des installations de plomberie. \n Détecter et réparer les fuites d’eau. \n Capable d’intervenir de façon autonome sur la plomberie, l’électricité, les appareils électriques et les ascenseurs. \n Effectuer les opérations de maintenance préventive et corrective. \n Déboucher et entretenir les conduites d’évacuation des eaux usées. \n Contrôler l’étanchéité et le bon fonctionnement des installations. \n Lire et interpréter les plans et schémas techniques. \n Identifier les besoins en matériel et en fournitures. \n Réparer et entretenir les appareils électroménagers (climatiseurs, réfrigérateurs, etc.) \n Rendre compte des interventions au responsable hiérarchique. \n Respecter les règles d’hygiène, de sécurité et les procédures internes. \n 3. Compétences techniques requises \n Maîtrise des techniques d’installation et de réparation en plomberie. \n Connaissance des matériaux et équipements sanitaires. \n Capacité à diagnostiquer les pannes et les dysfonctionnements. \n Maîtrise des outils et équipements de plomberie. \n Connaissance des règles de sécurité sur les chantiers. \n Capacité à lire des plans techni",
-   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
-   "cat_site": [
-    "admin"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 41,
-   "niveau": "faible",
-   "pourquoi": [
-    "Missions proches de tes domaines",
-    "Demande gestion administrative",
-    "CDD"
-   ],
-   "attention": [
-    "Demande aussi des compétences en plombier",
-    "Hors de Dakar (Sindia, Thiès, Sénégal .)"
-   ],
-   "exclu": null
-  },
-  {
    "id": "38641e6d8ef2",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-rmo-senegal-chauffeur-minibus-transport-de-personnel-diamniadio-session-2026/",
@@ -10918,60 +10868,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (hse)"
-  },
-  {
-   "id": "c98fa5ac4439",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-de-cellule-3/",
-   "titre": "Responsable de Cellule 3",
-   "entreprise": "MSF",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "La cellule 3 de Dakar est à la recherche d’un.e Responsable de Cellule, basé à Dakar, Sénégal. \n Mission \n Contexte et enjeux du poste \n À OCP, le/la Responsable de Cellule agit à l’interface entre les orientations stratégiques 2026-2031, le cadre de conduite des opérations, les réalités des contextes et les capacités de mise en œuvre. Il/elle garantit la cohérence générale du portefeuille sans se substituer aux équipes ni aux expertises : il/elle anime la délibération, organise les contributions, distingue recommandation, décision et arbitrage, formalise les choix structurants et soutient la décision au plus près des terrains dans le cadre des délégations établies. \n Basée à Dakar, la Cellule 3 porte une approche régionale attentive à la mobilité des populations et des patients, aux dynamiques politiques et sécuritaires, ainsi qu’aux conditions d’accès aux soins dans des espaces affectés par des conflits prolongés. Le portefeuille évolue dans un environnement marqué par la violence armée et des besoins importants, alors que les conditions de négociation, de représentation, d’acceptabilité, de sécurité et d’exercice des activités deviennent plus contraintes. \n Son implantation au sein du bureau de Dakar, qui réunit plusieurs cellules opérationnelles MSF et fonctions intersectionnelles, crée une responsabilité particulière de coopération avec les autres composantes présentes : mise en commun des lectures régionales, coordination des positions et des initiatives, partage d’expertises et contribution au fonctionnement collectif du bureau. \n Le portefeuille combine des réponses d’urgence, des programmes de long terme et une grande diversité médicale : pédiatrie et nutrition, santé des femmes, oncologie, chirurgie, maladies chroniques, santé mentale, prise en charge des vict",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter msf.wd3.myworkdayjobs.com .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/fr-FR/msf_france_siege/job/DAKAR/Responsable-de-Cellule-3---Sahel--Afrique-de-l-Ouest---Bas--Dakar--F-H-_JR116985",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Contexte et enjeux du poste",
-    "À OCP, le/la Responsable de Cellule agit à l’interface entre les orientations stratégiques 2026-2031, le cadre de conduite des opérations, les réalités des contextes et les capa…",
-    "Basée à Dakar, la Cellule 3 porte une approche régionale attentive à la mobilité des populations et des patients, aux dynamiques politiques et sécuritaires, ainsi qu’aux conditi…",
-    "Son implantation au sein du bureau de Dakar, qui réunit plusieurs cellules opérationnelles MSF et fonctions intersectionnelles, crée une responsabilité particulière de coopérati…",
-    "Le portefeuille combine des réponses d’urgence, des programmes de long terme et une grande diversité médicale : pédiatrie et nutrition, santé des femmes, oncologie, chirurgie, m…"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 40,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
   },
   {
    "id": "dc93320d3007",
@@ -11443,6 +11339,60 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "c98fa5ac4439",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-de-cellule-3/",
+   "titre": "Responsable de Cellule 3",
+   "entreprise": "MSF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDD",
+   "description": "La cellule 3 de Dakar est à la recherche d’un.e Responsable de Cellule, basé à Dakar, Sénégal. \n Mission \n Contexte et enjeux du poste \n À OCP, le/la Responsable de Cellule agit à l’interface entre les orientations stratégiques 2026-2031, le cadre de conduite des opérations, les réalités des contextes et les capacités de mise en œuvre. Il/elle garantit la cohérence générale du portefeuille sans se substituer aux équipes ni aux expertises : il/elle anime la délibération, organise les contributions, distingue recommandation, décision et arbitrage, formalise les choix structurants et soutient la décision au plus près des terrains dans le cadre des délégations établies. \n Basée à Dakar, la Cellule 3 porte une approche régionale attentive à la mobilité des populations et des patients, aux dynamiques politiques et sécuritaires, ainsi qu’aux conditions d’accès aux soins dans des espaces affectés par des conflits prolongés. Le portefeuille évolue dans un environnement marqué par la violence armée et des besoins importants, alors que les conditions de négociation, de représentation, d’acceptabilité, de sécurité et d’exercice des activités deviennent plus contraintes. \n Son implantation au sein du bureau de Dakar, qui réunit plusieurs cellules opérationnelles MSF et fonctions intersectionnelles, crée une responsabilité particulière de coopération avec les autres composantes présentes : mise en commun des lectures régionales, coordination des positions et des initiatives, partage d’expertises et contribution au fonctionnement collectif du bureau. \n Le portefeuille combine des réponses d’urgence, des programmes de long terme et une grande diversité médicale : pédiatrie et nutrition, santé des femmes, oncologie, chirurgie, maladies chroniques, santé mentale, prise en charge des vict",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter msf.wd3.myworkdayjobs.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/fr-FR/msf_france_siege/job/DAKAR/Responsable-de-Cellule-3---Sahel--Afrique-de-l-Ouest---Bas--Dakar--F-H-_JR116985",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Contexte et enjeux du poste",
+    "À OCP, le/la Responsable de Cellule agit à l’interface entre les orientations stratégiques 2026-2031, le cadre de conduite des opérations, les réalités des contextes et les capa…",
+    "Basée à Dakar, la Cellule 3 porte une approche régionale attentive à la mobilité des populations et des patients, aux dynamiques politiques et sécuritaires, ainsi qu’aux conditi…",
+    "Son implantation au sein du bureau de Dakar, qui réunit plusieurs cellules opérationnelles MSF et fonctions intersectionnelles, crée une responsabilité particulière de coopérati…",
+    "Le portefeuille combine des réponses d’urgence, des programmes de long terme et une grande diversité médicale : pédiatrie et nutrition, santé des femmes, oncologie, chirurgie, m…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "a93b2bbd4f65",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-juridique/",
@@ -11595,6 +11545,57 @@
     "Hors de Dakar (Kaffrine, Fatick et Diourbel, Sénégal)"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "a1910a0dd9bd",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sunda-international-sindia-thies-senegal-cdd-plombier/",
+   "titre": "Plombier",
+   "entreprise": "Sunda International",
+   "lieu": "Sindia, Thiès, Sénégal .",
+   "date": "2026-11-18",
+   "contrat": "CDD",
+   "description": "Intitulé du poste : Plombier \n Service : Administration \n Supérieur hiérarchique : Responsable administratif. \n Lieu de travail : Usine des Métaux, Sindia dans la région de Thiès \n 1. Mission principale \n Assurer l’installation, l’entretien, le dépannage et la réparation des installations de plomberie et des équipements sanitaires afin de garantir leur bon fonctionnement et leur conformité aux normes de sécurité. \n 2. Activités et responsabilités principales \n Installer les réseaux de distribution d’eau froide et d’eau chaude. \n Poser et raccorder les équipements sanitaires (lavabos, WC, douches, robinets, chauffe-eau, etc.). \n Réaliser les travaux de réparation des canalisations et des installations de plomberie. \n Détecter et réparer les fuites d’eau. \n Capable d’intervenir de façon autonome sur la plomberie, l’électricité, les appareils électriques et les ascenseurs. \n Effectuer les opérations de maintenance préventive et corrective. \n Déboucher et entretenir les conduites d’évacuation des eaux usées. \n Contrôler l’étanchéité et le bon fonctionnement des installations. \n Lire et interpréter les plans et schémas techniques. \n Identifier les besoins en matériel et en fournitures. \n Réparer et entretenir les appareils électroménagers (climatiseurs, réfrigérateurs, etc.) \n Rendre compte des interventions au responsable hiérarchique. \n Respecter les règles d’hygiène, de sécurité et les procédures internes. \n 3. Compétences techniques requises \n Maîtrise des techniques d’installation et de réparation en plomberie. \n Connaissance des matériaux et équipements sanitaires. \n Capacité à diagnostiquer les pannes et les dysfonctionnements. \n Maîtrise des outils et équipements de plomberie. \n Connaissance des règles de sécurité sur les chantiers. \n Capacité à lire des plans techni",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande gestion administrative",
+    "CDD"
+   ],
+   "attention": [
+    "Demande aussi des compétences en plombier",
+    "Hors de Dakar (Sindia, Thiès, Sénégal .)",
+    "Publiée il y a 22 jours"
+   ],
+   "exclu": null
   },
   {
    "id": "ab734d005ff5",
@@ -11754,53 +11755,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (6 ans demandés)"
-  },
-  {
-   "id": "6f5956a4d1de",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/path-dakar-senegal-cdd-market-dynamics-program/",
-   "titre": "Responsable du programme de dynamique des marchés",
-   "entreprise": "PATH",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDD",
-   "description": "Date limite de candidature : 9 décembre 2026. \n PATH est une organisation internationale à but non lucratif qui œuvre à la promotion de l’innovation en matière de santé au profit des populations qui en ont le plus besoin. Forte de 50 années d’expérience, d’une équipe mondiale d’experts et de partenariats de confiance dans plus de 70 pays, PATH transforme les avancées scientifiques en solutions concrètes pour améliorer chaque année la santé de millions de personnes. \n Le programme Innovations pour un meilleur accès à l’oxygène (INNOVATE) est une initiative mondiale de quatre ans visant à lever les principaux obstacles à l’accès à l’oxygène. Pour ce faire, le programme favorise le développement de technologies prometteuses de production et de distribution d’oxygène par canalisation, ainsi que de modèles économiques innovants pour l’exploitation et la maintenance de ces équipements. \n En étroite collaboration avec des partenaires locaux et internationaux, le programme INNOVATE vise à : \n Accroître l’accès à une oxygénothérapie sûre, fiable et de haute qualité, grâce à une combinaison adaptée de solutions d’approvisionnement en oxygène répondant aux capacités et aux besoins locaux ; \nCréer les conditions nécessaires à la mise en place de modèles durables de fourniture d’oxygène ; \nFavoriser des partenariats inclusifs et axés sur la demande afin de stimuler l’innovation. \n Une autre initiative envisagée, couvrant plusieurs pays, vise à améliorer l’accès régulier à des produits de santé maternelle et néonatale (SMN) abordables et répondant aux normes de qualité, en renforçant les systèmes nationaux qui garantissent leur disponibilité. \n En étroite collaboration avec les gouvernements, les acteurs locaux et les partenaires, ce projet s’attaquera aux principaux obstacles liés à",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter path.wd1.myworkdayjobs.com .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2026-12-09",
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://path.wd1.myworkdayjobs.com/en-US/External/details/Market-Dynamics-Program--Senegal-Lead_JR2955?locations=eaef2b643dac10012e37df9fe2fc0000",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 37,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
   },
   {
    "id": "70fc57d47089",
@@ -12983,47 +12937,6 @@
     "extrait": ""
    },
    "grande_orga": false,
-   "dakar": false,
-   "emails": [],
-   "telephones": [],
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "score": 32,
-   "niveau": "faible",
-   "pourquoi": [],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "5f8f04400ec7",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/ong-path-recrute-01-responsable-du-programme-de-dynamique-des-marches/",
-   "titre": "Responsable du programme de dynamique des marchés",
-   "entreprise": "ONG PATH",
-   "lieu": "Sénégal",
-   "date": "2026-12-03",
-   "contrat": "",
-   "description": "Date limite de candidature : 9 décembre 2026. \n PATH est une organisation internationale à but non lucratif qui œuvre à la promotion de l’innovation en matière de santé au profit des populations qui en ont le plus besoin. Forte de 50 années d’expérience, d’une équipe mondiale d’experts et de partenariats de confiance dans plus de 70 pays, PATH transforme les avancées scientifiques en solutions concrètes pour améliorer chaque année la santé de millions de personnes. \n Le programme Innovations pour un meilleur accès à l’oxygène (INNOVATE) est une initiative mondiale de quatre ans visant à lever les principaux obstacles à l’accès à l’oxygène. Pour ce faire, le programme favorise le développement de technologies prometteuses de production et de distribution d’oxygène par canalisation, ainsi que de modèles économiques innovants pour l’exploitation et la maintenance de ces équipements. \n En étroite collaboration avec des partenaires locaux et internationaux, le programme INNOVATE vise à : \n Accroître l’accès à une oxygénothérapie sûre, fiable et de haute qualité, grâce à une combinaison adaptée de solutions d’approvisionnement en oxygène répondant aux capacités et aux besoins locaux ; \n Créer les conditions nécessaires à la mise en place de modèles durables de fourniture d’oxygène ; \n Favoriser des partenariats inclusifs et axés sur la demande afin de stimuler l’innovation. \n Une autre initiative envisagée, couvrant plusieurs pays, vise à améliorer l’accès régulier à des produits de santé maternelle et néonatale (SMN) abordables et répondant aux normes de qualité, en renforçant les systèmes nationaux qui garantissent leur disponibilité. \n En étroite collaboration avec les gouvernements, les acteurs locaux et les partenaires, ce projet s’attaquera aux principaux obstacles liés",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": "2026-12-09",
-   "vu_le": "2026-12-08",
-   "domaines": [],
-   "stage": false,
-   "senior": false,
-   "experience_ans": null,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
    "dakar": false,
    "emails": [],
    "telephones": [],
