@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-11T15:11:18Z",
+ "mis_a_jour": "2026-12-11T22:24:19Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 164
+   "nombre": 163
   },
   {
    "nom": "Concours Sénégal",
@@ -18,7 +18,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal&search_keywords=assistant"
+   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
   },
   {
    "nom": "Opportunités du Monde",
@@ -2977,8 +2977,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter worldvision.wd1.myworkdayjobs.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Supply-chain-Coordinator_JR53234",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Supply-chain-Coordinator_JR53234",
    "domaines": [
     "admin"
    ],
@@ -7812,8 +7812,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/Resources-Acquisition---Management-Director--WV-Senegal_JR48804?q=SENEGAL",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/Resources-Acquisition---Management-Director--WV-Senegal_JR48804?q=SENEGAL",
    "domaines": [
     "admin",
     "marketing"
@@ -8172,8 +8172,8 @@
     "petits"
    ],
    "date_limite": null,
-   "lien_postuler": "https://careers.marriott.com/fr/cook/job/P1-7926529-0?utm_source=marriottcareers&utm_medium=referralwebsite",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://careers.marriott.com/fr/cook/job/P1-7926529-0?utm_source=marriottcareers&utm_medium=referralwebsite",
    "domaines": [
     "petits"
    ],
@@ -8833,8 +8833,8 @@
     "petits"
    ],
    "date_limite": null,
-   "lien_postuler": "https://careers.marriott.com/fr/captain/job/P1-7905922-0?utm_source=marriottcareers&utm_medium=referralwebsite",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://careers.marriott.com/fr/captain/job/P1-7905922-0?utm_source=marriottcareers&utm_medium=referralwebsite",
    "domaines": [
     "petits"
    ],
@@ -10897,8 +10897,8 @@
     "autres"
    ],
    "date_limite": "2026-12-25",
-   "lien_postuler": "https://careers.unesco.org/job/Dakar-Project-Liaison-Officer/1379814157/",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://careers.unesco.org/job/Dakar-Project-Liaison-Officer/1379814157/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -12722,8 +12722,8 @@
     "autres"
    ],
    "date_limite": "2026-12-25",
-   "lien_postuler": "https://careers.unops.org/careersmarketplace/JobDetail/Partnership-Intern/5245",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://careers.unops.org/careersmarketplace/JobDetail/Partnership-Intern/5245",
    "domaines": [],
    "stage": true,
    "experience_ans": null,
@@ -14365,8 +14365,8 @@
     "autres"
    ],
    "date_limite": "2026-12-17",
-   "lien_postuler": "https://jobs.unicef.org/jobs/supply-manager-p-4-ft-72475-dakar-regional-office-senegal-wcaro-senegal-dakar",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://jobs.unicef.org/jobs/supply-manager-p-4-ft-72475-dakar-regional-office-senegal-wcaro-senegal-dakar",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -14670,8 +14670,8 @@
     "autres"
    ],
    "date_limite": "2026-12-17",
-   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6024?c=axian-group",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6024?c=axian-group",
    "domaines": [],
    "stage": false,
    "experience_ans": 10,
@@ -16349,8 +16349,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/Finance-and-Support-Services-Director--WV-Senegal_JR54559?q=SENEGAL",
    "vu_le": "2026-12-11",
+   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Dakar-Senegal/Finance-and-Support-Services-Director--WV-Senegal_JR54559?q=SENEGAL",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
