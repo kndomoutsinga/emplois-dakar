@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:15:50Z",
+ "mis_a_jour": "2026-12-12T21:02:11Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal&search_keywords=commercial"
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
@@ -2962,6 +2962,58 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "42053cfd997b",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/msf-recrute-01-responsable-regional-de-la-communication-digitale-rfdm-afrique-de-louest-et-du-centre-f-h-base-e-a-dakar/",
+   "titre": "Responsable Régional de la Communication Digitale (RFDM) Afrique de l’Ouest et du Centre (F/H) – basé.e à Dakar",
+   "entreprise": "MSF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-12",
+   "contrat": "",
+   "description": "Médecins Sans Frontières, association médicale humanitaire internationale créée en 1971, apporte une assistance médicale à des populations dont la vie est menacée : principalement en cas de conflits armés, mais aussi d’épidémies, de pandémies, de catastrophes naturelles ou encore d’exclusion des soins. \n La communication digitale constitue un levier stratégique essentiel pour valoriser l’identité et les activités de MSF, dans un environnement médiatique et technologique en constante évolution et un contexte opérationnel souvent complexe. Dans la région de l’Afrique de l’Ouest et du Centre (AOC), cet environnement se caractérise par des contextes politiques, sociaux et sécuritaires variés, des populations mobiles ou déplacées, et une forte présence des réseaux sociaux et plateformes numériques comme vecteurs d’information et de désinformation. Les enjeux, opportunités et risques liés au digital nécessitent d’une approche stratégique et structurée, capable de s’adapter aux spécificités locales tout en restant aligné avec les priorités stratégiques de MSF. \n Mission \n Le/la Responsable Digital régional a pour mission principale de définir, piloter et renforcer les stratégies et pratiques digitales pour les comptes et les publics de MSF dans la sous-région, en lien avec les priorités opérationnelles et institutionnelles. Il/elle assure l’intégration harmonieuse des actions digitales en support des opérations et contribue à renforcer la visibilité, la crédibilité et l’impact des messages de MSF. \n Définir et mettre en œuvre des stratégies digitales alignées sur les priorités opérationnelles et les publics cibles. \n Optimiser les canaux et formats de diffusion, soutenir les initiatives locales et mobiliser les parties prenantes internes et externes. \n Former, coacher et trans",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-12",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le/la Responsable Digital régional a pour mission principale de définir, piloter et renforcer les stratégies et pratiques digitales pour les comptes et les publics de MSF dans l…",
+    "Définir et mettre en œuvre des stratégies digitales alignées sur les priorités opérationnelles et les publics cibles.",
+    "Optimiser les canaux et formats de diffusion, soutenir les initiatives locales et mobiliser les parties prenantes internes et externes.",
+    "Former, coacher et trans"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (communication digitale)",
+    "Demande réseaux sociaux",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
    "exclu": null
   },
   {
@@ -8817,6 +8869,51 @@
     "2 ans d'expérience demandés",
     "CDD",
     "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "3712279b6e30",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/france-terre-dasile-recrute-01-intervenant-social-generaliste-f-h-niort-cdd-temps-partiel/",
+   "titre": "Intervenant social généraliste F/H – NIORT – CDD temps partiel",
+   "entreprise": "France terre d’asile",
+   "lieu": "Sénégal",
+   "date": "2026-12-12",
+   "contrat": "",
+   "description": "Créée il y a plus de 50 ans, France terre d’asile défend les droits des personnes exilées à l’échelle nationale et européenne à travers des actions de plaidoyer et de sensibilisation. L’association accompagne les demandeurs d’asile, personnes réfugiées et mineurs non accompagnés en leur offrant accueil, hébergement et soutien dans leurs démarches administratives, sociales et d’intégration. Présente dans 10 régions et 60 villes, elle compte plus de 130 structures et a accompagné plus de 90 000 personnes en 2024. \n Engagée pour un environnement de travail inclusif et durable, France terre d’asile encourage la diversité et l’égalité professionnelle et lutte contre toute forme de discrimination liée au genre, à l’origine ou à l’orientation sexuelle. Nous appliquons un accord handicap en faveur de l’insertion et du maintien en emploi des personnes en situation de handicap, ainsi qu’un accord Mobilité durable pour favoriser les déplacements écoresponsables. \n Contexte \n La Direction de l’Hébergement accompagné (DIHA) pilote l’ensemble des dispositifs d’hébergement pour demandeurs d’asile et bénéficiaires de la protection internationale (Cada, Huda, CPH et dispositifs ad hoc). Elle assure l’accompagnement des personnes dans leurs démarches administratives, juridiques et sociales, et contribue à leur insertion sociale et professionnelle, notamment à travers l’accès à l’emploi, au logement, à la langue et à l’autonomie. \n Le Cada (Centre d’Accueil de Demandeurs d’Asile) de Niort, ainsi que son antenne de Thouars, assurent l’accueil, l’hébergement ainsi que l’accompagnement social et administratif des personnes dont la demande d’asile est instruite par la France. La prise en charge globale comprend un accompagnement administratif, social et sanitaire, l’aide à la scolarisation de",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-12",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande gestion administrative",
+    "CDD"
    ],
    "attention": [],
    "exclu": null
