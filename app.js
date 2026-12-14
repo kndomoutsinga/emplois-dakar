@@ -19,7 +19,7 @@
   function lire() {
     try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; }
   }
-  const etat = Object.assign({ postulees: {}, masquees: {}, vus: [], filtres: null, onglet: "pourtoi", tri: "date" }, lire());
+  const etat = Object.assign({ postulees: {}, masquees: {}, consultees: {}, vus: [], filtres: null, onglet: "pourtoi", tri: "date" }, lire());
   if (!etat.filtres || !etat.version || etat.version < 2) {
     // version 2.0 : nouveaux onglets et nouveaux filtres, on repart des réglages par défaut
     etat.filtres = Object.assign({}, FILTRES_DEFAUT);
@@ -155,14 +155,16 @@
     if (f.petites && o.grande_orga) return "petites";
     if (f.cacherNat && o.nationalite && o.nationalite.alerte) return "cacherNat";
     if (f.cacherPostulees && etat.postulees[o.id]) return "cacherPostulees";
+    if (f.cacherVues && etat.consultees[o.id] && !etat.postulees[o.id]) return "cacherVues";
     return null;
   }
   const RAISONS = {
     ecartee: "écartées par tes critères (direction, terrain, commission, stage non payé…)",
-    faible: "sous 50 % de correspondance", nouveau: "déjà vues", dakar: "hors Dakar",
+    faible: "sous 50 % de correspondance", nouveau: "qui ne sont pas nouvelles", dakar: "hors Dakar",
     cdicdd: "ni CDI ni CDD", stage: "qui ne sont pas des stages", salaire: "sans salaire indiqué",
     contact: "sans email ni téléphone", petites: "de grandes organisations",
-    cacherNat: "avec nationalité à vérifier", cacherPostulees: "où tu as déjà postulé"
+    cacherNat: "avec nationalité à vérifier", cacherPostulees: "où tu as déjà postulé",
+    cacherVues: "que tu as déjà ouvertes"
   };
   function dansOnglet(o, onglet, q) {
     if (onglet === "pourtoi") { if ((o.domaines || []).length === 1 && o.domaines[0] === "petits") return false; }
@@ -277,6 +279,7 @@
   function ligne(o) {
     const li = el("li");
     if (etat.postulees[o.id]) li.classList.add("postulee");
+    else if (etat.consultees[o.id]) li.classList.add("vue");
     const b = el("button", "ligne-offre");
     b.type = "button";
     b.dataset.id = o.id;
@@ -290,6 +293,11 @@
     const m = el("span", "ligne-marques");
     if (nouveaux.has(o.id)) m.append(el("span", "m-nouveau", "Nouveau"));
     if (etat.postulees[o.id]) m.append(el("span", "m-fait", "Postulé"));
+    else if (etat.consultees[o.id]) {
+      const v = el("span", "m-vue", "Déjà vue");
+      v.title = "Ouverte le " + fmtDate.format(new Date(etat.consultees[o.id]));
+      m.append(v);
+    }
     const contratCourt = o.type_contrat || (o.stage ? "Stage" : "");
     if (contratCourt) m.append(el("span", "m-limite", contratCourt));
     if (o.salaire_min) m.append(el("span", "m-salaire", o.salaire));
@@ -513,7 +521,7 @@
 
   // ---------------------------------------------------------------- sauvegarde
   $("#exporter").addEventListener("click", () => {
-    const blob = new Blob([JSON.stringify({ postulees: etat.postulees, masquees: etat.masquees }, null, 1)], { type: "application/json" });
+    const blob = new Blob([JSON.stringify({ postulees: etat.postulees, masquees: etat.masquees, consultees: etat.consultees }, null, 1)], { type: "application/json" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "mes-candidatures-" + new Date().toISOString().slice(0, 10) + ".json";
@@ -525,6 +533,7 @@
       const d = JSON.parse(await f.text());
       Object.assign(etat.postulees, d.postulees || {});
       Object.assign(etat.masquees, d.masquees || {});
+      Object.assign(etat.consultees, d.consultees || {});
       sauver(); rafraichirEntete(); rendre();
     } catch (e) { $("#liste-suivi").prepend(el("p", "nat", "Ce fichier n'est pas une sauvegarde de Radar Emploi Dakar.")); }
     ev.target.value = "";
@@ -547,6 +556,13 @@
   $("#liste").addEventListener("click", (e) => {
     const b = e.target.closest(".ligne-offre"); if (!b) return;
     selection = b.dataset.id;
+    if (!etat.consultees[selection]) {
+      // repère « Déjà vue » : l'offre a été ouverte (pas seulement affichée dans la liste)
+      etat.consultees[selection] = new Date().toISOString();
+      sauver();
+      const o = offres.find((x) => x.id === selection);
+      if (o) b.parentElement.replaceWith(ligne(o));
+    }
     marquerSelection();
     rendreFiche();
     $("#fiche-corps").scrollTop = 0;
