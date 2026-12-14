@@ -174,3 +174,103 @@ def test_nationalite_et_senior():
                           "description": "Ouvert à toutes nationalités. 2 ans d'expérience."})
     assert not p["nationalite"]["alerte"] and p["nationalite"]["ouvert"] and not p["senior"]
     assert not p["grande_orga"]
+
+
+# ---------------------------------------------------------------- sources ajoutées en 2.3 (structure relevée le 2026-12-14)
+
+GOAFRICA = """<html><body>
+<div class="relative flex flex-col gap-[24px]"><div class="flex flex-col gap-[16px]">
+<div class="grid grid-header gap-2"><a class="font-bold text-20/[26.02px] stretched-link" href="https://www.goafricaonline.com/sn/emploi/job-23700-assistante-de-direction">Assistant(e) de Direction</a>
+<div class="flex gap-[8px] items-center text-gray-650"><i class="tnp tnp-clock"></i> Posté le 14 déc. 2026 </div></div>
+<div class="flex gap-[24px]"><div class="flex flex-col gap-[4px]"><div class="flex"><div class="font-bold text-16/[20.82px] text-gray-800">RMO</div></div>
+<div class="text-gray-800 font-normal font-italic text-12/[16px]">Emploi, Agences de recrutement</div>
+<div class="flex items-center"><div class="font-bold text-12/[18px] text-gray-800">Dakar</div></div></div></div></div>
+<div><p class="text-14/[20px] line-clamp-[9]">Description du poste : Missions :<br>- Gérer l'agenda<br>- Rédiger les courriers sur Word et Excel<br>Profil : 1 an d'expérience</p></div></div>
+</body></html>"""
+
+SENJOB_LISTE = """<html><body><table><tr><td><table>
+<tr><td>2026-12-14</td><td></td><td><a href="https://senjob.com/sn/jobseekers/superviseure-call-center_e_165300.html">Superviseure Call Center</a></td>
+<td>Thies</td><td>Publié: 09 Déc.</td><td>Expire: 08 Jan.</td></tr>
+<tr><td>2026-11-24duopharm</td><td></td><td><a href="https://senjob.com/sn/jobseekers/stagiaire-rh_e_165040.html">STAGIAIRE RH</a></td>
+<td>Dakar</td><td>Publié:  2026-11-2424 Nov.</td><td>2026-12-24  Expire: 24 Déc.</td></tr>
+<tr><td>2026-12-13senjobgc</td><td></td><td><a href="https://senjob.com/sn/jobseekers/assistant-marketing_e_165400.html">Assistant marketing</a></td>
+<td>Dakar</td><td>Publié:  2026-12-1313 Déc.</td><td>2026-12-26  Expire: 26 Déc.</td></tr>
+</table></td></tr></table></body></html>"""
+
+SENJOB_DETAIL = """<html><body><h1>STAGIAIRE RH</h1><div>Référence 165040</div><div><b>Salaire</b> 100000/ mois</div>
+<div><b>Type contrat</b> Stage</div><h3>Description de l'offre</h3><p>Gestion des pointages</p><p>Gestion du personnel</p>
+<div>Connectez-vous pour continuer</div></body></html>"""
+
+AFRICARRIERES_LISTE = """<html><body><nav><a href="/senegal/fr/emplois/categories">Catégories</a></nav>
+<div class="relative overflow-hidden rounded-lg"><a class="block" href="/senegal/fr/emplois/insight-sales-customer-service">
+<div><div class="min-w-0"><h3 class="mt-1 truncate">Insight Sales-Customer Service</h3><p class="mt-1 flex"><span>AGL</span></p>
+<div class="mt-2 flex"><span class="flex"> Dakar</span><span>CDI</span></div></div><div><p class="text-xs text-gray-400">il y a 2 jours</p></div></div></a></div>
+</body></html>"""
+
+JOBPOSTING = """<html><head><script type="application/ld+json">{"@context":"https://schema.org","@type":"JobPosting",
+"title":"Insight Sales-Customer Service","description":"<p>Missions :</p><ul><li>Suivre la relation client</li></ul>",
+"datePosted":"2026-12-11T17:16:51+00:00","validThrough":"2027-02-10T05:41:40+00:00","employmentType":"FULL_TIME",
+"hiringOrganization":{"@type":"Organization","name":"AGL — Africa Global Logistics"},
+"jobLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Dakar","addressCountry":"SN"}}}</script></head><body></body></html>"""
+
+EMPLOIAFRICA_LISTE = """<html><body><article class="public-blocks_jobRow__Z8ciy"><div><h3 class="public-blocks_jobRow__title__z7ld5">
+<a href="/fr/jobs/chargee-de-communication-t9m3">Chargé(e) de communication</a></h3>
+<div class="public-blocks_jobRow__company___LTJ7"><span>Sunda International</span></div></div>
+<div><div class="public-blocks_jobRow__metaStrongAlt__tok0n">CDD · Présentiel</div><div class="public-blocks_jobRow__metaMuted__H5zYy">12 décembre 2026</div></div>
+<div><div class="public-blocks_jobRow__metaPlace__VvMZo">Dakar, Sénégal</div></div></article></body></html>"""
+
+
+def faux_get_23(url, **kw):
+    if "page=" in url:
+        return Reponse("<html><body></body></html>")
+    if "goafricaonline" in url:
+        return Reponse(GOAFRICA)
+    if "offres-d-emploi.php" in url:
+        return Reponse(SENJOB_LISTE)
+    if "senjob.com" in url:
+        return Reponse(SENJOB_DETAIL)
+    if url.endswith("/senegal/fr/emplois"):
+        return Reponse(AFRICARRIERES_LISTE)
+    if url.endswith("/sn/fr/jobs"):
+        return Reponse(EMPLOIAFRICA_LISTE)
+    if "africarrieres.com" in url or "emploi.africa" in url:
+        return Reponse(JOBPOSTING)
+    raise AssertionError(url)
+
+
+def test_goafrica(monkeypatch):
+    monkeypatch.setattr(collecter, "get", faux_get_23)
+    (o,) = collecter.source_goafrica()
+    assert o["titre"] == "Assistant(e) de Direction" and o["entreprise"] == "RMO"
+    assert o["lieu"] == "Dakar, Sénégal" and o["date"] == "2026-12-14"
+    assert "Gérer l'agenda" in o["description"] and not o["description"].startswith("Description")
+    a = classer.analyser(o, date(2026, 12, 14))
+    assert "admin" in a["domaines"] and a["missions"][0] == "Gérer l'agenda" and a["niveau"] in ("tres-bonne", "interessante")
+
+
+def test_senjob(monkeypatch):
+    monkeypatch.setattr(collecter, "get", faux_get_23)
+    monkeypatch.setattr(collecter, "date", type("D", (date,), {"today": classmethod(lambda c: date(2026, 12, 14))}))
+    offres = {o["titre"]: o for o in collecter.source_senjob(set())}
+    rh = offres["Stagiaire rh"]
+    assert rh["entreprise"] == "duopharm" and rh["date"] == "2026-11-24" and rh["date_limite"] == "2026-12-24"
+    assert rh["contrat"] == "Stage" and "Gestion des pointages" in rh["description"]
+    assert "Connectez-vous" not in rh["description"]
+    assert classer.analyser(rh)["salaire"] == "100 000 FCFA"
+    assert offres["Assistant marketing"]["entreprise"] == ""  # compte « senjobgc » = Senjob, pas l'employeur
+    sup = offres["Superviseure Call Center"]  # offre mise en avant : dates sans année
+    assert sup["date"] == "2026-12-09" and sup["date_limite"] == "2027-01-08" and sup["entreprise"] == ""
+    assert len(offres) == 3
+
+
+def test_africarrieres_et_emploiafrica(monkeypatch):
+    monkeypatch.setattr(collecter, "get", faux_get_23)
+    (o,) = collecter.source_africarrieres(set())
+    assert o["titre"] == "Insight Sales-Customer Service" and o["entreprise"] == "AGL"
+    assert o["date"] == "2026-12-11" and o["date_limite"] == "2027-02-10" and o["contrat"] == "CDI"
+    assert "Suivre la relation client" in o["description"]
+    (e,) = collecter.source_emploiafrica(set())
+    assert e["titre"] == "Chargé(e) de communication" and e["entreprise"] == "Sunda International"
+    assert e["contrat"] == "CDD" and e["lieu"] == "Dakar, Sénégal" and e["date"] == "2026-12-11"
+    # déjà lue : pas de nouvelle lecture de la page détail
+    assert collecter.source_emploiafrica({e["id"]})[0]["description"] == ""

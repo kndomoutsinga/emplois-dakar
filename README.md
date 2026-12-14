@@ -10,7 +10,7 @@ Une page web gratuite qui rassemble les offres d'emploi du Sénégal en **commun
 
 - **Une note de correspondance sur 100** pour chaque offre, calculée d'après le profil de recherche (voir plus bas), avec en clair « Pourquoi elle te correspond » et « Points d'attention ».
 - Trois niveaux : **Très bonne correspondance** (80 à 100 %), **Correspondance intéressante** (65 à 79 %), **Correspondance à examiner** (50 à 64 %). En dessous de 50 %, l'offre est cachée par défaut.
-- Onglets : **Pour toi** (toutes les offres notées, meilleures d'abord), **Marketing & com**, **Commercial & clients**, **Assistanat & admin**, **Petits jobs** (pas de note minimum), **Toutes**, **Mes candidatures**, **Où chercher aussi**. Tri par correspondance ou par date.
+- Onglets : **Pour toi** (toutes les offres notées, meilleures d'abord), **Marketing & com**, **Commercial & clients**, **Assistanat & admin**, **Petits jobs** (pas de note minimum), **Toutes**, **Mes candidatures**, **Où chercher aussi**. Tri par date (les plus récentes d'abord, par défaut) ou par correspondance.
 - Sur ordinateur et tablette : la liste à gauche, la fiche à droite. Sur téléphone : la fiche s'ouvre en plein écran.
 - La fiche reprend les 13 informations du brief : intitulé, entreprise, lieu (et télétravail/hybride), contrat, salaire, expérience demandée, principales missions, compétences demandées, date de publication, date limite, lien vers l'offre, note et explication.
 - **Comment postuler** : email, téléphone (avec bouton WhatsApp pour les mobiles) ou lien de candidature quand l'offre les donne.
@@ -42,13 +42,19 @@ Limites à connaître : la note est calculée avec des mots-clés, pas par une p
 
 | Source | Comment | Remarque |
 |---|---|---|
-| Emploi Dakar (emploidakar.com) | liste publique du site, par catégorie | site protégé par Cloudflare : peut refuser les robots certains jours |
+| Emploi Dakar (emploidakar.com) | liste publique, par catégorie et par mots-clés (3 pages de 50) | peut refuser les robots certains jours |
+| GoAfrica (goafricaonline.com) | liste publique, 5 pages de 30 ; la description complète est dans la liste | robots.txt : tout autorisé sauf /api et /ajax |
+| Senjob (senjob.com) | liste publique (3 pages) + page de chaque nouvelle offre | la fin de la description demande un compte : on ne lit que la partie publique |
+| Africarrières (africarrieres.com) | liste publique + fiche « JobPosting » de chaque nouvelle offre | |
+| Emploi.Africa (emploi.africa) | liste publique du Sénégal (5 pages) + fiche « JobPosting » | |
 | Concours Sénégal (concoursn.com) | API WordPress publique | catégories Recrutements / Stages au Sénégal |
-| Ma Carrière Pro (macarrierepro.net) | flux RSS public filtré sur le Sénégal | |
+| Ma Carrière Pro (macarrierepro.net) | flux RSS public filtré sur le Sénégal | refuse souvent (« trop de requêtes ») |
 | Opportunités du Monde (lesopportunites.com) | flux RSS public | seulement les liens « /senegal/ » |
 | ReliefWeb (ONG, humanitaire) | API officielle | **optionnel** : voir plus bas |
 
-Emploi Sénégal, Senjob, Expat-Dakar, GoAfrica et LinkedIn bloquent la lecture automatique : ils sont dans l'onglet « Où chercher aussi ».
+Vérifié le 2026-12-14 : les règles robots.txt de ces sites autorisent la lecture des pages d'offres. Le robot ne se connecte à aucun compte et ne contourne aucune protection.
+
+Non lus automatiquement : **Expat-Dakar** (vérification anti-robots), **LinkedIn** (connexion obligatoire, lecture automatique interdite par ses conditions), **Emploi Sénégal** (ne répond pas aux robots). Ils sont dans l'onglet « Où chercher aussi », avec des recherches LinkedIn toutes prêtes (7 derniers jours).
 
 L'état de chaque source (nombre d'offres ou erreur) est visible en bas de la page, dans « D'où viennent les offres ? ».
 
@@ -113,3 +119,5 @@ Tester sans internet : `pip install -r requirements.txt pytest` puis `python -m 
 | 1.4 | 2026-12-08 | Les chiffres des onglets appliquent maintenant les mêmes filtres que la liste (avant, ils comptaient aussi les offres cachées, d'où des écarts comme 20 annoncées pour 17 affichées). Sous les filtres, une phrase dit combien d'offres sont affichées, combien sont cachées et pourquoi (vente, hors Dakar, seniors...), avec « Enlever tous les filtres » et « Remettre les offres retirées ». Vérifié sur iPhone XR, petit iPhone, iPad et ordinateur. |
 | 2.0 | 2026-12-08 | Profil de recherche de la sœur (brief du 2026-12-08) : note de correspondance sur 100 avec explications, trois niveaux (80/65/50 %), offres sous 50 % et offres écartées (direction, terrain, commission seule, stage non rémunéré, métier technique, frais à payer) cachées par défaut. Nouveaux onglets Pour toi, Marketing & com, Commercial & clients, Assistanat & admin (le commercial sédentaire n'est plus caché). Détection du contrat, du salaire en FCFA, du télétravail/hybride, de l'anglais avancé et du wolof exigé ; extraction des missions et compétences demandées ; « 2 à 3 ans » compte comme 2 ans. Recherches Emploi Dakar par mots-clés (commercial, assistant, clientèle, marketing, community manager) et Ma Carrière Pro (commercial, marketing). Doublons entre sites mieux repérés. Offres gardées 30 jours au lieu de 45. |
 | 2.1 | 2026-12-08 | Robot toutes les 2 heures (à h17) plus 5h37 et 15h37 heure de Dakar, au lieu de 4 fois par jour (le passage de 12h47 Paris avait été sauté par GitHub). Le robot récupère les modifications envoyées pendant sa collecte avant d'enregistrer (3 essais). La page affiche l'heure de la dernière mise à jour et de la prochaine (heure de Dakar), et un mode d'emploi « Comment ça marche ? » dans l'en-tête. |
+| 2.2 | 2026-12-14 | Les offres sont classées de la plus récente à la plus ancienne par défaut (le tri par correspondance reste disponible). Plus d'offres lues : Emploi Dakar jusqu'à 3 pages de 50 par recherche et nouveaux mots-clés (assistante, client, communication, digital, secrétaire, stage, conseiller), Concours Sénégal 100 offres au lieu de 60, 90 pages détail par passage au lieu de 45. Ma Carrière Pro lu une seule fois par passage pour ne plus être refusé (trop de requêtes). |
+| 2.3 | 2026-12-14 | 4 nouvelles sources lues automatiquement : GoAfrica (5 pages, description complète), Senjob (3 pages, partie publique des offres), Africarrières et Emploi.Africa (fiches standard « JobPosting »). Lecteur commun des fiches JobPosting et des dates en français. Les champs date limite, contrat et entreprise déjà lus sont conservés d'un passage à l'autre. « Où chercher aussi » : 7 recherches LinkedIn prêtes (7 derniers jours, plus récentes d'abord) et lien direct Expat-Dakar. |

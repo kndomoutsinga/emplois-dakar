@@ -83,7 +83,8 @@ CATEGORIES_EMPLOIDAKAR = {
     "petits": ["14502", "13353", "89383", "89380", "13229", "13226"],  # Accueil, Job d'étudiant, Journalier, Sans diplôme, Nettoyage, Restauration
 }
 # Recherches par mots-clés en plus (la catégorie « Commercial - Force de Vente » n'a pas d'identifiant public)
-MOTS_EMPLOIDAKAR = ["commercial", "assistant", "clientele", "marketing", "community manager"]
+MOTS_EMPLOIDAKAR = ["commercial", "assistant", "assistante", "clientele", "client", "marketing", "communication",
+                    "community manager", "digital", "secretaire", "stage", "conseiller"]
 
 # ---------------------------------------------------------------- profil de recherche (brief du 2026-12-08)
 

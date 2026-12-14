@@ -19,12 +19,17 @@
   function lire() {
     try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch (e) { return {}; }
   }
-  const etat = Object.assign({ postulees: {}, masquees: {}, vus: [], filtres: null, onglet: "pourtoi", tri: "score" }, lire());
-  if (!etat.filtres || etat.version !== 2) {
+  const etat = Object.assign({ postulees: {}, masquees: {}, vus: [], filtres: null, onglet: "pourtoi", tri: "date" }, lire());
+  if (!etat.filtres || !etat.version || etat.version < 2) {
     // version 2.0 : nouveaux onglets et nouveaux filtres, on repart des réglages par défaut
     etat.filtres = Object.assign({}, FILTRES_DEFAUT);
     etat.onglet = "pourtoi";
     etat.version = 2;
+  }
+  if (etat.version < 3) {
+    // version 2.2 : les offres sont classées de la plus récente à la plus ancienne par défaut
+    etat.tri = "date";
+    etat.version = 3;
   }
   if (!ONGLETS.includes(etat.onglet)) etat.onglet = "pourtoi";
   function sauver() {
