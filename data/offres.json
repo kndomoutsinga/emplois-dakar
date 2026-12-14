@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-13T20:20:46Z",
+ "mis_a_jour": "2026-12-14T05:08:19Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 155
+   "nombre": 156
   },
   {
    "nom": "Concours Sénégal",
@@ -1341,7 +1341,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 29 jours"
+    "Publiée il y a 30 jours"
    ],
    "exclu": null
   },
@@ -1925,57 +1925,6 @@
    "exclu": null
   },
   {
-   "id": "69f75d20cda2",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/charge%c2%b7e-de-communication-et-dappui-aux-programmes/",
-   "titre": "Chargé·e de communication et d’appui aux programmes",
-   "entreprise": "Fondation Heinrich Böll",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-01",
-   "contrat": "CDD",
-   "description": "La Fondation Heinrich Böll Dakar-Sénégal recrute pour son bureau de Dakar. Vous aimez créer des contenus, animer des communautés en ligne et contribuer à l’organisation de projets ? Rejoignez notre équipe. \n Le poste combine 60 % de communication (réseaux sociaux, site web, newsletter, relations presse) et 40 % d’appui administratif et organisationnel aux programmes Démocratie et Transition écologique. \n Envoyez votre CV et votre lettre de motivation dans un seul PDF à candidatures@sn.boell.org . \n Vous avez jusqu’au dimanche 13 décembre 2026 pour postuler. \n Nous encourageons particulièrement les candidatures des femmes et des personnes issues de groupes sous-représentés ou confrontés à des discriminations.",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter sn.boell.org .",
-   "cat_site": [
-    "marketing"
-   ],
-   "date_limite": "2026-12-13",
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://sn.boell.org/fr/2026/11/29/appel-candidature-charge-de-de-communication",
-   "domaines": [
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [
-    "candidatures@sn.boell.org"
-   ],
-   "telephones": [],
-   "score": 79,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande réseaux sociaux, création de contenus, gestion administrative",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "85517af9a6ed",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/phoenix-consulting-group-sn-dakar-stage-assistante-administrative-juridique-rh/",
@@ -2027,7 +1976,7 @@
    ],
    "attention": [
     "Stage : rémunération non précisée",
-    "Publiée il y a 26 jours"
+    "Publiée il y a 27 jours"
    ],
    "exclu": null
   },
@@ -3511,6 +3460,55 @@
    "exclu": "Prospection sur le terrain"
   },
   {
+   "id": "ab416dd63b50",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/samjaay-dakar-prestation-de-services-commercial-terrain/",
+   "titre": "Commercial terrain",
+   "entreprise": "Samjaay",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-14",
+   "contrat": "Prestation de Services",
+   "description": "SamJaay recrute des commerciaux terrain à Dakar et dans les régions du Sénégal ! \n Tu es dynamique, motivé(e), sérieux(se) et tu as envie de travailler ? Cette opportunité est pour toi ! \n Nous recherchons des personnes capables de présenter SamJaay aux commerçants, de leur faire découvrir notre plateforme et de les accompagner dans la création de leur boutique en ligne. \n Les profils recherchés \n Avec ou sans expérience commerciale. \n Débutants motivés et prêts à apprendre. \n Personnes ayant le goût du contact et de la prospection. \n Sérieux, dynamisme et persévérance indispensables. \n Rémunération : \n 5 000 FCFA pour chaque première souscription vendeur de 10 000 FCFA effectivement payée et validée. \nDes bonus mensuels supplémentaires pour les meilleurs résultats : \n 20 ventes validées : 25 000 FCFA. \n 30 ventes validées : 35 000 FCFA. \n 40 ventes validées ou plus : 50 000 FCFA. \n Important : il s’agit d’une activité rémunérée à la commission, sans salaire fixe. \n Pour postuler \n Envoie ton CV ou une présentation de ton profil à : \n recrutement.samjaay@outlook.com \n Objet : Candidature – Commercial terrain SamJaay \n Rejoins SamJaay et participe au développement du commerce en ligne au Sénégal !",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "recrutement.samjaay@outlook.com"
+   ],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "Ouvert aux débutants",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Rémunéré seulement à la commission"
+  },
+  {
    "id": "fcfaec69e606",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/assistant-paie/",
@@ -4438,8 +4436,58 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 27 jours"
+    "Publiée il y a 28 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "dbf8ba4c8093",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/dourouss-teletravail-prestation-de-services-freelance-content-creator/",
+   "titre": "Freelance content creator",
+   "entreprise": "Dourouss",
+   "lieu": "Télétravail",
+   "date": "2026-12-14",
+   "contrat": "Prestation de Services",
+   "description": "Nous lançons actuellement une chaîne TikTok autour des valeurs de l’islam et de l’humilité. Le concept consiste à publier de courtes histoires illustrées sous forme de fables, générées par intelligence artificielle. \n Modalités : 100 % en télétravail, avec un potentiel de collaboration sur le long terme. plage d’horaire complétement libre ( environ 10 15 heures par semaine) \n Outils : Je fournis l’accès à un compte IA payant. \n Rémunération : A vous de me proposer un tarif horaire \n Niveau de formation : Ouvert à tous, il s’agit plus d’une offre « side job » pour dégager un petit revenu pour étudiant qu’un job à 100% \n Au-delà de l’aspect professionnel, ce projet s’inscrit sur le long terme comme une sadaqa \n Si l’aventure vous intéresse, n’hésitez pas à répondre par mail en partageant votre profil et quelques réalisations. \n Contacter par mail : dourouselec@gmail.com \n Lieu du poste : Télétravail. \n Voir aussi : Modèles de CV Word gratuits.",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": true,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "Télétravail",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "dourouselec@gmail.com"
+   ],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office",
+    "Prestation / mission",
+    "En télétravail"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -6044,6 +6092,59 @@
    "exclu": null
   },
   {
+   "id": "76c9a6ed6da4",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/tvs1-teranga-dakar-prestation-de-services-createur-ugc-pour-une-application-mobile-educative/",
+   "titre": "Créateur UGC pour une application mobile éducative",
+   "entreprise": "TVS1 / Teranga",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-14",
+   "contrat": "Prestation de Services",
+   "description": "Création de vidéos UGC pour une application d’apprentissage de la langue wolof dédié aux étrangers du monde entier qui viennent au Sénégal pour du tourisme et à tout sénégalais de la diaspora dont leur enfant ou entourage ont un besoin réel d’apprendre le wolof pour communiquer sereinement avec leur proche et famille au Sénégal. \n Salaire : entre 0 FCFA à 250 000 FCFA / vidéo \n Une prestation de services de qualité attendue et un perspective d’évolution de carrière professionnelle intéressante qui sera proposé aux meilleurs créateurs de notre application éducative. \n Ce qu’on attend de vous : Sérieux, discipline, rigueur et ambitieux. \n Adresse de candidature: tvs1pro@gmail.com \n Bonne Chance à tous et à toutes. \n Voir aussi : Modèles de CV Word gratuits.",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "250 000 FCFA",
+   "salaire_min": 250000,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "tvs1pro@gmail.com"
+   ],
+   "telephones": [],
+   "score": 66,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office, montage vidéo",
+    "Prestation / mission",
+    "Salaire indiqué : 250 000 FCFA",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
+   "exclu": null
+  },
+  {
    "id": "82fa7863ff32",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/epices-du-maroc-cite-keur-damel-cdd-agent-commercial-de-terrain/",
@@ -6626,7 +6727,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 23 jours"
+    "Publiée il y a 24 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
   },
@@ -7025,7 +7126,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 34 jours"
+    "Publiée il y a 35 jours"
    ],
    "exclu": null
   },
@@ -8140,7 +8241,7 @@
    ],
    "attention": [
     "Hors de Dakar (Sindia)",
-    "Publiée il y a 30 jours"
+    "Publiée il y a 31 jours"
    ],
    "exclu": null
   },
@@ -14293,7 +14394,7 @@
    "attention": [
     "Demande aussi des compétences en plombier",
     "Hors de Dakar (Sindia, Thiès, Sénégal .)",
-    "Publiée il y a 25 jours"
+    "Publiée il y a 26 jours"
    ],
    "exclu": null
   },
