@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-16T09:57:46Z",
+ "mis_a_jour": "2026-12-16T16:24:05Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 220
+   "nombre": 244
   },
   {
    "nom": "GoAfrica",
@@ -29,8 +29,9 @@
   {
    "nom": "Emploi.Africa",
    "site": "https://emploi.africa/sn/fr/jobs",
-   "ok": true,
-   "nombre": 100
+   "ok": false,
+   "nombre": 0,
+   "erreur": "HTTPSConnectionPool(host='emploi.africa', port=443): Max retries exceeded with url: /sn/fr/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='emploi.afr"
   },
   {
    "nom": "Concours Sénégal",
@@ -3896,6 +3897,57 @@
    "exclu": null
   },
   {
+   "id": "83e478fcc857",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-cdd-agent-customer-engagement-call-center/",
+   "titre": "Agent Customer Engagement (Call Center)",
+   "entreprise": "Sama Mbey (myAgro)",
+   "lieu": "Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Lieu : Sénégal \n Rattachement : Superviseur(e) de la fonction assignée – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n L’Agent Customer Engagement assure des interactions de qualité avec les agriculteurs tout au long de leur parcours chez myAgro : inscription, plan de paiement, suivi des paiements, service client, adoption des outils digitaux et fidélisation. Il ou elle est rattaché(e) au superviseur de sa fonction au sein du département Customer Engagement & CRM. \n Selon les besoins opérationnels, l’agent est affecté à l’une des équipes suivantes : Core Operations & Activation VE, Opérations Poultry, Planification financière & Fidélisation, ou Expérience client & Support digital. Des rotations entre fonctions sont possibles selon les priorités de la saison. \n Vos missions \n Traiter les appels entrants et sortants avec professionnalisme, présenter clairement les produits, services et campagnes de myAgro, et escalader les cas complexes. \n Appuyer les campagnes d’inscription : valider les informations des agriculteurs, confirmer les inscriptions réalisées par les équipes terrai",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
+   "cat_site": [
+    "commercial"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfejRbAYeOtlKB9A1BSJF74uGVdX4YwdsrDEol4sJNzM6bpXQ/viewform",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Traiter les appels entrants et sortants avec professionnalisme, présenter clairement les produits, services et campagnes de myAgro, et escalader les cas complexes.",
+    "Appuyer les campagnes d’inscription : valider les informations des agriculteurs, confirmer les inscriptions réalisées par les équipes terrai"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande relation client, gestion de projet",
+    "CDD"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "df043ee593e4",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/assistante-de-recherche/",
@@ -3944,57 +3996,6 @@
     "Demande création de contenus",
     "CDD",
     "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "83e478fcc857",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-cdd-agent-customer-engagement-call-center/",
-   "titre": "Agent Customer Engagement (Call Center)",
-   "entreprise": "Sama Mbey (myAgro)",
-   "lieu": "Sénégal",
-   "date": "2026-12-14",
-   "contrat": "CDD",
-   "description": "Lieu : Sénégal \n Rattachement : Superviseur(e) de la fonction assignée – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n L’Agent Customer Engagement assure des interactions de qualité avec les agriculteurs tout au long de leur parcours chez myAgro : inscription, plan de paiement, suivi des paiements, service client, adoption des outils digitaux et fidélisation. Il ou elle est rattaché(e) au superviseur de sa fonction au sein du département Customer Engagement & CRM. \n Selon les besoins opérationnels, l’agent est affecté à l’une des équipes suivantes : Core Operations & Activation VE, Opérations Poultry, Planification financière & Fidélisation, ou Expérience client & Support digital. Des rotations entre fonctions sont possibles selon les priorités de la saison. \n Vos missions \n Traiter les appels entrants et sortants avec professionnalisme, présenter clairement les produits, services et campagnes de myAgro, et escalader les cas complexes. \n Appuyer les campagnes d’inscription : valider les informations des agriculteurs, confirmer les inscriptions réalisées par les équipes terrai",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
-   "cat_site": [
-    "commercial"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-09",
-   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfejRbAYeOtlKB9A1BSJF74uGVdX4YwdsrDEol4sJNzM6bpXQ/viewform",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Traiter les appels entrants et sortants avec professionnalisme, présenter clairement les produits, services et campagnes de myAgro, et escalader les cas complexes.",
-    "Appuyer les campagnes d’inscription : valider les informations des agriculteurs, confirmer les inscriptions réalisées par les équipes terrai"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 75,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande relation client, gestion de projet",
-    "CDD"
    ],
    "attention": [],
    "exclu": null
@@ -5227,6 +5228,61 @@
    "exclu": null
   },
   {
+   "id": "e2b4d1f8712d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-assistants-de-direction-secretaires-siege-dakar-session-2026/",
+   "titre": "Assistants de Direction & Secrétaires",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement d’ Assistants de Direction / Secrétaires Administratifs (H/F) , basés au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 en Assistanat de Direction ou domaine connexe , justifiant d’au moins 2 ans d’expérience professionnelle pertinente en qualité d’Assistant(e) de direction ou d’Assistant(e) administratif(ve). \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Assistant(e) de Direction / Secrétaire Administratif(ve) (H/F) \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / Administration / Assistanat de Direction & Secrétariat \n Mission principale : Assurer l’ensemble des fonctions de secrétariat, la gestion du courrier, le suivi de l’agenda, l’accueil des visiteurs et l’assistance administrative pour le compte d’un ou de plusieurs responsables. \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+2 à Bac+4 ( Assistanat de Direction, Secrétariat de Direction, Gestion Administrative ou domaine connexe ). \n Expérience requise : 2 ans minimum d’expérience professionnelle pertinente en assistanat de direction ou secrétariat. \n Atout apprécié : La maîtrise de la langue anglaise constituera un avantage significatif. \n Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce soit). \n ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "la BCEAO à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 en Assistanat de Di"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+2 à Bac+4 ( Assistanat de Direction, Secrétariat de Direction, Gestion Administrative ou domaine connexe ).",
+    "Expérience requise : 2 ans minimum d’expérience professionnelle pertinente en assistanat de direction ou secrétariat.",
+    "Atout apprécié : La maîtrise de la langue anglaise constituera un avantage significatif.",
+    "Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce soit)."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (secretaire)",
+    "Demande gestion administrative",
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Demande de payer des frais : prudence, arnaque possible"
+  },
+  {
    "id": "31aad3cc92ca",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-leader-interim-agent-daccueil-polyvalent-medical-clinique-cheikh-al-maktoum-keur-massar-session-2026/",
@@ -5930,6 +5986,54 @@
    "exclu": null
   },
   {
+   "id": "6730609e88a2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/cheffe-de-projet-senegal-programme-market-dynamics/",
+   "titre": "Chef(fe) de projet Sénégal (Programme Market Dynamics)",
+   "entreprise": "Path",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Responsable principal(e) de programme – Chef(fe) de projet Sénégal (Programme Market Dynamics) \n Date limite de candidature : 8 janvier 2027. \n PATH est une organisation mondiale à but non lucratif qui fait progresser les innovations en matière de santé au bénéfice des populations qui en ont le plus besoin. Forte de 50 ans d’expérience, d’une équipe internationale d’experts et de partenariats de confiance dans plus de 70 pays, PATH transforme chaque année les avancées scientifiques en solutions concrètes pour améliorer la santé de millions de personnes. \n Innovations for Enhanced Access to Oxygen (INNOVATE) est une initiative mondiale de quatre ans visant à lever les principaux obstacles à l’accès à l’oxygène. Elle ambitionne d’accélérer le développement de technologies prometteuses de production et de distribution de l’oxygène par canalisation, ainsi que de modèles économiques innovants pour l’exploitation et la maintenance de ces technologies. \n En étroite collaboration avec des partenaires locaux et internationaux, INNOVATE vise à : \n Accroître l’accès à une oxygénothérapie sûre, fiable et de haute qualité, grâce à une combinaison adaptée de solutions d’approvisionnement en oxygène tenant compte des capacités et des besoins locaux ; \n Créer les conditions nécessaires à la mise en place de modèles durables de distribution d’oxygène ; \n Favoriser des partenariats inclusifs et axés sur la demande en faveur de l’innovation. \n Une autre initiative multipays, actuellement envisagée, vise à améliorer l’accès fiable à des produits de santé maternelle et néonatale (SMN) abordables et répondant aux normes de qualité, en renforçant les systèmes nationaux qui garantissent leur disponibilité. \n En étroite collaboration avec les gouvernements, les acteurs locaux et les partenaires",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter path.wd1.myworkdayjobs.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-08",
+   "lien_postuler": "https://path.wd1.myworkdayjobs.com/en-US/External/job/Senegal-Dakar-Country-Program-Office/Market-Dynamics-Program--Senegal-Lead_JR2955",
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "dbf8ba4c8093",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/dourouss-teletravail-prestation-de-services-freelance-content-creator/",
@@ -6302,13 +6406,64 @@
    "exclu": null
   },
   {
+   "id": "7633a80ab589",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-en-gestion-immobiliere-real-estate-intern/",
+   "titre": "Stagiaire en gestion immobilière (Real Estate Intern)",
+   "entreprise": "Helios Towers",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "Stage",
+   "description": "Présentation \n Nous sommes une entreprise indépendante de premier plan spécialisée dans les infrastructures de télécommunications, disposant de l’un des portefeuilles de tours de télécommunications les plus étendus en Afrique et au Moyen-Orient. \n Notre modèle économique repose sur le partage des infrastructures de télécommunications. Il permet aux opérateurs de réseaux mobiles (ORM) de fournir des services de connectivité mobile plus rapidement, de manière plus fiable, à moindre coût et avec une empreinte carbone réduite. \n Cette approche contribue à l’expansion et à l’amélioration de la qualité de la connectivité mobile, favorisant ainsi le développement durable sur nos marchés. \n Nos activités \n Nous construisons, acquérons, louons et exploitons des tours de télécommunications capables d’accueillir plusieurs locataires et de répondre à leurs besoins en matière d’alimentation électrique. \n Nos clients sont principalement de grands opérateurs de réseaux mobiles (ORM). Nous intervenons sur neuf marchés à forte croissance : huit en Afrique et un au Moyen-Orient, à Oman. \n Notre raison d’être, notre mission et notre stratégie de développement durable reposent sur trois valeurs fondamentales : l’intégrité, le partenariat et l’excellence. \n Présentation du poste \n En tant que Stagiaire en gestion immobilière, vous apporterez votre soutien à l’équipe chargée de la gestion immobilière dans le suivi des relations avec les propriétaires et l’administration des contrats de location. \n Vous contribuerez à la fiabilité des dossiers, au suivi des demandes et réclamations des propriétaires, ainsi qu’au contrôle des échéances de paiement des loyers et de la documentation fiscale liée aux contrats de location. \n Localisation \n Le poste est basé à Dakar, au Sénégal. \n Principales respo",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.heliostowers.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://careers.heliostowers.com/job/Dakar-Property-Intern/1466305233/",
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "admin"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": null
+  },
+  {
    "id": "e8cfe93e9133",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-technico-commercial-en-semences-maraicheres/",
    "titre": "Technico-commercial en Semences Maraîchères",
    "entreprise": "Téranga Semences",
    "lieu": "Thiès, Sénégal",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "contrat": "CDD",
    "description": "Téranga Semences recrute un Technico-Commercial en Semences Maraîchères (H/F) \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du développement de ses activités commerciales au Sénégal, Téranga Semences recherche un Technico-commercial spécialisé en semences maraîchères. \n Nous recherchons avant tout un candidat ayant un véritable tempérament commercial, capable de prospecter, convaincre, négocier et développer un portefeuille de clients. \n La connaissance technique des semences maraîchères est indispensable, mais la capacité à vendre, à développer le chiffre d’affaires et à atteindre des objectifs commerciaux constituera le principal critère de sélection. \n 1. Missions principales \n Sous la responsabilité de la direction commerciale, le Technico-commercial aura notamment pour missions de : \n Prospecter et développer de nouveaux clients sur le marché sénégalais. \n Commercialiser les semences maraîchères auprès des producteurs, distributeurs et revendeurs. \n Développer et fidéliser un portefeuille de clients. \n Animer et développer un réseau de revendeurs. \n Organiser des tournées commerciales dans les différentes régions du Sénégal. \n Présenter les variétés de semences et convaincre les clients de leurs avantages. \n Conseiller techniquement les producteurs sur le choix des variétés et les conditions de culture. \n Assurer le suivi commercial des clients et des prospects. \n Négocier et conclure les ventes. \n Suivre les encaissements et contribuer à la qualité du recouvrement. \n Assurer une veille sur les besoins du marché et les actions de la concurrence. \n Rendre compte régulièrement de ses activités commerciales. \n Atteindre les objectifs de chiffre d’affaires et de développement commercial qui lui seront fixés. \n 2. Profil et qualifications recherchés \n Le candidat d",
    "postuler": "",
@@ -6996,6 +7151,61 @@
    ],
    "attention": [
     "Publiée il y a 30 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "fd2ac4879cf8",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/cabinet-daudit-dexpertise-comptable-et-de-formation-ecg-segenal-cite-keur-gorgui-dakar-cdd-offre-demploi-business-developer-h-f/",
+   "titre": "Business Developer",
+   "entreprise": "Cabinet d'audit, d'expertise comptable et de formation ECG Ségenal",
+   "lieu": "Cité Keur Gorgui, Dakar",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "ECG Sénégal recrute ! \n Dans le cadre du développement de ses activités, le cabinet ECG Sénégal, spécialisé dans les domaines de l’expertise comptable, de l’audit, du conseil, de la fiscalité et de la formation, recherche un(e) Business Developer pour renforcer ses équipes à Dakar. \n Principales responsabilités \n Rattaché(e) à la Direction Générale, le/la Business Developer aura pour principales missions : \n Développement et prospection \n identifier et prospecter de nouveaux clients (entreprises, institutions, ONG, projets et organismes publics); \n développer et fidéliser un portefeuille de clients et de partenaires; \n présenter les offres et services du cabinet auprès des prospects et clients; \n organiser et conduire des rendez-vous clients et prospects; \n identifier les besoins des prospects et proposer des solutions adaptées \n participer aux négociations et contribuer à la conclusion de nouveaux contrats. \n Veille concurrentielle et réponses aux appels d’offres \n analyse du marché et veille active des opportunités (appels d’offres et avis de manifestation d’intérêt); \n identifier et analyser les opportunités de marchés correspondant aux domaines d’intervention du cabinet; \n participer à la préparation des offres techniques et financières ainsi qu’à la constitution des dossiers de candidature; \n assurer le suivi des soumissions et des opportunités en cours; \n gerer l’image et la communication du Cabinet; \n développer des partenariats stratégiques pour favoriser l’accès à de nouveaux marchés. \n Suivi et reporting \n assurer le suivi régulier des prospects et des clients; \n mettre à jour la base de données prospects et les outils de suivi; \n roduire des rapports périodiques sur les activités de développement; \n suivre les objectifs et indicateurs de performance. \n Profil",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Rattaché(e) à la Direction Générale, le/la Business Developer aura pour principales missions :",
+    "Développement et prospection",
+    "identifier et prospecter de nouveaux clients (entreprises, institutions, ONG, projets et organismes publics);",
+    "développer et fidéliser un portefeuille de clients et de partenaires;",
+    "présenter les offres et services du cabinet auprès des prospects et clients;",
+    "rganiser et conduire des rendez-vous clients et prospects;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 70,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (business developer)",
+    "Demande prospection",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en developer"
    ],
    "exclu": null
   },
@@ -8349,6 +8559,133 @@
    "exclu": null
   },
   {
+   "id": "9e5b887dee74",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/04-assistants-de-direction/",
+   "titre": "(04) Assistants de direction",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Mission \n Assurer des fonctions de secrétariat pour le compte d’un ou de plusieurs responsables. \n Responsabilités du poste \n Filtre et oriente les appels téléphoniques pour le compte du responsable assisté ; \n Prend les messages et s’assure de leur bonne réception par les destinataires ; \n Reçoit, enregistre et fait distribuer à temps le courrier «arrivée» et le courrier «départ» ; \n Saisit et/ou met en forme des documents ; \n Classe le courrier (version électronique et version papier) ; \n Archive le courrier (version électronique et version papier) ; \n Constitue, pour le responsable assisté, le dossier relatif aux réunions auxquelles il doit participer ; \n Gère l’agenda du responsable assisté ; \n Accueille les visiteurs du responsable assisté ; \n Fournit les renseignements de premier niveau à des interlocuteurs internes ou externes ; \n Saisit les demandes de congés et les intérims dans l’application CACTUS ; \n Saisit les demandes de missions dans l’application PALMIER ; \n Gère les fournitures de bureau (approvisionnement des agents et reconstitution du stock). \n Critères d’éligibilité \n Etre ressortissant d’un Etat membre de l’UMOA ; \n Jouir de ses droits civiques et être de bonne moralité ; \n Etre âgé de 18 ans au moins et de 40 ans au plus. \n Profil requis \n Être titulaire d’un diplôme de niveau BAC + 2 à 4 en Assistanat de direction ou domaine connexe ; \n Avoir au minimum 2 ans d’expériences professionnelles pertinentes en qualité d’Assistant(e) de direction ou d’Assistant(e) administrative ; \n Une maîtrise de la langue anglaise serait un atout. \n Pour postuler, les candidats doivent produire un curriculum vitae (CV) indiquant notamment : \n la date de naissance ; \n la nationalité ; \n le lieu de résidence (pays et ville) ; \n les périodes exactes des expériences prof",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1969-58",
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "t reconstitution du stock).   Critères d’éligibilité   Etre ressortissant d’un Etat membre de l’UMOA ;   Jouir de ses droits civiques et être de bonne moralité ;   Etre â"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer des fonctions de secrétariat pour le compte d’un ou de plusieurs responsables.",
+    "Filtre et oriente les appels téléphoniques pour le compte du responsable assisté ;",
+    "Prend les messages et s’assure de leur bonne réception par les destinataires ;",
+    "Reçoit, enregistre et fait distribuer à temps le courrier «arrivée» et le courrier «départ» ;",
+    "Saisit et/ou met en forme des documents ;",
+    "Classe le courrier (version électronique et version papier) ;"
+   ],
+   "competences": [
+    "Etre ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Etre âgé de 18 ans au moins et de 40 ans au plus.",
+    "Être titulaire d’un diplôme de niveau BAC + 2 à 4 en Assistanat de direction ou domaine connexe ;",
+    "Avoir au minimum 2 ans d’expériences professionnelles pertinentes en qualité d’Assistant(e) de direction ou d’Assistant(e) administrative ;",
+    "Une maîtrise de la langue anglaise serait un atout."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 66,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "2 ans d'expérience demandés",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "0f5a85cd1232",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/charge-de-communication-institutionnelle-et-medias/",
+   "titre": "(02) Chargés de communication institutionnelle et médias",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-15",
+   "contrat": "CDI",
+   "description": "Mission \n Mettre en œuvre la politique de communication externe notamment à travers la diffusion des informations, la gestion des relations avec les médias et la gestion des actions de parrainage et de mécénat. \n Localisation \nSiège de la BCEAO à Dakar (Sénégal) \n Nombre de poste(s) : 02 \n Responsabilités du poste \n Assure la veille médias et élabore la revue de presse quotidienne ; \n Contribue à la conception des stratégies de communication et des plans-médias ; \n Contribue à la mise en œuvre du système d’identité visuelle de la BCEAO ; \n Contribue à la mise à jour quotidienne du site web (Collecte des données, vérification des enregistrements, suppléance du webmaster, etc.) ; \n Contrôle l’exécution des plannings d’agences dans le cadre des campagnes de communication ; \n Diffuse les informations et messages de la Banque Centrale (Communiqués, avis, annonces, etc.) auprès des destinataires identifiés (médias, partenaires institutionnels, public, etc.) ; \n Gère les relations avec les prestataires (agences de communication, diffuseurs, Opérateurs de PAO et techniciens de prises de vues, etc.) ; \n Met à jour le fichier de presse et gère les relations avec les journalistes (contacts téléphoniques, rencontres, remise des étrennes, etc.) ; \n Organise la participation des médias aux manifestations de la Banque Centrale (gestion des invitations, élaboration des dossiers de presse, mise en place des dispositifs techniques, etc.) ; \n Traite les demandes de parrainage et correspondances diverses(Fiches, notes internes, lettres, etc.) ; \n Élabore les supports de communication médias et grand public (supports audiovisuels, plaquettes, affiches, calendriers, visuels événementiels, etc.). \n Critères d’éligibilité \n Etre ressortissant d’un Etat membre de l’UMOA ; \n Jouir de ses droits ",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1984-73",
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "suels événementiels, etc.).   Critères d’éligibilité   Etre ressortissant d’un Etat membre de l’UMOA ;   Jouir de ses droits"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Mettre en œuvre la politique de communication externe notamment à travers la diffusion des informations, la gestion des relations avec les médias et la gestion des actions de pa…",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal)",
+    "Nombre de poste(s) : 02",
+    "Assure la veille médias et élabore la revue de presse quotidienne ;",
+    "Contribue à la conception des stratégies de communication et des plans-médias ;"
+   ],
+   "competences": [
+    "Etre ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 66,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande création de contenus",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
    "id": "76c9a6ed6da4",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/tvs1-teranga-dakar-prestation-de-services-createur-ugc-pour-une-application-mobile-educative/",
@@ -9375,7 +9712,7 @@
    "titre": "Superviseur(e) Call Center",
    "entreprise": "Sama Mbey (myAgro)",
    "lieu": "Sénégal",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "contrat": "CDD",
    "description": "Lieu : Sénégal \n Rattachement : Call Center Operations Lead – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n Rattaché(e) au Call Center Operations Lead, le ou la Superviseur(e) Call Center manage une équipe d’environ 15 conseillers clients qui accompagnent les agriculteurs myAgro par téléphone : inscription, paiements, service client et fidélisation. \n Vous êtes responsable de la performance de votre équipe, de la qualité des appels et de la continuité de la production. Vous participez au recrutement et à la formation des agents, puis vous les suivez au quotidien par le coaching, l’écoute d’appels et l’analyse des indicateurs. \n Vos missions \n Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité. \n Vous assurer du respect des processus, des scripts et des normes qualité de myAgro. \n Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable. \n Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu",
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
@@ -9666,6 +10003,60 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "f03ba9a59d5f",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/agent-technico-commercial-de-terrain_e_165041.html",
+   "titre": "Agent Technico-Commercial de Terrain",
+   "entreprise": "myagro",
+   "lieu": "Thies, Sénégal",
+   "date": "2026-11-24",
+   "contrat": "",
+   "description": "Agent de Terrain — Adoption Digitale et Engagement des Producteurs\nLieu : Sénégal — zones rurales d'intervention myAgro\nSupérieur hiérarchique : Superviseur de Terrain\nÀ propos du poste\nAvec le passage à SamaMbey 3.0, le rôle des équipes de terrain change. Il ne s'agit plus seulement de fournir un service aux producteurs, mais de les aider à utiliser eux-mêmes les outils digitaux de myAgro, en toute confiance.\nL'Agent de Terrain est le représentant principal de myAgro dans les communautés rurales. Il/elle travaille avec les producteurs en milieu rural.\nL'objectif : \naider les producteurs à adopter les outils digitaux de myAgro (Mobile Money, WhatsApp, auto-inscription) à travers des expériences simples et fiables. Le succès ne se mesure plus seulement au nombre d'inscriptions, mais à la capacité des producteurs à devenir autonomes.\n L'Agent de Terrain travaille sous la responsabilité du Superviseur de Terrain, en lien avec le Centre d'Appel et le Back Office\nVos missions\n-Promouvoir les offres Sama Mbey et atteindre les objectifs commerciaux\n-Présenter et promouvoir activement les offres et packages SamaMbey (semences, engrais, formations) auprès des producteurs, en adaptant l'argumentaire aux besoins de chaque exploitation.\n-\nAtteindre les objectifs commerciaux fixés pour sa zone \n: nombre de producteurs inscrits, montants épargnés et collectés, taux de renouvellement des producteurs d'une campagne à l'autre.\n-Relancer les producteurs inscrits pour encourager la régularité des paiements (en autonomie via Mobile Money) et la complétion de leurs plans d'épargne avant les échéances de la campagne.\n-Identifier et prospecter de nouveaux producteurs et de nouveaux villages à fort potentiel, en coordination avec le Superviseur de Terrain.\n-Proposer aux producteurs existants d",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-23",
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Promouvoir les offres Sama Mbey et atteindre les objectifs commerciaux",
+    "Présenter et promouvoir activement les offres et packages SamaMbey (semences, engrais, formations) auprès des producteurs, en adaptant l'argumentaire aux besoins de chaque explo…",
+    "Atteindre les objectifs commerciaux fixés pour sa zone",
+    ": nombre de producteurs inscrits, montants épargnés et collectés, taux de renouvellement des producteurs d'une campagne à l'autre.",
+    "Relancer les producteurs inscrits pour encourager la régularité des paiements (en autonomie via Mobile Money) et la complétion de leurs plans d'épargne avant les échéances de la…",
+    "Identifier et prospecter de nouveaux producteurs et de nouveaux villages à fort potentiel, en coordination avec le Superviseur de Terrain."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 64,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion de projet"
+   ],
+   "attention": [
+    "Hors de Dakar (Thies, Sénégal)",
+    "Publiée il y a 22 jours"
+   ],
+   "exclu": null
   },
   {
    "id": "ff25804f67aa",
@@ -10367,6 +10758,59 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "7b67b32c228d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-02-charges-de-communication-relations-medias-siege-dakar-session-2026/",
+   "titre": "02 Chargés de Communication & Relations Médias",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement de deux (02) Chargés de Communication et Relations Médias (H/F) , basés au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Communication, Journalisme ou Relations Publiques , justifiant d’au moins 2 ans d’expérience professionnelle en communication institutionnelle et relations presse. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Chargé(e) de Communication & Relations Médias (H/F) \n Nombre de postes à pourvoir : 02 postes \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / Finance / Communication Institutionnelle & Relations Presse \n Mission principale : Mettre en œuvre la politique de communication externe de la Banque Centrale (diffusion d’informations, relations médias, parrainages et mécénat). \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+5 en Communication, Journalisme, Relations Publiques ou domaine connexe. \n Expérience : 2 ans minimum en communication institutionnelle / relations médias (agence, administration publique ou organisation internationale). \n Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce soit). \n Date limite de candidature : Lundi 28 Décembre 2026 \n Plateforme de postulation : bceao2.tzportal.io \n Missions Principales & Responsabilités \n Sou",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-28",
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "la BCEAO à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Communication, Journalis"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+5 en Communication, Journalisme, Relations Publiques ou domaine connexe.",
+    "Expérience : 2 ans minimum en communication institutionnelle / relations médias (agence, administration publique ou organisation internationale).",
+    "Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce soit)."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 60,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Demande de payer des frais : prudence, arnaque possible"
+  },
+  {
    "id": "92040e10701b",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-amd-corporate-group-charge-daffaires-marche-entreprises-dakar-session-2026/",
@@ -10909,6 +11353,58 @@
    "exclu": "Prospection sur le terrain"
   },
   {
+   "id": "030d1a07c8c4",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/chef-de-cuisine/",
+   "titre": "Chef de cuisine",
+   "entreprise": "Ambiance Restauration Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Rejoignez une entreprise spécialisée dans la restauration collective et les services de restauration au Sénégal. \n Dans le cadre du développement de ses activités, Ambiance Restauration Sénégal renforce ses équipes et lance une campagne de recrutement pour les postes suivants : \n Gérant de site / Responsable d’exploitation \n Nous recherchons des professionnels expérimentés, organisés et impliqués, disposant d’une véritable culture de la restauration et d’une excellente connaissance des habitudes alimentaires et des goûts des consommateurs sénégalais. \n Notre activité repose principalement sur la cuisine sénégalaise et ses spécialités traditionnelles. Les préparations de cuisine internationale représentent environ 15 % de nos productions. Nous développons également une gamme de produits de snacking et des prestations de restauration diversifiées. \n Au-delà des compétences métiers, nous recherchons des collaborateurs capables d’évoluer dans un environnement structuré, de maîtriser les outils informatiques et de gestion, de piloter ou de participer à des productions organisées et de respecter rigoureusement les procédures QHSE de l’entreprise. \n Votre mission \n Vous êtes responsable de l’organisation, de la coordination et du bon fonctionnement de la cuisine. Vous garantissez la qualité gustative des préparations, la régularité des productions, le respect des fiches techniques et la bonne utilisation des ressources humaines et matérielles. \n Vos principales responsabilités \n Organiser, planifier et superviser l’ensemble de la production culinaire. \n Élaborer et renouveler les menus en tenant compte des attentes des consommateurs, des contraintes budgétaires et des objectifs de l’entreprise. \n Garantir une excellente maîtrise de la cuisine sénégalaise : thiéboudiène, yassa,",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Organiser, planifier et superviser l’ensemble de la production culinaire.",
+    "Élaborer et renouveler les menus en tenant compte des attentes des consommateurs, des contraintes budgétaires et des objectifs de l’entreprise.",
+    "Garantir une excellente maîtrise de la cuisine sénégalaise : thiéboudiène, yassa,"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 58,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "c3b0cb8b7f14",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-grand-bleu-sa-charge-gestion-equipage-marins-dakar-2026/",
@@ -11250,61 +11746,6 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
-  },
-  {
-   "id": "f03ba9a59d5f",
-   "source": "Senjob",
-   "url": "https://senjob.com/sn/jobseekers/agent-technico-commercial-de-terrain_e_165041.html",
-   "titre": "Agent Technico-Commercial de Terrain",
-   "entreprise": "",
-   "lieu": "Thies, Sénégal",
-   "date": "2026-11-24",
-   "contrat": "",
-   "description": "Agent de Terrain — Adoption Digitale et Engagement des Producteurs\nLieu : Sénégal — zones rurales d'intervention myAgro\nSupérieur hiérarchique : Superviseur de Terrain\nÀ propos du poste\nAvec le passage à SamaMbey 3.0, le rôle des équipes de terrain change. Il ne s'agit plus seulement de fournir un service aux producteurs, mais de les aider à utiliser eux-mêmes les outils digitaux de myAgro, en toute confiance.\nL'Agent de Terrain est le représentant principal de myAgro dans les communautés rurales. Il/elle travaille avec les producteurs en milieu rural.\nL'objectif : \naider les producteurs à adopter les outils digitaux de myAgro (Mobile Money, WhatsApp, auto-inscription) à travers des expériences simples et fiables. Le succès ne se mesure plus seulement au nombre d'inscriptions, mais à la capacité des producteurs à devenir autonomes.\n L'Agent de Terrain travaille sous la responsabilité du Superviseur de Terrain, en lien avec le Centre d'Appel et le Back Office\nVos missions\n-Promouvoir les offres Sama Mbey et atteindre les objectifs commerciaux\n-Présenter et promouvoir activement les offres et packages SamaMbey (semences, engrais, formations) auprès des producteurs, en adaptant l'argumentaire aux besoins de chaque exploitation.\n-\nAtteindre les objectifs commerciaux fixés pour sa zone \n: nombre de producteurs inscrits, montants épargnés et collectés, taux de renouvellement des producteurs d'une campagne à l'autre.\n-Relancer les producteurs inscrits pour encourager la régularité des paiements (en autonomie via Mobile Money) et la complétion de leurs plans d'épargne avant les échéances de la campagne.\n-Identifier et prospecter de nouveaux producteurs et de nouveaux villages à fort potentiel, en coordination avec le Superviseur de Terrain.\n-Proposer aux producteurs existants d",
-   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2026-12-23",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Promouvoir les offres Sama Mbey et atteindre les objectifs commerciaux",
-    "Présenter et promouvoir activement les offres et packages SamaMbey (semences, engrais, formations) auprès des producteurs, en adaptant l'argumentaire aux besoins de chaque explo…",
-    "Atteindre les objectifs commerciaux fixés pour sa zone",
-    ": nombre de producteurs inscrits, montants épargnés et collectés, taux de renouvellement des producteurs d'une campagne à l'autre.",
-    "Relancer les producteurs inscrits pour encourager la régularité des paiements (en autonomie via Mobile Money) et la complétion de leurs plans d'épargne avant les échéances de la…",
-    "Identifier et prospecter de nouveaux producteurs et de nouveaux villages à fort potentiel, en coordination avec le Superviseur de Terrain."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 58,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande gestion de projet"
-   ],
-   "attention": [
-    "Hors de Dakar (Thies, Sénégal)",
-    "Publiée il y a 22 jours",
-    "Recruteur non précisé"
-   ],
-   "exclu": null
   },
   {
    "id": "f76252dff18a",
@@ -11925,6 +12366,59 @@
     "Hors de Dakar (Sindia)",
     "Publiée il y a 33 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "ea090115c0b8",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/cuisinier-2/",
+   "titre": "Cuisinier",
+   "entreprise": "Ambiance Restauration Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Rejoignez une entreprise spécialisée dans la restauration collective et les services de restauration au Sénégal. \n Dans le cadre du développement de ses activités, Ambiance Restauration Sénégal renforce ses équipes et lance une campagne de recrutement pour les postes suivants : \n Cuisinier. \n Nous recherchons des professionnels expérimentés, organisés et impliqués, disposant d’une véritable culture de la restauration et d’une excellente connaissance des habitudes alimentaires et des goûts des consommateurs sénégalais. \n Notre activité repose principalement sur la cuisine sénégalaise et ses spécialités traditionnelles. Les préparations de cuisine internationale représentent environ 15 % de nos productions. Nous développons également une gamme de produits de snacking et des prestations de restauration diversifiées. \n Au-delà des compétences métiers, nous recherchons des collaborateurs capables d’évoluer dans un environnement structuré, de maîtriser les outils informatiques et de gestion, de piloter ou de participer à des productions organisées et de respecter rigoureusement les procédures QHSE de l’entreprise. \n Votre mission \n Vous participez à la préparation et à la réalisation des productions culinaires de l’entreprise, dans le respect des recettes, des fiches techniques, des programmes de production et des exigences de qualité. \n Vous contribuez à la préparation des plats sénégalais, des préparations internationales et des produits de snacking. \n Vos principales responsabilités \n Réaliser les préparations culinaires selon les programmes de production. \n Maîtriser les techniques de préparation et de cuisson des plats traditionnels sénégalais. \n Préparer les plats à base de riz, de poisson, de viande, de volaille, de légumes et de sauces traditionnelles. \n Réaliser des ",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réaliser les préparations culinaires selon les programmes de production.",
+    "Maîtriser les techniques de préparation et de cuisson des plats traditionnels sénégalais.",
+    "Préparer les plats à base de riz, de poisson, de viande, de volaille, de légumes et de sauces traditionnelles.",
+    "Réaliser des"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 55,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -12662,6 +13156,59 @@
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
    ],
+   "exclu": null
+  },
+  {
+   "id": "29cada3df7c9",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-cofina-senegal-caissiere-departement-des-operations-session-2026/",
+   "titre": "Caissier(e)",
+   "entreprise": "COFINA Sénégal",
+   "lieu": "Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "Le Groupe COFINA , institution financière panafricaine spécialisée dans la mésofinance et les services financiers transactionnels, recrute un(e) Caissier(e) pour sa filiale COFINA Sénégal au sein du département des Opérations. \n Implantée depuis 2014 et comptant aujourd’hui plus de 420 collaborateurs répartis dans 21 agences, COFINA Sénégal accompagne les PME, les professionnels et les particuliers en facilitant leur accès à des services financiers inclusifs. Ce recrutement en Contrat à Durée Indéterminée (CDI) s’adresse à des professionnels titulaires d’un Bac+2 ou Bac+3 justifiant d’une première expérience de 1 à 3 ans dans les opérations de caisse, le guichet ou la relation client bancaire. \n Fiche Synthétique de l’Offre \n Institution / Employeur : COFINA Sénégal (Groupe COFINA) \n Intitulé du poste : Caissier(e) (H/F) \n Département : Opérations \n Lieu d’affectation : Sénégal (Réseau d’agences) \n Type de contrat : CDI (Contrat à Durée Indéterminée) \n Secteur d’activité : Banque / Mésofinance / Finance Inclusive & Service Transactionnel \n Supérieur hiérarchique : Superviseur Clientèle \n Date de publication : 14 Décembre 2026 \n Date limite de candidature : Lundi 21 Décembre 2026 \n Modalités de candidature : Envoi du CV et de la lettre de motivation par e-mail à : recrutement_senegal@cofinacorp.com en indiquant l’objet exact « Caissier(e) » . \n Missions Principales & Responsabilités \n Sous la responsabilité directe du Superviseur Clientèle, le/la Caissier(e) aura pour missions principales : \n Exécution des Opérations de Caisse : \n Effectuer les encaissements, les décaissements et toutes les autres opérations de caisse autorisées. \n Vérifier la conformité des pièces justificatives, des identités et des autorisations préalables avant d’exécuter chaque transaction. \n Enregi",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-21",
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la responsabilité directe du Superviseur Clientèle, le/la Caissier(e) aura pour missions principales :",
+    "Exécution des Opérations de Caisse :",
+    "Effectuer les encaissements, les décaissements et toutes les autres opérations de caisse autorisées.",
+    "Vérifier la conformité des pièces justificatives, des identités et des autorisations préalables avant d’exécuter chaque transaction."
+   ],
+   "competences": [],
+   "emails": [
+    "recrutement_senegal@cofinacorp.com"
+   ],
+   "telephones": [],
+   "score": 53,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande relation client",
+    "Ouvert aux débutants",
+    "CDI"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -13940,6 +14487,57 @@
    "exclu": null
   },
   {
+   "id": "d4969e8a8a7e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/charge-de-systeme-dinformation-metier/",
+   "titre": "Chargé de système d’information métier",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Mission \n Piloter l’alignement du système d’information métier sur les orientations stratégiques et les processus métiers, contribuer à la gouvernance et au pilotage des projets informatiques, accompagner les structures métiers dans l’expression et la prise en charge de leurs besoins et veiller à la cohérence, à la qualité et à la performance des solutions du périmètre concerné. \n Localisation \nSiège de la BCEAO à Dakar (Sénégal). \n Nombre de poste(s) : 01 \n Responsabilités \n Pilotage et gouvernance des projets (Bureau de gestion de projets) : contribuer au suivi du portefeuille de projets, à la planification, au suivi des délais, charges, risques et jalons, à la préparation des instances de gouvernance (Comité de Stratégie Informatique) et au suivi de leurs décisions. \n Reporting et tableaux de bord : élaborer les tableaux de bord, consolider les indicateurs de performance (KPI), analyser les écarts et produire les rapports de suivi destinés à la hiérarchie. \n Assistance à la maîtrise d’ouvrage : analyser les besoins métiers, contribuer aux études de faisabilité, évaluer les notes d’orientation et accompagner les structures métiers dans la conduite de leurs projets. \n Gestion et évolution du SI métier : proposer des améliorations des processus et des solutions applicatives, anticiper les impacts des changements et assurer le suivi des évolutions du système d’information. \n Méthodologie et qualité : contribuer à l’amélioration du cadre de conduite des projets, à l’actualisation des procédures et supports méthodologiques, au suivi de la documentation et au contrôle de la qualité des livrables. \n Coordination et suivi opérationnel : faciliter les échanges entre les métiers et les équipes techniques, participer à la validation des solutions, au suivi des recommandations de",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1982-84",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter l’alignement du système d’information métier sur les orientations stratégiques et les processus métiers, contribuer à la gouvernance et au pilotage des projets informati…",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal).",
+    "Nombre de poste(s) : 01",
+    "Pilotage et gouvernance des projets (Bureau de gestion de projets) : contribuer au suivi du portefeuille de projets, à la planification, au suivi des délais, charges, risques et…",
+    "Reporting et tableaux de bord : élaborer les tableaux de bord, consolider les indicateurs de performance (KPI), analyser les écarts et produire les rapports de suivi destinés à…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "61873235e6c0",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/consultant-analyse-des-politiques-educatives",
@@ -14465,6 +15063,50 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "fd97a9bd4b36",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/consultante-pour-la-rationalisation-du-systeme-dinformation-sanitaire/",
+   "titre": "Consultant(e) pour la rationalisation du Système d’Information Sanitaire",
+   "entreprise": "Path",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Contexte et justification de la mission \n Le projet « Sustainable Integrated Data System » (SIDaS) soutient le Ghana, le Sénégal et la Zambie dans le renforcement des systèmes intégrés de surveillance des maladies et d’information sanitaire pour les programmes de lutte contre le VIH, la tuberculose et le paludisme (HTM), dans le cadre du 8e cycle de subventions du Fonds mondial (GC8). Au Sénégal, le projet concentre désormais son appui sur l’ensemble des maladies et des programmes de santé dont les outils de collecte de données sont hébergés dans le DHIS2 national, les programmes HTM restant prioritaires. \n Lors des discussions préliminaires, la DSISS, le PNLP, le PNLT, le CNLS et la Division de la surveillance et de la riposte vaccinale (DSRV) ont chacun, indépendamment, identifié le volume de données, la surcharge d’indicateurs et la duplication de la collecte (papier et électronique) comme une contrainte majeure pour le système national d’information sanitaire. \n La DSISS a intégré la rationalisation des éléments de données et des outils de notification dans chacune de ses trois priorités d’intégration et s’est déclarée ouverte à une participation plus large et multiprogramme à cet exercice. \n PATH et le Fonds mondial ont convenu avec la DSISS et les programmes de lutte contre la maladie que ce processus devait être priorisé et soutenu au plus vite. Cette mission consiste à recruter un consultant pour accompagner la DSISS et les programmes dans la conception et la mise en œuvre d’un processus structuré de rationalisation des données et des indicateurs, conforme au principe de « collecte unique, utilisation multiple » et en étroite coordination avec les efforts d’interopérabilité en cours au Sénégal. \n Objectifs et responsabilités principales \n Sous la supervision dir",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter path.wd1.myworkdayjobs.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://path.wd1.myworkdayjobs.com/en-US/External/job/Senegal-Dakar-Country-Program-Office/Consultant-e--pour-la-rationalisation-du-Systme-d-Information-Sanitaire_JR3016",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "4b295b156690",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/consultant-analyste-des-politiques-educatives/",
@@ -14829,6 +15471,162 @@
    "exclu": null
   },
   {
+   "id": "60be01b60256",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-patisserie/",
+   "titre": "Responsable pâtisserie",
+   "entreprise": "Ambiance Restauration Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Rejoignez une entreprise spécialisée dans la restauration collective et les services de restauration au Sénégal. \n Dans le cadre du développement de ses activités, Ambiance Restauration Sénégal renforce ses équipes et lance une campagne de recrutement pour les postes suivants : \n Responsable pâtisserie. \n Nous recherchons des professionnels expérimentés, organisés et impliqués, disposant d’une véritable culture de la restauration et d’une excellente connaissance des habitudes alimentaires et des goûts des consommateurs sénégalais. \n Notre activité repose principalement sur la cuisine sénégalaise et ses spécialités traditionnelles. Les préparations de cuisine internationale représentent environ 15 % de nos productions. Nous développons également une gamme de produits de snacking et des prestations de restauration diversifiées. \n Au-delà des compétences métiers, nous recherchons des collaborateurs capables d’évoluer dans un environnement structuré, de maîtriser les outils informatiques et de gestion, de piloter ou de participer à des productions organisées et de respecter rigoureusement les procédures QHSE de l’entreprise. \n Votre mission \n Vous êtes responsable de l’organisation et de la réalisation des productions de pâtisserie, viennoiserie, desserts et produits sucrés. Vous assurez la qualité, la régularité et la rentabilité des fabrications, tout en participant au développement de nouvelles gammes de produits. \n Vos principales responsabilités \n Organiser et planifier les productions de pâtisserie en fonction des besoins, des commandes et des programmes de fabrication. \n Maîtriser les techniques de pâtisserie traditionnelle et moderne. \n Réaliser et superviser la fabrication de gâteaux, tartes, cakes, viennoiseries, biscuits, entremets, crèmes, desserts et autres pré",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Organiser et planifier les productions de pâtisserie en fonction des besoins, des commandes et des programmes de fabrication.",
+    "Maîtriser les techniques de pâtisserie traditionnelle et moderne.",
+    "Réaliser et superviser la fabrication de gâteaux, tartes, cakes, viennoiseries, biscuits, entremets, crèmes, desserts et autres pré"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "b066aef34b33",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/ambiance-restauration-senegal-dakar-cdd-cdi-ambiance-restauration-senegal-campagne-de-recrutement-4-postes-a-pourvoir/",
+   "titre": "Gérant de site / Responsable d’exploitation",
+   "entreprise": "Ambiance Restauration Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Rejoignez une entreprise spécialisée dans la restauration collective et les services de restauration au Sénégal. \n Dans le cadre du développement de ses activités, Ambiance Restauration Sénégal renforce ses équipes et lance une campagne de recrutement pour les postes suivants : \n Gérant de site / Responsable d’exploitation \n Nous recherchons des professionnels expérimentés, organisés et impliqués, disposant d’une véritable culture de la restauration et d’une excellente connaissance des habitudes alimentaires et des goûts des consommateurs sénégalais. \n Notre activité repose principalement sur la cuisine sénégalaise et ses spécialités traditionnelles. Les préparations de cuisine internationale représentent environ 15 % de nos productions. Nous développons également une gamme de produits de snacking et des prestations de restauration diversifiées. \n Au-delà des compétences métiers, nous recherchons des collaborateurs capables d’évoluer dans un environnement structuré, de maîtriser les outils informatiques et de gestion, de piloter ou de participer à des productions organisées et de respecter rigoureusement les procédures QHSE de l’entreprise. \n Votre mission \n Véritable responsable opérationnel de votre site, vous assurez le pilotage global de son activité et veillez à sa performance économique, commerciale, humaine et qualitative. \n Vous êtes responsable du bon fonctionnement du centre de profit, de la satisfaction des clients, de l’organisation des équipes et de l’application des procédures et standards de l’entreprise. \n Vous travaillez en étroite collaboration avec la Direction des Opérations et les différents services du siège. \n Vos principales responsabilités \n Gestion économique et financière \n Piloter les résultats économiques de votre site et assurer le suivi de",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gestion économique et financière",
+    "Piloter les résultats économiques de votre site et assurer le suivi de"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "8e91f9cd0773",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ambassade-du-japon-au-senegal-consultante-externe-programme-apl-session-2027/",
+   "titre": "Consultant(e) Externe – Programme APL",
+   "entreprise": "Ambassade du Japon au Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "L’ Ambassade du Japon au Sénégal lance un appel à candidatures international pour la sélection d’un(e) Consultant(e) Individuel(le) Externe chargé(e) d’apporter un appui technique et opérationnel à la mise en œuvre du programme d’ « Assistance aux Projets Locaux contribuant à la sécurité humaine » (Programme APL) . \n Ce poste en prestation de services est basé à Dakar et couvre les interventions du gouvernement japonais dans quatre pays de la sous-région : le Sénégal , la Gambie , le Cabo Verde et la Guinée-Bissau . Il s’adresse à un(e) professionnel(le) diplômé(e) d’au moins un Bac+3 (Licence) , maîtrisant le Français et l’Anglais , et justifiant d’une solide expérience dans la coopération au développement. \n Fiche Synthétique de l’Offre \n Organisation : Ambassade du Japon au Sénégal (Couverture : Sénégal, Gambie, Cabo Verde, Guinée-Bissau) \n Intitulé de la mission : Consultant(e) Individuel(le) Externe – Programme APL (Sécurité Humaine) \n Statut contractuel : Contrat de prestation de services ( Prestataire externe indépendant ) \n Lieu de résidence obligatoire : Dakar, Sénégal ( Titre de séjour valide requis pour les candidats étrangers ) \n Durée initiale de la mission : 1er avril 2027 au 31 mars 2028 ( Renouvelable jusqu’à une durée totale maximale de 3 ans ) \n Secteur d’activité : Coopération Internationale / Aide Publique au Développement (APD) / Gestion de Projets Communautaires \n Missions principales : \n Appuyer l’identification, la formulation, l’instruction et l’évaluation des demandes de projets APL. \n Assurer le suivi de l’exécution technique et financière des projets retenus sur le terrain. \n Réaliser les évaluations ex-post et les suivis après achèvement des réalisations. \n Profil recherché : \n Diplôme : Bac+3 minimum (Licence ou équivalent universitaire). \n",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appuyer l’identification, la formulation, l’instruction et l’évaluation des demandes de projets APL.",
+    "Assurer le suivi de l’exécution technique et financière des projets retenus sur le terrain.",
+    "Réaliser les évaluations ex-post et les suivis après achèvement des réalisations."
+   ],
+   "competences": [
+    "Diplôme : Bac+3 minimum (Licence ou équivalent universitaire)."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "9ef65fb8eeba",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/coordonnateurtrice-nationale-du-projet-parec/",
@@ -14877,6 +15675,50 @@
     "Condition de nationalité à vérifier"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "afe296fc79a7",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-comptable/",
+   "titre": "Comptable",
+   "entreprise": "Téranga Semences",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-15",
+   "contrat": "CDD",
+   "description": "Téranga Semences recrute un Comptable H/F. \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du renforcement de son équipe administrative et financière, Téranga Semences recrute un Comptable pour assurer la gestion comptable quotidienne de sa structure basée à Thiès. \n 1. Missions principales \n Sous la supervision périodique de la coordination comptable du groupe, le Comptable sera chargé notamment de : \n Assurer la tenue quotidienne de la comptabilité générale. \n Effectuer la saisie et le contrôle des factures clients et fournisseurs. \n Assurer le suivi des comptes clients et fournisseurs. \n Enregistrer et suivre les opérations de caisse et de banque. \n Effectuer les rapprochements bancaires. \n Assurer le suivi des règlements et des encaissements. \n Participer au contrôle et au suivi comptable des stocks. \n Effectuer les travaux de clôture comptable périodique. \n Préparer les éléments nécessaires aux déclarations fiscales et sociales. \n Veiller au classement et à l’archivage des pièces comptables. \n Produire les états et rapports comptables demandés par la coordination. \n 2. Profil et qualifications recherchés \n Le candidat devra remplir les conditions suivantes : \n Être titulaire au minimum d’un BTS en Comptabilité et Gestion ou d’un diplôme équivalent. \n Une Licence en Comptabilité, Finance ou Gestion constituera un avantage. \n Justifier d’une expérience professionnelle de 1 à 2 ans minimum dans une entreprise commerciale ou de distribution. \n Avoir une bonne connaissance des principes de comptabilité générale. \n Être capable de tenir de manière autonome l’ensemble de la comptabilité d’une filiale. \n 3. Compétences techniques indispensables \n Le candidat devra impérativement maîtriser : \n Sage 100 Gestion commerciale : expérience pratique dans la gestion des opérati",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative, gestion de projet",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "48a8dbb01dbe",
@@ -14930,50 +15772,6 @@
     "Stage : rémunération non précisée"
    ],
    "exclu": "Métier technique hors de ton profil (ingenieur)"
-  },
-  {
-   "id": "afe296fc79a7",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-comptable/",
-   "titre": "Comptable",
-   "entreprise": "Téranga Semences",
-   "lieu": "Thiès, Sénégal",
-   "date": "2026-12-14",
-   "contrat": "CDD",
-   "description": "Téranga Semences recrute un Comptable H/F. \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du renforcement de son équipe administrative et financière, Téranga Semences recrute un Comptable pour assurer la gestion comptable quotidienne de sa structure basée à Thiès. \n 1. Missions principales \n Sous la supervision périodique de la coordination comptable du groupe, le Comptable sera chargé notamment de : \n Assurer la tenue quotidienne de la comptabilité générale. \n Effectuer la saisie et le contrôle des factures clients et fournisseurs. \n Assurer le suivi des comptes clients et fournisseurs. \n Enregistrer et suivre les opérations de caisse et de banque. \n Effectuer les rapprochements bancaires. \n Assurer le suivi des règlements et des encaissements. \n Participer au contrôle et au suivi comptable des stocks. \n Effectuer les travaux de clôture comptable périodique. \n Préparer les éléments nécessaires aux déclarations fiscales et sociales. \n Veiller au classement et à l’archivage des pièces comptables. \n Produire les états et rapports comptables demandés par la coordination. \n 2. Profil et qualifications recherchés \n Le candidat devra remplir les conditions suivantes : \n Être titulaire au minimum d’un BTS en Comptabilité et Gestion ou d’un diplôme équivalent. \n Une Licence en Comptabilité, Finance ou Gestion constituera un avantage. \n Justifier d’une expérience professionnelle de 1 à 2 ans minimum dans une entreprise commerciale ou de distribution. \n Avoir une bonne connaissance des principes de comptabilité générale. \n Être capable de tenir de manière autonome l’ensemble de la comptabilité d’une filiale. \n 3. Compétences techniques indispensables \n Le candidat devra impérativement maîtriser : \n Sage 100 Gestion commerciale : expérience pratique dans la gestion des opérati",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-09",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 47,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion administrative, gestion de projet",
-    "CDD"
-   ],
-   "attention": [
-    "Hors de Dakar (Thiès, Sénégal)"
-   ],
-   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "1198b5f055da",
@@ -15303,55 +16101,6 @@
     "Publiée il y a 30 jours"
    ],
    "exclu": null
-  },
-  {
-   "id": "9671c5679756",
-   "source": "Emploi.Africa",
-   "url": "https://emploi.africa/fr/jobs/ingenieur-etude-et-developpement-core-banking-system-hvj5",
-   "titre": "Ingénieur Etude et Développement Core Banking System",
-   "entreprise": "Profil SN",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-12",
-   "contrat": "CDI",
-   "description": "Description du poste \n Dans le cadre du renforcement de ses effectifs, une institution financière internationale lance un appel à candidatures en vue du recrutement d’un Ingénieur Etude et Développement Core Banking System (H/F) \n Finalités du poste \n Analyser les besoins du métier ; \n Concevoir de nouveaux produits bancaires paramétrables dans le CBS ; \n Préparer les documents liés aux nouveaux produits à faire passer en production ; \n Assurer le support des produits déjà existants dans le CBS. \n Principales missions \n Documenter les spécifications techniques en relation avec les divers besoins \n Recueillir les besoins métiers à travers les expressions de besoins soumises à la DSI ; \n Analyser les besoins en identifiant les problèmes, les opportunités d’amélioration et les gains d’efficacité ; \n Préparer les documents de spécification des besoins métiers intégrant les objectifs métiers, les contraintes, les hypothèses et dépendances, les parties prenantes, les cas d’utilisation et les fonctionnalités. \n Concevoir des produits bancaires paramétrables \n Concevoir ou modifier des produits bancaires conformes aux demandes du métier ; \n Valider les cas de tests avec le métier et la Direction des projets ; \n Préparer les package au terme des tests, les documenter et procéder au déploiement ; \n Corriger les package et les différents paramétrages suivant les retours des équipes support ; \n Documenter les programmes de mises en production et d’évolution en observant les procédures de gestion des changements, de déploiement et le cycle de développement des solutions internes ; \n Préparer les documents de changement interne pour validation en comité avant les mises en production. \n Assurer le support des programmes et routines en production \n Analyser et diagnostiquer les inciden",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-11",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Dans le cadre du renforcement de ses effectifs, une institution financière internationale lance un appel à candidatures en vue du recrutement d’un Ingénieur Etude et Développeme…",
-    "Finalités du poste",
-    "Analyser les besoins du métier ;",
-    "Concevoir de nouveaux produits bancaires paramétrables dans le CBS ;",
-    "Préparer les documents liés aux nouveaux produits à faire passer en production ;",
-    "Assurer le support des produits déjà existants dans le CBS."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 46,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "442097e1594f",
@@ -16306,6 +17055,52 @@
    "exclu": "Métier technique hors de ton profil (tresorier)"
   },
   {
+   "id": "c42bd19b50d7",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/conseiller-ere-en-finance-durable-2/",
+   "titre": "Conseiller.ère en finance durable",
+   "entreprise": "GIZ",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Contexte et Mission \n « Dans le monde entier, nous œuvrons à façonner un avenir décent ». Telle est la vision de la GIZ qui exprime clairement ses objectifs dans le monde entier. En tant qu’entreprise fédérale d’utilité publique, la GIZ est présente dans 120 pays et a son siège à Bonn et Eschborn. Elle soutient le gouvernement fédéral allemand dans la réalisation de ses objectifs de coopération internationale pour le développement. \n Le projet « Renforcer la finance durable au Sénégal » a pour objectif d’accompagner le gouvernement sénégalais ainsi que le secteur financier dans la transformation de leur système économique et financier vers une économie verte et juste. Il s’agit de soutenir le secteur public à construire un cadre juridique avec des politiques et des réglementations pour un système financier durable (par exemple, stratégie de finance durable, taxonomie) (composante 1), et de renforcer l’adoption de produits et de pratiques financiers durables dans le secteur financier (composante 2). Il prévoit également un conseil au secteur public et privé concernant le financement des projets durables. Le/la conseiller.ère sera déployé sur la deuxième composante du projet. \n Afin de mettre en œuvre les activités au Sénégal dans le cadre du projet mentionné ci-dessus, le projet recherche un/e conseiller/ère technique à Dakar, selon la description de poste ci-dessous. \n Vos responsabilités principales \n Soutenir les partenaires, notamment les banques, institutions de microfinances (IMF) et associations professionnelles dans le secteur financier, en ce qui concerne l’élaboration des produits « vert » et renforcement des principes de la finance durable dans leurs institutions respectives. \n Appui aux partenaires dans l’identification des procédures internes concernant l’an",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.giz-jobs.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=cf012687-1d87-4b80-a917-4f57b5abf909",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Soutenir les partenaires, notamment les banques, institutions de microfinances (IMF) et associations professionnelles dans le secteur financier, en ce qui concerne l’élaboration…",
+    "Appui aux partenaires dans l’identification des procédures internes concernant l’an"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "27b39c510366",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/consultant-2/",
@@ -16455,104 +17250,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
-   "id": "4fb280e58a00",
-   "source": "Emploi.Africa",
-   "url": "https://emploi.africa/fr/jobs/chauffeur-moto-eqsj",
-   "titre": "Chauffeur -moto",
-   "entreprise": "Saint marcel transport",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-15",
-   "contrat": "CDD",
-   "description": "Je recherche un chauffeur moto sérieux et responsable, disposant obligatoirement d’un permis de conduire. \n Conditions \n Travail : 5 jours par semaine. \n Versement : 3 500 FCFA par jour. \n Samedi : journée libre pour le chauffeur. \n Pour toute personne intéressée, merci de me contacter en privé (que par messages WhatsApp). \n Voir également : Créer votre CV Chauffeur Livreur gratuitement. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans \n Niveau d'études : Aucun prérequis \n Compétences requises \n Code de la route \n Conduite de moto \n Sens des responsabilités \n Langues demandées \n Français · Professionnel",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-14",
-   "vu_le": "2026-12-15",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "Code de la route",
-    "Conduite de moto",
-    "Sens des responsabilités",
-    "Langues demandées",
-    "Français · Professionnel"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 45,
-   "niveau": "faible",
-   "pourquoi": [
-    "Ouvert aux débutants",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (chauffeur)"
-  },
-  {
-   "id": "75eb94bcd1a4",
-   "source": "Emploi.Africa",
-   "url": "https://emploi.africa/fr/jobs/camionneurs-operateurs-dengins-b5gx",
-   "titre": "Camionneurs / Opérateurs d’Engins",
-   "entreprise": "Teranga Manpower",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-15",
-   "contrat": "CDD",
-   "description": "Dans le cadre d’un projet industriel d’envergure au Sénégal, nous recherchons plusieurs professionnels expérimentés pour des activités de maintenance et d’exploitation sur site. \n Camionneurs / Opérateurs d’Engins \n Transport et manutention de matériel \n Conduite d’engins et respect des procédures HSE \n Certification CACES ou équivalent appréciée \n Expérience minimum de 3 ans sur un poste similaire \n Site industriel au Sénégal \n Rotation : 10 jours de travail / 4 jours de repos \n Profil recherché \n Sens de la sécurité et respect des procédures HSE \n Aptitude à travailler en équipe \n Expérience en milieu industriel, minier ou forage. \n Merci d’envoyer votre CV en précisant le poste visé. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Niveau d'études : Aucun prérequis \n Compétences requises \n CACES \n Conduite d'engins \n Procédures HSE \n Transport et manutention \n Langues demandées \n Français · Professionnel",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-14",
-   "vu_le": "2026-12-15",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "Sens de la sécurité et respect des procédures HSE",
-    "Aptitude à travailler en équipe",
-    "Expérience en milieu industriel, minier ou forage.",
-    "Merci d’envoyer votre CV en précisant le poste visé.",
-    "Conduite d'engins",
-    "Procédures HSE"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 45,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
   },
   {
    "id": "7eeffaf37923",
@@ -16752,55 +17449,6 @@
    "score": 45,
    "niveau": "faible",
    "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "dddaf6002c9d",
-   "source": "Emploi.Africa",
-   "url": "https://emploi.africa/fr/jobs/operateur-gold-room-wuxc",
-   "titre": "Opérateur Gold Room",
-   "entreprise": "Galam SA",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-10",
-   "contrat": "CDD",
-   "description": "Dans le cadre du renforcement de nos équipes chez GALAM SA, nous sommes actuellement à la recherche de profils pour les postes suivants. \n Opérateur Gold Room. \n Vous êtes intéressé(e) ou connaissez des personnes susceptibles de correspondre à ces profils ? \n N’hésitez pas à transmettre votre CV . \n Merci pour vos partages et recommandations svp ! \n PS: Poste basé à Ngary, Kédougou \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans \n Compétences requises \n Fusion de l'or \n Hygiène et sécurité \n Traitement du minerai \n Langues demandées \n Français · Professionnel",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-09",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "Fusion de l'or",
-    "Hygiène et sécurité",
-    "Traitement du minerai",
-    "Langues demandées",
-    "Français · Professionnel"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 45,
-   "niveau": "faible",
-   "pourquoi": [
-    "Ouvert aux débutants",
     "CDD",
     "À Dakar ou à côté"
    ],
@@ -17346,7 +17994,7 @@
    "titre": "Magasinier",
    "entreprise": "Téranga Semences",
    "lieu": "Thiès, Sénégal",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "contrat": "CDD",
    "description": "Téranga Semences recrute un Magasinier (H/F). \n Lieu de travail : Thiès, Sénégal \n Dans le cadre du renforcement de son dispositif logistique et commercial, TERANGA SEMENCES recrute un Magasinier pour assurer la réception, le rangement, le suivi et la gestion des stocks de semences maraîchères. \n Nous recherchons une personne organisée, rigoureuse et physiquement apte à participer aux opérations courantes de manutention et de gestion du magasin. \n 1. Missions principales \n Sous la responsabilité de son supérieur hiérarchique, le Magasinier sera chargé de : \n Réceptionner les marchandises et contrôler les quantités livrées. \n Vérifier la conformité des produits reçus. \n Assurer le rangement et le classement des produits dans le magasin. \n Enregistrer et suivre les entrées et sorties de marchandises. \n Tenir à jour les fiches et tableaux de mouvements de stocks. \n Préparer les commandes des clients. \n Mettre les marchandises à disposition de la caisse pour les opérations de vente. \n Participer aux inventaires physiques périodiques. \n Signaler les écarts de stocks et les éventuelles anomalies. \n Veiller à la bonne conservation des semences et au respect des conditions de stockage. \n Assurer la propreté et la bonne organisation du magasin. \n Participer aux opérations ponctuelles de manutention et de déplacement des cartons. \n 2. Profil et qualifications recherchés \n Le candidat devra impérativement : \n Être titulaire au minimum d’un BEP en Comptabilité. \n Avoir une bonne capacité de lecture, d’écriture et de compréhension des documents. \n Justifier d’une expérience professionnelle de 1 à 2 ans minimum. \n Avoir idéalement une expérience dans un magasin de distribution, de commerce ou de produits agricoles. \n Un BAC Comptabilité ou un diplôme supérieur constituera un avantage",
    "postuler": "",
@@ -18010,6 +18658,59 @@
    ],
    "attention": [],
    "exclu": null
+  },
+  {
+   "id": "a003c2bdb3b3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-saint-marcel-transport-chauffeur-moto-dakar-senegal-session-2026/",
+   "titre": "Chauffeur Moto",
+   "entreprise": "Saint Marcel Transport",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La structure de transport Saint Marcel Transport lance un recrutement pour le poste de Chauffeur Moto / Livreur (H/F) . \n Cette opportunité s’adresse à un(e) conducteur(trice) de moto sérieux(se), ponctuel(le) et responsable, titulaire obligatoirement d’un permis de conduire valide , souhaitant exercer dans le domaine du transport et de la livraison urbaine. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Saint Marcel Transport \n Intitulé du poste : Chauffeur Moto / Conducteur de Moto (H/F) \n Lieu d’affectation : Dakar / Sénégal \n Secteur d’activité : Transport, Logistique & Service de Livraison Rapide (Tiak-Tiak) \n Conditions & Organisation du Travail : \n Rythme de travail : 5 jours par semaine (Lundi au Vendredi). \n Versement quotidien : 3 500 FCFA par jour . \n Journée de repos : Samedi libre pour le chauffeur. \n Missions principales : \n Assurer le transport et la livraison de colis, plis ou marchandises en toute sécurité. \n Veiller à l’entretien quotidien et à la propreté du deux-roues. \n Respecter scrupuleusement le code de la route, les consignes de sécurité et les délais. \n Profil recherché : \n Permis de conduire : Permis de conduire valide obligatoire ( Condition stricte et éliminatoire ). \n Qualités : Rigueur, sens des responsabilités, ponctualité, courtoisie et parfaite connaissance des artères de la région de Dakar. \n Date de publication : 16 Décembre 2026 \n Modalités de candidature : Prise de contact uniquement par message WhatsApp au : ( Merci de ne pas passer d’appels directs ). \n Missions Principales & Responsabilités \n Rattaché(e) au responsable de flotte de Saint Marcel Transport, le/la Chauffeur Moto aura pour responsabilités : \n Service de Transport & Livraison : \n Réaliser l’enlèvement et la livraison des commandes, plis et marchandises conf",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le transport et la livraison de colis, plis ou marchandises en toute sécurité.",
+    "Veiller à l’entretien quotidien et à la propreté du deux-roues.",
+    "Respecter scrupuleusement le code de la route, les consignes de sécurité et les délais.",
+    "Rattaché(e) au responsable de flotte de Saint Marcel Transport, le/la Chauffeur Moto aura pour responsabilités :",
+    "Service de Transport & Livraison :",
+    "Réaliser l’enlèvement et la livraison des commandes, plis et marchandises conf"
+   ],
+   "competences": [
+    "Permis de conduire : Permis de conduire valide obligatoire ( Condition stricte et éliminatoire ).",
+    "Qualités : Rigueur, sens des responsabilités, ponctualité, courtoisie et parfaite connaissance des artères de la région de Dakar.",
+    "Date de publication : 16 Décembre 2026",
+    "Modalités de candidature : Prise de contact uniquement par message WhatsApp au : ( Merci de ne pas passer d’appels directs )."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
   },
   {
    "id": "2ab027fd2161",
@@ -20337,7 +21038,7 @@
    "titre": "Cartographie régionale l'enseignement e des STEM en Afrique de l'Ouest",
    "entreprise": "UNESCO",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-16",
+   "date": "2026-10-17",
    "contrat": "CDI",
    "description": ">Description longue\r\nType de contrat : Consultant \n Niveau : Level 3 - Senior \n Unité : Secteur de l'éducation (ED) \n Lieu d'affectation : Dakar \n Lieu du travail : À distance \n Durée du contrat : 3 mois \n Recrutement ouvert à : Candidats externes \n Date limite de candidature (minuit, heure de UTC±0 (UTC)) : 15/11/2026 \n CONTEXTE ET JUSTIFICATION\r\nLa sous-région se répartit en deux configurations opérationnelles \n Le Bureau régional recherche un(e) consultant(e) régional(e) chargé(e) de piloter l'ensemble de cet exercice de cartographie, de l'adaptation et traduction du questionnaire à la production du rapport final de résultats. \n Description longue\r\nOBJECTIF DE LA MISSION \n Objectif global : produire une cartographie régionale de l'enseignement des STEM en Afrique de l'Ouest, alimentant une base de données comparative harmonisée entre les 15 pays couverts. \n Objectifs spécifiques \n Proposer une méthodologie de collecte de données comprenant, au minimum, pour chaque pays, une liste des institutions/personnes à consulter, un nombre minimum de réponses, un outil de collecte en ligne, les procédures de collecte et les moyens de contrôle de la qualité ; \n Traduit le questionnaire en trois versions linguistiques (français, anglais, portugais), en veillant à assurer la comparabilité des données entre les différentes versions. \n Élaborer et appliquer une méthodologie de traitement, d'analyse et de présentation des données collectées ; \n Produire un rapport préliminaire, puis un rapport final, présentant les résultats de la cartographie régionale. \n PORTÉE GÉOGRAPHIQUE ET DISPOSITIF DE MISE EN ŒUVRE\r\nLa mission couvre les 15 pays d'Afrique de l'Ouest notamment Bénin, Burkina Faso, Cabo Verde, Côte d'Ivoire, Gambie, Ghana, Guinée, Guinée-Bissau, Liberia, Mali, Niger, Nigeria, S",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -20370,9 +21071,112 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 30 jours"
+    "Publiée il y a 60 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "a7f0ff348fdc",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/scp-davocats-legalix-36-rue-victor-hugo-x-joseph-gomis-4eme-etage-dakar-senegal-stage-support-informatique/",
+   "titre": "Support informatique",
+   "entreprise": "SCP D'Avocats Legalix",
+   "lieu": "36, rue Victor Hugo x Joseph Gomis, 4ème étage Dakar - Sénégal",
+   "date": "2026-12-16",
+   "contrat": "Stage",
+   "description": "Offre de stage Support informatique \n Structure : SCP Legalix, Dakar \nDurée : 2 mois \n Missions \n Assistance aux utilisateurs (postes de travail, imprimantes, messagerie Outlook / Microsoft 365 ) \n Prise en charge et suivi des incidents \n Appui à la gestion des comptes utilisateurs \n Participation aux tâches courantes du service informatique \n Profil recherché \n Étudiant(e) ou jeune diplômé(e) en informatique, réseaux ou télécoms \n Sérieux(se), autonome et discret(e) (environnement confidentiel) \n Bon relationnel \n Conditions : stage non rémunéré, encadrement assuré, attestation de stage délivrée en fin de stage. \n Candidature : CV à envoyer à recrutement.senegal@dentons.com \nObjet : « Candidature stage IT » \n NB: Les candidatures féminines sont encouragées.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assistance aux utilisateurs (postes de travail, imprimantes, messagerie Outlook / Microsoft 365 )",
+    "Prise en charge et suivi des incidents",
+    "Appui à la gestion des comptes utilisateurs",
+    "Participation aux tâches courantes du service informatique"
+   ],
+   "competences": [
+    "Étudiant(e) ou jeune diplômé(e) en informatique, réseaux ou télécoms",
+    "Sérieux(se), autonome et discret(e) (environnement confidentiel)",
+    "Bon relationnel",
+    "Conditions : stage non rémunéré, encadrement assuré, attestation de stage délivrée en fin de stage."
+   ],
+   "emails": [
+    "recrutement.senegal@dentons.com"
+   ],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Stage non rémunéré"
+  },
+  {
+   "id": "074acadeb47c",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-elite-rh-aides-manoeuvres-ferrailleurs-et-macons-btp-senegal-session-2026/",
+   "titre": "Aides-Manœuvres, Ferrailleurs et Maçons BTP",
+   "entreprise": "Elite RH",
+   "lieu": "Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "Le cabinet de conseil en ressources humaines Elite RH recrute, pour le compte d’un client majeur opérant dans le secteur du Bâtiment et des Travaux Publics (BTP) au Sénégal , plusieurs profils ouvriers qualifiés : Aides-Manœuvres , Ferrailleurs et Maçons (H/F) . \n Ces opportunités s’adressent à des professionnels de chantier sérieux, rigoureux, disposant d’une bonne condition physique et soucieux du respect strict des règles de sécurité, souhaitant s’investir sur des projets de construction au Sénégal. \n Fiche Synthétique de l’Offre \n Cabinet Recruteur : Elite RH (pour le compte d’un client du secteur BTP) \n Intitulé des postes : \n Aides-Manœuvres (H/F) \n Ferrailleurs (H/F) \n Maçons (H/F) \n Lieu d’affectation : Dakar / Sénégal (Chantiers) \n Secteur d’activité : Bâtiment & Travaux Publics (BTP) / Construction / Génie Civil \n Missions principales : \n Aides-Manœuvres : Assister les équipes spécialisées, approvisionner le chantier en matériaux, nettoyer et préparer les zones de travail. \n Ferrailleurs : Assembler, façonner et poser les armatures métalliques pour les structures en béton armé. \n Maçons : Réaliser les fondations, couler le béton, monter les murs (briques, parpaings) et effectuer les travaux de maçonnerie traditionnelle. \n Profil recherché : \n Expérience : Expérience préalable sur un chantier ou dans le secteur du BTP vivement souhaitée (une expérience pratique dans le métier visé constitue un atout solide). \n Formation : Une formation professionnelle en maçonnerie ou en ferraillage est un plus apprécié. \n Qualités personnelles : Ponctualité, sérieux, rigueur, esprit d’équipe, bonne condition physique, réactivité et respect des règles de sécurité HSE. \n Date de publication : 16 Décembre 2026 \n Modalités de candidature : Transmission du CV par e-mail à : en indi",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Aides-Manœuvres : Assister les équipes spécialisées, approvisionner le chantier en matériaux, nettoyer et préparer les zones de travail.",
+    "Ferrailleurs : Assembler, façonner et poser les armatures métalliques pour les structures en béton armé.",
+    "Maçons : Réaliser les fondations, couler le béton, monter les murs (briques, parpaings) et effectuer les travaux de maçonnerie traditionnelle."
+   ],
+   "competences": [
+    "Expérience : Expérience préalable sur un chantier ou dans le secteur du BTP vivement souhaitée (une expérience pratique dans le métier visé constitue un atout solide).",
+    "Formation : Une formation professionnelle en maçonnerie ou en ferraillage est un plus apprécié.",
+    "Qualités personnelles : Ponctualité, sérieux, rigueur, esprit d’équipe, bonne condition physique, réactivité et respect des règles de sécurité HSE.",
+    "Date de publication : 16 Décembre 2026",
+    "Modalités de candidature : Transmission du CV par e-mail à : en indi"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (btp)"
   },
   {
    "id": "3d993d6ee148",
@@ -20636,6 +21440,52 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "5d8ef7373298",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/profil-sn-recrute-01-ingenieur-etude-et-developpement-core-banking-system/",
+   "titre": "Ingénieur Etude et Développement Core Banking System",
+   "entreprise": "Profil SN",
+   "lieu": "Sénégal",
+   "date": "2026-12-11",
+   "contrat": "",
+   "description": "Description du poste \n Dans le cadre du renforcement de ses effectifs, une institution financière internationale lance un appel à candidatures en vue du recrutement d’un Ingénieur Etude et Développement Core Banking System (H/F) \n Finalités du poste \n Analyser les besoins du métier ; \n Concevoir de nouveaux produits bancaires paramétrables dans le CBS ; \n Préparer les documents liés aux nouveaux produits à faire passer en production ; \n Assurer le support des produits déjà existants dans le CBS. \n Principales missions \n Documenter les spécifications techniques en relation avec les divers besoins \n Recueillir les besoins métiers à travers les expressions de besoins soumises à la DSI ; \n Analyser les besoins en identifiant les problèmes, les opportunités d’amélioration et les gains d’efficacité ; \n Préparer les documents de spécification des besoins métiers intégrant les objectifs métiers, les contraintes, les hypothèses et dépendances, les parties prenantes, les cas d’utilisation et les fonctionnalités. \n Concevoir des produits bancaires paramétrables \n Concevoir ou modifier des produits bancaires conformes aux demandes du métier ; \n Valider les cas de tests avec le métier et la Direction des projets ; \n Préparer les package au terme des tests, les documenter et procéder au déploiement ; \n Corriger les package et les différents paramétrages suivant les retours des équipes support ; \n Documenter les programmes de mises en production et d’évolution en observant les procédures de gestion \n des changements, de déploiement et le cycle de développement des solutions internes ; \n Préparer les documents de changement interne pour validation en comité avant les mises en production. \n Assurer le support des programmes et routines en production \n Analyser et diagnostiquer les incid",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Dans le cadre du renforcement de ses effectifs, une institution financière internationale lance un appel à candidatures en vue du recrutement d’un Ingénieur Etude et Développeme…",
+    "Finalités du poste",
+    "Analyser les besoins du métier ;",
+    "Concevoir de nouveaux produits bancaires paramétrables dans le CBS ;",
+    "Préparer les documents liés aux nouveaux produits à faire passer en production ;",
+    "Assurer le support des produits déjà existants dans le CBS."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "142bed4fb9cd",
@@ -21008,6 +21858,174 @@
    "exclu": null
   },
   {
+   "id": "3c8a72ac61b9",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/chef-de-projet-maitrise-doeuvre/",
+   "titre": "(02) Chefs de projet maîtrise d’œuvre",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Mission \n Piloter et coordonner la réalisation des projets informatiques sur les plans technique, organisationnel et opérationnel, depuis la conception jusqu’à la mise en production, en veillant au respect des exigences fonctionnelles et techniques, des délais, des coûts, des normes et de la qualité attendue. \n Localisation \nSiège de la BCEAO à Dakar (Sénégal). \n Nombre de poste(s) : 02 \n Responsabilités \n Pilotage des projets : planifier, organiser et coordonner les travaux de réalisation des projets informatiques ; assurer le suivi des délais, des charges, des ressources et des jalons ; \n Management des équipes : encadrer, animer et coordonner les équipes de développeurs ; répartir les tâches, suivre les réalisations et favoriser la collaboration et la montée en compétences des collaborateurs ; \n Coordination technique : superviser les études techniques, les choix d’architecture, la conception et le développement des solutions applicatives ; \n Suivi de la réalisation : veiller au respect des spécifications, des normes de développement, des bonnes pratiques de programmation et des règles de qualité logicielle ; \n Tests et validation : coordonner les activités d’intégration, les tests techniques et fonctionnels, la correction des anomalies et la validation des livrables ; \n Gestion des risques : identifier les risques et les difficultés techniques, analyser les écarts et proposer les mesures correctives nécessaires ; \n Livraison et maintenance : coordonner la préparation des livrables, la documentation technique, les opérations de déploiement, la mise en production et le suivi de la maintenance corrective et évolutive ; \n Reporting : rendre compte de l’avancement des projets et produire les rapports de suivi. \n Critères d’éligibilité \n Être ressortissant d’un Etat membr",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1983-50",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "uire les rapports de suivi.   Critères d’éligibilité   Être ressortissant d’un Etat membr"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter et coordonner la réalisation des projets informatiques sur les plans technique, organisationnel et opérationnel, depuis la conception jusqu’à la mise en production, en v…",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal).",
+    "Nombre de poste(s) : 02",
+    "Pilotage des projets : planifier, organiser et coordonner les travaux de réalisation des projets informatiques ; assurer le suivi des délais, des charges, des ressources et des…",
+    "Management des équipes : encadrer, animer et coordonner les équipes de développeurs ; répartir les tâches, suivre les réalisations et favoriser la collaboration et la montée en…"
+   ],
+   "competences": [
+    "Être ressortissant d’un Etat membr"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "f627037a0cc5",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/02-concepteurs-developpeurs/",
+   "titre": "(02) Concepteurs développeurs",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Mission \n Réaliser les codes des composants logiciels applicatifs dans le respect des évolutions souhaitées, des normes et des procédures. \n Localisation \n Siège de la BCEAO à Dakar (Sénégal). \n Nombre de poste(s) : 02 \n Responsabilités du poste \n Elabore des spécifications générales ; \n Réalise l’analyse technique et l’étude détaillée ; \n Réalise le prototypage ; \n Elabore les jeux d’essais pour les tests unitaires d’intégration ; \n Réalise les tests unitaires ; \n Réalise des modules (objets et composants logiciels) ; \n Assemble des composants ; \n Rédige la documentation ; \n Prend en charge la maintenance corrective ; \n Prend en charge la maintenance évolutive. \n Critères d’éligibilité \n Etre ressortissant d’un Etat membre de l’UMOA ; \n Jouir de ses droits civiques et être de bonne moralité ; \n Etre âgé de 18 ans au moins et de 40 ans au plus. \n Profil requis \n Être titulaire d’un diplôme de niveau BAC + 5 en Informatique, Ingénierie logicielle ou domaines connexes ; \n Avoir au minimum 2 ans d’expérience professionnelle pertinente dans le domaine du développement applicatif métier, de la gestion de système d’exploitation et base de données, de la gestion de projet IT, notamment en banque, institution publique ou entreprise, etc. \n Pour postuler, les candidats doivent produire un curriculum vitae (CV) indiquant notamment : \n la date de naissance ; \n la nationalité ; \n le lieu de résidence (pays et ville) ; \n les périodes exactes des expériences professionnelles (date de début et date de fin) ainsi qu’un résumé des activités prises en charge ; \n le type de contrat pour chaque expérience (CDD, CDI, Consultance, Stage, etc.) ; \n la liste de tous les diplômes, y compris le Baccalauréat, en précisant la date d’obtention, l’établissement de formation et la spécialité de chaqu",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1980-41",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "e la maintenance évolutive.   Critères d’éligibilité   Etre ressortissant d’un Etat membre de l’UMOA ;   Jouir de ses droits civiques et être de bonne moralité ;   Etre â"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réaliser les codes des composants logiciels applicatifs dans le respect des évolutions souhaitées, des normes et des procédures.",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal).",
+    "Nombre de poste(s) : 02",
+    "Elabore des spécifications générales ;",
+    "Réalise l’analyse technique et l’étude détaillée ;"
+   ],
+   "competences": [
+    "Etre ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Etre âgé de 18 ans au moins et de 40 ans au plus.",
+    "Être titulaire d’un diplôme de niveau BAC + 5 en Informatique, Ingénierie logicielle ou domaines connexes ;",
+    "Avoir au minimum 2 ans d’expérience professionnelle pertinente dans le domaine du développement applicatif métier, de la gestion de système d’exploitation et base de données, de…",
+    "Pour postuler, les candidats doivent produire un curriculum vitae (CV) indiquant notamment :"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "2 ans d'expérience demandés",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (developpeur)"
+  },
+  {
+   "id": "3d865c1ddc02",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-galam-sa-operateur-gold-room-ngary-kedougou-session-2026/",
+   "titre": "Opérateur Gold Room",
+   "entreprise": "GALAM SA",
+   "lieu": "Kédougou, Sénégal",
+   "date": "2026-12-11",
+   "contrat": "",
+   "description": "La société GALAM SA , entreprise majeure opérant dans le secteur minier et l’extraction aurifère au Sénégal, recrute un(e) Opérateur / Opératrice Gold Room (H/F) pour renforcer ses équipes de production sur son site minier basé à Ngary , dans la région de Kédougou . \n Ce poste stratégique s’adresse à un(e) professionnel(le) de la métallurgie et du traitement de l’or, rigoureux(se), extrêmement discret(e) et doté(e) d’une intégrité morale absolue , spécialisé(e) dans le pilotage des opérations de la chambre d’or (électro-obtention, fusion, coulée et conditionnement des lingots d’or). \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : GALAM SA (Mines & Extraction Aurifère) \n Intitulé du poste : Opérateur / Opératrice Gold Room (Chambre d’Or) (H/F) \n Lieu d’affectation : Ngary, Région de Kédougou (Sénégal) – Site minier \n Secteur d’activité : Industrie Minière / Extraction Aurifère / Traitement & Valorisation des Métaux Précieux \n Missions principales : \n Réaliser les opérations d’électro-obtention ( electrowinning ), de séchage et de récupération des boues/précipités aurifères. \n Effectuer la préparation des charges, le chargement des fours et les opérations de coulée d’or (lingotage / pyrométallurgie). \n Réaliser la pesée de précision, le marquage, le conditionnement et le scellé sécurisé des lingots d’or. \n Assurer la maintenance de premier niveau des équipements du circuit Gold Room (fours de fusion, cellules d’électro-obtention). \n Respecter scrupuleusement les procédures de haute sécurité, de traçabilité rigoureuse et les consignes HSE sur site. \n Profil recherché : \n Diplôme / Formation : Formation technique ( Bac Pro, BTS, DUT, Licence pro ) en Métallurgie , Génie des Procédés , Chimie Industrielle ou Génie Minier . \n Compétences clés : Maîtrise des procédés",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réaliser les opérations d’électro-obtention ( electrowinning ), de séchage et de récupération des boues/précipités aurifères.",
+    "Effectuer la préparation des charges, le chargement des fours et les opérations de coulée d’or (lingotage / pyrométallurgie).",
+    "Réaliser la pesée de précision, le marquage, le conditionnement et le scellé sécurisé des lingots d’or.",
+    "Assurer la maintenance de premier niveau des équipements du circuit Gold Room (fours de fusion, cellules d’électro-obtention).",
+    "Respecter scrupuleusement les procédures de haute sécurité, de traçabilité rigoureuse et les consignes HSE sur site."
+   ],
+   "competences": [
+    "Diplôme / Formation : Formation technique ( Bac Pro, BTS, DUT, Licence pro ) en Métallurgie , Génie des Procédés , Chimie Industrielle ou Génie Minier .",
+    "Maîtrise des procédés"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "Hors de Dakar (Kédougou, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "a1c02ac9543b",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-galam-sa-technicien-lixiviation-ngary-kedougou-session-2026/",
@@ -21272,58 +22290,6 @@
    "exclu": null
   },
   {
-   "id": "61edad0cd5dd",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/regional-vertical-manager-rvm-aid-relief-healthcare-afrique-de-louest-centrale",
-   "titre": "Regional Vertical Manager (Rvm) Aid & & Relief Healthcare - West & Central Africa",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDI",
-   "description": "Fonction : COMMERCIAL & MARKETING/MANAGEMENT COMMERCIAL & MARKETING \n Type de contrat : CDI \n Description du poste : \nMISSIONS\nWe are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ Head of Vertical Healthcare / Aid&Relief. You will lead the commercial development and the regional coordination of both verticals, building on AGL's historical footprint and on the strong synergies between pharmaceutical, institutional and humanitarian flows that characterise the region.\nYour day-to-day missions will include:\nStrategy & Commercial Development\n Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated approach. \n Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors). \n Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing. \n Coordinate local multi-vertical commercial teams across the region and drive Aid & Relief and Healthcare skill development. \nRegional Coordination & Process Harmonisation\n Harmonise commercial and operational processes across the region: quotation standards, tender governance, pricing discipline and pipeline reporting. \n Coordinate multi-country teams and act as the regional focal point for the key global accounts of both verticals. \n Lead medium-term field missions (2 weeks minimum) in key countries of the scope, notably Nigeria, DRC and Chad, to structure local Aid & Relief / Healthcare capabilities. \nAid & Relief Development & Public Health Syne",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-25",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "We are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ…",
-    "Your day-to-day missions will include:",
-    "Strategy & Commercial Development",
-    "Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated…",
-    "Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors).",
-    "Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 39,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
    "id": "faa437103f82",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/specialiste-en-agro-industrie/",
@@ -21375,6 +22341,58 @@
    ],
    "attention": [
     "Hors de Dakar (Kaffrine, Fatick et Diourbel, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "61edad0cd5dd",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/regional-vertical-manager-rvm-aid-relief-healthcare-afrique-de-louest-centrale",
+   "titre": "Regional Vertical Manager (Rvm) Aid & & Relief Healthcare - West & Central Africa",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-25",
+   "contrat": "CDI",
+   "description": "Fonction : COMMERCIAL & MARKETING/MANAGEMENT COMMERCIAL & MARKETING \n Type de contrat : CDI \n Description du poste : \nMISSIONS\nWe are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ Head of Vertical Healthcare / Aid&Relief. You will lead the commercial development and the regional coordination of both verticals, building on AGL's historical footprint and on the strong synergies between pharmaceutical, institutional and humanitarian flows that characterise the region.\nYour day-to-day missions will include:\nStrategy & Commercial Development\n Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated approach. \n Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors). \n Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing. \n Coordinate local multi-vertical commercial teams across the region and drive Aid & Relief and Healthcare skill development. \nRegional Coordination & Process Harmonisation\n Harmonise commercial and operational processes across the region: quotation standards, tender governance, pricing discipline and pipeline reporting. \n Coordinate multi-country teams and act as the regional focal point for the key global accounts of both verticals. \n Lead medium-term field missions (2 weeks minimum) in key countries of the scope, notably Nigeria, DRC and Chad, to structure local Aid & Relief / Healthcare capabilities. \nAid & Relief Development & Public Health Syne",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "We are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ…",
+    "Your day-to-day missions will include:",
+    "Strategy & Commercial Development",
+    "Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated…",
+    "Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors).",
+    "Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -21431,6 +22449,69 @@
     "Publiée il y a 22 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "104c6ceb2c70",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-cdi-directeur-dhotel/",
+   "titre": "Directeur d’Hotel",
+   "entreprise": "MMBC",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Dans le cadre de l’ouverture prochaine d’un hôtel 4 étoiles situé au cœur de Dakar, nous recherchons un Directeur d’Hôtel expérimenté pour assurer le lancement, la gestion et le développement de l’établissement. \n Principales missions \n Piloter la préouverture et la mise en exploitation de l’hôtel. \n Superviser l’ensemble des services hôteliers, d’hébergement et de restauration (F&B). \n Recruter, former et encadrer les équipes. \n Assurer la gestion opérationnelle, commerciale et financière de l’établissement. \n Optimiser les revenus, maîtriser les coûts et garantir la rentabilité. \n Garantir la qualité des prestations et la satisfaction de la clientèle. \n Profil recherché \n Formation supérieure en management hôtelier ou équivalent. \n Minimum 5 ans d’expérience dans des fonctions de management hôtelier, idéalement au sein d’ établissements 4 ou 5 étoiles. \n Expérience confirmée en hébergement et en restauration (F&B). \n Solides compétences en gestion financière, commerciale et humaine. \n Leadership, rigueur, autonomie et sens du service. \n Maîtrise du français et de l’anglais. \n Une expérience en ouverture d’hôtel serait un atout majeur. \n Rémunération attractive selon profil et expérience. \n Les candidats intéressés sont invités à transmettre leur CV, leurs références professionnelles et leurs prétentions salariales, en précisant en objet : « Directeur d’Hôtel ». \n Merci d’envoyer CV et référence à: \n jobs@mmbc-sn.com \n avec Objet: DH-2026-01",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Piloter la préouverture et la mise en exploitation de l’hôtel.",
+    "Superviser l’ensemble des services hôteliers, d’hébergement et de restauration (F&B).",
+    "Recruter, former et encadrer les équipes.",
+    "Assurer la gestion opérationnelle, commerciale et financière de l’établissement.",
+    "Optimiser les revenus, maîtriser les coûts et garantir la rentabilité.",
+    "Garantir la qualité des prestations et la satisfaction de la clientèle."
+   ],
+   "competences": [
+    "Formation supérieure en management hôtelier ou équivalent.",
+    "Minimum 5 ans d’expérience dans des fonctions de management hôtelier, idéalement au sein d’ établissements 4 ou 5 étoiles.",
+    "Expérience confirmée en hébergement et en restauration (F&B).",
+    "Solides compétences en gestion financière, commerciale et humaine.",
+    "Leadership, rigueur, autonomie et sens du service.",
+    "Maîtrise du français et de l’anglais."
+   ],
+   "emails": [
+    "jobs@mmbc-sn.com"
+   ],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
    "id": "4d63adee4c7a",
@@ -22271,6 +23352,98 @@
    "exclu": null
   },
   {
+   "id": "eb533f9874bd",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/superviseur-mecanique/",
+   "titre": "Superviseur mécanique",
+   "entreprise": "Wartsila",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Superviseur mécanique – Afrique de l’Ouest et Afrique du Nord. \n Wärtsilä est une entreprise technologique innovante, reconnue comme un acteur pionnier sur les marchés du secteur maritime et de l’énergie. Chaque jour, nous, les Wärtsiliens, mettons toute notre énergie et notre expertise au service de notre raison d’être : contribuer à la construction de sociétés durables grâce à l’innovation dans les technologies et les services. \n Notre objectif ultime est d’apporter une valeur ajoutée toujours plus importante à nos clients et à la société. Depuis 1834, les idées novatrices et l’amélioration continue font partie de notre ADN. Ensemble, nous pouvons créer de nouvelles opportunités commerciales et bâtir un avenir plus durable dont nous pourrons tous être fiers. \n Nous souhaitons accompagner la transition du monde vers un avenir décarboné et durable. En repoussant les limites de l’ingénierie et de la technologie, nous pouvons concrétiser cette ambition. Nous sommes constamment à la recherche de talents tournés vers l’avenir. Souhaitez-vous rejoindre cette aventure ? \n Dans le cadre de notre stratégie visant à renforcer nos équipes et à poursuivre le développement de nos activités, nous recherchons un(e) Superviseur mécanique – Afrique de l’Ouest et Afrique du Nord. \n À ce poste, vous intégrerez l’organisation opérationnelle de Wärtsilä pour l’Afrique de l’Ouest et l’Afrique du Nord et serez basé(e) à Dakar, au Sénégal. \n Vous contribuerez à la réalisation de la mission de Wärtsilä et incarnerez ses valeurs, tout en évoluant au sein d’une organisation caractérisée par un fort engagement et une grande ambition. \n Êtes-vous prêt(e) à rejoindre cette aventure ? \n Principales responsabilités \n Assurer la préparation technique et l’exécution des travaux de maintenance et de ser",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.wartsila.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://careers.wartsila.com/job/Dakar-Ponty-Super-Intendent-Mechanical-West-and-North-Africa-21861/1466387333/",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la préparation technique et l’exécution des travaux de maintenance et de ser"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "1f98e207e074",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-juridique-politiques-publiques-et-reglementation-senegal/",
+   "titre": "Responsable juridique, politiques publiques et réglementation (Sénégal)",
+   "entreprise": "ONG Renewables for all (RELP)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Nous aimons travailler avec des personnes réfléchies et passionnées par leur métier. Nous accordons une grande importance à la curiosité, à l’attitude et à l’état d’esprit. \n Nous valorisons les personnes fortement engagées au sein de notre équipe. Vous serez toujours encouragé(e) à proposer de nouvelles idées, à expérimenter et à partager vos réflexions. \n Rejoignez notre équipe \n Responsable juridique, politiques publiques et réglementation (Sénégal) \n Poste ouvert \n Intitulé du poste : Responsable juridique, politiques publiques et réglementation (Afrique et Asie) \n Supérieur hiérarchique : Directeur(trice) juridique, politiques publiques et réglementation. \n Lieu d’affectation : Dakar, Sénégal. Poste hybride (une disponibilité sur le fuseau horaire GMT+0 est souhaitable). \n Rémunération : Compétitive, selon l’expérience. \n Nous recherchons un(e) Responsable juridique, politiques publiques et réglementation, principalement chargé(e) des régions Afrique et Asie, pour rejoindre notre organisation dynamique, innovante et en pleine croissance. \n RELP est une organisation indépendante à but non lucratif, axée sur l’impact, qui vise à faciliter le déploiement plus rapide et moins coûteux de l’électricité propre dans les pays en développement. Nous aspirons à accroître l’accès à une énergie fiable, abordable et durable, contribuant ainsi à l’atténuation du changement climatique. \n Notre MISSION est d’accélérer la transition vers les énergies propres en ouvrant les marchés de l’électricité aux investissements privés à grande échelle, à moindre coût, tout en favorisant un développement économique durable au bénéfice des populations. \n Nous sommes particulièrement fiers de notre éminent conseil consultatif, qui compte des personnalités reconnues dans les secteurs mondiaux des ",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.relp.ngo .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.relp.ngo/JobOpenings#legal-policy-regulation-manager-sen",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "Hybride",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "c922613be7c1",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-management-securite/",
@@ -22848,6 +24021,279 @@
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
+   "id": "d6ec19c7423f",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/technicien-de-maintenance-de-caisse/",
+   "titre": "Technicien de maintenance de caisse",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Mission \n Assurer et suivre la maintenance des équipements de traitement automatisé des signes monétaires. \n Responsabilités du poste \n Suit l’exécution des contrats de maintenance signés avec les prestataires de service ; \n Collecte et analyse les indicateurs de performance des machines ; \n Suit le règlement des factures des fournisseurs et prestataires de services ; \n Forme et assiste les utilisateurs des machines de tri ; \n Effectue des tests périodiques de fiabilité sur les machines de tri ; \n Tient les statistiques de production des machines de tri ; \n Prépare les rencontres avec les prestataires de services ; \n Evalue les prestations de maintenance des sociétés contractantes. \n Critères d’éligibilité \n Etre ressortissant d’un Etat membre de l’UMOA ; \n Jouir de ses droits civiques et être de bonne moralité ; \n Etre âgé de 18 ans au moins et de 40 ans au plus. \n Profil requis \n Être titulaire d’un diplôme de niveau Bac+2 à Bac+4 au maximum en Génie électrique, Electrotechnique, Electromécanique, Electronique ou domaine connexe ; \n Avoir au minimum 2 ans d’expérience professionnelle pertinente dans le domaine de la maintenance d’équipements industriels, au sein d’un organisme international, de l’administration publique ou d’une entreprise de référence. \n Pour postuler, les candidats doivent produire un curriculum vitae ( CV ) indiquant notamment : \n la date de naissance ; \n la nationalité ; \n le lieu de résidence (pays et ville) ; \n les périodes exactes des expériences professionnelles (date de début et date de fin) ainsi qu’un résumé des activités prises en charge ; \n le type de contrat pour chaque expérience (CDD, CDI, Consultance, Stage, etc.) ; \n la liste de tous les diplômes, y compris le Baccalauréat, en précisant la date d’obtention, l’établissement de formati",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1968-26",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "des sociétés contractantes.   Critères d’éligibilité   Etre ressortissant d’un Etat membre de l’UMOA ;   Jouir de ses droits civiques et être de bonne moralité ;   Etre â"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer et suivre la maintenance des équipements de traitement automatisé des signes monétaires.",
+    "Suit l’exécution des contrats de maintenance signés avec les prestataires de service ;",
+    "Collecte et analyse les indicateurs de performance des machines ;",
+    "Suit le règlement des factures des fournisseurs et prestataires de services ;",
+    "Forme et assiste les utilisateurs des machines de tri ;",
+    "Effectue des tests périodiques de fiabilité sur les machines de tri ;"
+   ],
+   "competences": [
+    "Etre ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Etre âgé de 18 ans au moins et de 40 ans au plus.",
+    "Être titulaire d’un diplôme de niveau Bac+2 à Bac+4 au maximum en Génie électrique, Electrotechnique, Electromécanique, Electronique ou domaine connexe ;",
+    "Avoir au minimum 2 ans d’expérience professionnelle pertinente dans le domaine de la maintenance d’équipements industriels, au sein d’un organisme international, de l’administra…",
+    "Pour postuler, les candidats doivent produire un curriculum vitae ( CV ) indiquant notamment :"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "cdcb04d10eec",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/administrateur-systemes/",
+   "titre": "Administrateur systèmes",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Mission \n Définir l’architecture des systèmes, exploiter et administrer des systèmes. \n Localisation \nSiège de la BCEAO à Dakar (Sénégal). \n Nombre de poste(s) : 01 \n Responsabilités du poste \n Installe les logiciels de base ; \n Déploie les applications et les progiciels ; \n Effectue les tests et les recettes des équipements et des systèmes ; \n Etablit et met à jour l’inventaire des composants ; \n Administre des systèmes, met en œuvre des actions d’optimisation de l’utilisation des ressources et d’amélioration de la disponibilité et des performances ; \n Elabore et met à jour les documentations d’exploitation et d’administration ; \n Gère les habilitations des utilisateurs aux ressources de stockage ; \n Traite les incidents ; \n Participe aux actions de maintenance et aux upgrades gérées par les fournisseurs en veillant à leur fiabilité ; \n Assiste les établissements de crédit dans l’exploitation des systèmes de paiement ; \n Prend en charge les actions de maintenance et les upgrades des logiciels ; \n Prend connaissance des caractéristiques des nouvelles versions des logiciels et élabore des fiches sur l’impact des mises à jour sur les serveurs et les applications ; \n Analyse quotidiennement les journaux d’événements des systèmes et traite les messages d’alerte. \n Critères d’éligibilité \n Etre ressortissant d’un Etat membre de l’UMOA ; \n Jouir de ses droits civiques et être de bonne moralité ; \n Etre âgé de 18 ans au moins et de 40 ans au plus. \n Profil requis \n Être titulaire d’un diplôme de niveau BAC + 5 en Informatique ou domaines connexes ; \n Avoir au minimum 2 ans d’expérience professionnelle pertinente dans l’administration de systèmes (Windows, Linux/Unix) et de bases de données, le déploiement et la maintenance d’applications et de progiciels, la supervision et la ",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1981-96",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "aite les messages d’alerte.   Critères d’éligibilité   Etre ressortissant d’un Etat membre de l’UMOA ;   Jouir de ses droits civiques et être de bonne moralité ;   Etre â"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir l’architecture des systèmes, exploiter et administrer des systèmes.",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal).",
+    "Nombre de poste(s) : 01",
+    "Installe les logiciels de base ;",
+    "Déploie les applications et les progiciels ;"
+   ],
+   "competences": [
+    "Etre ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Etre âgé de 18 ans au moins et de 40 ans au plus.",
+    "Être titulaire d’un diplôme de niveau BAC + 5 en Informatique ou domaines connexes ;",
+    "Avoir au minimum 2 ans d’expérience professionnelle pertinente dans l’administration de systèmes (Windows, Linux/Unix) et de bases de données, le déploiement et la maintenance d…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (administrateur systeme)"
+  },
+  {
+   "id": "781bcbfea5be",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-02-developpeurs-applicatifs-ingenieurs-genie-logiciel-siege-dakar-session-2026/",
+   "titre": "02 Développeurs Applicatifs / Ingénieurs Génie Logiciel",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement de deux (02) Développeurs Applicatifs / Ingénieurs d’Études et de Développement (H/F) , basés au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Informatique ou Ingénierie Logicielle , justifiant d’au moins 2 ans d’expérience professionnelle pertinente dans le développement applicatif métier, l’administration de bases de données/OS et la gestion de projets IT. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Développeur Applicatif / Ingénieur Études et Développement (H/F) \n Nombre de postes à pourvoir : 02 postes \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / IT & Génie Logiciel / Développement Applicatif \n Mission principale : Réaliser le codage et le développement des composants logiciels applicatifs dans le respect des évolutions souhaitées, des normes de programmation et des procédures de l’institution. \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+5 en Informatique , Ingénierie Logicielle ou domaines connexes. \n Expérience requise : 2 ans minimum d’expérience professionnelle pertinente en développement applicatif métier, gestion de bases de données/OS ou projet IT (banque, institution publique, entreprise). \n Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "la BCEAO à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Informatique ou Ingénier"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+5 en Informatique , Ingénierie Logicielle ou domaines connexes.",
+    "Expérience requise : 2 ans minimum d’expérience professionnelle pertinente en développement applicatif métier, gestion de bases de données/OS ou projet IT (banque, institution p…",
+    "Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (developpeur)"
+  },
+  {
+   "id": "0528e26c90e3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-01-chargee-du-systeme-dinformation-metier-pmo-siege-dakar-session-2026/",
+   "titre": "01 Chargé(e) du Système d’Information Métier & PMO",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement d’ un(e) (01) Chargé(e) du Système d’Information Métier, PMO & AMOA (H/F) , basé(e) au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 au minimum en Informatique, Systèmes d’Information ou Management des SI , justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine des systèmes d’information ou de la gestion de projets informatiques. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Chargé(e) du Système d’Information Métier / PMO / AMOA (H/F) \n Nombre de poste à pourvoir : 01 poste \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / SI & PMO / Gouvernance IT & Assistance à Maîtrise d’Ouvrage \n Mission principale : Piloter l’alignement du système d’information métier sur les orientations stratégiques, contribuer à la gouvernance/PMO des projets IT, accompagner les structures métiers (AMOA) et veiller à la performance et cohérence des solutions. \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+5 au minimum ( Informatique, Systèmes d’Information, Management des SI ou domaine connexe ). \n Expérience requise : 2 ans minimum dans les systèmes d’information ou la gestion de projets IT. \n Atouts appréciés : Expérience en coordination de projets, PMO, AMOA, suivi de portefeuille de projets, ou expérienc",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "la BCEAO à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 au minimum en Informatique,"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+5 au minimum ( Informatique, Systèmes d’Information, Management des SI ou domaine connexe ).",
+    "Expérience requise : 2 ans minimum dans les systèmes d’information ou la gestion de projets IT.",
+    "Atouts appréciés : Expérience en coordination de projets, PMO, AMOA, suivi de portefeuille de projets, ou expérienc"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "fced4cfaeaba",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-02-chefs-de-projet-informatique-developpement-siege-dakar-session-2026/",
+   "titre": "02 Chefs de Projet Informatique & Développement",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement de deux (02) Chefs de Projet Informatique / Chefs d’Équipe de Développement (H/F) , basés au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 au minimum en Informatique, Génie Logiciel ou Systèmes d’Information , justifiant d’au moins 2 ans d’expérience professionnelle dans le développement, l’intégration ou la gestion de projets informatiques. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Chef de Projet Informatique / Chef d’Équipe de Développement (H/F) \n Nombre de postes à pourvoir : 02 postes \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / IT & Génie Logiciel / Gestion de Projets Informatiques \n Mission principale : Piloter et coordonner la réalisation des projets informatiques sur les plans technique, organisationnel et opérationnel, de la conception à la mise en production, en veillant à la qualité, au respect des délais et des coûts. \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+5 au minimum ( Informatique, Génie Logiciel, Systèmes d’Information ). \n Expérience requise : 2 ans minimum en développement informatique, intégration ou gestion de projets IT. \n Atouts appréciés : Expérience en coordination d’équipes de développeurs ou expérience dans le secteur bancaire/financier. \n Frais de dossier ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "la BCEAO à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 au minimum en Informatique,"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+5 au minimum ( Informatique, Génie Logiciel, Systèmes d’Information ).",
+    "Expérience requise : 2 ans minimum en développement informatique, intégration ou gestion de projets IT.",
+    "Atouts appréciés : Expérience en coordination d’équipes de développeurs ou expérience dans le secteur bancaire/financier.",
+    "Frais de dossier"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Demande de payer des frais : prudence, arnaque possible"
+  },
+  {
    "id": "bba76a5d68ea",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/societe-de-transport-kedougou-cdd-cdi-responsable-de-site-transport-et-exploitation/",
@@ -23420,6 +24866,66 @@
     "Publiée il y a 30 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "f9d9407e2990",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/developpeur-en-intelligence-artificielle/",
+   "titre": "Développeur en Intelligence Artificielle",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Mission \n Concevoir et valoriser le patrimoine de données de l’organisation en développant des solutions d’intelligence artificielle (apprentissage, NLP) pour automatiser et optimiser les processus métiers. \n Localisation \n Siège de la BCEAO à Dakar (Sénégal). \n Nombre de poste(s) : 01 \n Responsabilités \n Architecture et Pipelines : \n Conçoit et maintient les modèles de données ; \n Met en place les pipelines d’alimentation (ETL/ELT) automatisés ; \n Conçoit et développe les solutions de modèles d’IA. \n Développement IA et NLP : \n Sélectionne les architectures de modèles adaptées (Transformers, CNN, GNN, etc.) ; \n Optimise des modèles d’IA pour répondre aux besoins métiers (prédiction, analyse de texte). \n Intégration et Maintenance : \n Intègre les modèles dans les applications existantes ; \n Effectue la maintenance et l’amélioration des systèmes d’IA existant. \n Reporting et BI : \n Collecte, analyse et prépare les données ; \n Produit les états statistiques ; \n Conçoit les tableaux de bord (BI). \n Veille scientifique et technologique : \n Assure une veille scientifique et technologique des dernières avancées en matière d’IA. \n Critères d’éligibilité \n Être ressortissant d’un Etat membre de l’UMOA ; \n Jouir de ses droits civiques et être de bonne moralité ; \n Être âgé de 18 ans au moins et de 40 ans au plus. \n Profil requis \n Bac + 5 dans une école d’ingénieur en informatique, data science, Intelligence Artificielle , mathématiques appliquées ou équivalent ; \n Avoir au minimum 2 ans d’expérience professionnelle en développement informatique, avec une bonne connaissance du Machine learning, du Deep learning, du langage de programmation PYTHON et des librairies IA et de la gestion des bases de données ; \n Une expérience dans la réalisation de projets personnels ou professionn",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1979-47",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "s avancées en matière d’IA.   Critères d’éligibilité   Être ressortissant d’un Etat membre de l’UMOA ;   Jouir de ses droits civiques et être de bonne moralité ;   Être â"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Concevoir et valoriser le patrimoine de données de l’organisation en développant des solutions d’intelligence artificielle (apprentissage, NLP) pour automatiser et optimiser les…",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal).",
+    "Nombre de poste(s) : 01",
+    "Architecture et Pipelines :",
+    "Conçoit et maintient les modèles de données ;"
+   ],
+   "competences": [
+    "Être ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Être âgé de 18 ans au moins et de 40 ans au plus.",
+    "Bac + 5 dans une école d’ingénieur en informatique, data science, Intelligence Artificielle , mathématiques appliquées ou équivalent ;",
+    "Avoir au minimum 2 ans d’expérience professionnelle en développement informatique, avec une bonne connaissance du Machine learning, du Deep learning, du langage de programmation…",
+    "Une expérience dans la réalisation de projets personnels ou professionn"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (developpeur)"
   },
   {
    "id": "f54001677b91",
@@ -24316,6 +25822,121 @@
    "exclu": null
   },
   {
+   "id": "271f224fe975",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/grazeina-group-point-e-dakar-prestation-de-services-stage-chauffeur-van-15-tonnes-semi-automatique/",
+   "titre": "Chauffeur VAN 1,5 Tonnes Semi automatique",
+   "entreprise": "GRAZEINA GROUP",
+   "lieu": "Point E, Dakar",
+   "date": "2026-12-16",
+   "contrat": "Prestation de Services",
+   "description": "Dans le cadre du développement de ses activités, nous recrutons un chauffeur sérieux, ponctuel et consciencieux pour la conduite d’un VAN semi-automatique de 1,5 tonne. \n Missions principales \n Transport de personnes et de matériel à Dakar. \n Livraison de matériel auprès de nos clients. \n Récupération de matériel auprès de nos fournisseurs et partenaires. \n Nettoyage et entretien courant des véhicules. \n Vérification quotidienne de l’état du véhicule. \n Sécurisation des personnes et du matériel transporté. \n Profil recherché \n Permis de conduire valide et adapté au véhicule. \n Expérience en conduite professionnelle. \n Bonne connaissance des itinéraires de Dakar. \n Ponctualité, rigueur et conscience professionnelle. \n Bonne présentation, hygiène irréprochable et langage respectueux. \n Conditions proposées \n Rémunération : 100 000 FCFA par mois. \nHoraires : du lundi au samedi, de 8h30 à 18 h. \nZone principale : Dakar. \nBonus pour les déplacements hors de Dakar. \n Nous recherchons une personne responsable, dynamique et respectueuse des biens et des valeurs de l’entreprise. \n Candidature : transmettre votre CV et une copie de votre permis de conduire au service RH : rhlogistique@grazeina.com \n Objet : Candidature – Chauffeur VAN",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "100 000 FCFA",
+   "salaire_min": 100000,
+   "missions": [
+    "Transport de personnes et de matériel à Dakar.",
+    "Livraison de matériel auprès de nos clients.",
+    "Récupération de matériel auprès de nos fournisseurs et partenaires.",
+    "Nettoyage et entretien courant des véhicules.",
+    "Vérification quotidienne de l’état du véhicule.",
+    "Sécurisation des personnes et du matériel transporté."
+   ],
+   "competences": [
+    "Permis de conduire valide et adapté au véhicule.",
+    "Expérience en conduite professionnelle.",
+    "Bonne connaissance des itinéraires de Dakar.",
+    "Ponctualité, rigueur et conscience professionnelle.",
+    "Bonne présentation, hygiène irréprochable et langage respectueux."
+   ],
+   "emails": [
+    "rhlogistique@grazeina.com"
+   ],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en chauffeur",
+    "Salaire sous 150 000 FCFA (100 000 FCFA)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "4e54a8b96290",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-teranga-manpower-camionneurs-operateurs-dengins-projet-industriel-senegal-session-2026/",
+   "titre": "Camionneurs & Opérateurs d’Engins",
+   "entreprise": "Teranga Manpower",
+   "lieu": "Sénégal",
+   "date": "2026-12-15",
+   "contrat": "",
+   "description": "Dans le cadre d’un projet industriel d’envergure au Sénégal, le cabinet Teranga Manpower (Teranga O&G) recrute plusieurs Camionneurs / Opérateurs d’Engins expérimentés (H/F) pour assurer le transport, la manutention de matériel et la conduite d’engins sur site. \n Ce poste s’adresse à des conducteurs et conductrices d’engins lourds justifiant d’au moins 3 ans d’expérience professionnelle dans un environnement minier, industriel ou de chantier de forage, possédant idélement une certification CACES (ou équivalent) et ayant un sens aigu de la sécurité routière et des normes HSE. \n Fiche Synthétique de l’Offre \n Cabinet Recruteur : Teranga Manpower / Teranga O&G \n Intitulé du poste : Camionneurs / Opérateurs d’Engins (H/F) \n Lieu d’affectation : Site industriel (Sénégal) \n Régime de travail / Rotation : 10 jours de travail / 4 jours de repos \n Secteur d’activité : Industrie / Mines & Forage / Transport, Logistique & Manutention d’Engins \n Missions principales : \n Assurer le transport et la manutention de matériel lourd, d’équipements et de matériaux sur le site industriel. \n Piloter les camions et engins de chantier en respectant strictement le code de la route et les règles internes du site. \n Effectuer la vérification quotidienne des véhicules avant départ et signaler toute anomalie technique ou mécanique. \n Veiller au chargement, arrimage et déchargement sécurisé des marchandises et équipements. \n Garantir le respect strict des procédures d’Hygiène, Sécurité et Environnement ( HSE ). \n Profil recherché : \n Expérience obligatoire : Minimum 3 ans d’expérience sur un poste similaire (environnement minier, industriel ou forage). \n Certification appréciée : Certificat d’Aptitude à la Conduite En Sécurité ( CACES ) ou équivalent fortement apprécié. \n Compétences clés : Conduite",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le transport et la manutention de matériel lourd, d’équipements et de matériaux sur le site industriel.",
+    "Piloter les camions et engins de chantier en respectant strictement le code de la route et les règles internes du site.",
+    "Effectuer la vérification quotidienne des véhicules avant départ et signaler toute anomalie technique ou mécanique.",
+    "Veiller au chargement, arrimage et déchargement sécurisé des marchandises et équipements.",
+    "Garantir le respect strict des procédures d’Hygiène, Sécurité et Environnement ( HSE )."
+   ],
+   "competences": [
+    "Expérience obligatoire : Minimum 3 ans d’expérience sur un poste similaire (environnement minier, industriel ou forage).",
+    "Certification appréciée : Certificat d’Aptitude à la Conduite En Sécurité ( CACES ) ou équivalent fortement apprécié."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
    "id": "17569dbb0b26",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-rmo-senegal-technicien-de-suivi-et-conduite-des-travaux-btp-dakar-session-2026/",
@@ -24805,6 +26426,203 @@
     "Publiée il y a 22 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "a001d6663d98",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-technicien-charge-de-maintenance-des-equipements-monetaires-siege-dakar-session-2026/",
+   "titre": "Technicien / Chargé de Maintenance des Équipements Monétaires",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement d’un(e) Technicien(ne) / Chargé(e) de la Maintenance des Équipements de Traitement Automatisé des Signes Monétaires (H/F) , basé(e) au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 au maximum en Génie Électrique, Électrotechnique, Électromécanique ou Électronique , justifiant d’au moins 2 ans d’expérience professionnelle pertinente dans la maintenance d’équipements industriels. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Technicien(ne) / Chargé(e) de Maintenance des Équipements Monétaires (H/F) \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / Électromécanique & Électrotechnique / Maintenance d’Équipements Industriels & Monétiques \n Mission principale : Assurer et suivre la maintenance des équipements de traitement automatisé des signes monétaires (machines de tri de billets et pièces), veiller à leur fiabilité et piloter les contrats de sous-traitance. \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+2 à Bac+4 au maximum ( Génie Électrique, Électrotechnique, Électromécanique, Électronique ou domaine connexe ). \n Expérience requise : 2 ans minimum d’expérience professionnelle pertinente en maintenance d’équipements industriels (organisme international, administration publique ou entreprise de",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "la BCEAO à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 au maximum en Génie"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+2 à Bac+4 au maximum ( Génie Électrique, Électrotechnique, Électromécanique, Électronique ou domaine connexe ).",
+    "Expérience requise : 2 ans minimum d’expérience professionnelle pertinente en maintenance d’équipements industriels (organisme international, administration publique ou entrepri…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "124592e3290d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-01-data-scientist-ingenieur-intelligence-artificielle-siege-dakar-session-2026/",
+   "titre": "01 Data Scientist & Ingénieur Intelligence Artificielle",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement d’ un(e) (01) Data Scientist / Ingénieur(e) en Intelligence Artificielle (H/F) , basé(e) au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement d’exception s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Data Science, Intelligence Artificielle, Informatique ou Mathématiques Appliquées , justifiant d’au moins 2 ans d’expérience professionnelle en développement informatique, Machine Learning et Deep Learning sous Python. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Data Scientist / Ingénieur(e) en Intelligence Artificielle (H/F) \n Nombre de poste à pourvoir : 01 poste \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / Data Science & IA / Génie Logiciel / Analyse Prédictive & NLP \n Mission principale : Concevoir et valoriser le patrimoine de données de la Banque Centrale en développant des solutions d’intelligence artificielle (apprentissage automatique, NLP) pour automatiser et optimiser les processus métiers. \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+5 d’une école d’ingénieur ou université ( Data Science, Intelligence Artificielle, Informatique, Mathématiques Appliquées ). \n Expérience requise : 2 ans minimum en développement informatique avec une pratique confirmée du Machine Learning, Deep Learning, du langage Python et des librairies IA (Tenso",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "akar (Sénégal) .   Ce recrutement d’exception s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Data Science, Intelligen"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+5 d’une école d’ingénieur ou université ( Data Science, Intelligence Artificielle, Informatique, Mathématiques Appliquées ).",
+    "Expérience requise : 2 ans minimum en développement informatique avec une pratique confirmée du Machine Learning, Deep Learning, du langage Python et des librairies IA (Tenso"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
+  },
+  {
+   "id": "97d847626172",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-01-administrateur-des-systemes-exploitation-siege-dakar-session-2026/",
+   "titre": "01 Administrateur des Systèmes & Exploitation",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) lance un appel à candidatures international pour le recrutement d’ un(e) (01) Administrateur(trice) des Systèmes et de l’Exploitation Informatique (H/F) , basé(e) au Siège de la BCEAO à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Informatique ou domaines connexes , justifiant d’au moins 2 ans d’expérience professionnelle pertinente dans l’administration des systèmes (Windows, Linux/Unix), l’exploitation et la gestion des infrastructures informatiques. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Administrateur(trice) des Systèmes et de l’Exploitation (H/F) \n Nombre de poste à pourvoir : 01 poste \n Lieu d’affectation : Siège de la BCEAO – Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / IT & Infrastructure / Administration Systèmes & Exploitation \n Mission principale : Définir l’architecture des systèmes, installer, exploiter, optimiser et administrer l’ensemble des systèmes informatiques et progiciels de la Banque Centrale. \n Profil & Critères clés : \n Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Âge requis : Entre 18 ans au minimum et 40 ans au maximum . \n Diplôme exigé : Bac+5 en Informatique ou domaine connexe. \n Expérience requise : 2 ans minimum d’expérience pertinente en administration systèmes ( Windows, Linux/Unix ), bases de données, supervision, stockage/sauvegarde ou systèmes de paiement. \n Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce soit). \n Date limite de candidature : L",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "la BCEAO à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+5 en Informatique ou domaines"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nationalité : Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo).",
+    "Âge requis : Entre 18 ans au minimum et 40 ans au maximum .",
+    "Diplôme exigé : Bac+5 en Informatique ou domaine connexe.",
+    "Expérience requise : 2 ans minimum d’expérience pertinente en administration systèmes ( Windows, Linux/Unix ), bases de données, supervision, stockage/sauvegarde ou systèmes de…",
+    "Frais de dossier : TOTALEMENT GRATUIT (aucun frais n’est exigé à quelque étape que ce soit)."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Demande de payer des frais : prudence, arnaque possible"
+  },
+  {
+   "id": "907f02bd3549",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/technicien-ne--agrielevage_e_165407.html",
+   "titre": "Technicien(ne) AgriElevage",
+   "entreprise": "",
+   "lieu": "Kolda, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "MISSION / ROLE \nLe SIF intervient dans le pays depuis 2008, notamment dans les domaines de la sécurité alimentaire, de l’eau, de l’hygiène et de l’assainissement (EHA) et de l’EBEE. \nLe projet SAME Intégré est mis en œuvre dans le département de Médina Yoro Foulah (MYF), région de Kolda. Il vise à renforcer la résilience des populations vulnérables face à l’instabilité et à la fragilité sociale, économique et territoriale des communautés locales, à travers une approche intégrée qui combine l’amélioration de la production agricole et animale (agroécologie et élevage), la sécurité alimentaire et la nutrition des ménages, la structuration des organisations paysannes et l’appui aux activités génératrices de revenus (AGR), ainsi que la protection de l’enfance. \nAu sein de l’équipe projet, \nle/la Technicien(ne) AgriElevage \nest le principal relais technique sur le terrain : il/elle traduit ces orientations en activités concrètes auprès des ménages, des groupements et des communautés, et contribue directement à l’atteinte des résultats du projet. \nPlacé(e) sous l’autorité hiérarchique du Chef de projet intégré/Chef de base et sous la supervision fonctionnelle de l’Assistant projet intégré, le/la Technicien(ne) Agri-Elevage participe au ciblage des bénéficiaires suivant l’approche HEA (analyse de l’économie des ménages), planifie et coordonne les activités agricoles, d’élevage et de nutrition dans sa zone d’intervention. \nIl/elle assure l’appui technique, la formation et l’accompagnement des organisations paysannes, des ménages et des groupements bénéficiaires, participe aux distributions et aux enquêtes (évaluation des besoins, suivi post-formation, post-distribution et post-récolte, suivi des prix sur les marchés) et assure une communication permanente avec les autorités loca",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-30",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le SIF intervient dans le pays depuis 2008, notamment dans les domaines de la sécurité alimentaire, de l’eau, de l’hygiène et de l’assainissement (EHA) et de l’EBEE.",
+    "Le projet SAME Intégré est mis en œuvre dans le département de Médina Yoro Foulah (MYF), région de Kolda. Il vise à renforcer la résilience des populations vulnérables face à l’…",
+    "Au sein de l’équipe projet,",
+    "le/la Technicien(ne) AgriElevage",
+    "est le principal relais technique sur le terrain : il/elle traduit ces orientations en activités concrètes auprès des ménages, des groupements et des communautés, et contribue d…",
+    "Placé(e) sous l’autorité hiérarchique du Chef de projet intégré/Chef de base et sous la supervision fonctionnelle de l’Assistant projet intégré, le/la Technicien(ne) Agri-Elevag…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "Hors de Dakar (Kolda, Sénégal)",
+    "Recruteur non précisé"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "60e28644af9e",
@@ -25550,6 +27368,56 @@
    "exclu": "Métier technique hors de ton profil (developpeur)"
   },
   {
+   "id": "e2ac70e1c526",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/comptable-senior/",
+   "titre": "Comptable sénior",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Mission principale \n Assurer la supervision complète des opérations comptables, garantir la fiabilité et l’exhaustivité des informations financières et veiller au respect des obligations comptables, fiscales et sociales de la société. \n Le titulaire du poste sera responsable de la bonne tenue de la comptabilité générale et analytique, de la gestion des immobilisations, de l’établissement des déclarations fiscales et sociales ainsi que de la préparation des clôtures périodiques et des reportings financiers. \n Il devra également contribuer à l’amélioration continue des processus et procédures comptables, dans le respect des standards et de la réglementation sénégalaise. \n Principales responsabilités \n Supervision de la comptabilité générale \n Superviser l’ensemble des opérations comptables et garantir leur correcte imputation. \n Assurer la tenue et la supervision des cycles fournisseurs, clients, trésorerie, stocks, immobilisations et opérations diverses. \n Contrôler la justification et l’apurement régulier des comptes. \n Veiller à la correcte application du référentiel SYSCOHADA et des procédures comptables du Groupe. \n Assurer le suivi des comptes intercompagnies et leur réconciliation avec les entités du Groupe. \n Garantir la qualité, la cohérence et la fiabilité des données comptables. \n Superviser les rapprochements bancaires et le suivi des comptes de trésorerie. \n Clôtures comptables et reporting financier \n Organiser et superviser les clôtures mensuelles, trimestrielles et annuelles. \n Préparer et contrôler les écritures de clôture : provisions, charges à payer, produits à recevoir, amortissements, régularisations et autres écritures d’inventaire. \n Garantir la justification des comptes de bilan et la fiabilité des soldes comptables. \n Participer à la production d",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter topwork-international.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/26-comptable-senior-hf",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la supervision complète des opérations comptables, garantir la fiabilité et l’exhaustivité des informations financières et veiller au respect des obligations comptables,…",
+    "Le titulaire du poste sera responsable de la bonne tenue de la comptabilité générale et analytique, de la gestion des immobilisations, de l’établissement des déclarations fiscal…",
+    "Il devra également contribuer à l’amélioration continue des processus et procédures comptables, dans le respect des standards et de la réglementation sénégalaise.",
+    "Supervision de la comptabilité générale",
+    "Superviser l’ensemble des opérations comptables et garantir leur correcte imputation.",
+    "Assurer la tenue et la supervision des cycles fournisseurs, clients, trésorerie, stocks, immobilisations et opérations diverses."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 31,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
    "id": "f83838cf5d80",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-contourglobal-senegal-chauffeur-du-directeur-general-dakar-session-2026/",
@@ -26025,6 +27893,107 @@
     "Condition de nationalité à vérifier"
    ],
    "exclu": null
+  },
+  {
+   "id": "9008ad02a57f",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/experte-technico-economique/",
+   "titre": "Expert(e) technico-économique",
+   "entreprise": "Pentabell",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Présentation de l’entreprise \n Pentabell recherche un(e) Expert(e) technico-économique pour le compte de l’un de ses clients. \n Le ou la candidat(e) sera chargé(e) de l’élaboration de plans d’affaires dans le secteur des télécommunications. Il ou elle devra justifier d’une expérience sur de grands marchés des télécommunications, notamment dans le domaine des réseaux dorsaux en fibre optique. \n Intitulé du poste \n Expert(e) technico-économique \n Profil recherché \n Être titulaire d’un diplôme de niveau Bac+5 en économie et justifier d’au moins 10 ans d’expérience professionnelle dans l’élaboration de plans d’affaires dans le secteur des télécommunications. \n Le ou la candidat(e) devra également disposer d’une expérience avérée sur de grands marchés des télécommunications, en particulier dans le domaine des réseaux dorsaux en fibre optique, ainsi que d’au moins deux missions similaires d’accompagnement à la mise en œuvre de plans d’affaires dans le secteur des télécommunications et des TIC. \n Responsabilités \n Élaborer et mettre en œuvre des plans d’affaires dans le secteur des télécommunications. \n Analyser les tendances du marché et formuler des recommandations stratégiques. \n Développer et entretenir des relations avec les principales parties prenantes. \n Réaliser des études de faisabilité et des analyses coûts-avantages. \n Veiller au respect des exigences réglementaires. \n Exigences du poste \n Être titulaire d’un diplôme de niveau Bac+5 en économie ou dans un domaine connexe. \n Justifier d’au moins 10 ans d’expérience professionnelle dans l’élaboration de plans d’affaires dans le secteur des télécommunications. \n Posséder de solides capacités d’analyse. \n Avoir une expérience sur de grands marchés des télécommunications, notamment dans le domaine des réseaux dorsaux en",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.pentabell.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://www.pentabell.com/opportunities/expert-technicoeconomique-c-22afa/",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Élaborer et mettre en œuvre des plans d’affaires dans le secteur des télécommunications.",
+    "Analyser les tendances du marché et formuler des recommandations stratégiques.",
+    "Développer et entretenir des relations avec les principales parties prenantes.",
+    "Réaliser des études de faisabilité et des analyses coûts-avantages.",
+    "Veiller au respect des exigences réglementaires."
+   ],
+   "competences": [
+    "Être titulaire d’un diplôme de niveau Bac+5 en économie et justifier d’au moins 10 ans d’expérience professionnelle dans l’élaboration de plans d’affaires dans le secteur des té…",
+    "Le ou la candidat(e) devra également disposer d’une expérience avérée sur de grands marchés des télécommunications, en particulier dans le domaine des réseaux dorsaux en fibre o…",
+    "Être titulaire d’un diplôme de niveau Bac+5 en économie ou dans un domaine connexe.",
+    "Justifier d’au moins 10 ans d’expérience professionnelle dans l’élaboration de plans d’affaires dans le secteur des télécommunications.",
+    "Posséder de solides capacités d’analyse.",
+    "Avoir une expérience sur de grands marchés des télécommunications, notamment dans le domaine des réseaux dorsaux en"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 30,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
+  },
+  {
+   "id": "b56549978fca",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/chef-de-departement-infrastructure-et-systeme/",
+   "titre": "Chef de Département Infrastructure et Système",
+   "entreprise": "Energie Rurale Africaine (ERA)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses équipes et de la poursuite de son développement, Energie rurale africaine – SA recrute un Chef de Département Infrastructure et Système. \n Vous êtes passionné(e) par les technologies, le management des infrastructures informatiques et les défis de la transformation digitale ? Vous souhaitez mettre votre expertise au service d’une entreprise engagée dans le développement durable et l’accès à l’électricité en milieu rural ? \n Cette opportunité est la vôtre !",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfnvhbY_nkFcAaHXKlXQzV97hNKYOaC_4O56--3UHVqoQhrhg/viewform",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 30,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "317584f17937",
