@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-16T16:24:05Z",
+ "mis_a_jour": "2026-12-16T20:03:35Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -29,9 +29,8 @@
   {
    "nom": "Emploi.Africa",
    "site": "https://emploi.africa/sn/fr/jobs",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='emploi.africa', port=443): Max retries exceeded with url: /sn/fr/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='emploi.afr"
+   "ok": true,
+   "nombre": 100
   },
   {
    "nom": "Concours Sénégal",
@@ -2394,7 +2393,7 @@
    "titre": "Insight Sales-Customer Service",
    "entreprise": "AGL — Africa Global Logistics",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "contrat": "CDI",
    "description": "Fonction : COMMERCIAL & MARKETING/CSS (Customer Sales Support) \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Commercial Insight Sales & Back Office a pour missions de contribue au développement et à la fidélisation du portefeuille clients. Il pilote les actions de prospection et de vente par téléphone et promeut les nouvelles offres (nouveaux produits et services). Il recommande des offres de transports et de prestations locales appropriée aux clients-prospects en fonction de leurs besoins-attentes et propose des solutions alternatives si cela est nécessaire. \nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les procédures opérationnelles spécifiques ; \n Echanger les informations commerciales avec le réseau AGL ; \n Suivre les demandes de cotations et d'informations formulées par les clients et prospects jusqu'à extinction des actions ; \n Participer aux relances des clients et prospects dans le cadre des demandes de cotations. \n Assurer le suivi et pilotage du produit groupage en interface avec l'agence expéditrice ; \n Communiquer périodiquement sur la liste clients et prospects groupage, l'actualité les concernant ; \n Communiquer les statistiques périodiques, reporting mensuel demandés par la hiérarchie ; \n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les pro",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -3032,21 +3031,19 @@
    "exclu": null
   },
   {
-   "id": "93fe394c1dc1",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/community-innovation-hub-cite-keur-gorgui-stage-stagiaire-en-communication/",
+   "id": "5515c83ec50e",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/stagiaire-en-communication-3xse",
    "titre": "Stagiaire en Communication",
    "entreprise": "Community Innovation Hub",
-   "lieu": "Cité Keur Gorgui, Dakar, Sénégal",
+   "lieu": "Dakar, Sénégal",
    "date": "2026-12-14",
    "contrat": "Stage",
-   "description": "Le Community Innovation Hub (CIH), ONG basée à Dakar, recherche un(e) stagiaire en communication. \n Dakar, en présentiel \n3 mois à temps plein, à partir de janvier 2027 \nLundi au jeudi de 8h30 à 17h, vendredi de 8h30 à 13h30 \n Vos missions \n Mettre en œuvre notre stratégie de communication sur LinkedIn, Instagram et Facebook \n Proposer des idées de contenus alignées sur la stratégie \n Suivre les indicateurs de performance (KPI) \n Rédiger la newsletter trimestrielle \n Participer aux événements liés à nos partenaires (frais de déplacement pris en charge) \n Votre profil \n Étudiant(e) en Licence 2,3 ou Master 1 en communication, marketing digital ou journalisme \n À l’aise à l’écrit et avec les réseaux sociaux \n Disponible à temps plein pendant les 3 mois \n Pour postuler \n Envoyez votre CV ou portfolio au mail ci-dessous : nancy.akpo@communityinnovation-hub.org \n Objet : Candidature stage communication.",
-   "postuler": "",
-   "cat_site": [
-    "marketing"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-14",
+   "description": "Le Community Innovation Hub (CIH), ONG basée à Dakar, recherche un(e) stagiaire en communication. \n Dakar, en présentiel \n 3 mois à temps plein, à partir de janvier 2027 \n Lundi au jeudi de 8h30 à 17h, vendredi de 8h30 à 13h30 \n Vos missions \n Mettre en œuvre notre stratégie de communication sur LinkedIn, Instagram et Facebook \n Proposer des idées de contenus alignées sur la stratégie \n Suivre les indicateurs de performance (KPI) \n Rédiger la newsletter trimestrielle \n Participer aux événements liés à nos partenaires (frais de déplacement pris en charge) \n Votre profil \n Étudiant(e) en Licence 2,3 ou Master 1 en communication, marketing digital ou journalisme \n À l’aise à l’écrit et avec les réseaux sociaux \n Disponible à temps plein pendant les 3 mois \n Pour postuler \n Envoyez votre CV ou portfolio au mail ci-dessous. \n Objet : Candidature stage communication. \n Type de contrat : Stage \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans \n Niveau d'études : Baccalauréat \n Compétences requises \n Community management \n Création de contenu \n Marketing digital \n Rédaction \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-13",
+   "vu_le": "2026-12-16",
    "domaines": [
     "marketing"
    ],
@@ -3076,12 +3073,10 @@
     "À l’aise à l’écrit et avec les réseaux sociaux",
     "Disponible à temps plein pendant les 3 mois",
     "Pour postuler",
-    "Envoyez votre CV ou portfolio au mail ci-dessous : nancy.akpo@communityinnovation-hub.org",
+    "Envoyez votre CV ou portfolio au mail ci-dessous.",
     "Objet : Candidature stage communication."
    ],
-   "emails": [
-    "nancy.akpo@communityinnovation-hub.org"
-   ],
+   "emails": [],
    "telephones": [],
    "score": 77,
    "niveau": "interessante",
@@ -6000,8 +5995,8 @@
     "autres"
    ],
    "date_limite": "2027-01-08",
-   "lien_postuler": "https://path.wd1.myworkdayjobs.com/en-US/External/job/Senegal-Dakar-Country-Program-Office/Market-Dynamics-Program--Senegal-Lead_JR2955",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://path.wd1.myworkdayjobs.com/en-US/External/job/Senegal-Dakar-Country-Program-Office/Market-Dynamics-Program--Senegal-Lead_JR2955",
    "domaines": [
     "admin"
    ],
@@ -6420,8 +6415,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://careers.heliostowers.com/job/Dakar-Property-Intern/1466305233/",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://careers.heliostowers.com/job/Dakar-Property-Intern/1466305233/",
    "domaines": [
     "admin"
    ],
@@ -6889,58 +6884,6 @@
    "exclu": null
   },
   {
-   "id": "0828b0a13d50",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/chef-de-projet-streamline",
-   "titre": "Chef de Projet Streamline",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDI",
-   "description": "Fonction : FINANCE & AUDIT/SI FINANCIER \n Type de contrat : CDI \n Description du poste : \n1. Gouvernance et périmètre\nNommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.\nConfirmer les entités, activités, sites, utilisateurs et processus inclus dans le\ndéploiement.\nDésigner une équipe dédiée au nettoyage des données et réserver la capacité des\néquipes Finance.\nÉtablir les décisions, dépendances, risques, responsables et mécanismes d'escalade.\nConfirmer le calendrier du projet avec les périodes de clôture comptable et les\ncontraintes opérationnelles locales. \n 2. Données et migration\nInventorier le plan de comptes, centres de coûts et de profit, immobilisations,\nfournisseurs, clients/Business Partners et données bancaires.\n( Identifier les doublons, comptes inactifs, données manquantes et incohérences ;\nattribuer les corrections à des responsables métier.\nDémarrer le nettoyage le plus tôt possible (le retour d'expérience recommande de\nl'anticiper d'au moins un an).\nConfirmer les règles de correspondance entre les systèmes sources et SAP, y compris\nles dimensions analytiques et données locales.\nMettre à jour les Business Inputs avant le chargement des objets dans SAP.\nPréparer les rapprochements des soldes, comptes bancaires, caisses et postes\nouverts clients/fournisseurs.\nExécuter et documenter les chargements de test, les contrôles quantitatifs et\nqualitatifs, puis la validation métier.\nPrévoir un dry run avec des données représentatives et une marge de 3 à 5 jours au- delà de l'estimation de migration. \n 3. Processus, exigences locales et interfaces\nOrganiser les ateliers Fit/Gap avec les équipes Finance, opérations, IT et référents\nlocaux.\nConfirmer les exigences réglementaires, fiscales. documentaires et de facturation\nappl",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-25",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "1. Gouvernance et périmètre",
-    "Nommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.",
-    "Confirmer les entités, activités, sites, utilisateurs et processus inclus dans le",
-    "déploiement.",
-    "Désigner une équipe dédiée au nettoyage des données et réserver la capacité des",
-    "équipes Finance."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 71,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "28eaa72f7c01",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-commercial-et-marketing/",
@@ -7003,6 +6946,58 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue"
    ],
+   "exclu": null
+  },
+  {
+   "id": "0828b0a13d50",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/chef-de-projet-streamline",
+   "titre": "Chef de Projet Streamline",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-25",
+   "contrat": "CDI",
+   "description": "Fonction : FINANCE & AUDIT/SI FINANCIER \n Type de contrat : CDI \n Description du poste : \n1. Gouvernance et périmètre\nNommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.\nConfirmer les entités, activités, sites, utilisateurs et processus inclus dans le\ndéploiement.\nDésigner une équipe dédiée au nettoyage des données et réserver la capacité des\néquipes Finance.\nÉtablir les décisions, dépendances, risques, responsables et mécanismes d'escalade.\nConfirmer le calendrier du projet avec les périodes de clôture comptable et les\ncontraintes opérationnelles locales. \n 2. Données et migration\nInventorier le plan de comptes, centres de coûts et de profit, immobilisations,\nfournisseurs, clients/Business Partners et données bancaires.\n( Identifier les doublons, comptes inactifs, données manquantes et incohérences ;\nattribuer les corrections à des responsables métier.\nDémarrer le nettoyage le plus tôt possible (le retour d'expérience recommande de\nl'anticiper d'au moins un an).\nConfirmer les règles de correspondance entre les systèmes sources et SAP, y compris\nles dimensions analytiques et données locales.\nMettre à jour les Business Inputs avant le chargement des objets dans SAP.\nPréparer les rapprochements des soldes, comptes bancaires, caisses et postes\nouverts clients/fournisseurs.\nExécuter et documenter les chargements de test, les contrôles quantitatifs et\nqualitatifs, puis la validation métier.\nPrévoir un dry run avec des données représentatives et une marge de 3 à 5 jours au- delà de l'estimation de migration. \n 3. Processus, exigences locales et interfaces\nOrganiser les ateliers Fit/Gap avec les équipes Finance, opérations, IT et référents\nlocaux.\nConfirmer les exigences réglementaires, fiscales. documentaires et de facturation\nappl",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "1. Gouvernance et périmètre",
+    "Nommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.",
+    "Confirmer les entités, activités, sites, utilisateurs et processus inclus dans le",
+    "déploiement.",
+    "Désigner une équipe dédiée au nettoyage des données et réserver la capacité des",
+    "équipes Finance."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -7207,6 +7202,50 @@
    "attention": [
     "Demande aussi des compétences en developer"
    ],
+   "exclu": null
+  },
+  {
+   "id": "e9066545373d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/si-france-recrute-01-oss-coordinateur-logistique-h-f-paris-clichy/",
+   "titre": "OSS Coordinateur Logistique (H/F) – PARIS/CLICHY",
+   "entreprise": "SI FRANCE",
+   "lieu": "Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "Date de prise de fonction souhaitée : 01/02/2027 \n Contrat : CDI \n Localisation : Siège de Solidarités International, Clichy avec déplacements terrain \n A PROPOS DE L’ORGANISATION \n SOLIDARITES INTERNATIONAL (SI) est une association d’aide humanitaire internationale qui, depuis plus de 40 ans, porte secours aux populations victimes de conflits armés et de catastrophes naturelles en répondant aux besoins vitaux, boire, manger, s’abriter. Particulièrement engagée dans le combat contre les maladies liées à l’eau insalubre, première cause de mortalité au monde, SI met en œuvre par ses interventions une expertise dans le domaine de l’accès à l’eau potable, l’assainissement et la promotion de l’hygiène mais également dans celui, essentiel, de la sécurité alimentaire et moyen d’existence. Présentes dans plus de vingt de pays, les équipes de SI interviennent avec professionnalisme et engagement dans le respect des cultures. \n Descriptif du poste \n OSS Coordinateur·rice Logistique – Solidarités International \n Contexte \n Au sein de la Direction Logistique et Systèmes d’Information de Solidarités International, l’OSS Coordinateur·rice Logistique est placé·e sous la supervision du Responsable Logistique et Moyens Généraux. Il/elle est le référent logistique du bureau pays et l’interface entre le siège et la mission pour l’ensemble des aspects logistiques. \n Dans le cadre de ses efforts visant à renforcer ses opérations, SI a mis en place une équipe de soutien mobile (OSS – Operations Support Staff). Les membres de l’équipe OSS sont appelés à être déployés pour des missions d’une durée de 2 semaines à 3 mois dans les bureaux pays de SI, selon les priorités suivantes : \n Combler les lacunes stratégiques et fournir un soutien technique aux bureaux nationaux existants (1 à 3 mois) \n S",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 70,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -8573,8 +8612,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1969-58",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1969-58",
    "domaines": [
     "admin"
    ],
@@ -8639,8 +8678,8 @@
     "marketing"
    ],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1984-73",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1984-73",
    "domaines": [
     "marketing"
    ],
@@ -14499,8 +14538,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1982-84",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1982-84",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -15075,8 +15114,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter path.wd1.myworkdayjobs.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://path.wd1.myworkdayjobs.com/en-US/External/job/Senegal-Dakar-Country-Program-Office/Consultant-e--pour-la-rationalisation-du-Systme-d-Information-Sanitaire_JR3016",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://path.wd1.myworkdayjobs.com/en-US/External/job/Senegal-Dakar-Country-Program-Office/Consultant-e--pour-la-rationalisation-du-Systme-d-Information-Sanitaire_JR3016",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -16154,55 +16193,6 @@
    "exclu": "Métier technique hors de ton profil (tresorier)"
   },
   {
-   "id": "ac098e8a6c94",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-tresorerie",
-   "titre": "Comptable Trésorerie",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-09",
-   "contrat": "CDI",
-   "description": "Fonction : FINANCE & AUDIT/TRESORERIE \n Type de contrat : CDI \n Description du poste : \nL'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.\n2. RESPONSABILITES:\n Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ; \n Apurement des suspens sur les rapprochements bancaires ; \n Suivi du fichier d'estimation des agios bancaires ; \n Remises à l'encaissement chèques ou effets ; \n Procéder à la demande de règlement suivant l'échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ; \n Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ; \n Vérification Tickets agios et tous autres frais financiers avant comptabilisation ; \n Suivi portefeuille des effets ; \n Préparation des négociations avec les banquiers : volumes de flux par banque, état des conditions en vigueur, comparatif des offres, propositions d'amélioration ; \n Tenue, pour chaque compte, de la grille des conditions négociées : taux débiteurs et créditeurs, commissions, frais de tenue de compte, dates de valeur, frais sur transferts et opérations de change ; \n Contrôle mensuel des relevés et des arrêtés de compte au regard des conditions négociées, chiffrage des écarts (agios, commissions, dates de valeur) et suivi des réclamations jusqu'à leur régularisation ; \n Suivi de l'application des nouvelles conditions après chaque négociation et alerte dès qu'une banque s'en écarte ; \n Conception et mise à jour sous Power BI du tableau de bord des conditions bancaires : écarts constatés, réclamations en cours, sommes récupérées et économies obtenues, par banque et par compte ; \n Production sous Power BI des tableaux de bord de trésorerie ",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-01",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "L'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.",
-    "2. RESPONSABILITES:",
-    "Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ;",
-    "Apurement des suspens sur les rapprochements bancaires ;",
-    "Suivi du fichier d'estimation des agios bancaires ;",
-    "Remises à l'encaissement chèques ou effets ;"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 46,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
    "id": "825820b36f25",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/specialiste-programme-sciences-zm4n",
@@ -17067,8 +17057,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.giz-jobs.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=cf012687-1d87-4b80-a917-4f57b5abf909",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://www.giz-jobs.com/senegal/#id=cf012687-1d87-4b80-a917-4f57b5abf909",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -18330,6 +18320,55 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "ac098e8a6c94",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-tresorerie",
+   "titre": "Comptable Trésorerie",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDI",
+   "description": "Fonction : FINANCE & AUDIT/TRESORERIE \n Type de contrat : CDI \n Description du poste : \nL'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.\n2. RESPONSABILITES:\n Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ; \n Apurement des suspens sur les rapprochements bancaires ; \n Suivi du fichier d'estimation des agios bancaires ; \n Remises à l'encaissement chèques ou effets ; \n Procéder à la demande de règlement suivant l'échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ; \n Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ; \n Vérification Tickets agios et tous autres frais financiers avant comptabilisation ; \n Suivi portefeuille des effets ; \n Préparation des négociations avec les banquiers : volumes de flux par banque, état des conditions en vigueur, comparatif des offres, propositions d'amélioration ; \n Tenue, pour chaque compte, de la grille des conditions négociées : taux débiteurs et créditeurs, commissions, frais de tenue de compte, dates de valeur, frais sur transferts et opérations de change ; \n Contrôle mensuel des relevés et des arrêtés de compte au regard des conditions négociées, chiffrage des écarts (agios, commissions, dates de valeur) et suivi des réclamations jusqu'à leur régularisation ; \n Suivi de l'application des nouvelles conditions après chaque négociation et alerte dès qu'une banque s'en écarte ; \n Conception et mise à jour sous Power BI du tableau de bord des conditions bancaires : écarts constatés, réclamations en cours, sommes récupérées et économies obtenues, par banque et par compte ; \n Production sous Power BI des tableaux de bord de trésorerie ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-01",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "L'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.",
+    "2. RESPONSABILITES:",
+    "Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ;",
+    "Apurement des suspens sur les rapprochements bancaires ;",
+    "Suivi du fichier d'estimation des agios bancaires ;",
+    "Remises à l'encaissement chèques ou effets ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "2923c0aadf80",
@@ -21872,8 +21911,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1983-50",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1983-50",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -21927,8 +21966,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1980-41",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1980-41",
    "domaines": [],
    "stage": false,
    "experience_ans": 2,
@@ -23364,8 +23403,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.wartsila.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://careers.wartsila.com/job/Dakar-Ponty-Super-Intendent-Mechanical-West-and-North-Africa-21861/1466387333/",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://careers.wartsila.com/job/Dakar-Ponty-Super-Intendent-Mechanical-West-and-North-Africa-21861/1466387333/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -23411,8 +23450,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.relp.ngo .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.relp.ngo/JobOpenings#legal-policy-regulation-manager-sen",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://www.relp.ngo/JobOpenings#legal-policy-regulation-manager-sen",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -24033,8 +24072,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1968-26",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1968-26",
    "domaines": [],
    "stage": false,
    "experience_ans": 2,
@@ -24093,8 +24132,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1981-96",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1981-96",
    "domaines": [],
    "stage": false,
    "experience_ans": 2,
@@ -24880,8 +24919,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1979-47",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1979-47",
    "domaines": [],
    "stage": false,
    "experience_ans": 2,
@@ -26576,6 +26615,49 @@
    "exclu": "Demande de payer des frais : prudence, arnaque possible"
   },
   {
+   "id": "fc47efb2b687",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/erim-recrute-01-responsable-mecenat-et-partenariats-prives/",
+   "titre": "Responsable mécénat et partenariats privés",
+   "entreprise": "ERIM",
+   "lieu": "Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "ERIM (anciennement IREX Europe) est une organisation non gouvernementale basée à Lyon. Nous menons des projets innovants pour promouvoir les droits humains et renforcer les médias indépendants et la société civile. Notre approche repose sur des partenariats avec des organisations locales de développement, à travers le renforcement des capacités, la recherche et des dispositifs de sous-subvention. \n Dans ce cadre, ERIM recherche un(e) Responsable mécénat pour établir et animer les relations avec des donateurs privés et des entreprises. \n I. Missions \n Contribuer au développement du soutien privé aux médias indépendants et aux organisations de la société civile dans le cadre des projets d’ERIM, notamment par une analyse de l’existant, la définition d’objectifs, l’identification de cibles prioritaires et l’élaboration d’une feuille de route. \n Identifier, cartographier et prospecter des donateurs privés, entreprises, fondations d’entreprise et mécènes potentiels, en France et à l’étranger. \n Établir et entretenir des relations de confiance avec ces partenaires, de la première prise de contact jusqu’à la signature des accords. \n Concevoir les outils de collecte : dossiers de mécénat, argumentaires, contreparties et supports de présentation. \n Travailler avec l’équipe lyonnaise (direction, responsables de projet, finance) pour articuler la collecte privée avec les projets financés par les bailleurs institutionnels. \n Mettre en place un suivi des démarches, des contacts et des résultats, et formuler des recommandations pour la suite. \n Nous recherchons une personne autonome, proactive, à l’aise dans la relation avec les partenaires et motivée par un travail à impact. Si vous pensez correspondre au profil et répondez à la plupart des critères essentiels ci-dessous, nous vous i",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "907f02bd3549",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/technicien-ne--agrielevage_e_165407.html",
@@ -27007,7 +27089,7 @@
    "id": "2344fc42d441",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/la-societe-limak-aibd-summa-las-gestionnaire-de-laeroport-blaise-diagne-de-diass-recrute-01responsable-systeme-de-management-securite-sms/",
-   "titre": "01?Responsable Système de Management Sécurité — SMS",
+   "titre": "Responsable Système de Management Sécurité — SMS",
    "entreprise": "La Société Limak AIBD Summa (LAS), Gestionnaire de l’Aéroport Blaise Diagne de Diass,",
    "lieu": "Sénégal",
    "date": "2026-12-15",
@@ -27380,8 +27462,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter topwork-international.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/26-comptable-senior-hf",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/26-comptable-senior-hf",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -27909,8 +27991,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://www.pentabell.com/opportunities/expert-technicoeconomique-c-22afa/",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://www.pentabell.com/opportunities/expert-technicoeconomique-c-22afa/",
    "domaines": [],
    "stage": false,
    "experience_ans": 10,
@@ -27965,8 +28047,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfnvhbY_nkFcAaHXKlXQzV97hNKYOaC_4O56--3UHVqoQhrhg/viewform",
    "vu_le": "2026-12-16",
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSfnvhbY_nkFcAaHXKlXQzV97hNKYOaC_4O56--3UHVqoQhrhg/viewform",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -27994,6 +28076,55 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "238c0271f6b7",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/developpeur-fullstack-senior-dkth",
+   "titre": "Développeur Fullstack Senior",
+   "entreprise": "Cybernumerik",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDD",
+   "description": "Contexte de la mission \n Cybernumerik recrute un Lead Developer Fullstack senior pour intervenir sur des applications métier complexes et à fort potentiel. \n Missions \n Développement backend \n Concevoir des APIs REST et des microservices en Java (Spring Boot) et en Python (FastAPI / Django) \n Appliquer une architecture clean : Controller → Service → Repository, DTOs à chaque frontière \n Rédiger et maintenir les migrations de bases de données, optimiser les requêtes JPA/JPQL \n Garantir la sécurité des APIs : Spring Security, JWT, CSRF, RBAC, MFA. \n Développement frontend & mobile \n Maintenir et évoluer les interfaces Angular / React (composants standalone, services RxJS, Material + Tailwind \n Contribuer à l’application React Native (Expo) : hooks, navigation React Navigation, stores Zustand \n Intégrer des APIs paiement (Wave, Orange Money) \n Cybersécurité applicative \n Mener des audits de sécurité sur les APIs (OWASP, ASVS) \n Identifier et corriger les vulnérabilités : injection, XSS, IDOR, CSRF, mauvaise gestion de tokens \n IA et automatisation \n Intégrer des composants IA (classification, extraction, LLM) dans les produits métier en Python \n Explorer et proposer des usages pertinents de l’IA dans les workflows GouvNum / Machallah \n Architecture et qualité \n Mener des revues de code structurées, documenter les findings avec tests de preuve \n Faire respecter les conventions Clean Code / Clean Architecture dans toute l’équipe \n Encadrer les développeurs juniors et mid-level \n DevOps / Cloud \n Builder et pousser des images Docker multi-arch, gérer les déploiements Kubernetes \n Administrer les environnements cloud (AWS/GCP) : instances, stockage, réseau, IAM \n Mettre en place et améliorer les pipelines CI/CD (GitLab CI / GitHub Actions) \n DevOps \n Builder et pousser les ima",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Développement backend",
+    "Concevoir des APIs REST et des microservices en Java (Spring Boot) et en Python (FastAPI / Django)",
+    "Appliquer une architecture clean : Controller → Service → Repository, DTOs à chaque frontière",
+    "Rédiger et maintenir les migrations de bases de données, optimiser les requêtes JPA/JPQL",
+    "Garantir la sécurité des APIs : Spring Security, JWT, CSRF, RBAC, MFA.",
+    "Développement frontend & mobile"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 30,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (developpeur)"
   },
   {
    "id": "317584f17937",
@@ -29198,6 +29329,56 @@
     "Anglais avancé demandé"
    ],
    "exclu": null
+  },
+  {
+   "id": "1173e6254faa",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/directeurtrice-technique-5gf8",
+   "titre": "Directeur(trice) Technique",
+   "entreprise": "Complexe Scolaire WEF West Africa",
+   "lieu": "Kaolack, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "CDI",
+   "description": "Description de l’offre / Mission \n L’Association Werner Erkes Foundation West Africa (WEF) recrute un(e) Directeur(trice) technique dans le cadre de la création et de l’ouverture de son complexe scolaire privé à vocation sociale, situé à Lyndiane, Kaolack. \n Ce projet éducatif ambitionne d’offrir un enseignement de qualité, accessible et inclusif, avec une capacité d’accueil initiale d’environ 400 élèves, évoluant progressivement vers 570 élèves, de la maternelle à la terminale. \n Sous l’autorité du déclarant responsable, le/la Directeur(trice) technique aura pour mission principale de préparer l’ouverture de l’établissement, de concevoir et de piloter le projet pédagogique, de constituer une équipe éducative compétente et de garantir la qualité des enseignements conformément aux programmes officiels et à la réglementation sénégalaise. \n Principales responsabilités : \n Préparer l’ouverture et assurer l’organisation pédagogique de l’établissement ; \n Recruter, encadrer et accompagner les équipes pédagogiques ; \n Superviser les enseignements et le suivi des apprentissages ; \n Promouvoir l’innovation pédagogique et la réussite scolaire ; \n Assurer la gestion du budget pédagogique et le reporting des activités ; \n Développer les relations avec les familles, les autorités éducatives et les partenaires ; \n Garantir la protection de l’enfance, la sécurité et le bien-être des élèves. \n Cette opportunité s’adresse à une personne expérimentée, dynamique, dotée d’un véritable leadership pédagogique et désireuse de contribuer, dès sa création, à un projet éducatif à fort impact social. \n Lieu d’affectation : Lyndiane, Kaolack, Sénégal. \n Prise de fonction : Mai 2027. \n Ouverture prévisionnelle de l’école : Octobre 2027, sous réserve de l’autorisation administrative d’ouverture. \n D",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-10",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Préparer l’ouverture et assurer l’organisation pédagogique de l’établissement ;",
+    "Recruter, encadrer et accompagner les équipes pédagogiques ;",
+    "Superviser les enseignements et le suivi des apprentissages ;",
+    "Promouvoir l’innovation pédagogique et la réussite scolaire ;",
+    "Assurer la gestion du budget pédagogique et le reporting des activités ;",
+    "Développer les relations avec les familles, les autorités éducatives et les partenaires ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 27,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI"
+   ],
+   "attention": [
+    "Hors de Dakar (Kaolack, Sénégal)"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "e14c52fa2245",
