@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-17T01:30:26Z",
+ "mis_a_jour": "2026-12-17T08:34:56Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 224
+   "nombre": 231
   },
   {
    "nom": "GoAfrica",
@@ -17,9 +17,8 @@
   {
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='senjob.com', port=443): Max retries exceeded with url: /sn/offres-d-emploi.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='s"
+   "ok": true,
+   "nombre": 113
   },
   {
    "nom": "Africarrières",
@@ -42,9 +41,8 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
+   "ok": true,
+   "nombre": 10
   },
   {
    "nom": "Opportunités du Monde",
@@ -1151,6 +1149,56 @@
    "pourquoi": [
     "Intitulé dans tes recherches (assistant administratif)",
     "Demande gestion administrative, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "0637b43c1968",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/assistant-administratif-9/",
+   "titre": "Assistant administratif",
+   "entreprise": "Enabel",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Enabel est l’Agence belge de développement. Elle exécute la coopération gouvernementale belge. L’Agence met également en œuvre des actions pour d’autres organisations nationales et internationales. Avec ses partenaires belges et internationaux, Enabel fournit des solutions pour relever des défis mondiaux urgents : le changement climatique, l’urbanisation, la mobilité humaine, la paix et la sécurité, les inégalités sociales et économiques, et la citoyenneté mondiale. Avec 2200 collaborateurs et collaboratrices, Enabel gère quelque 150 projets dans une vingtaine de pays, en Belgique, en Afrique et au Moyen-Orient. \n Contexte \n Enabel accomplit toute mission de service public qui s’inscrit dans le cadre de l’Agenda 2030 pour le développement durable, en Belgique et à l’étranger. Ainsi, l’organisation renforce l’impact de la Belgique en matière de développement international en exécutant également des missions pour des mandats tiers, tant nationaux qu’internationaux. \n Dans le cadre du développement de ses activités au Sénégal, en coopération déléguée de l’UE au Sénégal, Enabel cherche à pourvoir le poste d’Assistant.e Administratif afin d’accompagner les différentes interventions à Dakar. \n Description de la fonction \n Sous l’autorité hiérarchique du Responsable Administratif et Financier, l’Assistant(e) s’occupera d’une part de la réception et de l’appui au secrétariat et d’autre part donnera un appui à la gestion logistique et financière de l’intervention afin d’assurer un environnement de travail qui permet aux collègues de se concentrer sur leur cœur de mission. \n Domaine de résultat 1 : Support administratif \n Exécuter des tâches administratives afin de garantir un support efficace aux collaborateurs de l’intervention. \n Gérer le courrier in/out \n Assurer un soutien a",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.enabel.be .",
+   "cat_site": [
+    "admin",
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://jobs.enabel.be/job/-/1466176433",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 85,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant administratif)",
+    "Demande gestion administrative",
     "CDD",
     "À Dakar ou à côté"
    ],
@@ -3884,6 +3932,60 @@
    "pourquoi": [
     "Poste dans tes domaines",
     "Demande Pack Office, gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "1f3e0ff1f480",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/coordinateur-rice-formations-metiers/",
+   "titre": "Coordinateur.rice formations métiers",
+   "entreprise": "Bioforce",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Bioforce empowering humanitarians. Donner le pouvoir d’agir aux humanitaires : nous croyons à un monde où les besoins des personnes affectées par les crises seront couverts par des professionnels engagés, qui apporteront une aide adaptée et de qualité. Nous sommes une organisation humanitaire qui intervient en préparation et en réponse aux crises issues d’un conflit, d’une catastrophe naturelle ou d’une épidémie. Nous apportons des solutions de formation, d’accompagnement et de structuration pour permettre l’accès à une aide efficace et de qualité aux populations vulnérables. \n Le poste \n Contexte \n Bioforce recherche pour son entité Afrique située à Dakar (Sénégal), un coordinateur (trice) de formation métier (diplômante). Vous aurez la charge de la coordination et l’animation de plusieurs formations métiers et des compétences transversales comme l’anglais, l’informatique ainsi que les application (s) terrains déployé/s à Dakar (Sénégal). \n La finalité de votre emploi est de contribuer au renforcement des compétences des individus afin de leur permettre d’accéder aux métiers du secteur humanitaire. \n Activités \n Sous la responsabilité hiérarchique du Responsable des Formations, basé à Lyon. Vous aurez pour missions de : \n Assurer l’ingénierie de formation des programmes \n Programmer les parcours en cohérence avec le référentiel de certification, en tenant compte des retours des apprenants et des formateurs ainsi que des échanges avec les professionnels du secteur. Identifier les moyens humains et matériels nécessaires et affecter les intervenants aux modules de formation. \n Assurer la gestion des programmes de formation et l’interface entre les différents acteurs \n Coordonner la mise en œuvre des plannings avec les équipes et les intervenants, en veillant à la disponib",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la responsabilité hiérarchique du Responsable des Formations, basé à Lyon. Vous aurez pour missions de :",
+    "Assurer l’ingénierie de formation des programmes",
+    "Programmer les parcours en cohérence avec le référentiel de certification, en tenant compte des retours des apprenants et des formateurs ainsi que des échanges avec les professi…",
+    "Assurer la gestion des programmes de formation et l’interface entre les différents acteurs",
+    "Coordonner la mise en œuvre des plannings avec les équipes et les intervenants, en veillant à la disponib"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion de projet",
     "CDD",
     "À Dakar ou à côté"
    ],
@@ -6775,51 +6877,6 @@
    "exclu": null
   },
   {
-   "id": "92cd4c646a4f",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/finance-assistant-g6",
-   "titre": "Finance Assistant, G6",
-   "entreprise": "United Nations Office for West Africa and the Sahel",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-26",
-   "contrat": "CDI",
-   "description": "Org. Setting and Reporting \n This position is located in UNOWAS Special Political Mission. The Finance and Budget Assistant reports to the Chief Finance and Budget Officer (CFBO); provides accurate and timely support to the development of budget proposals and administration of approved budget, processing and disbursement of payments to staff members, vendors, accurate recording of financial transactions and preparation of bank reconciliations. \n Responsibilities \n Within delegated authority, the Finance and Budget Assistant will be responsible for the following: • Ensures that staff and non-staff members 'entitlements are paid on time and accurately. • Review and provides additional supporting documents to support bank reconciliations of mission house banks. • Reviews and analyzes receivables, payables and all open items and implement corrective actions including UNDP IOV’s. • Verifies that relevant supporting documents have been provided and certified by a duly designated certifying officer for goods and services received, to ensure conformity and adherence to applicable United Nations rules and regulations. • Processes the disbursement and release of payments by cheques, cash or wire transfer in accordance with UN financial regulations and rules. • Reviews obligations for goods and services to ensure correct objects of expenditure have ben charged and liaise with the responsible section for corrections if necessary. • Notifies payees on status of payments and investigate complaints of non-receipt. • Assists with cash management including the preparation of cash flow replenishments; maintains records of incoming and outgoing cash in the cashier's imprest account; monitors cheque stock and cash receipt for replenishments. • Assists in the preparation of budget proposal ",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-18",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 71,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "22f853e24804",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/agent-administratif-19",
@@ -8120,6 +8177,53 @@
    "exclu": null
   },
   {
+   "id": "92cd4c646a4f",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/finance-assistant-g6",
+   "titre": "Finance Assistant, G6",
+   "entreprise": "United Nations Office for West Africa and the Sahel",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-19",
+   "contrat": "CDI",
+   "description": "Org. Setting and Reporting \n This position is located in UNOWAS Special Political Mission. The Finance and Budget Assistant reports to the Chief Finance and Budget Officer (CFBO); provides accurate and timely support to the development of budget proposals and administration of approved budget, processing and disbursement of payments to staff members, vendors, accurate recording of financial transactions and preparation of bank reconciliations. \n Responsibilities \n Within delegated authority, the Finance and Budget Assistant will be responsible for the following: • Ensures that staff and non-staff members 'entitlements are paid on time and accurately. • Review and provides additional supporting documents to support bank reconciliations of mission house banks. • Reviews and analyzes receivables, payables and all open items and implement corrective actions including UNDP IOV’s. • Verifies that relevant supporting documents have been provided and certified by a duly designated certifying officer for goods and services received, to ensure conformity and adherence to applicable United Nations rules and regulations. • Processes the disbursement and release of payments by cheques, cash or wire transfer in accordance with UN financial regulations and rules. • Reviews obligations for goods and services to ensure correct objects of expenditure have ben charged and liaise with the responsible section for corrections if necessary. • Notifies payees on status of payments and investigate complaints of non-receipt. • Assists with cash management including the preparation of cash flow replenishments; maintains records of incoming and outgoing cash in the cashier's imprest account; monitors cheque stock and cash receipt for replenishments. • Assists in the preparation of budget proposal ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-18",
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 68,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Publiée il y a 28 jours"
+   ],
+   "exclu": null
+  },
+  {
    "id": "4805b7b4130b",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/commerciaux-televente-hf-1",
@@ -8285,6 +8389,64 @@
    "attention": [
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "424017c0dd08",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-regionale-de-la-communication-transversale/",
+   "titre": "Responsable régional(e) de la communication transversale",
+   "entreprise": "MSF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Lieu : Dakar \nType de contrat : Temps plein \nDate de publication : Aujourd’hui \nDate limite de candidature : 5 janvier 2027 (18 jours restants) \nRéférence du poste : JR117678 \n Médecins Sans Frontières (MSF) est une association médicale humanitaire internationale fondée en 1971. Elle apporte une assistance médicale aux populations dont la vie est menacée, principalement en situation de conflit armé, mais également lors d’épidémies, de pandémies, de catastrophes naturelles ou d’exclusion des soins de santé. La section française est présente dans une trentaine de pays. \n Mission principale du poste \n Le ou la Responsable régional(e) de la communication (RCM) apporte un appui stratégique en matière de communication aux centres opérationnels de Médecins Sans Frontières (MSF) dans la région. \n En tant que point focal régional de MSF pour les relations avec les médias et les réseaux sociaux, il ou elle contribue à améliorer la compréhension des opérations de MSF auprès du public et à sensibiliser les audiences aux crises humanitaires dans la région. \n Le ou la titulaire fournit des orientations stratégiques et techniques aux équipes de communication de MSF, coordonne les relations avec les médias régionaux et internationaux et assure des remplacements temporaires lorsque cela est nécessaire. \n Il ou elle dirige les initiatives et campagnes numériques régionales, en collaboration avec le réseau de communication du mouvement MSF, et organise des événements publics en ligne ainsi qu’à Dakar. \n En situation d’urgence et/ou de crise, le ou la Responsable régional(e) de la communication peut intervenir en première ligne et être disponible à tout moment, y compris les nuits et les week-ends, afin d’apporter un soutien immédiat en matière de communication aux équipes de terrain et au",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter msf.wd3.myworkdayjobs.com .",
+   "cat_site": [
+    "marketing",
+    "autres"
+   ],
+   "date_limite": "2027-01-05",
+   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/msf_france_siege_EN/job/DAKAR/Intersectional-Regional-Communication-Manager--W-M----Based-in-Dakar_JR117678",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le ou la Responsable régional(e) de la communication (RCM) apporte un appui stratégique en matière de communication aux centres opérationnels de Médecins Sans Frontières (MSF) d…",
+    "En tant que point focal régional de MSF pour les relations avec les médias et les réseaux sociaux, il ou elle contribue à améliorer la compréhension des opérations de MSF auprès…",
+    "Le ou la titulaire fournit des orientations stratégiques et techniques aux équipes de communication de MSF, coordonne les relations avec les médias régionaux et internationaux e…",
+    "Il ou elle dirige les initiatives et campagnes numériques régionales, en collaboration avec le réseau de communication du mouvement MSF, et organise des événements publics en li…",
+    "En situation d’urgence et/ou de crise, le ou la Responsable régional(e) de la communication peut intervenir en première ligne et être disponible à tout moment, y compris les nui…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 67,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande réseaux sociaux",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -11289,6 +11451,67 @@
    "exclu": "Prospection sur le terrain"
   },
   {
+   "id": "2e6a6953a6cf",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/african-american-homes-linguistics-ouest-foire-dakar-senegal-on-site-prestation-de-services-multilingual-telephone-interpreter-english-french-wolof-pulaar-arabic/",
+   "titre": "Interprète téléphonique multilingue – Anglais, Français, Wolof, Pulaar et Arabe",
+   "entreprise": "African American Homes Linguistics",
+   "lieu": "Ouest Foire, Dakar, Senegal (On-site)",
+   "date": "2026-12-17",
+   "contrat": "Prestation de Services",
+   "description": "African American Homes recherche des interprètes multilingues pour fournir des services professionnels d’interprétation par téléphone (OPI). \n Aucune expérience préalable en interprétation n’est requise. Une formation sera dispensée aux candidats retenus. \n Exigences linguistiques obligatoires \n Les candidats doivent maîtriser couramment les CINQ langues suivantes : \n Anglais \n Français \n Wolof \n Pulaar / Toucouleur / Peul \n Arabe \n La maîtrise des cinq langues est une condition strictement obligatoire. \n Responsabilités \n Assurer des services d’interprétation téléphonique précis et professionnels. \n Respecter la confidentialité et faire preuve de professionnalisme. \n Faciliter une communication efficace entre des interlocuteurs parlant différentes langues. \n Candidature: africanamericanhomes@gmail.com",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "commercial"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-11",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer des services d’interprétation téléphonique précis et professionnels.",
+    "Respecter la confidentialité et faire preuve de professionnalisme.",
+    "Faciliter une communication efficace entre des interlocuteurs parlant différentes langues."
+   ],
+   "competences": [
+    "Les candidats doivent maîtriser couramment les CINQ langues suivantes :",
+    "Français",
+    "Pulaar / Toucouleur / Peul",
+    "La maîtrise des cinq langues est une condition strictement obligatoire."
+   ],
+   "emails": [
+    "africanamericanhomes@gmail.com"
+   ],
+   "telephones": [],
+   "score": 58,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Ouvert aux débutants",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
+   "exclu": null
+  },
+  {
    "id": "030d1a07c8c4",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/chef-de-cuisine/",
@@ -11338,6 +11561,65 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "3f39e99196dd",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/deux--02--chargés-de-communication-institutionnelle-et-médias_e_165422.html",
+   "titre": "Deux (02) Chargés de communication institutionnelle et médias",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "Mission\nMettre en œuvre la politique de communication externe notamment à travers la diffusion des informations, la gestion des relations avec les médias et la gestion des actions de parrainage et de mécénat.\nLocalisation\nSiège de la BCEAO à Dakar (Sénégal)\nNombre de poste(s) : 02\nResponsabilités du poste\n• Assure la veille médias et élabore la revue de presse quotidienne ;\n• Contribue à la conception des stratégies de communication et des plans-médias ;\n• Contribue à la mise en œuvre du système d’identité visuelle de la BCEAO ;\n• Contribue à la mise à jour quotidienne du site web (Collecte des données, vérification des enregistrements, suppléance du webmaster, etc.) ;\n• Contrôle l’exécution des plannings d’agences dans le cadre des campagnes de communication ;\n• Diffuse les informations et messages de la Banque Centrale (Communiqués, avis, annonces, etc.) auprès des destinataires identifiés (médias, partenaires institutionnels, public, etc.) ;\n• Gère les relations avec les prestataires (agences de communication, diffuseurs, Opérateurs de PAO et techniciens de prises de vues, etc.) ;\n• Met à jour le fichier de presse et gère les relations avec les journalistes (contacts téléphoniques, rencontres, remise des étrennes, etc.) ;\n• Organise la participation des médias aux manifestations de la Banque Centrale (gestion des invitations, élaboration des dossiers de presse, mise en place des dispositifs techniques, etc.) ;\n• Traite les demandes de parrainage et correspondances diverses(Fiches, notes internes, lettres, etc.) ;\n• Élabore les supports de communication médias et grand public (supports audiovisuels, plaquettes, affiches, calendriers, visuels événementiels, etc.).\nCritères d’éligibilité\n• Etre ressortissant d’un Etat membre de l’UMOA ;\n• Jouir de ses droits civiques et",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-28",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "visuels événementiels, etc.). Critères d’éligibilité • Etre ressortissant d’un Etat membre de l’UMOA ; • Jouir de ses droits civiques et"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Mettre en œuvre la politique de communication externe notamment à travers la diffusion des informations, la gestion des relations avec les médias et la gestion des actions de pa…",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal)",
+    "Nombre de poste(s) : 02",
+    "Assure la veille médias et élabore la revue de presse quotidienne ;",
+    "Contribue à la conception des stratégies de communication et des plans-médias ;"
+   ],
+   "competences": [
+    "Etre ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 58,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande création de contenus",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier",
+    "Recruteur non précisé"
+   ],
    "exclu": null
   },
   {
@@ -11394,67 +11676,6 @@
    ],
    "attention": [
     "Anglais avancé demandé"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "2e6a6953a6cf",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/african-american-homes-linguistics-ouest-foire-dakar-senegal-on-site-prestation-de-services-multilingual-telephone-interpreter-english-french-wolof-pulaar-arabic/",
-   "titre": "Interprète téléphonique multilingue – Anglais, Français, Wolof, Pulaar et Arabe",
-   "entreprise": "African American Homes Linguistics",
-   "lieu": "Ouest Foire, Dakar, Senegal (On-site)",
-   "date": "2026-12-15",
-   "contrat": "Prestation de Services",
-   "description": "African American Homes recherche des interprètes multilingues pour fournir des services professionnels d’interprétation par téléphone (OPI). \n Aucune expérience préalable en interprétation n’est requise. Une formation sera dispensée aux candidats retenus. \n Exigences linguistiques obligatoires \n Les candidats doivent maîtriser couramment les CINQ langues suivantes : \n Anglais \n Français \n Wolof \n Pulaar / Toucouleur / Peul \n Arabe \n La maîtrise des cinq langues est une condition strictement obligatoire. \n Responsabilités \n Assurer des services d’interprétation téléphonique précis et professionnels. \n Respecter la confidentialité et faire preuve de professionnalisme. \n Faciliter une communication efficace entre des interlocuteurs parlant différentes langues. \n Candidature: africanamericanhomes@gmail.com",
-   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
-   "cat_site": [
-    "commercial"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-11",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Assurer des services d’interprétation téléphonique précis et professionnels.",
-    "Respecter la confidentialité et faire preuve de professionnalisme.",
-    "Faciliter une communication efficace entre des interlocuteurs parlant différentes langues."
-   ],
-   "competences": [
-    "Les candidats doivent maîtriser couramment les CINQ langues suivantes :",
-    "Français",
-    "Pulaar / Toucouleur / Peul",
-    "La maîtrise des cinq langues est une condition strictement obligatoire."
-   ],
-   "emails": [
-    "africanamericanhomes@gmail.com"
-   ],
-   "telephones": [],
-   "score": 58,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Missions proches de tes domaines",
-    "Ouvert aux débutants",
-    "Prestation / mission",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Le wolof est mentionné : vérifier s'il est obligatoire"
    ],
    "exclu": null
   },
@@ -12106,6 +12327,65 @@
     "Publiée il y a 30 jours",
     "Comporte un peu de terrain (merchandis)",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "1a2204729fc9",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/02-chefs-dagence/",
+   "titre": "(02) Chefs d’agence",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Yas Senegal recrute ! \n Nous recherchons notre futur(e) Chef d’agence (H/F) ! \n Vous êtes passionné(e) par le management, le développement commercial et la satisfaction client ? Vous aimez relever des challenges, fédérer une équipe et transformer les objectifs en résultats concrets ? \nCette opportunité est faite pour vous ! \n Votre mission \n Piloter la performance de votre agence, développer les ventes, accompagner votre équipe au quotidien et garantir une expérience client exceptionnelle. \n Le profil recherché \n Bac+3/4 minimum en Commerce, Marketing, Gestion, Finance ou domaine équivalent. \n 3 à 4 ans d’expérience en management commercial, gestion d’agence ou relation client. \n Leadership, esprit d’équipe et forte orientation résultats. \n Une expérience dans les télécommunications, la distribution ou le retail est un atout. \n Envie de relever le challenge ? \n Rejoignez YAS et participez à une aventure professionnelle où vos talents et votre ambition feront la différence !",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
+   "cat_site": [
+    "marketing",
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6047?c=axian-group",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Bac+3/4 minimum en Commerce, Marketing, Gestion, Finance ou domaine équivalent.",
+    "3 à 4 ans d’expérience en management commercial, gestion d’agence ou relation client.",
+    "Leadership, esprit d’équipe et forte orientation résultats.",
+    "Une expérience dans les télécommunications, la distribution ou le retail est un atout.",
+    "Envie de relever le challenge ?",
+    "Rejoignez YAS et participez à une aventure professionnelle où vos talents et votre ambition feront la différence !"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 56,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande relation client",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
    ],
    "exclu": null
   },
@@ -13553,6 +13833,67 @@
    "missions": [],
    "competences": [],
    "emails": [],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "c8af73733d23",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/restaurant-de-la-place-dakar-sacre-coeur-cdd-recrutement-econome-h-f-pour-restaurant/",
+   "titre": "Économe",
+   "entreprise": "Restaurant de la place",
+   "lieu": "Dakar Sacré-Cœur",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Recrutement : Économe (H/F) pour restaurant. \n Un restaurant de la place recrute un(e) économe à Dakar. \n Missions \n Assurer la propreté et l’hygiène de la cuisine, de la plonge et des zones de stockage \n Gérer le stock de produits d’entretien, de vaisselle et de petit matériel, et suivre les commandes \n Organiser la plonge et veiller au bon rangement des ustensiles et de la vaisselle \n Contrôler le respect des règles d’hygiène et de tenue en cuisine \n Collaborer avec le chef de cuisine et la direction pour optimiser les approvisionnements \n Profil recherché \n Expérience dans un poste similaire en restauration (un plus) \n Rigueur, sens de l’organisation et de l’hygiène \n Capacité à travailler sous pression pendant les services, y compris le soir \n Ponctualité et sens du travail en équipe \n Bonne connaissance des règles d’hygiène alimentaire (un atout) \n Candidature \n Envoyez votre CV et une lettre de motivation à foodvirtual0@gmail.com . \n Date limite de candidature : 20 décembre 2026. \n Seules les candidatures retenues seront contactées.",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": "2026-12-20",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la propreté et l’hygiène de la cuisine, de la plonge et des zones de stockage",
+    "Gérer le stock de produits d’entretien, de vaisselle et de petit matériel, et suivre les commandes",
+    "Organiser la plonge et veiller au bon rangement des ustensiles et de la vaisselle",
+    "Contrôler le respect des règles d’hygiène et de tenue en cuisine",
+    "Collaborer avec le chef de cuisine et la direction pour optimiser les approvisionnements"
+   ],
+   "competences": [
+    "Expérience dans un poste similaire en restauration (un plus)",
+    "Rigueur, sens de l’organisation et de l’hygiène",
+    "Capacité à travailler sous pression pendant les services, y compris le soir",
+    "Ponctualité et sens du travail en équipe",
+    "Bonne connaissance des règles d’hygiène alimentaire (un atout)"
+   ],
+   "emails": [
+    "foodvirtual0@gmail.com"
+   ],
    "telephones": [],
    "score": 52,
    "niveau": "a-examiner",
@@ -16975,6 +17316,63 @@
    "exclu": null
   },
   {
+   "id": "27b42648b777",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/lateef-entreprise-dakar-senegal-stage-machiniste-specialise-en-machines-automatisees-ensacheuses-2/",
+   "titre": "Machiniste spécialisé en machines automatisées / Ensacheuses",
+   "entreprise": "Lateef Entreprise",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Missions principales \n Assurer la conduite et le réglage des machines automatisées et des ensacheuses. \n Veiller au bon fonctionnement des équipements de production. \n Effectuer les contrôles de qualité des produits ensachés. \n Réaliser les opérations de maintenance de premier niveau. \n Identifier et signaler toute anomalie ou dysfonctionnement. \n Respecter les procédures de sécurité, d’hygiène et de qualité. \n Participer aux opérations d’amélioration continue de la production. \n Profil recherché \n Titulaire d’un diplôme technique en mécanique, électromécanique, maintenance industrielle ou équivalent. \n Expérience souhaitée dans la conduite de machines automatisées, lignes de conditionnement ou ensacheuses. \n Bonne connaissance des systèmes automatisés et des équipements industriels. \n Sens de l’organisation, rigueur et esprit d’équipe. \n Capacité à travailler sous pression et en horaires postés si nécessaire. \n Nous offrons \n Un environnement de travail dynamique et stimulant. \n Des opportunités de développement professionnel. \n Candidature \n Les candidats intéressés sont invités à envoyer leur CV à l`adresse e-mail recrutementlateef@gmail.com en précisant en objet : « Candidature au poste de Machiniste spécialisé ».",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la conduite et le réglage des machines automatisées et des ensacheuses.",
+    "Veiller au bon fonctionnement des équipements de production.",
+    "Effectuer les contrôles de qualité des produits ensachés.",
+    "Réaliser les opérations de maintenance de premier niveau.",
+    "Identifier et signaler toute anomalie ou dysfonctionnement.",
+    "Respecter les procédures de sécurité, d’hygiène et de qualité."
+   ],
+   "competences": [
+    "Titulaire d’un diplôme technique en mécanique, électromécanique, maintenance industrielle ou équivalent.",
+    "Expérience souhaitée dans la conduite de machines automatisées, lignes de conditionnement ou ensacheuses.",
+    "Bonne connaissance des systèmes automatisés et des équipements industriels.",
+    "Sens de l’organisation, rigueur et esprit d’équipe.",
+    "Capacité à travailler sous pression et en horaires postés si nécessaire."
+   ],
+   "emails": [
+    "recrutementlateef@gmail.com"
+   ],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "c42bd19b50d7",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/conseiller-ere-en-finance-durable-2/",
@@ -17962,6 +18360,55 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "6593e0ce9237",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/conseillerere-technique-senior/",
+   "titre": "Conseiller(ère) technique senior",
+   "entreprise": "ONG Raes",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Dossier de candidature \n Lettre de motivation (1 page max.); \n CV détaillé précisant, pour chaque centre d’appels mis en place, client, pays, année, nombre de postes, canaux et rôle exact ; note méthodologique (3 pages max.); \n trois références dont deux clients de centres de contacts; copies des diplômes; \n offre financière séparée (honoraires mensuels forfaitaires et total sur 12 mois, hors frais de mission). \n Envoi : par email à achat@ongraes.org , objet << Conseiller technique centre de contacts santé – [Nom] »>, au plus tard le 29 décembre 2026 à 17h00 (GMT). \n Les candidatures féminines sont vivement encouragées.",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2026-12-29",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "achat@ongraes.org"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "8fde2d2dd3ff",
@@ -19444,6 +19891,66 @@
     "Publiée il y a 30 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "3231816a9372",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/international-staffing-company-dakar-senegal-cdd-chef-dunite-bouillon-tablette/",
+   "titre": "Chef d’unite bouillon tablette",
+   "entreprise": "International Staffing Company",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Votre mission \n Vous êtes responsable de la performance globale de l’unité de production des tablettes, de la préparation des matières premières au conditionnement du produit fini. Vous garantissez une production sûre, conforme, efficace et maîtrisée en coûts. \n Vos responsabilités \n Piloter la production quotidienne et assurer le respect du programme (quantités, délais, références). \n Améliorer la performance des lignes (TRS/OEE, cadences, arrêts, changements de format). \n Maîtriser les matières et les coûts en réduisant les pertes, rebuts et surdosages. \n Faire appliquer les standards de qualité, d’hygiène et de sécurité alimentaire. \n Promouvoir la santé, la sécurité et le respect de l’environnement. \n Encadrer les conducteurs de lignes, opérateurs techniciens et aides-opérateurs, et développer leurs compétences. \n Fiabiliser les équipements en collaboration avec la Maintenance. \n Conduire l’amélioration continue (5S, PDCA, SMED, AMDEC, etc.). \n Votre profil \n Formation technique supérieure en génie industriel, agroalimentaire, électromécanique, génie des procédés, production industrielle ou équivalent. \n 3 à 5 ans d’expérience en environnement industriel, idéalement agroalimentaire , avec une expérience significative en management d’équipes de production. \n Une expérience sur des lignes de tablettes, de confiserie, de produits alimentaires ou automatisées à forte cadence est un atout. \n Connaissance des normes qualité (HACCP, IFS, BRC) et maîtrise des outils de pilotage (ERP, GMAO, Excel). \n Vos qualités \n Leader de terrain, proche des équipes, vous êtes rigoureux, réactif, organisé et orienté résultats. Vous savez décider, communiquer clairement, gérer les situations de crise et traiter durablement les causes des problèmes.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job221.istaffingcompany.net .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://job221.istaffingcompany.net/emploi/49/chef-d-unite-bouillon-tablette",
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter la production quotidienne et assurer le respect du programme (quantités, délais, références).",
+    "Améliorer la performance des lignes (TRS/OEE, cadences, arrêts, changements de format).",
+    "Maîtriser les matières et les coûts en réduisant les pertes, rebuts et surdosages.",
+    "Faire appliquer les standards de qualité, d’hygiène et de sécurité alimentaire.",
+    "Promouvoir la santé, la sécurité et le respect de l’environnement.",
+    "Encadrer les conducteurs de lignes, opérateurs techniciens et aides-opérateurs, et développer leurs compétences."
+   ],
+   "competences": [
+    "Formation technique supérieure en génie industriel, agroalimentaire, électromécanique, génie des procédés, production industrielle ou équivalent.",
+    "3 à 5 ans d’expérience en environnement industriel, idéalement agroalimentaire , avec une expérience significative en management d’équipes de production.",
+    "Une expérience sur des lignes de tablettes, de confiserie, de produits alimentaires ou automatisées à forte cadence est un atout.",
+    "Connaissance des normes qualité (HACCP, IFS, BRC) et maîtrise des outils de pilotage (ERP, GMAO, Excel).",
+    "Vos qualités",
+    "Leader de terrain, proche des équipes, vous êtes rigoureux, réactif, organisé et orienté résultats. Vous savez décider, communiquer clairement, gérer les situations de crise et…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
   },
   {
    "id": "704685750214",
@@ -21959,6 +22466,54 @@
    "exclu": "Métier technique hors de ton profil (developpeur)"
   },
   {
+   "id": "907f02bd3549",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/technicien-ne--agrielevage_e_165407.html",
+   "titre": "Technicien(ne) AgriElevage",
+   "entreprise": "sifdakar",
+   "lieu": "Kolda, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "MISSION / ROLE \nLe SIF intervient dans le pays depuis 2008, notamment dans les domaines de la sécurité alimentaire, de l’eau, de l’hygiène et de l’assainissement (EHA) et de l’EBEE. \nLe projet SAME Intégré est mis en œuvre dans le département de Médina Yoro Foulah (MYF), région de Kolda. Il vise à renforcer la résilience des populations vulnérables face à l’instabilité et à la fragilité sociale, économique et territoriale des communautés locales, à travers une approche intégrée qui combine l’amélioration de la production agricole et animale (agroécologie et élevage), la sécurité alimentaire et la nutrition des ménages, la structuration des organisations paysannes et l’appui aux activités génératrices de revenus (AGR), ainsi que la protection de l’enfance. \nAu sein de l’équipe projet, \nle/la Technicien(ne) AgriElevage \nest le principal relais technique sur le terrain : il/elle traduit ces orientations en activités concrètes auprès des ménages, des groupements et des communautés, et contribue directement à l’atteinte des résultats du projet. \nPlacé(e) sous l’autorité hiérarchique du Chef de projet intégré/Chef de base et sous la supervision fonctionnelle de l’Assistant projet intégré, le/la Technicien(ne) Agri-Elevage participe au ciblage des bénéficiaires suivant l’approche HEA (analyse de l’économie des ménages), planifie et coordonne les activités agricoles, d’élevage et de nutrition dans sa zone d’intervention. \nIl/elle assure l’appui technique, la formation et l’accompagnement des organisations paysannes, des ménages et des groupements bénéficiaires, participe aux distributions et aux enquêtes (évaluation des besoins, suivi post-formation, post-distribution et post-récolte, suivi des prix sur les marchés) et assure une communication permanente avec les autorités loca",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-30",
+   "vu_le": "2026-12-16",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le SIF intervient dans le pays depuis 2008, notamment dans les domaines de la sécurité alimentaire, de l’eau, de l’hygiène et de l’assainissement (EHA) et de l’EBEE.",
+    "Le projet SAME Intégré est mis en œuvre dans le département de Médina Yoro Foulah (MYF), région de Kolda. Il vise à renforcer la résilience des populations vulnérables face à l’…",
+    "Au sein de l’équipe projet,",
+    "le/la Technicien(ne) AgriElevage",
+    "est le principal relais technique sur le terrain : il/elle traduit ces orientations en activités concrètes auprès des ménages, des groupements et des communautés, et contribue d…",
+    "Placé(e) sous l’autorité hiérarchique du Chef de projet intégré/Chef de base et sous la supervision fonctionnelle de l’Assistant projet intégré, le/la Technicien(ne) Agri-Elevag…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "Hors de Dakar (Kolda, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
    "id": "a1c02ac9543b",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-galam-sa-technicien-lixiviation-ngary-kedougou-session-2026/",
@@ -23530,6 +24085,56 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "18d3a9aaffa7",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/trois--03--electrotechniciens-mécaniciens_e_165409.html",
+   "titre": "Trois (03) Electrotechniciens mécaniciens",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "Résumé du Poste\nIL/elle assure le bon fonctionnement des moteurs de l’usine et des plantations. Il exécute des opérations de maintenance préventive des moteurs selon un programme établi et intervient en cas de pannes ou de dysfonctionnement du matériel.\nCompétences générales requises \nConnaissance générale de l’électromécanique et des différentes techniques de mise en œuvre des équipements électriques :\n• Savoir utiliser des appareils de mesures nécessaires à l’entretien des équipements électromécaniques ;\n• Connaissance en habilitation électrique ;\n• Être rigoureux et avoir la capacité de travailler sous précision ;\n• Être autonomie et réactif ;\n• Savoir travailler en équipe.\nMaîtrises et compétences techniques requises \n• Savoir planifier et réaliser les opérations de maintenance préventive ;\n• Savoir contrôler l’état des machines (moteur, ventilateur, poste à souder…) et procéder aux opérations de maintenance périodique ;\n• Savoir effectuer les tests et inspections sur les machines afin de s’assurer qu’ils fonctionnement correctement ;\n• Savoir diagnostiquer les pannes des machines et procéder aux réparations ;\n• Être en mesure de proposer et mettre en œuvre des améliorations techniques pour optimiser les performances, et la sécurité des machines ;\n• Savoir démonter et remonter des roulements ;\n• Savoir rebobiner des moteurs ;\n• Respecter les normes de sécurité (NF C15100)\n• Savoir rédiger des comptes rendus réguliers de son activité à l’encadrement.\nNiveau d’étude et Expérience \n• BT//BEP/CAP en électromécanique ;\n• Expérience minimum : 1 an\nLangues\n• Français bonne maîtrise\nDossier de Candidature \n• CV à jour\n• Lettre de motivation adressée à la Direction des Ressources Humaines\n• Photocopies des diplômes et/ou attestions de réussite\n• Copie dernier bulletin\n Pour ",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Connaissance générale de l’électromécanique et des différentes techniques de mise en œuvre des équipements électriques :",
+    "Savoir utiliser des appareils de mesures nécessaires à l’entretien des équipements électromécaniques ;",
+    "Connaissance en habilitation électrique ;",
+    "Être rigoureux et avoir la capacité de travailler sous précision ;",
+    "Être autonomie et réactif ;",
+    "Maîtrises et compétences techniques requises"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Recruteur non précisé"
+   ],
+   "exclu": "Métier technique hors de ton profil (mecanicien)"
   },
   {
    "id": "c922613be7c1",
@@ -26657,53 +27262,65 @@
    "exclu": null
   },
   {
-   "id": "907f02bd3549",
+   "id": "ec33a7355ba4",
    "source": "Senjob",
-   "url": "https://senjob.com/sn/jobseekers/technicien-ne--agrielevage_e_165407.html",
-   "titre": "Technicien(ne) AgriElevage",
+   "url": "https://senjob.com/sn/jobseekers/deux--02--concepteurs-développeurs_e_165426.html",
+   "titre": "Deux (02) Concepteurs développeurs",
    "entreprise": "",
-   "lieu": "Kolda, Sénégal",
+   "lieu": "Dakar, Sénégal",
    "date": "2026-12-16",
    "contrat": "",
-   "description": "MISSION / ROLE \nLe SIF intervient dans le pays depuis 2008, notamment dans les domaines de la sécurité alimentaire, de l’eau, de l’hygiène et de l’assainissement (EHA) et de l’EBEE. \nLe projet SAME Intégré est mis en œuvre dans le département de Médina Yoro Foulah (MYF), région de Kolda. Il vise à renforcer la résilience des populations vulnérables face à l’instabilité et à la fragilité sociale, économique et territoriale des communautés locales, à travers une approche intégrée qui combine l’amélioration de la production agricole et animale (agroécologie et élevage), la sécurité alimentaire et la nutrition des ménages, la structuration des organisations paysannes et l’appui aux activités génératrices de revenus (AGR), ainsi que la protection de l’enfance. \nAu sein de l’équipe projet, \nle/la Technicien(ne) AgriElevage \nest le principal relais technique sur le terrain : il/elle traduit ces orientations en activités concrètes auprès des ménages, des groupements et des communautés, et contribue directement à l’atteinte des résultats du projet. \nPlacé(e) sous l’autorité hiérarchique du Chef de projet intégré/Chef de base et sous la supervision fonctionnelle de l’Assistant projet intégré, le/la Technicien(ne) Agri-Elevage participe au ciblage des bénéficiaires suivant l’approche HEA (analyse de l’économie des ménages), planifie et coordonne les activités agricoles, d’élevage et de nutrition dans sa zone d’intervention. \nIl/elle assure l’appui technique, la formation et l’accompagnement des organisations paysannes, des ménages et des groupements bénéficiaires, participe aux distributions et aux enquêtes (évaluation des besoins, suivi post-formation, post-distribution et post-récolte, suivi des prix sur les marchés) et assure une communication permanente avec les autorités loca",
+   "description": "Mission\nRéaliser les codes des composants logiciels applicatifs dans le respect des évolutions souhaitées, des normes et des procédures.\nLocalisation\nSiège de la BCEAO à Dakar (Sénégal).\nNombre de poste(s) : 02\nResponsabilités du poste\n• Elabore des spécifications générales ;\n• Réalise l’analyse technique et l’étude détaillée ;\n• Réalise le prototypage ;\n• Elabore les jeux d’essais pour les tests unitaires d’intégration ;\n• Réalise les tests unitaires ;\n• Réalise des modules (objets et composants logiciels) ;\n• Assemble des composants ;\n• Rédige la documentation ;\n• Prend en charge la maintenance corrective ;\n• Prend en charge la maintenance évolutive.\nCritères d’éligibilité\n• Etre ressortissant d’un Etat membre de l’UMOA ;\n• Jouir de ses droits civiques et être de bonne moralité ;\n• Etre âgé de 18 ans au moins et de 40 ans au plus.\nProfil requis\n• Être titulaire d’un diplôme de niveau BAC + 5 en Informatique, Ingénierie logicielle ou domaines connexes ;\n• Avoir au minimum 2 ans d’expérience professionnelle pertinente dans le domaine du développement applicatif métier, de la gestion de système d’exploitation et base de données, de la gestion de projet IT, notamment en banque, institution publique ou entreprise, etc.\nPour postuler, les candidats doivent produire un curriculum vitae (CV) indiquant notamment :\n• la date de naissance ;\n• la nationalité ;\n• le lieu de résidence (pays et ville) ;\n• les périodes exactes des expériences professionnelles (date de début et date de fin) ainsi qu’un résumé des activités prises en charge ;\n• le type de contrat pour chaque expérience (CDD, CDI, Consultance, Stage, etc.) ;\n• la liste de tous les diplômes, y compris le Baccalauréat, en précisant la date d’obtention, l’établissement de formation et la spécialité de chaque diplôme.\nAprès",
    "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
    "cat_site": [],
-   "date_limite": "2026-12-30",
-   "vu_le": "2026-12-16",
+   "date_limite": "2026-12-28",
+   "vu_le": "2026-12-17",
    "domaines": [],
    "stage": false,
-   "experience_ans": null,
+   "experience_ans": 2,
    "senior": false,
    "nationalite": {
-    "alerte": false,
+    "alerte": true,
     "ouvert": false,
-    "extrait": ""
+    "extrait": "rge la maintenance évolutive. Critères d’éligibilité • Etre ressortissant d’un Etat membre de l’UMOA ; • Jouir de ses droits civiques et être de bonne moralité ; • Etre â"
    },
    "grande_orga": false,
-   "dakar": false,
+   "dakar": true,
    "mode": "",
-   "type_contrat": "",
+   "type_contrat": "CDI",
    "salaire": "",
    "salaire_min": null,
    "missions": [
-    "Le SIF intervient dans le pays depuis 2008, notamment dans les domaines de la sécurité alimentaire, de l’eau, de l’hygiène et de l’assainissement (EHA) et de l’EBEE.",
-    "Le projet SAME Intégré est mis en œuvre dans le département de Médina Yoro Foulah (MYF), région de Kolda. Il vise à renforcer la résilience des populations vulnérables face à l’…",
-    "Au sein de l’équipe projet,",
-    "le/la Technicien(ne) AgriElevage",
-    "est le principal relais technique sur le terrain : il/elle traduit ces orientations en activités concrètes auprès des ménages, des groupements et des communautés, et contribue d…",
-    "Placé(e) sous l’autorité hiérarchique du Chef de projet intégré/Chef de base et sous la supervision fonctionnelle de l’Assistant projet intégré, le/la Technicien(ne) Agri-Elevag…"
+    "Réaliser les codes des composants logiciels applicatifs dans le respect des évolutions souhaitées, des normes et des procédures.",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal).",
+    "Nombre de poste(s) : 02",
+    "Elabore des spécifications générales ;",
+    "Réalise l’analyse technique et l’étude détaillée ;"
    ],
-   "competences": [],
+   "competences": [
+    "Etre ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Etre âgé de 18 ans au moins et de 40 ans au plus.",
+    "Être titulaire d’un diplôme de niveau BAC + 5 en Informatique, Ingénierie logicielle ou domaines connexes ;",
+    "Avoir au minimum 2 ans d’expérience professionnelle pertinente dans le domaine du développement applicatif métier, de la gestion de système d’exploitation et base de données, de…",
+    "Pour postuler, les candidats doivent produire un curriculum vitae (CV) indiquant notamment :"
+   ],
    "emails": [],
    "telephones": [],
    "score": 33,
    "niveau": "faible",
-   "pourquoi": [],
+   "pourquoi": [
+    "Demande gestion de projet",
+    "2 ans d'expérience demandés",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
    "attention": [
-    "Hors de Dakar (Kolda, Sénégal)",
+    "Condition de nationalité à vérifier",
     "Recruteur non précisé"
    ],
-   "exclu": "Métier technique hors de ton profil (technicien)"
+   "exclu": "Métier technique hors de ton profil (developpeur)"
   },
   {
    "id": "e8e97e6c2db5",
@@ -27937,7 +28554,7 @@
    "titre": "Human Rights Officer, Nod",
    "entreprise": "United Nations Office for West Africa and the Sahel",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-19",
+   "date": "2026-11-17",
    "contrat": "CDI",
    "description": "Org. Setting and Reporting \n This position is located in the United Nations Office for West Africa and the Sahel (UNOWAS), Dakar, Senegal. The Human Rights Officer will work under the overall supervision of the Director of Political Affairs / Deputy Special Representative of the Secretary General. \n Responsibilities \n Within delegated authority, the Human Rights Officer will be responsible for the following duties: Human Rights and Rule of Law • Advises Senior management on human rights, governance, humanitarian and rule of law related issues and how they impact on peace and security in West Africa and in the Sahel, and contributes to the integration of human rights and rule of law principles in the SRSG's good offices and UNOWAS' activities; • Drafts, reviews and coordinates the timely delivery of a variety of reports, briefings and other type of communications in compliance with established standards, including with regard to public human rights reports. • Monitors regional developments that may affect the protection and promotion of human rights • Collaborates with the Economic Community of West African States (ECOWAS), the Mano River Union (MRU), the African Union through the African Commission on Human and People's Rights, Lake Chad Basin Commission, the Accra Initiative, civil society organizations as well as the OHCHR Headquarters and field presences in West Africa, UN peace missions, UNDP and other UN entities in the sub region in tackling cross border issues including the mainstreaming of human rights in peace and security processes and supporting justice sector and rule of law based reforms. • Ensures timely communication on situations of human rights violations/abuses to relevant stakeholders within and outside the UN and support advocacy for remedial measure",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -27970,7 +28587,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 28 jours",
+    "Publiée il y a 30 jours",
     "Condition de nationalité à vérifier"
    ],
    "exclu": null
@@ -28124,6 +28741,60 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (developpeur)"
+  },
+  {
+   "id": "e479a85b72df",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/deux--02--chefs-de-projet-maîtrise-d’œuvre_e_165423.html",
+   "titre": "Deux (02) Chefs de projet maîtrise d’œuvre",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "",
+   "description": "Mission\nPiloter et coordonner la réalisation des projets informatiques sur les plans technique, organisationnel et opérationnel, depuis la conception jusqu’à la mise en production, en veillant au respect des exigences fonctionnelles et techniques, des délais, des coûts, des normes et de la qualité attendue.\nLocalisation\nSiège de la BCEAO à Dakar (Sénégal).\nNombre de poste(s) : 02\nResponsabilités\n• Pilotage des projets : planifier, organiser et coordonner les travaux de réalisation des projets informatiques ; assurer le suivi des délais, des charges, des ressources et des jalons ;\n• Management des équipes : encadrer, animer et coordonner les équipes de développeurs ; répartir les tâches, suivre les réalisations et favoriser la collaboration et la montée en compétences des collaborateurs ;\n• Coordination technique : superviser les études techniques, les choix d’architecture, la conception et le développement des solutions applicatives ;\n• Suivi de la réalisation : veiller au respect des spécifications, des normes de développement, des bonnes pratiques de programmation et des règles de qualité logicielle ;\n• Tests et validation : coordonner les activités d’intégration, les tests techniques et fonctionnels, la correction des anomalies et la validation des livrables ;\n• Gestion des risques : identifier les risques et les difficultés techniques, analyser les écarts et proposer les mesures correctives nécessaires ;\n• Livraison et maintenance : coordonner la préparation des livrables, la documentation technique, les opérations de déploiement, la mise en production et le suivi de la maintenance corrective et évolutive ;\n• Reporting : rendre compte de l’avancement des projets et produire les rapports de suivi.\nCritères d’éligibilité\n• Être ressortissant d’un Etat membre de l’UMOA",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "oduire les rapports de suivi. Critères d’éligibilité • Être ressortissant d’un Etat membre de l’UMOA"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter et coordonner la réalisation des projets informatiques sur les plans technique, organisationnel et opérationnel, depuis la conception jusqu’à la mise en production, en v…",
+    "Localisation",
+    "Siège de la BCEAO à Dakar (Sénégal).",
+    "Nombre de poste(s) : 02",
+    "Pilotage des projets : planifier, organiser et coordonner les travaux de réalisation des projets informatiques ; assurer le suivi des délais, des charges, des ressources et des…",
+    "Management des équipes : encadrer, animer et coordonner les équipes de développeurs ; répartir les tâches, suivre les réalisations et favoriser la collaboration et la montée en…"
+   ],
+   "competences": [
+    "Être ressortissant d’un Etat membre de l’UMOA"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 30,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier",
+    "Recruteur non précisé"
+   ],
+   "exclu": null
   },
   {
    "id": "317584f17937",
