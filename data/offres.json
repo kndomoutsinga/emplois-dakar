@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-17T12:00:46Z",
+ "mis_a_jour": "2026-12-17T16:42:31Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 236
+   "nombre": 238
   },
   {
    "nom": "GoAfrica",
@@ -5230,6 +5230,66 @@
    "exclu": null
   },
   {
+   "id": "db9abd74df3a",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/commercial-e--par-téléphone_e_165428.html",
+   "titre": "Commercial(e) par téléphone",
+   "entreprise": "prepdia",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDI",
+   "description": "Prepdia organise des cours particuliers à domicile et en ligne dans cinq pays d'Afrique. Nous cherchons un(e) commercial(e) par téléphone pour notre bureau de Dakar, à temps plein.\nPrise de poste : 1er janvier 2027.\nDate limite pour postuler : 27 décembre 2026.\nVOS MISSIONS\n- Appeler chaque jour les parents qui nous écrivent sur WhatsApp ou Facebook, le jour même de leur message.\n- Comprendre le besoin de l'enfant : classe, matières, quartier, jours souhaités.\n- Expliquer notre service et nos prix avec clarté, en français et en wolof.\n- Accompagner le parent jusqu'à l'inscription, puis transmettre le dossier à l'équipe qui choisit l'enseignant.\n- Relancer les parents qui hésitent et noter chaque échange dans notre application.\nVOTRE PROFIL\n- Vous parlez couramment wolof et français, et vous écrivez correctement en français.\n- Vous êtes à l'aise avec un grand nombre d'appels chaque jour.\n- Vous avez déjà vendu par téléphone, en boutique ou sur le terrain. Aucun diplôme précis n'est exigé.\n- Vous êtes organisé(e) et ponctuel(le), et vous savez utiliser WhatsApp et un ordinateur.\n- Vous êtes disponible dès le 1er janvier 2027.\nCE QUE NOUS OFFRONS\n- Un CDI à temps plein, avec une période d'essai de 6 mois, renouvelable une fois.\n- Un salaire fixe, présenté à l'entretien.\n- Une formation à nos outils dès votre arrivée.\nPOUR POSTULER\nEnvoyez votre CV uniquement par e-mail, à l'adresse indiquée dans les contacts, au plus tard le 27 décembre 2026. Dites-nous combien d'appels vous faisiez par jour et racontez une vente dont vous êtes fier(e). Nous appelons les candidats au fur et à mesure. Prepdia ne demande jamais d'argent aux candidats.",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-27",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appeler chaque jour les parents qui nous écrivent sur WhatsApp ou Facebook, le jour même de leur message.",
+    "Comprendre le besoin de l'enfant : classe, matières, quartier, jours souhaités.",
+    "Expliquer notre service et nos prix avec clarté, en français et en wolof.",
+    "Accompagner le parent jusqu'à l'inscription, puis transmettre le dossier à l'équipe qui choisit l'enseignant.",
+    "Relancer les parents qui hésitent et noter chaque échange dans notre application."
+   ],
+   "competences": [
+    "Vous parlez couramment wolof et français, et vous écrivez correctement en français.",
+    "Vous êtes à l'aise avec un grand nombre d'appels chaque jour.",
+    "Vous avez déjà vendu par téléphone, en boutique ou sur le terrain. Aucun diplôme précis n'est exigé.",
+    "Vous êtes organisé(e) et ponctuel(le), et vous savez utiliser WhatsApp et un ordinateur.",
+    "Vous êtes disponible dès le 1er janvier 2027.",
+    "CE QUE NOUS OFFRONS"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
+   "exclu": null
+  },
+  {
    "id": "e2b4d1f8712d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-bceao-assistants-de-direction-secretaires-siege-dakar-session-2026/",
@@ -5990,8 +6050,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://tenders.wahooas.org/tender/aee144fe-12d4-462a-abab-d03b2434a575",
    "vu_le": "2026-12-17",
+   "lien_postuler": "https://tenders.wahooas.org/tender/aee144fe-12d4-462a-abab-d03b2434a575",
    "domaines": [
     "admin"
    ],
@@ -8781,6 +8841,58 @@
    "exclu": null
   },
   {
+   "id": "aca767215ac5",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/mb-cite-keur-gorgui-dakar-senegal-prestation-de-services-1-graphiste-senior/",
+   "titre": "Graphiste (Sénior)",
+   "entreprise": "MB",
+   "lieu": "Cite Keur Gorgui, Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "Prestation de Services",
+   "description": "Une nouvelle filiale d’une Société de la place basée à Dakar cherche : \n 1 Graphiste (Sénior). \n Vous concevez les supports visuels de la marque : affiches, flyers, visuels pour les réseaux sociaux, présentations et documents de communication, en veillant à la cohérence de l’identité visuelle. \n Date limite : 20/12/2026. \n Envoyez votre CV à l’adresse suivante : recrutmedias@gmail.com",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "recrutmedias@gmail.com"
+   ],
+   "telephones": [],
+   "score": 67,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (graphiste)",
+    "Demande réseaux sociaux, création de contenus",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Comporte un peu de terrain (flyer)"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "cec3e43e87e9",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-de-la-communication/",
@@ -10424,6 +10536,64 @@
    "exclu": null
   },
   {
+   "id": "10ed1a738a8d",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/nobtech-dakar-prestation-de-services-formateur-assistant-en-informatique/",
+   "titre": "Formateur Assistant en Informatique",
+   "entreprise": "Nobtech",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "Prestation de Services",
+   "description": "Nous recherchons un profil dynamique, humble, autodidacte et passionné par l’informatique, capable d’apprendre continuellement et de transmettre ses connaissances. \n Missions \n Assister le formateur principal et animer certains cours en informatique. \n Se former sur de nouvelles technologies et dispenser des formations après acquisition des compétences nécessaires. \n Participer à des projets professionnels en: développement informatique, réseaux, câblage et installation, selon les besoins et les marchés remportés par l’entreprise. \n Collaborer avec l’équipe sur différents projets techniques. \n Profil recherché \n Bonnes bases en informatique, réseaux ou développement. \n Capacité à apprendre en autonomie et à transmettre ses connaissances. \n Esprit d’équipe, humilité, curiosité et motivation. \n Postuler directement sur https://nobtech.fr/carrieres/ \n Voir également : 11 Modèles de CV Professionnels gratuits.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assister le formateur principal et animer certains cours en informatique.",
+    "Se former sur de nouvelles technologies et dispenser des formations après acquisition des compétences nécessaires.",
+    "Participer à des projets professionnels en: développement informatique, réseaux, câblage et installation, selon les besoins et les marchés remportés par l’entreprise.",
+    "Collaborer avec l’équipe sur différents projets techniques."
+   ],
+   "competences": [
+    "Bonnes bases en informatique, réseaux ou développement.",
+    "Capacité à apprendre en autonomie et à transmettre ses connaissances.",
+    "Esprit d’équipe, humilité, curiosité et motivation.",
+    "Postuler directement sur https://nobtech.fr/carrieres/",
+    "Voir également : 11 Modèles de CV Professionnels gratuits."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 63,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "ff25804f67aa",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-restaurant-a-dakar-livreur-coursier-dakar-session-2026/",
@@ -11633,8 +11803,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobdetails.nestle.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://jobdetails.nestle.com/job/Dakar-D%C3%A9l%C3%A9gu%C3%A9%28e%29-M%C3%A9dical%28e%29-BP-796/1467033733/?feedId=256801&utm_source=NestleCareers",
    "vu_le": "2026-12-17",
+   "lien_postuler": "https://jobdetails.nestle.com/job/Dakar-D%C3%A9l%C3%A9gu%C3%A9%28e%29-M%C3%A9dical%28e%29-BP-796/1467033733/?feedId=256801&utm_source=NestleCareers",
    "domaines": [
     "commercial"
    ],
@@ -15445,49 +15615,6 @@
    "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
-   "id": "eacd22a1eddf",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/charge-de-liaison-de-projet",
-   "titre": "Project Liaison Officer",
-   "entreprise": "UNESCO",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-10",
-   "contrat": "CDI",
-   "description": ">JOB DETAILS\r\nType of contract : Service Contract \n Level : SC6 \n Hiring Unit : Communication and Information Sector (CI) \n Duty Station : Dakar \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 25/12/2026 \n ORGANIZATIONAL CONTEXT\r\nThese include normative frameworks such as the 2019 Recommendation on Open Educational Resources (OER) and the 2021 Recommendation on Open Science, as well as initiatives supporting Open Access, Open Data and Free and Open Source Software (FOSS). Open Solutions are digital public goods shared under open licenses, enabling their reuse, adaptation and redistribution while respecting intellectual property rights. \n It supports multilingual, inclusive and interoperable knowledge infrastructures linking Open Access with Open Data, FOSS and OER.Long Description\r\nUnder the authority of Office Director, the direct supervision of the West Africa Advisor for Communication and Information (ACI) and in coordination with the Headquarters Project Manager and Project Coordinator, the incumbent will serve as the regional liaison and contribute to the planning, implementation, operational coordination, monitoring and reporting of regional activities against approved-workplan, while facilitating collaboration for the development of research outputs and associated knowledge products with project partners and technical expert consultants. \n MAIN TASKS AND SERVICES\r\n1. Liaison and stakeholders’ coordination \n Facilitate consultations on priorities, institutional readiness and participation in pilot activities; document partner feedback and follow up on agreed actions. Support inclusive participation, with attention to women, youth, persons with disabilities, mar",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-08",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 49,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "3461909fe00a",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-pulse-axian-group-nouvelles-opportunites-de-carriere-senegal-madagascar-session-fin-2026/",
@@ -16599,6 +16726,49 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
+   "id": "eacd22a1eddf",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/charge-de-liaison-de-projet",
+   "titre": "Project Liaison Officer",
+   "entreprise": "UNESCO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-03",
+   "contrat": "CDI",
+   "description": ">JOB DETAILS\r\nType of contract : Service Contract \n Level : SC6 \n Hiring Unit : Communication and Information Sector (CI) \n Duty Station : Dakar \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 25/12/2026 \n ORGANIZATIONAL CONTEXT\r\nThese include normative frameworks such as the 2019 Recommendation on Open Educational Resources (OER) and the 2021 Recommendation on Open Science, as well as initiatives supporting Open Access, Open Data and Free and Open Source Software (FOSS). Open Solutions are digital public goods shared under open licenses, enabling their reuse, adaptation and redistribution while respecting intellectual property rights. \n It supports multilingual, inclusive and interoperable knowledge infrastructures linking Open Access with Open Data, FOSS and OER.Long Description\r\nUnder the authority of Office Director, the direct supervision of the West Africa Advisor for Communication and Information (ACI) and in coordination with the Headquarters Project Manager and Project Coordinator, the incumbent will serve as the regional liaison and contribute to the planning, implementation, operational coordination, monitoring and reporting of regional activities against approved-workplan, while facilitating collaboration for the development of research outputs and associated knowledge products with project partners and technical expert consultants. \n MAIN TASKS AND SERVICES\r\n1. Liaison and stakeholders’ coordination \n Facilitate consultations on priorities, institutional readiness and participation in pilot activities; document partner feedback and follow up on agreed actions. Support inclusive participation, with attention to women, youth, persons with disabilities, mar",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-08",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "60dcdb834450",
@@ -27957,6 +28127,56 @@
     "Publiée il y a 23 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "95762f3695d6",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/comptable-cpw8",
+   "titre": "Comptable",
+   "entreprise": "Université numérique Cheikh Hamidou KANE (UN-CHK)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Le programme FORCE-N Sénégal de l’Université numérique Cheikh Hamidou KANE (UN-CHK) (ex UVS), en partenariat avec la Mastercard Foundation lance un appel à candidatures pour le recrutement d’un(e) Comptable. \n Profil recherché \n Bac+5 en comptabilité, finance, gestion, audit ou domaine équivalent ; \n Au moins 5 ans d’expérience professionnelle pertinente ; \n Bonne maîtrise de QuickBooks, Excel et des normes comptables. \n Conditions du poste \n Lieu : Dakar \n Contrat : CDD jusqu’en octobre 2027 \n Prise de fonction : janvier 2027 \n Candidature : Envoyez votre CV, lettre de motivation, copies des diplômes et attestations pertinentes ainsi que vos références professionnelles. \n Objet du mail : « PRÉNOM(S) + NOM – COMPTABLE ». \n Date limite : 31 décembre 2026 à 23h59. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Niveau d'études : Bac+5 (Master, ingénieur) \n Compétences requises \n Comptabilité générale \n Excel \n Normes comptables \n QuickBooks \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Bac+5 en comptabilité, finance, gestion, audit ou domaine équivalent ;",
+    "Au moins 5 ans d’expérience professionnelle pertinente ;",
+    "Bonne maîtrise de QuickBooks, Excel et des normes comptables.",
+    "Comptabilité générale",
+    "Normes comptables",
+    "QuickBooks"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "a001d6663d98",
