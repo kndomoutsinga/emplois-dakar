@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-17T08:34:56Z",
+ "mis_a_jour": "2026-12-17T12:00:46Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 231
+   "nombre": 236
   },
   {
    "nom": "GoAfrica",
@@ -36,7 +36,7 @@
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
    "ok": true,
-   "nombre": 95
+   "nombre": 96
   },
   {
    "nom": "Ma Carrière Pro",
@@ -172,6 +172,64 @@
     "Intitulé dans tes recherches (community manager)",
     "Demande Canva, Pack Office, réseaux sociaux, création de contenus",
     "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "cdc0102d80d7",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-gie-rabalma-chargee-de-marketing-digital-developpement-commercial-projet-inno-tiss-dakar-session-2026/",
+   "titre": "Chargé(e) de Marketing Digital & Développement Commercial – Projet INNO-TISS",
+   "entreprise": "GIE Rabalma",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le GIE Rabalma , dans le cadre du déploiement du projet INNO-TISS dédié à la valorisation et à la commercialisation de textiles haut de gamme tissés à la main sur les marchés internationaux de la mode, de la décoration et du lifestyle, recrute un(e) Chargé(e) de Marketing Digital & Développement Commercial (H/F) . \n Cette opportunité s’adresse à un(e) jeune diplômé(e) (Bac+3 minimum) en marketing digital, vente, commerce ou économie internationale, passionné(e) par l’artisanat d’art, le design, le commerce éthique et le développement durable, et souhaitant s’investir dans une aventure entrepreneuriale et culturelle à fort impact. \n Fiche Synthétique de l’Offre \n Structure / Employeur : GIE Rabalma (Projet INNO-TISS) \n Intitulé du poste : Chargé(e) de Marketing Digital & Développement Commercial (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Textile Artisanal / Mode & Décoration Haut de Gamme / E-Commerce & Commerce Éthique \n Domaine : Marketing Digital, Prospection B2B/B2C, Vente Événementielle & Communication \n Missions principales : \n Animation des réseaux sociaux, création de contenus visuels/rédactionnels et gestion e-commerce. \n Prospection commerciale ciblée, suivi des partenariats et prospection emailing/téléphonique. \n Études de marché, veille concurrentielle et recherche d’opportunités à l’international. \n Vente directe en boutique et représentation lors d’événements (pop-up stores, salons locaux). \n Profil recherché : \n Formation : Jeune diplômé(e) ( Bac+3 / Licence minimum ) en Marketing Digital , Développement Commercial , Vente , Économie Internationale ou équivalent. \n Langues : Maîtrise du Français , du Wolof et de l’ Anglais (communication écrite et orale fluide). \n Outils informatiques : Maîtrise des réseaux sociaux (Instagram, Face",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "commercial",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Animation des réseaux sociaux, création de contenus visuels/rédactionnels et gestion e-commerce.",
+    "Prospection commerciale ciblée, suivi des partenariats et prospection emailing/téléphonique.",
+    "Études de marché, veille concurrentielle et recherche d’opportunités à l’international.",
+    "Vente directe en boutique et représentation lors d’événements (pop-up stores, salons locaux)."
+   ],
+   "competences": [
+    "Formation : Jeune diplômé(e) ( Bac+3 / Licence minimum ) en Marketing Digital , Développement Commercial , Vente , Économie Internationale ou équivalent.",
+    "Langues : Maîtrise du Français , du Wolof et de l’ Anglais (communication écrite et orale fluide).",
+    "Outils informatiques : Maîtrise des réseaux sociaux (Instagram, Face"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 92,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (marketing digital)",
+    "Demande réseaux sociaux, création de contenus, prospection, stratégie digitale",
+    "Ouvert aux débutants",
     "À Dakar ou à côté"
    ],
    "attention": [
@@ -881,6 +939,64 @@
    "exclu": null
   },
   {
+   "id": "a440e396aba6",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/gie-rabalma-keur-massar-et-teletravail-cdd-content-manager-business-development-junior-trainee/",
+   "titre": "Content Manager & Business Development Junior Trainee",
+   "entreprise": "GIE Rabalma",
+   "lieu": "Keur Massar et télétravail",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Êtes-vous passionné·e par le textile et la culture du design à l’échelle mondiale ? \n Souhaitez-vous acquérir une expérience concrète dans la commercialisation de textiles haut de gamme tissés à la main ? \n Nous recherchons une personne motivée, jeune diplômé·e en marketing, développement commercial, économie internationale, vente, ou équivalent pour soutenir notre stratégie marketing et commerciale dans le cadre d’un projet unique, ancré dans les traditions du tissage artisanal. \n Rejoignez-nous pour valoriser la présence des textiles africains tissé main sur les marchés internationaux de la décoration et du lifestyle ! \n Vos missions \n Marketing, réseaux sociaux & contenu en ligne \n Gérer /administrer les réseaux sociaux : créer du contenu, planifier les publications et suivre les performances. \n E-Commerce \n Assurer la mise à jour, l’animation et le suivi du site internet afin d’optimiser sa visibilité et son attractivité. \n Suivi & Emailing \n Suivre et documenter les flux de prospection par email et/ou téléphone avec des approches personnalisées, en assurant le suivi. \n Prospection commerciale et développement \n Prospecter de manière ciblée pour identifier et engager des partenaires potentiels en cohérence avec la stratégie commerciale. \n Études de marché, veille concurrentielle & analyses \n Mener des recherches en ligne (tendances, marchés, concurrents…) pour identifier de nouvelles opportunités de positionnement. \n Vente physique & participation aux événements \n Participer à la vente directe en boutique et lors d’événements (pop-up stores, salons locaux…) en garantissant une expérience client de qualité. \n Profil recherché \n Très motivé·e, avec un esprit pratique et une forte autonomie \n Maîtriser les réseaux sociaux (Facebook, Instagram, LinkedIn, etc.), avec de ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "commercial",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "Télétravail",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Marketing, réseaux sociaux & contenu en ligne",
+    "Gérer /administrer les réseaux sociaux : créer du contenu, planifier les publications et suivre les performances.",
+    "E-Commerce",
+    "Assurer la mise à jour, l’animation et le suivi du site internet afin d’optimiser sa visibilité et son attractivité.",
+    "Suivi & Emailing",
+    "Suivre et documenter les flux de prospection par email et/ou téléphone avec des approches personnalisées, en assurant le suivi."
+   ],
+   "competences": [
+    "Très motivé·e, avec un esprit pratique et une forte autonomie",
+    "Maîtriser les réseaux sociaux (Facebook, Instagram, LinkedIn, etc.), avec de"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 86,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (content manager)",
+    "Demande réseaux sociaux, prospection",
+    "Ouvert aux débutants",
+    "CDD",
+    "En télétravail"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "620ec64eb5fc",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-amd-corporate-secretaire-medicale-dakar-session-2026/",
@@ -1171,8 +1287,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://jobs.enabel.be/job/-/1466176433",
    "vu_le": "2026-12-17",
+   "lien_postuler": "https://jobs.enabel.be/job/-/1466176433",
    "domaines": [
     "admin"
    ],
@@ -1575,64 +1691,6 @@
     "Demande Pack Office",
     "CDI",
     "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "a440e396aba6",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/gie-rabalma-keur-massar-et-teletravail-cdd-content-manager-business-development-junior-trainee/",
-   "titre": "Content Manager & Business Development Junior Trainee",
-   "entreprise": "GIE Rabalma",
-   "lieu": "Keur Massar et télétravail",
-   "date": "2026-12-07",
-   "contrat": "CDD",
-   "description": "Êtes-vous passionné·e par le textile et la culture du design à l’échelle mondiale ? \n Souhaitez-vous acquérir une expérience concrète dans la commercialisation de textiles haut de gamme tissés à la main ? \n Nous recherchons une personne motivée, jeune diplômé·e en marketing, développement commercial, économie internationale, vente, ou équivalent pour soutenir notre stratégie marketing et commerciale dans le cadre d’un projet unique, ancré dans les traditions du tissage artisanal. \n Rejoignez-nous pour valoriser la présence des textiles africains tissé main sur les marchés internationaux de la décoration et du lifestyle ! \n Vos missions \n Marketing, réseaux sociaux & contenu en ligne \n Gérer /administrer les réseaux sociaux : créer du contenu, planifier les publications et suivre les performances. \n E-Commerce \n Assurer la mise à jour, l’animation et le suivi du site internet afin d’optimiser sa visibilité et son attractivité. \n Suivi & Emailing \n Suivre et documenter les flux de prospection par email et/ou téléphone avec des approches personnalisées, en assurant le suivi. \n Prospection commerciale et développement \n Prospecter de manière ciblée pour identifier et engager des partenaires potentiels en cohérence avec la stratégie commerciale. \n Études de marché, veille concurrentielle & analyses \n Mener des recherches en ligne (tendances, marchés, concurrents…) pour identifier de nouvelles opportunités de positionnement. \n Vente physique & participation aux événements \n Participer à la vente directe en boutique et lors d’événements (pop-up stores, salons locaux…) en garantissant une expérience client de qualité. \n Profil recherché \n Très motivé·e, avec un esprit pratique et une forte autonomie \n Maîtriser les réseaux sociaux (Facebook, Instagram, LinkedIn, etc.), avec de ",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "commercial",
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "Télétravail",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Marketing, réseaux sociaux & contenu en ligne",
-    "Gérer /administrer les réseaux sociaux : créer du contenu, planifier les publications et suivre les performances.",
-    "E-Commerce",
-    "Assurer la mise à jour, l’animation et le suivi du site internet afin d’optimiser sa visibilité et son attractivité.",
-    "Suivi & Emailing",
-    "Suivre et documenter les flux de prospection par email et/ou téléphone avec des approches personnalisées, en assurant le suivi."
-   ],
-   "competences": [
-    "Très motivé·e, avec un esprit pratique et une forte autonomie",
-    "Maîtriser les réseaux sociaux (Facebook, Instagram, LinkedIn, etc.), avec de"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 84,
-   "niveau": "tres-bonne",
-   "pourquoi": [
-    "Intitulé dans tes recherches (content manager)",
-    "Demande réseaux sociaux, prospection",
-    "Ouvert aux débutants",
-    "CDD",
-    "En télétravail"
    ],
    "attention": [],
    "exclu": null
@@ -2667,6 +2725,54 @@
    "exclu": null
   },
   {
+   "id": "5024d0c869c8",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/grand-bleu-s-a-mole-10-nouveau-quai-de-peche-port-autonome-de-dakar-cdd-chargee-de-gestion-des-equipages-crew-management-officer/",
+   "titre": "Chargé(e) de Gestion des Équipages MARINS (Crew Management Officer)",
+   "entreprise": "GRAND BLEU S.A",
+   "lieu": "Mole 10 Nouveau quai de pêche, Port autonome de Dakar",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "1. Présentation du poste \n Dans le cadre du renforcement de son département des opérations de pêche, notre société recherche un(e) Chargé(e) de Gestion des Équipages afin d’assurer le suivi administratif, opérationnel et social des marins affectés à ses navires. \n Le candidat retenu contribuera à la mise en place d’une gestion rigoureuse et efficace des équipages, au recrutement de marins qualifiés ainsi qu’au bon déroulement des opérations d’embarquement et de débarquement. \n 2. Missions et responsabilités \n Sous la supervision de sa hiérarchie, le/la titulaire du poste sera chargé(e) de : \n Gestion administrative des marins \n Constituer, vérifier et assurer la mise à jour des dossiers administratifs des marins. \n Veiller à la validité des documents professionnels, certificats, brevets et pièces d’identité. \n Assurer le classement et l’archivage des documents relatifs aux équipages. \n Gestion des équipages et des embarquements \n Participer au recrutement, à la sélection et à l’évaluation des marins. \n Organiser et suivre les affectations des équipages à bord des navires. \n Planifier les embarquements, débarquements et rotations du personnel navigant. \n Assurer la coordination avec les capitaines, les navires et les différents interlocuteurs concernés. \n Gestion financière et reporting \n Préparer et vérifier les éléments nécessaires à l’établissement des salaires et des décomptes des marins. \n Assurer le suivi des paiements et des règlements liés aux équipages. \n Élaborer des rapports périodiques sur la situation et la gestion des effectifs. \n 3. Profil et qualifications requis \n Être titulaire d’un diplôme de niveau Bac +2 minimum (BTS, DUT ou équivalent), idéalement en gestion, ressources humaines, administration ou domaine maritime. \n Avoir une très bonne maîtrise de",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 78,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "321f008ebb8f",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/leader-interim-et-services-dakar-cdd-agent-e-daccueil-polyvalent-e/",
@@ -2788,54 +2894,6 @@
     "Poste dans tes domaines",
     "Demande Pack Office, gestion administrative",
     "2 ans d'expérience demandés",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "5024d0c869c8",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/grand-bleu-s-a-mole-10-nouveau-quai-de-peche-port-autonome-de-dakar-cdd-chargee-de-gestion-des-equipages-crew-management-officer/",
-   "titre": "Chargé(e) de Gestion des Équipages MARINS (Crew Management Officer)",
-   "entreprise": "GRAND BLEU S.A",
-   "lieu": "Mole 10 Nouveau quai de pêche, Port autonome de Dakar",
-   "date": "2026-12-14",
-   "contrat": "CDD",
-   "description": "1. Présentation du poste \n Dans le cadre du renforcement de son département des opérations de pêche, notre société recherche un(e) Chargé(e) de Gestion des Équipages afin d’assurer le suivi administratif, opérationnel et social des marins affectés à ses navires. \n Le candidat retenu contribuera à la mise en place d’une gestion rigoureuse et efficace des équipages, au recrutement de marins qualifiés ainsi qu’au bon déroulement des opérations d’embarquement et de débarquement. \n 2. Missions et responsabilités \n Sous la supervision de sa hiérarchie, le/la titulaire du poste sera chargé(e) de : \n Gestion administrative des marins \n Constituer, vérifier et assurer la mise à jour des dossiers administratifs des marins. \n Veiller à la validité des documents professionnels, certificats, brevets et pièces d’identité. \n Assurer le classement et l’archivage des documents relatifs aux équipages. \n Gestion des équipages et des embarquements \n Participer au recrutement, à la sélection et à l’évaluation des marins. \n Organiser et suivre les affectations des équipages à bord des navires. \n Planifier les embarquements, débarquements et rotations du personnel navigant. \n Assurer la coordination avec les capitaines, les navires et les différents interlocuteurs concernés. \n Gestion financière et reporting \n Préparer et vérifier les éléments nécessaires à l’établissement des salaires et des décomptes des marins. \n Assurer le suivi des paiements et des règlements liés aux équipages. \n Élaborer des rapports périodiques sur la situation et la gestion des effectifs. \n 3. Profil et qualifications requis \n Être titulaire d’un diplôme de niveau Bac +2 minimum (BTS, DUT ou équivalent), idéalement en gestion, ressources humaines, administration ou domaine maritime. \n Avoir une très bonne maîtrise de",
-   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-09",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 78,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande gestion administrative, gestion de projet",
     "CDD",
     "À Dakar ou à côté"
    ],
@@ -3993,6 +4051,64 @@
    "exclu": null
   },
   {
+   "id": "e529ff7351de",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ecg-senegal-business-developer-dakar-session-2026/",
+   "titre": "Business Developer",
+   "entreprise": "ECG Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le cabinet ECG Sénégal , spécialisé dans les domaines de l’expertise comptable, de l’audit, du conseil, de la fiscalité et de la formation, recrute un(e) Business Developer pour renforcer ses équipes basées à Dakar . \n Ce poste stratégique rattaché à la Direction Générale s’adresse à un(e) professionnel(le) du développement commercial B2B titulaire d’un Bac+3 au minimum , justifiant d’au moins 2 ans d’expérience dans la prospection, la vente de services ou la réponse aux appels d’offres, idéalement acquise au sein d’un cabinet de conseil ou de prestations intellectuelles. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : ECG Sénégal (Expertise Comptable, Audit, Conseil, Fiscalité & Formation) \n Intitulé du poste : Business Developer (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Disponibilité : Immédiate \n Rattachement hiérarchique : Direction Générale \n Secteur d’activité : Conseil / Audit & Expertise Comptable / Prestations Intellectuelles / Développement Commercial B2B \n Missions principales : \n Identifier, prospecter et développer un portefeuille de clients (entreprises, ONG, institutions, projets publics). \n Assurer la veille sur les marchés, appels d’offres et avis de manifestation d’intérêt (AMI). \n Contribuer à la rédaction des offres techniques/financières et au montage des dossiers de candidature. \n Réaliser le suivi de la relation client, la gestion de la base de données prospects et le reporting d’activité. \n Profil recherché : \n Formation : Diplôme de niveau Bac+3 au minimum en Commerce , Marketing , Gestion , Management ou domaine connexe. \n Expérience : Au moins 02 ans d’expérience en développement commercial B2B ou vente de services (expérience en cabinet d’audit/conseil vivement appréciée). \n Compétences clés : Prospection B2B, négociation, procédu",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Identifier, prospecter et développer un portefeuille de clients (entreprises, ONG, institutions, projets publics).",
+    "Assurer la veille sur les marchés, appels d’offres et avis de manifestation d’intérêt (AMI).",
+    "Contribuer à la rédaction des offres techniques/financières et au montage des dossiers de candidature.",
+    "Réaliser le suivi de la relation client, la gestion de la base de données prospects et le reporting d’activité."
+   ],
+   "competences": [
+    "Formation : Diplôme de niveau Bac+3 au minimum en Commerce , Marketing , Gestion , Management ou domaine connexe.",
+    "Expérience : Au moins 02 ans d’expérience en développement commercial B2B ou vente de services (expérience en cabinet d’audit/conseil vivement appréciée).",
+    "Prospection B2B, négociation, procédu"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (business developer)",
+    "Demande création de contenus, prospection, relation client",
+    "2 ans d'expérience demandés",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en developer"
+   ],
+   "exclu": null
+  },
+  {
    "id": "83e478fcc857",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-cdd-agent-customer-engagement-call-center/",
@@ -4381,6 +4497,57 @@
    ],
    "attention": [],
    "exclu": "Prospection sur le terrain"
+  },
+  {
+   "id": "2c84453d5335",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ong-raes-conseiller-technique-centre-de-contacts-sante-dakar-session-2026/",
+   "titre": "Conseiller Technique Centre de Contacts Santé",
+   "entreprise": "ONG RAES",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "L’ ONG RAES (Réseau Africain de l’Éducation pour la Santé et la Citoyenneté) recrute un(e) Conseiller(ère) Technique spécialisé(e) en Centre de Contacts Santé (H/F) pour appuyer la mise en place et l’optimisation de ses dispositifs de relation client et d’information sanitaire. \n Ce mandat d’expertise s’adresse à un(e) consultant(e) ou expert(e) confirmé(e) justifiant d’une solide expérience dans l’ingénierie, le déploiement et la gestion de centres de contacts / centres d’appels (notamment multicanaux et appliqués au secteur de la santé ou du développement), capable de fournir une note méthodologique détaillée et une proposition technico-financière structurée. Les candidatures féminines sont vivement encouragées . \n Fiche Synthétique de l’Offre \n Organisation / Employeur : ONG RAES \n Intitulé du poste : Conseiller(ère) Technique Centre de Contacts Santé (H/F) \n Type de mission : Consultation / Expertise Technique (Contrat de 12 mois) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : ONG / Santé Publique / Centres de Contacts & Relation Client / Technologies de l’Information \n Missions principales : \n Apporter un conseil stratégique et technique pour la conception, l’organisation et la gestion opérationnelle du centre de contacts santé. \n Définir l’architecture fonctionnelle, les canaux d’interaction et les protocoles de prise en charge des usagers. \n Assurer l’accompagnement méthodologique et l’évaluation des performances du dispositif sur 12 mois. \n Composition du dossier : Lettre de motivation, CV détaillé avec historique des centres d’appels mis en place, note méthodologique (3 pages max), 3 références, copies des diplômes et offre financière séparée. \n Date limite de candidature : Mardi 29 Décembre 2026 à 17h00 (GMT) \n Modalités de candidature : Envoi d",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-29",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Apporter un conseil stratégique et technique pour la conception, l’organisation et la gestion opérationnelle du centre de contacts santé.",
+    "Définir l’architecture fonctionnelle, les canaux d’interaction et les protocoles de prise en charge des usagers.",
+    "Assurer l’accompagnement méthodologique et l’évaluation des performances du dispositif sur 12 mois.",
+    "Composition du dossier : Lettre de motivation, CV détaillé avec historique des centres d’appels mis en place, note méthodologique (3 pages max), 3 références, copies des diplôme…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande relation client",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "3637c7353d1a",
@@ -4947,59 +5114,6 @@
    "exclu": null
   },
   {
-   "id": "9ccd91368d46",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/gestionnaire-marrins",
-   "titre": "Gestionnaire Marrins",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-26",
-   "contrat": "CDI",
-   "description": "Fonction : PORTS & TERMINAUX/PECHE \n Type de contrat : CDI \n Description du poste : \n Gérer son équipe (N-1) le cas échéant \n Définir des objectifs en termes de qualité de service et de contrôle des coûts (sur la base des objectifs fixés par le Directeur Solutions Logistiques) ;\n Informer son N+ 1 de la stratégie et des évolutions de la société et communiquer sur les alignements internes nécessaires ;\n Définir et accompagner la mise en place d'un programme d'intégration et de formation des nouveaux arrivants en collaboration avec la Direction des Ressources Humaines ;\n Construire et adapter les process et les organisations \n Définir les procédures opérationnelles standards (SOPs) en collaboration avec le département QHSE (soumission au DILS pour validation) ;\n Gérer le portefeuille clients \n S'assurer que la qualité de service appropriée est délivrée aux clients (selon les conditions prévues par la cotation validée par le client) ;\n Mettre en œuvre les actions nécessaires pour qu'aucune activité potentielle avec un client habituel ne soit perdue ;\n Piloter la relation client \n Définir la grille tarifaire standard pour les prestations offertes aux clients. Soumission au DILS pour validation ;\n Assister le département commercial sur les cotations spécifiques : fournir une validation technique et des tarifs de réalisation des prestations ;\n Accompagner le département commercial dans les réunions clientèle lorsque nécessaire ;\n Validation de la création des clients cash dans l'outil métier ;\n Contrôler la qualité de service et la profitabilité de chacune des unités COM \n Revue et analyse des débours + implication forte au sein du comité contrôle débours en étroite collaboration avec le responsable du contrôle débours (demandes d'arbitrage ou validation de décision concernan",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-19",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Gérer son équipe (N-1) le cas échéant",
-    "Définir des objectifs en termes de qualité de service et de contrôle des coûts (sur la base des objectifs fixés par le Directeur Solutions Logistiques) ;",
-    "Informer son N+ 1 de la stratégie et des évolutions de la société et communiquer sur les alignements internes nécessaires ;",
-    "Définir et accompagner la mise en place d'un programme d'intégration et de formation des nouveaux arrivants en collaboration avec la Direction des Ressources Humaines ;",
-    "Construire et adapter les process et les organisations",
-    "Définir les procédures opérationnelles standards (SOPs) en collaboration avec le département QHSE (soumission au DILS pour validation) ;"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 74,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande relation client",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "ba8202693ee0",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/specialiste-marketing-communication-et-acquisition-hf-dakar",
@@ -5052,6 +5166,66 @@
    "attention": [
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "03c41e828376",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/commerciale-par-telephone-ufa3",
+   "titre": "Commercial(e) par téléphone",
+   "entreprise": "Prepdia Senegal ✓",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDI",
+   "description": "Prepdia organise des cours particuliers à domicile et en ligne dans cinq pays d'Afrique. Nous cherchons un(e) commercial(e) par téléphone pour notre bureau de Dakar (Lot 10, VDN), à temps plein. Prise de poste le 1er janvier 2027. Date limite pour postuler : 27 décembre 2026. \n Vos missions \n Appeler chaque jour les parents qui nous écrivent sur WhatsApp ou Facebook, le jour même de leur message. \n Comprendre le besoin de l'enfant : classe, matières, quartier, jours souhaités. \n Expliquer notre service et nos prix avec clarté, en français et en wolof. \n Accompagner le parent jusqu'à l'inscription, puis transmettre le dossier à l'équipe qui choisit l'enseignant. \n Relancer les parents qui hésitent et noter chaque échange dans notre application. \n Votre profil \n Vous parlez couramment wolof et français, et vous écrivez correctement en français. \n Vous êtes à l'aise avec un grand nombre d'appels chaque jour. \n Vous avez déjà vendu par téléphone, en boutique ou sur le terrain. Aucun diplôme précis n'est exigé. \n Vous êtes organisé(e) et ponctuel(le), et vous savez utiliser WhatsApp et un ordinateur. \n Vous êtes disponible dès le 1er janvier 2027. \n Ce que nous offrons \n Un CDI à temps plein, avec une période d'essai de 6 mois, renouvelable une fois. \n Un salaire fixe, présenté à l'entretien. \n Une formation à nos outils dès votre arrivée. \n Pour postuler \n Envoyez votre CV uniquement par e-mail, au plus tard le 27 décembre 2026. Objet : Commercial(e) par téléphone, Dakar. Dans votre e-mail, dites-nous combien d'appels vous faisiez par jour et racontez une vente dont vous êtes fier(e). Nous appelons les candidats au fur et à mesure. Prepdia ne demande jamais d'argent aux candidats. \n Type de contrat : CDI \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-27",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appeler chaque jour les parents qui nous écrivent sur WhatsApp ou Facebook, le jour même de leur message.",
+    "Comprendre le besoin de l'enfant : classe, matières, quartier, jours souhaités.",
+    "Expliquer notre service et nos prix avec clarté, en français et en wolof.",
+    "Accompagner le parent jusqu'à l'inscription, puis transmettre le dossier à l'équipe qui choisit l'enseignant.",
+    "Relancer les parents qui hésitent et noter chaque échange dans notre application."
+   ],
+   "competences": [
+    "Vous parlez couramment wolof et français, et vous écrivez correctement en français.",
+    "Vous êtes à l'aise avec un grand nombre d'appels chaque jour.",
+    "Vous avez déjà vendu par téléphone, en boutique ou sur le terrain. Aucun diplôme précis n'est exigé.",
+    "Vous êtes organisé(e) et ponctuel(le), et vous savez utiliser WhatsApp et un ordinateur.",
+    "Vous êtes disponible dès le 1er janvier 2027.",
+    "Ce que nous offrons"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
    ],
    "exclu": null
   },
@@ -5798,6 +5972,55 @@
    "attention": [
     "Publiée il y a 31 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "61b4dab190fe",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/assistant-e-de-projet/",
+   "titre": "Assistant (e) de Projet",
+   "entreprise": "Organisation Ouest Africaine de la Santé (OOAS)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Recrutement d’un consultant individuel au poste d’(e) Assistant (e) de Projet au droit de la DDHAS sur financement du Projet SWEDD+ \n Description \n L’Organisation Ouest Africaine de la Santé (OOAS) invite les consultants individuels éligibles à manifester leur intérêt pour le recrutement d’un (e) Assistant (e) de Projet au droit de la DDHAS sur financement du Projet SWEDD+. \n Les candidats intéressés devront fournir les informations démontrant leurs qualifications et leur expérience pertinentes. \n Date limite de soumission des manifestations d’intérêt : le mercredi 29 décembre 2026 à 12h00 GMT. \n Adresse de soumission : https://data.wahooas.org/tenders/tenders/list \n Voir aussi : Modèle de CV Chef de projet gratuit à télécharger.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter tenders.wahooas.org .",
+   "cat_site": [
+    "admin",
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://tenders.wahooas.org/tender/aee144fe-12d4-462a-abab-d03b2434a575",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -6874,6 +7097,61 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "9ccd91368d46",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/gestionnaire-marrins",
+   "titre": "Gestionnaire Marrins",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-19",
+   "contrat": "CDI",
+   "description": "Fonction : PORTS & TERMINAUX/PECHE \n Type de contrat : CDI \n Description du poste : \n Gérer son équipe (N-1) le cas échéant \n Définir des objectifs en termes de qualité de service et de contrôle des coûts (sur la base des objectifs fixés par le Directeur Solutions Logistiques) ;\n Informer son N+ 1 de la stratégie et des évolutions de la société et communiquer sur les alignements internes nécessaires ;\n Définir et accompagner la mise en place d'un programme d'intégration et de formation des nouveaux arrivants en collaboration avec la Direction des Ressources Humaines ;\n Construire et adapter les process et les organisations \n Définir les procédures opérationnelles standards (SOPs) en collaboration avec le département QHSE (soumission au DILS pour validation) ;\n Gérer le portefeuille clients \n S'assurer que la qualité de service appropriée est délivrée aux clients (selon les conditions prévues par la cotation validée par le client) ;\n Mettre en œuvre les actions nécessaires pour qu'aucune activité potentielle avec un client habituel ne soit perdue ;\n Piloter la relation client \n Définir la grille tarifaire standard pour les prestations offertes aux clients. Soumission au DILS pour validation ;\n Assister le département commercial sur les cotations spécifiques : fournir une validation technique et des tarifs de réalisation des prestations ;\n Accompagner le département commercial dans les réunions clientèle lorsque nécessaire ;\n Validation de la création des clients cash dans l'outil métier ;\n Contrôler la qualité de service et la profitabilité de chacune des unités COM \n Revue et analyse des débours + implication forte au sein du comité contrôle débours en étroite collaboration avec le responsable du contrôle débours (demandes d'arbitrage ou validation de décision concernan",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-19",
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gérer son équipe (N-1) le cas échéant",
+    "Définir des objectifs en termes de qualité de service et de contrôle des coûts (sur la base des objectifs fixés par le Directeur Solutions Logistiques) ;",
+    "Informer son N+ 1 de la stratégie et des évolutions de la société et communiquer sur les alignements internes nécessaires ;",
+    "Définir et accompagner la mise en place d'un programme d'intégration et de formation des nouveaux arrivants en collaboration avec la Direction des Ressources Humaines ;",
+    "Construire et adapter les process et les organisations",
+    "Définir les procédures opérationnelles standards (SOPs) en collaboration avec le département QHSE (soumission au DILS pour validation) ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande relation client",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Publiée il y a 28 jours"
+   ],
    "exclu": null
   },
   {
@@ -8408,8 +8686,8 @@
     "autres"
    ],
    "date_limite": "2027-01-05",
-   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/msf_france_siege_EN/job/DAKAR/Intersectional-Regional-Communication-Manager--W-M----Based-in-Dakar_JR117678",
    "vu_le": "2026-12-17",
+   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/msf_france_siege_EN/job/DAKAR/Intersectional-Regional-Communication-Manager--W-M----Based-in-Dakar_JR117678",
    "domaines": [
     "marketing"
    ],
@@ -8442,6 +8720,58 @@
    "pourquoi": [
     "Poste dans tes domaines",
     "Demande réseaux sociaux",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "116906385e27",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-du-numerique-educatif/",
+   "titre": "Responsable du Numérique Éducatif",
+   "entreprise": "Bibliothèques Sans Frontières",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "On recrute à Dakar : Responsable du Numérique Éducatif ! \n Imaginez une école rurale sans internet, et parfois sans électricité, où les élèves apprennent avec des contenus numériques et où l’enseignant prépare sa leçon avec un assistant IA… le tout fonctionnant parfaitement hors ligne. \n C’est ce que nous construisons chez Bibliothèques Sans Frontières avec deux solutions : \n les Digital Learning Hubs, des kits numériques 100 % hors ligne pour équiper les écoles \n kPROF, une application qui aide les enseignants à préparer leurs cours grâce à une IA embarquée offline \n Ces solutions changent d’échelle au Sénégal et commencent à essaimer dans la sous-région. Pour les faire grandir, nous cherchons la personne qui saura les améliorer, les standardiser et accompagner leur déploiement, au plus près des enseignants et des élèves. \n Vous avez une solide culture technique, une vraie sensibilité pédagogique et l’envie d’avoir un impact concret sur l’éducation en Afrique ? Ce poste est peut-être pour vous ! \n Dakar, avec déplacements au Sénégal et dans la sous-région \n CDD de 11 mois, démarrage le 1er février 2027 \n Candidatures à admin.aof@bibliosansfrontieres.org avant le 10/01/2026 \n Les candidatures féminines sont fortement encouragées. \n Voir également : 11 Modèles de CV Professionnels gratuits.",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "admin.aof@bibliosansfrontieres.org"
+   ],
+   "telephones": [],
+   "score": 67,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande création de contenus",
     "CDD",
     "À Dakar ou à côté"
    ],
@@ -11291,6 +11621,60 @@
    "exclu": null
   },
   {
+   "id": "5a522af5d388",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/delegue-medical/",
+   "titre": "Délégué Médical",
+   "entreprise": "Nestlé",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Lieu : Dakar \n Société : Nestlé Sénégal \n Type d’emploi : Contrat à durée déterminée (CDD) \n Type de contrat : Contrat local \n Niveau d’études : Formation Scientifique (biochimie, chimie, Nutrition, etc.) ; ou médicale, Bac +3 ou équivalent. \n Expérience de travail minimale pertinente : Minimum de 2 à 3 ans d’expérience dans le secteur pharmaceutique, médical, vente, commercial ou dans des domaines connexes. \n Profil du poste \n Rejoindre Nestlé signifie que vous rejoignez la plus grande entreprise d’aliments et de boissons du monde, un environnement de travail axé sur l’homme. Vous vous engagez également chaque jour à respecter «la croissance, l’amélioration de la qualité de vie et la contribution à un avenir plus sain grâce à des innovations pertinentes pour les entreprises ». \n En tant que Délégué(e) médical(e), vous serez membre de l’équipe du département Nutrition. \n Vous aurez, pour mission principale d’éduquer activement les professionnels de la santé (HCP) sur l’importance de l’allaitement exclusif et sa continuité aussi longtemps que possible après l’introduction de l’alimentation complémentaire, et pour fournir des informations précises et scientifiques sur les produits et services de nutrition infantile de Nestlé aux HCP en fonction des besoins exprimés lorsque l’allaitement n’est pas possible, ainsi que fournir des informations précises et factuelles concernant les dangers liés à l’utilisation de substituts de lait maternel inappropriés. \n Vos responsabilités \n Recommandation par les professionnels de santé des produits et services de nutrition infantile de Nestlé là où et quand cela est approprié et lorsque l’allaitement exclusif n’est pas possible. \n Développer des relations professionnelles mutuellement bénéfiques à long terme avec les professionnels de sa",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobdetails.nestle.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://jobdetails.nestle.com/job/Dakar-D%C3%A9l%C3%A9gu%C3%A9%28e%29-M%C3%A9dical%28e%29-BP-796/1467033733/?feedId=256801&utm_source=NestleCareers",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Recommandation par les professionnels de santé des produits et services de nutrition infantile de Nestlé là où et quand cela est approprié et lorsque l’allaitement exclusif n’es…",
+    "Développer des relations professionnelles mutuellement bénéfiques à long terme avec les professionnels de sa"
+   ],
+   "competences": [
+    "Rejoindre Nestlé signifie que vous rejoignez la plus grande entreprise d’aliments et de boissons du monde, un environnement de travail axé sur l’homme. Vous vous engagez égaleme…",
+    "En tant que Délégué(e) médical(e), vous serez membre de l’équipe du département Nutrition.",
+    "Vous aurez, pour mission principale d’éduquer activement les professionnels de la santé (HCP) sur l’importance de l’allaitement exclusif et sa continuité aussi longtemps que pos…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 59,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "ab0f2394c542",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/charge-daffaires-marche-entreprises/",
@@ -12346,8 +12730,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6047?c=axian-group",
    "vu_le": "2026-12-17",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6047?c=axian-group",
    "domaines": [
     "marketing"
    ],
@@ -12635,6 +13019,57 @@
     "Hors de Dakar (Sindia)",
     "Publiée il y a 34 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "07862f209118",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/animateurtrice-terrain/",
+   "titre": "Animateur(trice) terrain",
+   "entreprise": "ACRA Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Dans le cadre du projet ENJEU – Engagement de la jeunesse au Sahel, financé par l’Union européenne, ACRA Sénégal recrute un(e) Animateur(trice) terrain pour accompagner les associations de jeunes et soutenir les activités du projet dans les départements de Rufisque et Pikine. \n Poste basé à Dakar. \n Durée : 12 mois à partir de janvier 2027 \n Profil : Bac +2 minimum en sciences sociales ou domaine similaire, avec au moins 2 ans d’expérience pertinente. \n Date limite de candidature : 31 décembre 2026 à 18h00 (heure du Sénégal). \n Les candidatures doivent être envoyées exclusivement par e-mail à : acrasenegal@acra.it \n Objet : Animateur.trice terrain ACRA MULYES (zone Dakar). \n Les candidatures féminines sont fortement encouragées. \n Consultez l’offre complète pour découvrir les critères et les modalités de candidature. \n Le projet YES / ENJEU – Engagement de la Jeunesse au Sahel est mis en œuvre par ACRA ETS et CISV Sénégal, en collaboration avec les associés des pays concernés, et financé par l’Union européenne. \n Voir aussi : Modèles de CV Word gratuits.",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-08",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "acrasenegal@acra.it"
+   ],
+   "telephones": [],
+   "score": 55,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office",
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -13642,57 +14077,6 @@
    "exclu": null
   },
   {
-   "id": "07862f209118",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/animateurtrice-terrain/",
-   "titre": "Animateur(trice) terrain",
-   "entreprise": "ACRA Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-03",
-   "contrat": "CDD",
-   "description": "Dans le cadre du projet ENJEU – Engagement de la jeunesse au Sahel, financé par l’Union européenne, ACRA Sénégal recrute un(e) Animateur(trice) terrain pour accompagner les associations de jeunes et soutenir les activités du projet dans les départements de Rufisque et Pikine. \n Poste basé à Dakar. \n Durée : 12 mois à partir de janvier 2027 \n Profil : Bac +2 minimum en sciences sociales ou domaine similaire, avec au moins 2 ans d’expérience pertinente. \n Date limite de candidature : 31 décembre 2026 à 18h00 (heure du Sénégal). \n Les candidatures doivent être envoyées exclusivement par e-mail à : acrasenegal@acra.it \n Objet : Animateur.trice terrain ACRA MULYES (zone Dakar). \n Les candidatures féminines sont fortement encouragées. \n Consultez l’offre complète pour découvrir les critères et les modalités de candidature. \n Le projet YES / ENJEU – Engagement de la Jeunesse au Sahel est mis en œuvre par ACRA ETS et CISV Sénégal, en collaboration avec les associés des pays concernés, et financé par l’Union européenne. \n Voir aussi : Modèles de CV Word gratuits.",
-   "postuler": "",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2026-12-31",
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": 2,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [
-    "acrasenegal@acra.it"
-   ],
-   "telephones": [],
-   "score": 53,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Demande Pack Office",
-    "2 ans d'expérience demandés",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "f0beddd65a70",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/caissier-entrepot/",
@@ -14266,6 +14650,55 @@
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
    ],
+   "exclu": null
+  },
+  {
+   "id": "9e5f58319c82",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-acra-senegal-animateurtrice-terrain-projet-enjeu-yes-dakar-session-2026-2027/",
+   "titre": "Animateur(trice) Terrain – Projet ENJEU / YES",
+   "entreprise": "ACRA Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Dans le cadre de la mise en œuvre du projet YES / ENJEU – Engagement de la jeunesse au Sahel , financé par l’ Union européenne et exécuté par ACRA ETS en collaboration avec CISV Sénégal , ACRA Sénégal recrute un(e) Animateur(trice) terrain pour accompagner les associations de jeunes et soutenir les activités du projet dans les départements de Rufisque et Pikine . \n Ce poste, basé à Dakar pour une durée de 12 mois à partir de janvier 2027 , s’adresse à un(e) professionnel(le) diplômé(e) d’au moins un Bac+2 en sciences sociales justifiant de 2 ans d’expérience dans l’animation communautaire. Les candidatures féminines sont fortement encouragées . \n Fiche Synthétique de l’Offre \n Organisation / Employeur : ACRA Sénégal (ONG ACRA ETS & CISV Sénégal) \n Projet : YES / ENJEU – Engagement de la Jeunesse au Sahel (Financé par l’Union Européenne) \n Intitulé du poste : Animateur(trice) Terrain (H/F) \n Lieu d’affectation : Dakar (Zones d’intervention : Départements de Rufisque et Pikine) \n Durée du contrat : 12 mois (Prise de fonction : Janvier 2027 ) \n Secteur d’activité : ONG / Développement Communautaire / Jeunesse & Engagement Citoyen \n Missions principales : Accompagner les associations de jeunes, animer le réseau d’acteurs locaux et soutenir la réalisation opérationnelle des activités du projet dans les zones de Pikine et Rufisque. \n Profil recherché : \n Formation : Diplôme de niveau Bac+2 au minimum en Sciences Sociales , Développement Local , Sociologie ou domaine similaire. \n Expérience : Au moins 02 années d’expérience pertinente dans l’animation terrain, l’accompagnement associatif ou les projets de jeunesse. \n Mention spéciale : Candidatures féminines vivement encouragées. \n Date limite de candidature : Jeudi 31 Décembre 2026 à 18h00 (Heure du Sénégal) \n Modalités de ca",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation : Diplôme de niveau Bac+2 au minimum en Sciences Sociales , Développement Local , Sociologie ou domaine similaire.",
+    "Expérience : Au moins 02 années d’expérience pertinente dans l’animation terrain, l’accompagnement associatif ou les projets de jeunesse.",
+    "Mention spéciale : Candidatures féminines vivement encouragées."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 50,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -14921,7 +15354,7 @@
    "titre": "Consultant ( Analyse des politiques educatives)",
    "entreprise": "UNESCO",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "contrat": "CDI",
    "description": ">JOB DETAILS\r\nType of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : International Institute for Educational Planning (IIEP) \n Duty Station : Dakar \n Work location : Remote \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 27/12/2026 \n OVERVIEW\r\nA travers ses formations, il assure également une mission de renforcement des compétences des acteurs en charge de la définition, du pilotage, de la gestion, du financement et de l’évaluation des systèmes d’éducation et de formation en Afrique.Long Description\r\nContexte et justification de la consultation \n Il accompagne les gouvernements dans la conception, la mise en œuvre et le suivi de politiques et de stratégies éducatives adaptées à leurs contextes nationaux. Cet appui s’articule également avec un travail transversal de renforcement des capacités nationales, afin de consolider l’expertise locale et d’assurer la durabilité des processus engagés. \n L’équipe intervient dans un environnement complexe, impliquant une coordination étroite avec les partenaires techniques et financiers, et est mobilisée sur plusieurs projets menés simultanément. \n Le/la consultant(e) devra être capable de prendre en charge des activités de façon autonome dès le premier jour de la consultance, sans longue phase de familiarisation. \n Le/la consultant(e) pourra également contribuer à la documentation des expériences et à l’amélioration des outils et approches mobilisés par l’équipe. \n ASSIGNMENTS\r\nTâches et responsabilités du/de la consultant(e) \n e contribuera aux activités/tâches suivantes \n Conduite et appui aux diagnostics sectoriels \n Dans le cadre du développement de diagnostics du système éducatif, le/la consultante devra \n Prendre en charge",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -15440,6 +15873,59 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "6dec99da3e25",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-nestle-senegal-deleguee-medicale-departement-nutrition-dakar-session-2026/",
+   "titre": "Délégué(e) Médical(e) – Département Nutrition",
+   "entreprise": "Nestlé Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Nestlé Sénégal , filiale du premier groupe agroalimentaire et de nutrition au monde, recrute un(e) Délégué(e) Médical(e) pour rejoindre son département Nutrition basé à Dakar . \n Ce poste en Contrat à Durée Déterminée (CDD – Contrat local) s’adresse à un(e) professionnel(le) titulaire d’un diplôme de niveau Bac+3 au minimum en Sciences (Biochimie, Chimie, Nutrition, etc.) ou en Médecine/Pharmacie , justifiant d’au moins 2 à 3 ans d’expérience dans le secteur médical, pharmaceutique ou commercial, et possédant un permis de conduire catégorie B valide. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Nestlé Sénégal \n Intitulé du poste : Délégué(e) Médical(e) – Département Nutrition (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Type de contrat : CDD (Contrat à Durée Déterminée) – Contrat local \n Secteur d’activité : Agroalimentaire / Nutrition Infantile / Visite Médicale & Pharmaceutique \n Missions principales : \n Sensibiliser et éduquer les professionnels de santé (HCP) sur l’importance de l’allaitement maternel exclusif et sa continuité. \n Informer de manière scientifique et factuelle les professionnels de santé sur les produits et solutions de nutrition infantile Nestlé lorsque l’allaitement n’est pas possible. \n Assurer la couverture et la gestion optimale du secteur attribué via des outils CRM/MDMS (prospection, veille concurrentielle, suivi de disponibilité/prix). \n Élaborer et exécuter le plan d’action territorial dans le respect du budget alloué. \n Profil recherché : \n Formation : Bac+3 au minimum en Sciences (Biochimie, Chimie, Nutrition, Biologie) , Médecine , Pharmacie ou diplôme équivalent. \n Expérience : 2 à 3 ans d’expérience minimum dans le secteur pharmaceutique, médical, la visite médicale ou la vente/commercial. \n Permis : Permis de conduire cat",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sensibiliser et éduquer les professionnels de santé (HCP) sur l’importance de l’allaitement maternel exclusif et sa continuité.",
+    "Informer de manière scientifique et factuelle les professionnels de santé sur les produits et solutions de nutrition infantile Nestlé lorsque l’allaitement n’est pas possible.",
+    "Assurer la couverture et la gestion optimale du secteur attribué via des outils CRM/MDMS (prospection, veille concurrentielle, suivi de disponibilité/prix).",
+    "Élaborer et exécuter le plan d’action territorial dans le respect du budget alloué."
+   ],
+   "competences": [
+    "Formation : Bac+3 au minimum en Sciences (Biochimie, Chimie, Nutrition, Biologie) , Médecine , Pharmacie ou diplôme équivalent.",
+    "Expérience : 2 à 3 ans d’expérience minimum dans le secteur pharmaceutique, médical, la visite médicale ou la vente/commercial.",
+    "Permis : Permis de conduire cat"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande prospection",
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "fd97a9bd4b36",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/consultante-pour-la-rationalisation-du-systeme-dinformation-sanitaire/",
@@ -15632,58 +16118,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
-   "id": "0c5c03f2a7a6",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-acra-senegal-animateurtrice-terrain-projet-enjeu-yes-dakar-rufisque-pikine-session-2026-2027/",
-   "titre": "Animateur(trice) Terrain – Projet ENJEU / YES",
-   "entreprise": "ACRA Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-03",
-   "contrat": "",
-   "description": "Recrutement ACRA Sénégal : Animateur(trice) Terrain – Projet ENJEU / YES (Dakar, Rufisque & Pikine – Session 2026-2027) \n Dans le cadre de la mise en œuvre du projet ENJEU – Engagement de la Jeunesse au Sahel (projet YES ), financé par l’ Union européenne et exécuté par l’ONG ACRA ETS et CISV Sénégal en collaboration avec leurs partenaires associés, ACRA Sénégal lance un appel à candidatures pour le recrutement d’un(e) Animateur(trice) terrain . \n Ce poste, basé à Dakar pour une durée de 12 mois à partir de janvier 2027 , a pour mission principale d’accompagner les associations de jeunes et de soutenir les activités opérationnelles du projet sur le terrain dans les départements de Rufisque et de Pikine . \n Fiche Synthétique de l’Offre \n Organisation / Employeur : ACRA Sénégal (ACRA ETS & CISV Sénégal) \n Bailleur de fonds : Union européenne (UE) \n Intitulé du projet : Projet YES / ENJEU – Engagement de la Jeunesse au Sahel \n Intitulé du poste : Animateur(trice) terrain (H/F) \n Lieu d’affectation : Dakar (Sénégal) (avec interventions régulières dans les départements de Rufisque et Pikine) \n Durée du contrat : 12 mois (prise de fonction en Janvier 2027 ) \n Secteur d’activité : ONG & Développement International / Jeunesse & Engagement Citoyen / Mobilisation Communautaire & Animation Terrain \n Missions principales : \n Accompagnement technique et organisationnel des associations de jeunes de Rufisque et Pikine. \n Appui à la mise en œuvre, au suivi et à la facilitation des activités du projet ENJEU sur le terrain. \n Mobilisation des acteurs locaux et renforcement de la participation de la jeunesse au Sahel. \n Profil recherché : \n Diplôme : Bac+2 minimum en Sciences Sociales ou dans un domaine similaire. \n Expérience : Justifier d’au moins deux (02) ans d’expérience professionn",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "senior": false,
-   "experience_ans": 2,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "emails": [],
-   "telephones": [],
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Accompagnement technique et organisationnel des associations de jeunes de Rufisque et Pikine.",
-    "Appui à la mise en œuvre, au suivi et à la facilitation des activités du projet ENJEU sur le terrain.",
-    "Mobilisation des acteurs locaux et renforcement de la participation de la jeunesse au Sahel."
-   ],
-   "competences": [
-    "Diplôme : Bac+2 minimum en Sciences Sociales ou dans un domaine similaire.",
-    "Expérience : Justifier d’au moins deux (02) ans d’expérience professionn"
-   ],
-   "score": 48,
-   "niveau": "faible",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "2 ans d'expérience demandés",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
   },
   {
    "id": "8403ad2816a5",
@@ -16320,6 +16754,56 @@
    "attention": [
     "Publiée il y a 30 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "909202ff1a3e",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-terrou-bi-resort-06-employes-detage-dakar-session-2026/",
+   "titre": "06 Employés d’Étage",
+   "entreprise": "Terrou-Bi Resort",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le Terrou-Bi Resort , établissement emblématique de l’hôtellerie de luxe au Sénégal, poursuit son développement stratégique avec l’ouverture de son extension d’envergure, portant désormais sa capacité d’accueil à près de 270 chambres et renforçant son positionnement parmi les Resorts de référence en Afrique de l’Ouest. \n Pour répondre à ses besoins d’exploitation actuels et futurs au sein de son service des Étage, le Terrou-Bi Resort lance un recrutement pour six (06) Employés d’étage (H/F) à Dakar . \n Fiche Synthétique de l’Offre \n Établissement / Employeur : Terrou-Bi Resort (Hôtellerie de Luxe) \n Intitulé du poste : Employés d’étage (H/F) \n Nombre de postes à pourvoir : 06 postes \n Département : Service des Étages / Gouvernance \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Hôtellerie 5 Étoiles / Tourisme de Luxe / Hébergement & Restauration \n Missions principales : \n Assurer le nettoyage, le rangement et la mise en état parfaite des chambres, suites et espaces privatifs. \n Veiller au réassort des produits d’accueil et du linge de maison conformément aux standards du luxe 5 étoiles. \n Contrôler l’état du mobilier, des équipements et signaler les anomalies techniques à la gouvernante d’étage. \n Profil recherché : \n Expérience : Expérience préalable réussie dans un service d’étages au sein d’un hôtel de standing ou resort haut de gamme. \n Qualités : Rigueur, discrétion absolue, sens aigu du détail, réactivité et excellente présentation. \n Date limite de candidature : Mercredi 30 Décembre 2026 \n Modalités de candidature : Dépôt de candidature en ligne via le portail officiel de l’établissement. \n Missions Principales & Responsabilités \n Rattaché(e)s à la Gouvernante Générale et aux Gouvernantes d’étage du Terrou-Bi Resort, les Employés d’étage auront pour",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-30",
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le nettoyage, le rangement et la mise en état parfaite des chambres, suites et espaces privatifs.",
+    "Veiller au réassort des produits d’accueil et du linge de maison conformément aux standards du luxe 5 étoiles.",
+    "Contrôler l’état du mobilier, des équipements et signaler les anomalies techniques à la gouvernante d’étage.",
+    "Rattaché(e)s à la Gouvernante Générale et aux Gouvernantes d’étage du Terrou-Bi Resort, les Employés d’étage auront pour"
+   ],
+   "competences": [
+    "Expérience : Expérience préalable réussie dans un service d’étages au sein d’un hôtel de standing ou resort haut de gamme.",
+    "Qualités : Rigueur, discrétion absolue, sens aigu du détail, réactivité et excellente présentation."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -17373,6 +17857,97 @@
    "exclu": null
   },
   {
+   "id": "f841e34fb213",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/administrateur-base-de-donnees/",
+   "titre": "Administrateur Base de données",
+   "entreprise": "Energie rurale africaine - SA",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses équipes et de la poursuite de sa transformation digitale, Energie rurale africaine – SA recrute un Administrateur Base de données. \n Vous souhaitez mettre votre expertise au service d’une entreprise engagée dans le développement durable des territoires ruraux ? \n Rejoignez une équipe dynamique et contribuez à une aventure humaine et technologique porteuse d’impact. \n Lien de candidature (compte google requis) : https://forms.gle/3ufFWRdNF8xnAM8LA \n Voir également : 11 Modèles de CV Professionnels gratuits.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "a5cd0c83e672",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/specialiste-de-programme-inl/",
+   "titre": "Spécialiste de programme – INL",
+   "entreprise": "Ambassade des États-Unis au Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Informations générales sur le poste \n | Rubrique | Détails | \n| ————————-| ———————————| \n| Numéro de l’avis | DAKAR-2026-051 | \n| Agence recruteuse | Ambassade des États-Unis à Dakar | \n| Intitulé du poste | Spécialiste de programme – INL | \n| Période de candidature | Du 23 novembre au 21 décembre 2026 | \n| Grade | LE-1550-10 | \n| Salaire annuel | 27 243 149 FCFA | \n| Type de contrat | Permanent | \n| Horaire de travail | Temps plein | \n| Lieu d’affectation | Dakar, Sénégal | \n| Nombre de postes | 1 | \n| Télétravail | Non autorisé | \n| Évolution possible | LE-10 | \n Contact \n Service des ressources humaines (HRO) \nTéléphone : +221 33 879 40 00 \nE-mail : DakarRecruitment@state.gov \n Présentation du poste \n Type de recrutement : Ouvert au public. \n Personnes pouvant postuler : Toutes les personnes intéressées, sans restriction de source de candidature. \n Pour les membres de famille éligibles de citoyens américains (USEFM), le grade de référence est FP-5 (échelons 5 à 14). Le salaire FP effectivement autorisé est déterminé par Washington, D.C. \n Habilitation de sécurité requise : Vérification des antécédents dans le cadre du contrôle de confiance publique (*Public Trust – Background Investigation*). \n Type de nomination : Permanent. \n Les 8 qualités attendues des employés en poste à l’étranger \n L’Ambassade encourage les candidats à prendre connaissance des huit qualités suivantes : \n Maîtrise de soi et intégrité : Garder son calme, faire preuve d’efficacité et d’honnêteté, même sous pression. \n Adaptabilité culturelle : Collaborer avec respect avec des personnes issues de cultures, de groupes ethniques et de milieux différents. \n Capacité à s’adapter au changement et esprit d’initiative : Accueillir les nouveaux défis et veiller à accomplir les missions selon des normes de",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter erajobs.state.gov .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "lien_postuler": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=y1raos93pt0&returnToSearch=true&jnum=79306&orgId=17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "dakarrecruitment@state.gov"
+   ],
+   "telephones": [
+    "338794000"
+   ],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "c42bd19b50d7",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/conseiller-ere-en-finance-durable-2/",
@@ -18411,6 +18986,62 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "2334688533dc",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-grazeina-group-chauffeur-van-semi-automatique-dakar-session-2026/",
+   "titre": "Chauffeur VAN Semi-Automatique",
+   "entreprise": "GRAZEINA GROUP",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le groupe GRAZEINA GROUP recrute, dans le cadre du développement de ses activités au Sénégal, un Chauffeur professionnel (H/F) sérieux, ponctuel et consciencieux pour la conduite d’un VAN semi-automatique de 1,5 tonne . \n Basé à Dakar , ce poste offre une rémunération fixe de 100 000 FCFA par mois avec des bonus accordés pour les déplacements hors de la région de Dakar . Il s’adresse à un(e) conducteur(trice) expérimenté(e), maîtrisant parfaitement les itinéraires de la capitale et soucieux(se) du respect des biens et des valeurs de l’entreprise. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : GRAZEINA GROUP \n Intitulé du poste : Chauffeur VAN (Véhicule semi-automatique de 1,5 tonne) \n Lieu d’affectation : Dakar (Zone principale) avec déplacements ponctuels en région \n Horaires de travail : Du lundi au samedi, de 8h30 à 18h00 \n Rémunération : 100 000 FCFA / mois + Bonus pour les déplacements hors de Dakar \n Secteur d’activité : Transport / Logistique / Services Généralistes \n Missions principales : \n Assurer le transport sécurisé des personnes et du matériel à Dakar. \n Effectuer les livraisons de matériel auprès des clients et les récupérations chez les fournisseurs/partenaires. \n Réaliser la vérification quotidienne, le nettoyage et l’entretien courant du véhicule. \n Profil recherché : \n Permis : Permis de conduire valide et adapté à la conduite d’un véhicule de 1,5 tonne. \n Expérience : Expérience avérée en conduite professionnelle et excellente connaissance du réseau routier de Dakar. \n Qualités : Ponctualité, rigueur, hygiène irréprochable, présentation soignée et langage respectueux. \n Date de publication : 17 Décembre 2026 \n Modalités de candidature : Transmission du CV et de la copie du permis de conduire par e-mail à : rhlogistique@grazeina.com en indi",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "100 000 FCFA",
+   "salaire_min": 100000,
+   "missions": [
+    "Assurer le transport sécurisé des personnes et du matériel à Dakar.",
+    "Effectuer les livraisons de matériel auprès des clients et les récupérations chez les fournisseurs/partenaires.",
+    "Réaliser la vérification quotidienne, le nettoyage et l’entretien courant du véhicule."
+   ],
+   "competences": [
+    "Permis : Permis de conduire valide et adapté à la conduite d’un véhicule de 1,5 tonne.",
+    "Expérience : Expérience avérée en conduite professionnelle et excellente connaissance du réseau routier de Dakar.",
+    "Qualités : Ponctualité, rigueur, hygiène irréprochable, présentation soignée et langage respectueux.",
+    "Date de publication : 17 Décembre 2026",
+    "Modalités de candidature : Transmission du CV et de la copie du permis de conduire par e-mail à : rhlogistique@grazeina.com en indi"
+   ],
+   "emails": [
+    "rhlogistique@grazeina.com"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Salaire sous 150 000 FCFA (100 000 FCFA)"
+   ],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
    "id": "8fde2d2dd3ff",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/teranga-semences-thies-senegal-cdd-magasinier/",
@@ -18982,6 +19613,113 @@
     "Recruteur non précisé"
    ],
    "exclu": null
+  },
+  {
+   "id": "fb4fe72b72d1",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-scp-legalix-stagiaire-support-informatique-it-dakar-session-2026/",
+   "titre": "Stagiaire Support Informatique IT",
+   "entreprise": "SCP Legalix",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le cabinet d’avocats SCP Legalix (Dentons Sénégal), basé à Dakar , recrute un(e) Stagiaire en Support Informatique / IT (H/F) pour une durée de 2 mois . \n Cette opportunité s’adresse à un(e) étudiant(e) ou jeune diplômé(e) en informatique, réseaux ou télécoms souhaitant acquérir une expérience pratique et encadrée au sein d’un environnement professionnel et confidentiel. Les candidatures féminines sont fortement encouragées . \n Fiche Synthétique de l’Offre \n Structure / Cabinet : SCP D’Avocats Legalix (Dentons) \n Intitulé du poste : Stagiaire Support Informatique / IT (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Durée du stage : 02 mois \n Type de contrat : Stage (Non rémunéré – Encadrement assuré avec délivrance d’une attestation de stage en fin de mission) \n Secteur d’activité : Juridique / Droit des Affaires / Support IT & Administration Systèmes \n Missions principales : \n Assister les utilisateurs (gestion des postes de travail, imprimantes, messagerie Outlook / Microsoft 365). \n Prendre en charge et assurer le suivi de premier niveau des incidents informatiques. \n Appuyer la gestion des comptes utilisateurs et participer aux tâches courantes du service informatique. \n Profil recherché : \n Formation : Étudiant(e) ou jeune diplômé(e) (Bac+2 à Bac+5) en Informatique , Réseaux & Télécoms ou Maintenance Systèmes . \n Qualités : Sérieux(se), autonome, rigoureux(se), excellente discrétion (environnement juridique confidentiel) et bon relationnel. \n Mention spéciale : Candidatures féminines vivement encouragées. \n Date de publication : 17 Décembre 2026 \n Modalités de candidature : Envoi du CV par e-mail à : recrutement.senegal@dentons.com en indiquant l’objet exact « Candidature stage IT » . \n Missions Principales & Responsabilités \n Rattaché(e) au Responsable Informatique",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assister les utilisateurs (gestion des postes de travail, imprimantes, messagerie Outlook / Microsoft 365).",
+    "Prendre en charge et assurer le suivi de premier niveau des incidents informatiques.",
+    "Appuyer la gestion des comptes utilisateurs et participer aux tâches courantes du service informatique.",
+    "Rattaché(e) au Responsable Informatique"
+   ],
+   "competences": [
+    "Formation : Étudiant(e) ou jeune diplômé(e) (Bac+2 à Bac+5) en Informatique , Réseaux & Télécoms ou Maintenance Systèmes .",
+    "Qualités : Sérieux(se), autonome, rigoureux(se), excellente discrétion (environnement juridique confidentiel) et bon relationnel.",
+    "Mention spéciale : Candidatures féminines vivement encouragées.",
+    "Date de publication : 17 Décembre 2026",
+    "Modalités de candidature : Envoi du CV par e-mail à : recrutement.senegal@dentons.com en indiquant l’objet exact « Candidature stage IT » ."
+   ],
+   "emails": [
+    "recrutement.senegal@dentons.com"
+   ],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Stage non rémunéré"
+  },
+  {
+   "id": "ed9d8815fbca",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-myriad-group-full-stack-frontend-developer-dakar-session-2026/",
+   "titre": "Full Stack Frontend Developer",
+   "entreprise": "Myriad Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le groupe international Myriad Group recrute un(e) Full Stack Frontend Developer (H/F) pour renforcer son équipe Engineering basée à Dakar (Sénégal) . \n Cette opportunité s’adresse à un(e) développeur(se) passionné(e) par la création d’applications web et mobiles modernes, maîtrisant des technologies clés telles que Flutter et React , et désireux(se) de mettre ses compétences techniques au service d’outils technologiques novateurs dédiés à l’ inclusion financière en Afrique. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Myriad Group \n Intitulé du poste : Full Stack Frontend Developer (H/F) \n Département : Engineering \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Fintech / Inclusion Financière / Génie Logiciel / Développement Web & Mobile \n Technologies clés : Flutter , React , JavaScript/TypeScript, APIs REST/GraphQL \n Missions principales : \n Concevoir, développer et optimiser des applications mobiles et web à fort impact social et financier. \n Assurer la création d’interfaces utilisateur (UI) fluides, réactives et sécurisées. \n Collaborer avec les équipes produit, backend et design au sein de l’équipe Engineering de Dakar. \n Profil recherché : \n Formation : Diplôme supérieur ( Bac+3 à Bac+5 ) en Informatique , Génie Logiciel ou profil autodidacte justifiant d’un solide portfolio d’applications. \n Expérience & Compétences : Maîtrise affirmée des frameworks Flutter et React , expérience avérée en développement frontend et intégration d’APIs. \n Qualités : Rigueur de code, souci de la qualité d’expérience utilisateur (UX/UI), autonomie et esprit d’équipe. \n Date de publication : 17 Décembre 2026 \n Modalités de candidature : Consultation détaillée de l’offre et postulation directe sur le portail carrières dédié : fintech.myriadgroup.com \n Missio",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Concevoir, développer et optimiser des applications mobiles et web à fort impact social et financier.",
+    "Assurer la création d’interfaces utilisateur (UI) fluides, réactives et sécurisées.",
+    "Collaborer avec les équipes produit, backend et design au sein de l’équipe Engineering de Dakar."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur ( Bac+3 à Bac+5 ) en Informatique , Génie Logiciel ou profil autodidacte justifiant d’un solide portfolio d’applications.",
+    "Expérience & Compétences : Maîtrise affirmée des frameworks Flutter et React , expérience avérée en développement frontend et intégration d’APIs.",
+    "Qualités : Rigueur de code, souci de la qualité d’expérience utilisateur (UX/UI), autonomie et esprit d’équipe.",
+    "Date de publication : 17 Décembre 2026",
+    "Modalités de candidature : Consultation détaillée de l’offre et postulation directe sur le portail carrières dédié : fintech.myriadgroup.com"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (developer)"
   },
   {
    "id": "2eb1b9c292ff",
@@ -19905,8 +20643,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job221.istaffingcompany.net .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://job221.istaffingcompany.net/emploi/49/chef-d-unite-bouillon-tablette",
    "vu_le": "2026-12-17",
+   "lien_postuler": "https://job221.istaffingcompany.net/emploi/49/chef-d-unite-bouillon-tablette",
    "domaines": [],
    "stage": false,
    "experience_ans": 3,
@@ -21660,6 +22398,155 @@
    "exclu": null
   },
   {
+   "id": "ed65b38ebf73",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-lateef-entreprise-machiniste-specialise-senegal-session-2026/",
+   "titre": "Machiniste Spécialisé",
+   "entreprise": "Lateef Entreprise",
+   "lieu": "Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "La société Lateef Entreprise recrute un(e) Machiniste spécialisé(e) (H/F) pour renforcer ses équipes de production au Sénégal. \n Ce poste s’adresse à un(e) technicien(ne) qualifié(e) titulaire d’un diplôme technique en mécanique, électromécanique, maintenance industrielle ou équivalent , justifiant d’une expérience souhaitée dans la conduite de machines automatisées, de lignes de conditionnement ou d’ensacheuses. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Lateef Entreprise \n Intitulé du poste : Machiniste spécialisé(e) (H/F) \n Lieu d’affectation : Sénégal (Dakar / Zone Industrielle) \n Secteur d’activité : Industrie / Maintenance Industrielle & Électromécanique / Lignes de Conditionnement \n Missions principales : \n Assurer la conduite, le réglage et le suivi des machines automatisées et des ensacheuses. \n Réaliser le contrôle qualité des produits ensachés et veiller au bon fonctionnement des équipements. \n Effectuer la maintenance de premier niveau et participer à l’amélioration continue de la production. \n Profil recherché : \n Formation : Diplôme technique en Mécanique , Électromécanique , Maintenance Industrielle ou diplôme équivalent. \n Expérience & Connaissances : Expérience souhaitée dans la conduite de machines automatisées/ensacheuses et bonne maîtrise des équipements industriels. \n Qualités : Organisation, rigueur, esprit d’équipe, respect strict des règles QHSE et capacité à travailler sous pression ou en horaires postés. \n Date de publication : 17 Décembre 2026 \n Modalités de candidature : Envoi du CV par e-mail à : recrutementlateef@gmail.com en indiquant l’objet exact « Candidature au poste de Machiniste spécialisé » . \n Missions Principales & Responsabilités \n Rattaché(e) au Responsable d’Atelier / de Production, le/la Machiniste spécialisé(e)",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la conduite, le réglage et le suivi des machines automatisées et des ensacheuses.",
+    "Réaliser le contrôle qualité des produits ensachés et veiller au bon fonctionnement des équipements.",
+    "Effectuer la maintenance de premier niveau et participer à l’amélioration continue de la production.",
+    "Rattaché(e) au Responsable d’Atelier / de Production, le/la Machiniste spécialisé(e)"
+   ],
+   "competences": [
+    "Formation : Diplôme technique en Mécanique , Électromécanique , Maintenance Industrielle ou diplôme équivalent.",
+    "Expérience & Connaissances : Expérience souhaitée dans la conduite de machines automatisées/ensacheuses et bonne maîtrise des équipements industriels.",
+    "Qualités : Organisation, rigueur, esprit d’équipe, respect strict des règles QHSE et capacité à travailler sous pression ou en horaires postés.",
+    "Date de publication : 17 Décembre 2026",
+    "Modalités de candidature : Envoi du CV par e-mail à : recrutementlateef@gmail.com en indiquant l’objet exact « Candidature au poste de Machiniste spécialisé » ."
+   ],
+   "emails": [
+    "recrutementlateef@gmail.com"
+   ],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "0b80e23ad500",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/la-giz-recrute-01-conseiller-ere-en-finance-durable/",
+   "titre": "Conseiller.ère en finance durable",
+   "entreprise": "La GIZ",
+   "lieu": "Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Contexte et Mission \n « Dans le monde entier, nous œuvrons à façonner un avenir décent ». Telle est la vision de la GIZ qui exprime clairement ses objectifs dans le monde entier. En tant qu’entreprise fédérale d’utilité publique, la GIZ est présente dans 120 pays et a son siège à Bonn et Eschborn. Elle soutient le gouvernement fédéral allemand dans la réalisation de ses objectifs de coopération internationale pour le développement. \n Le projet « Renforcer la finance durable au Sénégal » a pour objectif d’accompagner le gouvernement sénégalais ainsi que le secteur financier dans la transformation de leur système économique et financier vers une économie verte et juste. Il s’agit de soutenir le secteur public à construire un cadre juridique avec des politiques et des réglementations pour un système financier durable (par exemple, stratégie de finance durable, taxonomie) (composante 1), et de renforcer l’adoption de produits et de pratiques financiers durables dans le secteur financier (composante 2). Il prévoit également un conseil au secteur public et privé concernant le financement des projets durables. Le/la conseiller.ère sera déployé sur la deuxième composante du projet. \n Afin de mettre en œuvre les activités au Sénégal dans le cadre du projet mentionné ci-dessus, le projet recherche un/e conseiller/ère technique à Dakar, selon la description de poste ci-dessous. \n Vos responsabilités principales \n Soutenir les partenaires, notamment les banques, institutions de microfinances (IMF) et associations professionnelles dans le secteur financier, en ce qui concerne l’élaboration des produits « vert » et renforcement des principes de la finance durable dans leurs institutions respectives. \n Appui aux partenaires dans l’identification des procédures internes concernant l’an",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Soutenir les partenaires, notamment les banques, institutions de microfinances (IMF) et associations professionnelles dans le secteur financier, en ce qui concerne l’élaboration…",
+    "Appui aux partenaires dans l’identification des procédures internes concernant l’an"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "0019c19fdb79",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/superviseur-suivi-evaluation-projet-ini/",
+   "titre": "Superviseur Suivi & Evaluation projet INI",
+   "entreprise": "ALIMA",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Lieu du poste : \n Basé à Dakar, Sénégal avec visites régulières en République Démocratique du Congo et Niger ( 2/3 fois par an). \n Liens fonctionnels et hiérarchiques \n Il est sous la responsabilité managériale du Responsable du projet INI et fonctionnelle Coordinateur régional Optima et du référent Nutrition \n Il travaille avec l’ensemble des membres du desk 1 et collabore avec les services du siège et en étroite collaboration avec les équipes pays et les partenaires en charge du suivi & Evaluation. \n Mission et activites principales \n Le Superviseur de Suivi & Evaluation assure la collecte des données pour l’ensemble du projet, coordonne le reporting pour le bailleur. \n Le superviseur S&E aura les responsabilités suivantes : \n Assure la mise en œuvre du système de suivi évaluation dans les 2 pays \n Développe en collaboration avec les chargés S&E présents dans chaque pays des plans S&E nationaux pour compléter le système S&E du projet INI \n Appuie la mise en place des outils de collecte de données et leurs procédures de suivi pour le projet INI en lien avec les attentes du bailleur \n Supervise les systèmes de collecte et d’analyse des données sur indicateurs de suivi du projet en lien avec les équipes pays et les partenaires. \n Effectue régulièrement des analyses de données et indicateurs et organise les réunions de mise à jour au sein d’ALIMA. \n S’assure de la qualité des données collectées avant de les inclure dans le suivi du projet \n S’assure de la soumission en temps et en heure des rapports de suivi et évaluation exigés par le bailleur \n Elabore le rapport d’activité annuel du projet, en lien avec l’équipe de coordination et les équipes pays \n Alimente la communication et le plaidoyer du projet en fournissant des données pertinentes sur les performances du projet",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter alliance.alima.ngo .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://alliance.alima.ngo/jobs/superviseur-suivi-evaluation-projet-ini-siege-dakar-h-f-577",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le Superviseur de Suivi & Evaluation assure la collecte des données pour l’ensemble du projet, coordonne le reporting pour le bailleur.",
+    "Le superviseur S&E aura les responsabilités suivantes :",
+    "Assure la mise en œuvre du système de suivi évaluation dans les 2 pays",
+    "Développe en collaboration avec les chargés S&E présents dans chaque pays des plans S&E nationaux pour compléter le système S&E du projet INI",
+    "Appuie la mise en place des outils de collecte de données et leurs procédures de suivi pour le projet INI en lien avec les attentes du bailleur",
+    "Supervise les systèmes de collecte et d’analyse des données sur indicateurs de suivi du projet en lien avec les équipes pays et les partenaires."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "a7f0ff348fdc",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/scp-davocats-legalix-36-rue-victor-hugo-x-joseph-gomis-4eme-etage-dakar-senegal-stage-support-informatique/",
@@ -22293,57 +23180,6 @@
    ],
    "attention": [
     "Demande aussi des compétences en chauffeur"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "a5cd0c83e672",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/specialiste-de-programme-inl/",
-   "titre": "Spécialiste de programme – INL",
-   "entreprise": "Ambassade des États-Unis au Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-24",
-   "contrat": "CDD",
-   "description": "Informations générales sur le poste \n | Rubrique | Détails | \n| ————————-| ———————————| \n| Numéro de l’avis | DAKAR-2026-051 | \n| Agence recruteuse | Ambassade des États-Unis à Dakar | \n| Intitulé du poste | Spécialiste de programme – INL | \n| Période de candidature | Du 23 novembre au 21 décembre 2026 | \n| Grade | LE-1550-10 | \n| Salaire annuel | 27 243 149 FCFA | \n| Type de contrat | Permanent | \n| Horaire de travail | Temps plein | \n| Lieu d’affectation | Dakar, Sénégal | \n| Nombre de postes | 1 | \n| Télétravail | Non autorisé | \n| Évolution possible | LE-10 | \n Contact \n Service des ressources humaines (HRO) \nTéléphone : +221 33 879 40 00 \nE-mail : DakarRecruitment@state.gov \n Présentation du poste \n Type de recrutement : Ouvert au public. \n Personnes pouvant postuler : Toutes les personnes intéressées, sans restriction de source de candidature. \n Pour les membres de famille éligibles de citoyens américains (USEFM), le grade de référence est FP-5 (échelons 5 à 14). Le salaire FP effectivement autorisé est déterminé par Washington, D.C. \n Habilitation de sécurité requise : Vérification des antécédents dans le cadre du contrôle de confiance publique (*Public Trust – Background Investigation*). \n Type de nomination : Permanent. \n Les 8 qualités attendues des employés en poste à l’étranger \n L’Ambassade encourage les candidats à prendre connaissance des huit qualités suivantes : \n Maîtrise de soi et intégrité : Garder son calme, faire preuve d’efficacité et d’honnêteté, même sous pression. \n Adaptabilité culturelle : Collaborer avec respect avec des personnes issues de cultures, de groupes ethniques et de milieux différents. \n Capacité à s’adapter au changement et esprit d’initiative : Accueillir les nouveaux défis et veiller à accomplir les missions selon des normes de",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter erajobs.state.gov .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-14",
-   "lien_postuler": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=y1raos93pt0&returnToSearch=true&jnum=79306&orgId=17",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [
-    "dakarrecruitment@state.gov"
-   ],
-   "telephones": [
-    "338794000"
-   ],
-   "score": 40,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Publiée il y a 23 jours"
    ],
    "exclu": null
   },
@@ -22993,6 +23829,54 @@
    "exclu": null
   },
   {
+   "id": "9f0c9bc70907",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/economiste-pays/",
+   "titre": "Economiste Pays",
+   "entreprise": "Banque islamique de développement (BID)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Identifiant de la demande : 5974 \n Présentation du poste \n Unité opérationnelle : Complexe des opérations \n Département : Pôle régional de Dakar \n Pays : Sénégal \n Lieu d’affectation : Dakar, Sénégal \n Grade : P4 \n Type de contrat : Contrat à durée déterminée \n Date limite de candidature : 31 décembre 2026 \n Objectif du poste \n L’Économiste pays (CE) est un membre clé de l’équipe du Pôle régional chargé de garantir la réussite de l’engagement de la Banque auprès du pays membre. \n Il assure la direction technique du processus d’élaboration de la Stratégie de partenariat avec le pays membre (MCPS) et du Cadre d’engagement pays (CEF). Il apporte également l’appui et la coordination nécessaires afin de garantir la qualité des processus d’élaboration de ces deux documents et des documents qui en découlent. Cela implique notamment de coordonner et d’affiner les contributions de l’ensemble des parties prenantes internes et externes. \n Il fournit un appui technique à toutes les interventions stratégiques, opérationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiels sur le portefeuille existant de la Banque islamique de développement (BID). \n En outre, il examine régulièrement les nouvelles politiques, stratégies et plans nationaux de développement des pays membres afin d’orienter la programmation du Pôle régional en fonction des secteurs prioritaires et des domaines d’intervention définis par ces pays. \n Il joue également le rôle de centre de connaissances et de ressources pour le Groupe de la BID dans le domaine des solutions économiques et de développement. À ce titre, il fournit une vue d’ensemble des données macroéconomiques à l’échelle nationale, des tendances ",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.isdb.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.isdb.org/job/Country-Economist/1379466055/",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "rationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiel"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (economiste)"
+  },
+  {
    "id": "104c6ceb2c70",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-cdi-directeur-dhotel/",
@@ -23284,61 +24168,6 @@
    "salaire": "",
    "salaire_min": null,
    "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 38,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "0019c19fdb79",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/superviseur-suivi-evaluation-projet-ini/",
-   "titre": "Superviseur Suivi & Evaluation projet INI",
-   "entreprise": "ALIMA",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-08",
-   "contrat": "CDD",
-   "description": "Lieu du poste : \n Basé à Dakar, Sénégal avec visites régulières en République Démocratique du Congo et Niger ( 2/3 fois par an). \n Liens fonctionnels et hiérarchiques \n Il est sous la responsabilité managériale du Responsable du projet INI et fonctionnelle Coordinateur régional Optima et du référent Nutrition \n Il travaille avec l’ensemble des membres du desk 1 et collabore avec les services du siège et en étroite collaboration avec les équipes pays et les partenaires en charge du suivi & Evaluation. \n Mission et activites principales \n Le Superviseur de Suivi & Evaluation assure la collecte des données pour l’ensemble du projet, coordonne le reporting pour le bailleur. \n Le superviseur S&E aura les responsabilités suivantes : \n Assure la mise en œuvre du système de suivi évaluation dans les 2 pays \n Développe en collaboration avec les chargés S&E présents dans chaque pays des plans S&E nationaux pour compléter le système S&E du projet INI \n Appuie la mise en place des outils de collecte de données et leurs procédures de suivi pour le projet INI en lien avec les attentes du bailleur \n Supervise les systèmes de collecte et d’analyse des données sur indicateurs de suivi du projet en lien avec les équipes pays et les partenaires. \n Effectue régulièrement des analyses de données et indicateurs et organise les réunions de mise à jour au sein d’ALIMA. \n S’assure de la qualité des données collectées avant de les inclure dans le suivi du projet \n S’assure de la soumission en temps et en heure des rapports de suivi et évaluation exigés par le bailleur \n Elabore le rapport d’activité annuel du projet, en lien avec l’équipe de coordination et les équipes pays \n Alimente la communication et le plaidoyer du projet en fournissant des données pertinentes sur les performances du projet",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter alliance.alima.ngo .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://alliance.alima.ngo/jobs/superviseur-suivi-evaluation-projet-ini-siege-dakar-h-f-577",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Le Superviseur de Suivi & Evaluation assure la collecte des données pour l’ensemble du projet, coordonne le reporting pour le bailleur.",
-    "Le superviseur S&E aura les responsabilités suivantes :",
-    "Assure la mise en œuvre du système de suivi évaluation dans les 2 pays",
-    "Développe en collaboration avec les chargés S&E présents dans chaque pays des plans S&E nationaux pour compléter le système S&E du projet INI",
-    "Appuie la mise en place des outils de collecte de données et leurs procédures de suivi pour le projet INI en lien avec les attentes du bailleur",
-    "Supervise les systèmes de collecte et d’analyse des données sur indicateurs de suivi du projet en lien avec les équipes pays et les partenaires."
-   ],
    "competences": [],
    "emails": [],
    "telephones": [],
@@ -25148,54 +25977,6 @@
    "exclu": null
   },
   {
-   "id": "9f0c9bc70907",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/economiste-pays/",
-   "titre": "Economiste Pays",
-   "entreprise": "Banque islamique de développement (BID)",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-07",
-   "contrat": "CDD",
-   "description": "Identifiant de la demande : 5974 \n Présentation du poste \n Unité opérationnelle : Complexe des opérations \n Département : Pôle régional de Dakar \n Pays : Sénégal \n Lieu d’affectation : Dakar, Sénégal \n Grade : P4 \n Type de contrat : Contrat à durée déterminée \n Date limite de candidature : 31 décembre 2026 \n Objectif du poste \n L’Économiste pays (CE) est un membre clé de l’équipe du Pôle régional chargé de garantir la réussite de l’engagement de la Banque auprès du pays membre. \n Il assure la direction technique du processus d’élaboration de la Stratégie de partenariat avec le pays membre (MCPS) et du Cadre d’engagement pays (CEF). Il apporte également l’appui et la coordination nécessaires afin de garantir la qualité des processus d’élaboration de ces deux documents et des documents qui en découlent. Cela implique notamment de coordonner et d’affiner les contributions de l’ensemble des parties prenantes internes et externes. \n Il fournit un appui technique à toutes les interventions stratégiques, opérationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiels sur le portefeuille existant de la Banque islamique de développement (BID). \n En outre, il examine régulièrement les nouvelles politiques, stratégies et plans nationaux de développement des pays membres afin d’orienter la programmation du Pôle régional en fonction des secteurs prioritaires et des domaines d’intervention définis par ces pays. \n Il joue également le rôle de centre de connaissances et de ressources pour le Groupe de la BID dans le domaine des solutions économiques et de développement. À ce titre, il fournit une vue d’ensemble des données macroéconomiques à l’échelle nationale, des tendances ",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.isdb.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2026-12-31",
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://careers.isdb.org/job/Country-Economist/1379466055/",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": true,
-    "ouvert": false,
-    "extrait": "rationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiel"
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 36,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Condition de nationalité à vérifier"
-   ],
-   "exclu": "Métier technique hors de ton profil (economiste)"
-  },
-  {
    "id": "e1f39b8e0a90",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-attrans-suarl-declarante-en-douane-responsable-transit-export-vdn-sacre-coeur-3-session-2026-2027/",
@@ -25503,6 +26284,58 @@
    "attention": [
     "Stage : rémunération non précisée",
     "Publiée il y a 30 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "1413eda91bb3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-alima-senegal-superviseur-de-suivi-evaluation-projet-ini-dakar-session-2026/",
+   "titre": "Superviseur de Suivi & Évaluation – Projet INI",
+   "entreprise": "ALIMA Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "L’ONG médicale humanitaire ALIMA (The Alliance for International Medical Action) recrute un(e) Superviseur(se) de Suivi & Évaluation (S&E) pour le projet INI , basé(e) au bureau régional d’ALIMA à Dakar (Sénégal) , avec des déplacements réguliers en République Démocratique du Congo (RDC) et au Niger (2 à 3 fois par an). \n Ce poste s’adresse à un(e) professionnel(le) diplômé(e) d’un Bac+5 (gestion de projet, épidémiologie, santé publique, sciences politiques ou école de commerce), justifiant d’au moins 3 ans d’expérience dans le suivi et l’évaluation de projets humanitaires ou de santé publique, et maîtrisant les outils digitaux de collecte de données (Kobo Collect, ODK, DHIS2, CommCare). \n Fiche Synthétique de l’Offre \n Organisation / Employeur : ALIMA (The Alliance for International Medical Action) \n Intitulé du poste : Superviseur(se) de Suivi & Évaluation (S&E) – Projet INI (H/F) \n Lieu d’affectation : Dakar (Sénégal) avec missions de terrain en RDC et au Niger (2 à 3 déplacements par an). \n Rattachement hiérarchique : Sous la responsabilité managériale du Responsable du projet INI et fonctionnelle du Coordinateur régional Optima et du Référent Nutrition. \n Secteur d’activité : ONG Humanitaire / Santé Publique & Nutrition / Suivi & Évaluation (S&E) \n Missions principales : \n Coordonner le système de suivi et évaluation du projet INI dans les pays d’intervention (RDC et Niger). \n Superviser la collecte, le contrôle de qualité et l’analyse des données sanitaires et nutritionnelles. \n Développer les plans S&E nationaux et adapter les outils de collecte (Kobo, ODK, DHIS2). \n Assurer la rédaction et la soumission dans les délais des rapports d’activités et de reporting pour les bailleurs de fonds. \n Profil recherché : \n Formation : Diplôme supérieur ( Bac+5 ) en Gestion d",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Coordonner le système de suivi et évaluation du projet INI dans les pays d’intervention (RDC et Niger).",
+    "Superviser la collecte, le contrôle de qualité et l’analyse des données sanitaires et nutritionnelles.",
+    "Développer les plans S&E nationaux et adapter les outils de collecte (Kobo, ODK, DHIS2).",
+    "Assurer la rédaction et la soumission dans les délais des rapports d’activités et de reporting pour les bailleurs de fonds."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur ( Bac+5 ) en Gestion d"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus, gestion de projet",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -26456,6 +27289,61 @@
    ],
    "attention": [
     "Publiée il y a 30 jours",
+    "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "dda80530ef9c",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/african-american-homes-recherche-des-interpretes-multilingues/",
+   "titre": "African American Homes recherche des interprètes multilingues",
+   "entreprise": "",
+   "lieu": "Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Aucune expérience préalable en interprétation n’est requise. Une formation sera dispensée aux candidats retenus. \n Exigences linguistiques obligatoires \n Les candidats doivent maîtriser couramment les CINQ langues suivantes : \n Anglais \n Français \n Wolof \n Pulaar / Toucouleur / Peul \n Arabe \n La maîtrise des cinq langues est une condition strictement obligatoire. \n Responsabilités \n Assurer des services d’interprétation téléphonique précis et professionnels. \n Respecter la confidentialité et faire preuve de professionnalisme. \n Faciliter une communication efficace entre des interlocuteurs parlant différentes langues. \n Candidature: africanamericanhomes@gmail.com",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer des services d’interprétation téléphonique précis et professionnels.",
+    "Respecter la confidentialité et faire preuve de professionnalisme.",
+    "Faciliter une communication efficace entre des interlocuteurs parlant différentes langues."
+   ],
+   "competences": [
+    "Les candidats doivent maîtriser couramment les CINQ langues suivantes :",
+    "Français",
+    "Pulaar / Toucouleur / Peul",
+    "La maîtrise des cinq langues est une condition strictement obligatoire."
+   ],
+   "emails": [
+    "africanamericanhomes@gmail.com"
+   ],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [
+    "Ouvert aux débutants"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire",
     "Recruteur non précisé"
    ],
    "exclu": null
@@ -29600,6 +30488,97 @@
    "exclu": "Métier technique hors de ton profil (developpeur)"
   },
   {
+   "id": "cd165e3dfd58",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ipamep-directeurtrice-des-etudes-poste-de-direction-dakar-2026/",
+   "titre": "Directeur(trice) des Études (Poste de Direction – Dakar 2026)",
+   "entreprise": "IPAMEP",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de son équipe pédagogique et du développement continu de ses activités académiques, l’ Institut Privé Africain des Métiers du Pétrole (IPAMEP) lance un appel à candidatures international pour le recrutement d’un(e) Directeur(trice) des Études (H/F) , basé(e) à Dakar (Sénégal) . \n Ce poste de haute direction s’adresse à un(e) professionnel(le) hautement expérimenté(e), titulaire d’un diplôme de niveau Bac+5 au minimum en Ingénierie, Sciences de l’Éducation, Management ou Pédagogie , justifiant d’au moins 10 ans d’expérience professionnelle , dont une pratique avérée en gestion pédagogique ou en direction des études au sein du système d’enseignement technique et professionnel. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Institut Privé Africain des Métiers du Pétrole (IPAMEP) \n Intitulé du poste : Directeur / Directrice des Études (H/F) – Poste de Direction \n Lieu d’affectation : Dakar (Sénégal) \n Disponibilité : Immédiate \n Secteur d’activité : Enseignement Technique & Supérieur / Pétrole, Gaz & Énergies / Ingénierie Pédagogique & Direction Académique \n Mission principale : Piloter et coordonner l’ensemble des activités pédagogiques et académiques, superviser le corps professoral/formateurs, garantir la qualité des programmes et participer à l’amélioration continue de l’offre de formation de l’IPAMEP. \n Profil & Critères clés : \n Diplôme exigé : Bac+5 au minimum ( Ingénierie, Sciences de l’Éducation, Management, Pédagogie ou domaine équivalent ). \n Expérience requise : Au moins 10 années d’expérience professionnelle , incluant une expérience significative en gestion pédagogique ou direction des études. \n Connaissances sectorielles : Solide maîtrise du système d’enseignement technique et professionnel. \n Qualités recherchées : L",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Diplôme exigé : Bac+5 au minimum ( Ingénierie, Sciences de l’Éducation, Management, Pédagogie ou domaine équivalent ).",
+    "Expérience requise : Au moins 10 années d’expérience professionnelle , incluant une expérience significative en gestion pédagogique ou direction des études.",
+    "Connaissances sectorielles : Solide maîtrise du système d’enseignement technique et professionnel."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
+  },
+  {
+   "id": "32e51e19d52b",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-cybernumerik-lead-developer-fullstack-senior-ia-dakar-session-2026/",
+   "titre": "Lead Developer Fullstack Senior & IA",
+   "entreprise": "Cybernumerik",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "La société de services et d’ingénierie du numérique Cybernumerik recrute un(e) Lead Developer Fullstack Senior / Chef de Projet MOE (H/F) pour intervenir sur des applications métier complexes et à fort potentiel. \n Ce poste de haut niveau s’adresse à un(e) ingénieur(e) logiciel titulaire d’un Bac+5 , justifiant d’une expérience confirmée dans le management d’équipes techniques, la conception d’architectures applicatives complexes (Java Spring Boot, Python, Angular/React, React Native), la sécurité applicative (SDLC, OWASP) et le déploiement Cloud/DevOps. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Cybernumerik \n Intitulé du poste : Lead Developer Fullstack Senior / Chef de Projet MOE (H/F) \n Lieu d’affectation : Dakar (Sénégal) / Environnement Numérique \n Secteur d’activité : Génie Logiciel / Cybersécurité / Intelligence Artificielle / Cloud & DevOps / FinTech \n Stack Technique Principal : \n Backend : Java (Spring Boot), Python (FastAPI / Django), Microservices, APIs REST, JPA/JPQL. \n Frontend & Mobile : Angular, React (Material, Tailwind, RxJS), React Native (Expo, Zustand). \n Paiement & FinTech : Intégration des APIs Wave et Orange Money. \n Sécurité & IA : Spring Security, JWT, MFA, RBAC, OWASP, ASVS, intégration de LLM et composants IA. \n DevOps & Cloud : Docker, Kubernetes, AWS/GCP, Nginx, GitLab CI / GitHub Actions. \n Missions principales : \n Concevoir et développer les microservices backend, les interfaces web/mobiles et les modules d’IA. \n Garantir la sécurité applicative, réaliser des audits OWASP et appliquer le Secure Development LifeCycle (SDLC). \n Mener les revues de code, encadrer les développeurs juniors/mid-level et faire respecter la Clean Architecture. \n Piloter les déploiements Cloud et les pipelines de CI/CD. \n Profil recherché : \n Forma",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Concevoir et développer les microservices backend, les interfaces web/mobiles et les modules d’IA.",
+    "Garantir la sécurité applicative, réaliser des audits OWASP et appliquer le Secure Development LifeCycle (SDLC).",
+    "Mener les revues de code, encadrer les développeurs juniors/mid-level et faire respecter la Clean Architecture.",
+    "Piloter les déploiements Cloud et les pipelines de CI/CD."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (developer)"
+  },
+  {
    "id": "3acc3a8760b8",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-rmo-senegal-responsable-des-ressources-humaines-dakar-session-2026/",
@@ -29956,6 +30935,58 @@
    "exclu": null
   },
   {
+   "id": "e34b3028dd64",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/supply-chain-advisor/",
+   "titre": "Supply Chain Advisor",
+   "entreprise": "Help Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Your mission \n Role Overview \n Job Title: Supply Chain Advisor Location Dakar, Senegal \n Job Family and Level Professional: Family, P3 Office West Africa \n Reports To Regional Director: – West Africa Direct Reports None \n Regional Coverage: West Africa \n Language: English & French \n Role purpose \n As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing comprehensive consulting projects that deliver analytical solutions to complex supply chain problems in the humanitarian and development space. In close collaboration with HELP’s partner organizations, you will lead the identification of critical supply chain problems and frame and implement projects using robust analytical methods. West and Central Africa is HELP’s most francophone and most corridor-dependent region. A substantial part of your work will advance the localization of humanitarian supply chains, strengthening the systems and capabilities of national and local organizations so that improvements are owned and sustained locally. To strengthen HELP Logistics’ footprint and impact in the region, you will support the Regional Director in maintaining existing partnerships and identifying potential new partnership opportunities across sectors, within the scope and direction set by the Regional Director. \n What you’ll do \n Functional Accountability \n Lead technical workstreams within projects \n Convert analysis into practical recommendations and tools \n Ensure workstream outputs are fit for partner decision-making \n Maintain technical quality and usability of deliverables \n Assure the integrity, accuracy, and confidentiality of partner and project data used in analysis and deliverables \n Document methods,",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter help-logistics.jobs.personio.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "lien_postuler": "https://help-logistics.jobs.personio.com/job/2811577",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Job Title: Supply Chain Advisor Location Dakar, Senegal",
+    "Job Family and Level Professional: Family, P3 Office West Africa",
+    "Reports To Regional Director: – West Africa Direct Reports None",
+    "Regional Coverage: West Africa",
+    "Language: English & French",
+    "As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing compreh…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 27,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
+   ],
+   "exclu": null
+  },
+  {
    "id": "1173e6254faa",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/directeurtrice-technique-5gf8",
@@ -30004,6 +31035,52 @@
     "Hors de Dakar (Kaolack, Sénégal)"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "96844714f249",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-international-staffing-company-responsable-dunite-de-production-agroalimentaire-senegal-session-2026/",
+   "titre": "Responsable d’Unité de Production Agroalimentaire",
+   "entreprise": "International Staffing Company",
+   "lieu": "Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le cabinet international International Staffing Company recrute, pour le compte d’un groupe industriel agroalimentaire de référence au Sénégal, un(e) Responsable d’Unité de Production – Ligne Tablettes / Confiserie (H/F) . \n Ce poste à fortes responsabilités opérationnelles s’adresse à un(e) ingénieur(e) ou technicien(ne) supérieur(e) (Bac+4/5 en génie industriel, agroalimentaire, électromécanique ou génie des procédés) justifiant de 3 à 5 ans d’expérience en management de production industrielle , avec une maîtrise confirmée de l’amélioration continue (5S, SMED, AMDEC), des normes de sécurité alimentaire (HACCP, IFS, BRC) et du pilotage de la performance (TRS/OEE). \n Fiche Synthétique de l’Offre \n Cabinet Recruteur : International Staffing Company (pour le compte d’un industriel agroalimentaire) \n Intitulé du poste : Responsable d’Unité de Production (Tablettes & Produits Alimentaires) (H/F) \n Lieu d’affectation : Sénégal (Dakar / Zone Industrielle) \n Secteur d’activité : Industrie Agroalimentaire / Confiserie / Génie Industriel & des Procédés / Management de Production \n Mission principale : Assurer la performance globale de l’unité de production des tablettes (de la préparation des matières premières au conditionnement du produit fini) en garantissant une fabrication sûre, conforme aux normes de sécurité alimentaire, efficace et maîtrisée en coûts. \n Profil recherché : \n Formation : Diplôme technique supérieur ( Bac+4 à Bac+5 ) en Génie Industriel , Agroalimentaire , Électromécanique , Génie des Procédés , Production Industrielle ou équivalent. \n Expérience : 3 à 5 ans d’expérience professionnelle en environnement industriel (idéalement agroalimentaire) avec encadrement d’équipes de production. \n Atout majeur : Expérience sur des lignes automatisées à forte cadence (",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation : Diplôme technique supérieur ( Bac+4 à Bac+5 ) en Génie Industriel , Agroalimentaire , Électromécanique , Génie des Procédés , Production Industrielle ou équivalent.",
+    "Expérience : 3 à 5 ans d’expérience professionnelle en environnement industriel (idéalement agroalimentaire) avec encadrement d’équipes de production.",
+    "Atout majeur : Expérience sur des lignes automatisées à forte cadence ("
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 26,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
   },
   {
    "id": "9d51777e702c",
@@ -30351,6 +31428,54 @@
     "Offre en anglais"
    ],
    "exclu": null
+  },
+  {
+   "id": "d5e7b3ebfd10",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-pentabell-experte-technico-economique-telecoms-fibre-optique-session-2026/",
+   "titre": "Expert(e) Technico-Économique Télécoms & Fibre Optique",
+   "entreprise": "Pentabell",
+   "lieu": "Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de conseil Pentabell recherche un(e) Expert(e) Technico-Économique expérimenté(e) pour le compte de l’un de ses principaux clients opérant dans le secteur des Télécommunications . \n Ce poste s’adresse à un(e) économiste / ingénieur d’affaires senior justifiant d’au moins 10 ans d’expérience dans l’élaboration et la mise en œuvre de plans d’affaires ( business plans ) appliqués aux télécommunications, avec une expertise reconnue sur les grands marchés du secteur, en particulier dans le domaine des réseaux dorsaux en fibre optique ( backbone ). \n Fiche Synthétique de l’Offre \n Cabinet Recruteur : Pentabell (pour le compte d’un grand compte télécom) \n Intitulé du poste : Expert(e) Technico-Économique – Secteur Télécommunications (H/F) \n Lieu d’affectation : Sénégal / International \n Secteur d’activité : Télécommunications / Réseaux Dorsaux en Fibre Optique / Économie Numérique & TIC / Stratégie & Finance \n Missions principales : \n Élaborer, évaluer et mettre en œuvre des plans d’affaires ( business plans ) stratégiques dans le secteur des télécommunications. \n Analyser les tendances du marché télécom, mener des études de faisabilité et des analyses coûts-avantages. \n Développer et entretenir des relations stratégiques avec les parties prenantes et régulateurs du secteur. \n Garantir le respect du cadre réglementaire et légal régissant les infrastructures de télécommunication. \n Profil recherché : \n Formation : Diplôme supérieur de niveau Bac+5 (Master 2, Ingénieur ou Doctorat) en Économie , Finance , Économétrie ou domaine connexe. \n Expérience requise : Au moins 10 ans d’expérience professionnelle dans l’élaboration de plans d’affaires télécoms. \n Spécificités exigées : Expérience avérée sur de grands marchés de télécommunications",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Élaborer, évaluer et mettre en œuvre des plans d’affaires ( business plans ) stratégiques dans le secteur des télécommunications.",
+    "Analyser les tendances du marché télécom, mener des études de faisabilité et des analyses coûts-avantages.",
+    "Développer et entretenir des relations stratégiques avec les parties prenantes et régulateurs du secteur.",
+    "Garantir le respect du cadre réglementaire et légal régissant les infrastructures de télécommunication."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur de niveau Bac+5 (Master 2, Ingénieur ou Doctorat) en Économie , Finance , Économétrie ou domaine connexe.",
+    "Expérience requise : Au moins 10 ans d’expérience professionnelle dans l’élaboration de plans d’affaires télécoms.",
+    "Spécificités exigées : Expérience avérée sur de grands marchés de télécommunications"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 25,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
   },
   {
    "id": "ab1175a7ef5b",
@@ -31030,59 +32155,6 @@
     "Anglais avancé demandé"
    ],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
-  },
-  {
-   "id": "e34b3028dd64",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/supply-chain-advisor/",
-   "titre": "Supply Chain Advisor",
-   "entreprise": "Help Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-18",
-   "contrat": "CDD",
-   "description": "Your mission \n Role Overview \n Job Title: Supply Chain Advisor Location Dakar, Senegal \n Job Family and Level Professional: Family, P3 Office West Africa \n Reports To Regional Director: – West Africa Direct Reports None \n Regional Coverage: West Africa \n Language: English & French \n Role purpose \n As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing comprehensive consulting projects that deliver analytical solutions to complex supply chain problems in the humanitarian and development space. In close collaboration with HELP’s partner organizations, you will lead the identification of critical supply chain problems and frame and implement projects using robust analytical methods. West and Central Africa is HELP’s most francophone and most corridor-dependent region. A substantial part of your work will advance the localization of humanitarian supply chains, strengthening the systems and capabilities of national and local organizations so that improvements are owned and sustained locally. To strengthen HELP Logistics’ footprint and impact in the region, you will support the Regional Director in maintaining existing partnerships and identifying potential new partnership opportunities across sectors, within the scope and direction set by the Regional Director. \n What you’ll do \n Functional Accountability \n Lead technical workstreams within projects \n Convert analysis into practical recommendations and tools \n Ensure workstream outputs are fit for partner decision-making \n Maintain technical quality and usability of deliverables \n Assure the integrity, accuracy, and confidentiality of partner and project data used in analysis and deliverables \n Document methods,",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter help-logistics.jobs.personio.com .",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-14",
-   "lien_postuler": "https://help-logistics.jobs.personio.com/job/2811577",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Job Title: Supply Chain Advisor Location Dakar, Senegal",
-    "Job Family and Level Professional: Family, P3 Office West Africa",
-    "Reports To Regional Director: – West Africa Direct Reports None",
-    "Regional Coverage: West Africa",
-    "Language: English & French",
-    "As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing compreh…"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 22,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Publiée il y a 29 jours",
-    "Offre en anglais"
-   ],
-   "exclu": null
   },
   {
    "id": "061b8c179ab7",
