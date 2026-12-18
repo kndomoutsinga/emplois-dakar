@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-18T01:33:58Z",
+ "mis_a_jour": "2026-12-18T08:22:06Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -19,13 +19,13 @@
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": false,
    "nombre": 0,
-   "erreur": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "erreur": "HTTPSConnectionPool(host='senjob.com', port=443): Max retries exceeded with url: /sn/offres-d-emploi.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='s"
   },
   {
    "nom": "Africarrières",
    "site": "https://africarrieres.com/senegal/fr/emplois",
    "ok": true,
-   "nombre": 79
+   "nombre": 69
   },
   {
    "nom": "Emploi.Africa",
@@ -42,9 +42,8 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
+   "ok": true,
+   "nombre": 10
   },
   {
    "nom": "Opportunités du Monde",
@@ -16891,6 +16890,55 @@
    "exclu": null
   },
   {
+   "id": "3979559f1d5d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/impact-recrute-01-charge-e-de-finance-pour-lafrque-centrale-base-e-a-bangui-ou-dakar/",
+   "titre": "Chargé.e de Finance pour l’Afrque Centrale, basé.e à Bangui ou Dakar",
+   "entreprise": "Impact",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "PRESENTATION D’IMPACT INITIATIVES \n IMPACT Initiatives est une organisation humanitaire suisse basée à Genève, spécialisée dans la collecte, la gestion et l’analyse de données. Ses équipes de recherche et de cartographie produisent des analyses pour éclairer les décisions des acteurs humanitaires et du développement, notamment dans le cadre de l’initiative REACH. \n IMPACT recrute un·e Finance Officer pour ses missions en République démocratique du Congo (RDC) et en République centrafricaine (RCA). \n Lieu d’affectation Dakar (Sénégal) ou Bangui (RCA), selon le profil retenu \n Rattachement hiérarchique Les deux directions pays \n Répartition du temps 50% RDC et 50% RCA \n Encadrement direct Aucun \n Durée et prise de poste ASAP – 6 mois. \n PROFILS PAYS \n Dans les deux pays, le suivi budgétaire d’IMPACT s’appuie en partie sur les données comptables d’Acted. Le rapprochement de ces données avec les activités réalisées et les engagements en cours permet à chaque direction pays de connaître les ressources encore disponibles et d’anticiper les besoins de financement. \n OBJECTIFS DU POSTE \n Le ou la titulaire assure le suivi financier des projets des deux missions, de la construction des budgets à leur clôture. Il ou elle conseille chaque direction pays sur l’allocation des ressources et alerte les responsables de recherche dès qu’un écart risque de compromettre une activité ou le respect des engagements contractuels. \n Ses interlocuteurs sont les deux directions pays, les responsables de recherche, les équipes opérations et projets et partenariats, dont l’équipe Projets, Partenariats et Assurance Qualité (PPAQ) en RDC, les services Finance et Logistique d’Acted dans chaque pays et le siège d’IMPACT. \n RESPONSABILITES \n Suivi financier des projets et coordination avec Acted \n Obte",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Suivi financier des projets et coordination avec Acted"
+   ],
+   "competences": [
+    "Dans les deux pays, le suivi budgétaire d’IMPACT s’appuie en partie sur les données comptables d’Acted. Le rapprochement de ces données avec les activités réalisées et les engag…",
+    "OBJECTIFS DU POSTE",
+    "Le ou la titulaire assure le suivi financier des projets des deux missions, de la construction des budgets à leur clôture. Il ou elle conseille chaque direction pays sur l’alloc…",
+    "Ses interlocuteurs sont les deux directions pays, les responsables de recherche, les équipes opérations et projets et partenariats, dont l’équipe Projets, Partenariats et Assura…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "909202ff1a3e",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-terrou-bi-resort-06-employes-detage-dakar-session-2026/",
@@ -22346,7 +22394,7 @@
    "titre": "Associate Human Resources Officer, Nob",
    "entreprise": "United Nations Office for West Africa and the Sahel",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-20",
+   "date": "2026-11-18",
    "contrat": "CDI",
    "description": "Org. Setting and Reporting \n The United Nations Office for West Africa and the Sahel (UNOWAS) is entrusted with the overall mandate of enhancing the contributions of the UN towards the achievement of peace and security in West Africa and the Sahel. It engages in preventive diplomacy, good offices and political mediation and facilitation in countries in West Africa and the Sahel. The position is located in the Human Resources Unit of the United Nations Office for West Africa and the Sahel (UNOWAS), The Associate Human Resources Officer will provide services to bothUNOWAS and The Cameroon Nigeria Mixed Commission (CNMC) and his/her works implies frequent interactions with the following: Specialists at duty station, as well as other duty stations; Colleagues and senior staff throughout the UN, both inside and outside the duty station; Government officials and counterparts in other UN organizations. \n Responsibilities \n Under the direct supervision of the Chief Human Resources Officer (CHRO) and general guidance of the Chief of Mission Support (CMS), within the delegated authority, the Associate Human Resources Officer will be responsible for the following duties: Recruitment and Staff Selection • Provides support in the management of recruitment process including coordinating with client offices in forecasting and identifying vacancies, preparing job openings, reviewing and screening of candidates. • Support the review job openings in consultation with hiring managers, ensuring that the evaluation criteria and responsibilities are in line with GJPs and Standard on Requisitions. • Assists in the preliminary review, prepares and submits recruitment cases to (Field) Central Review Bodies. • Arranges and conducts interviews for selection of candidates. • Participates in task f",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -22379,7 +22427,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 28 jours"
+    "Publiée il y a 30 jours"
    ],
    "exclu": null
   },
