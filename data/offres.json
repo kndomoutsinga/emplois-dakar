@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-18T08:22:06Z",
+ "mis_a_jour": "2026-12-18T11:41:02Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -17,9 +17,8 @@
   {
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='senjob.com', port=443): Max retries exceeded with url: /sn/offres-d-emploi.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='s"
+   "ok": true,
+   "nombre": 112
   },
   {
    "nom": "Africarrières",
@@ -4381,6 +4380,108 @@
    "exclu": "Prospection sur le terrain"
   },
   {
+   "id": "e4fdbb85e3b4",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-childfund-guinee-senegal-consultante-en-redaction-coordination-de-proposals-session-2026/",
+   "titre": "Consultant(e) en Rédaction & Coordination de Proposals",
+   "entreprise": "ChildFund Guinée-Sénégal",
+   "lieu": "Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "L’ONG internationale ChildFund Guinée-Sénégal lance un appel à candidatures pour le recrutement d’un(e) Consultant(e) spécialisé(e) en rédaction et coordination de propositions de financement (Grant Writing & Business Development Consultant) . \n Ce mandat de conseil vise à apporter un appui stratégique et technique majeur à l’organisation pour l’identification des opportunités de financement, la conception de projets d’envergure, la rédaction de propositions compétitives auprès des bailleurs de fonds et la coordination des partenaires de consortium. Une attention particulière sera accordée aux secteurs clés de la Santé , de la Nutrition et du WASH (Eau, Assainissement et Hygiène) . \n Fiche Synthétique de l’Offre \n Organisation / Employeur : ChildFund Guinée-Sénégal \n Intitulé du poste : Consultant(e) Spécialisé(e) en Rédaction et Coordination de Proposals (H/F) \n Type de mission : Consultation / Expertise Technique (Mobilisation de ressources) \n Lieu d’affectation : Dakar / Sénégal & Guinée \n Secteur d’activité : ONG Internationale / Développement International / Santé Publique / Nutrition / WASH / Mobilisation de Ressources \n Missions principales : \n Identifier et analyser les opportunités de financement des bailleurs institutionnels et fondations. \n Concevoir et rédiger des propositions de projets techniquement fortes, compétitives et conformes aux exigences des bailleurs. \n Coordonner les équipes pluridisciplinaires, les partenaires locaux/internationaux et préparer les négociations contractuelles. \n Secteurs thématiques prioritaires : Santé, Nutrition, Eau, Assainissement et Hygiène (WASH) . \n Date limite de candidature : Mercredi 30 Décembre 2026 \n Modalités de candidature : Postulation directe sur le site officiel de l’organisation : www.childfundsenegal.org \n Mis",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-30",
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Identifier et analyser les opportunités de financement des bailleurs institutionnels et fondations.",
+    "Concevoir et rédiger des propositions de projets techniquement fortes, compétitives et conformes aux exigences des bailleurs.",
+    "Coordonner les équipes pluridisciplinaires, les partenaires locaux/internationaux et préparer les négociations contractuelles.",
+    "Secteurs thématiques prioritaires : Santé, Nutrition, Eau, Assainissement et Hygiène (WASH) ."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande création de contenus, gestion de projet",
+    "Prestation / mission"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "9d5d847e421a",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-ooas-consultant-individuel-assistante-de-projet-ddhas-swedd-session-2026/",
+   "titre": "Consultant Individuel – Assistant(e) de Projet DDHAS / SWEDD+",
+   "entreprise": "OOAS",
+   "lieu": "Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "L’ Organisation Ouest Africaine de la Santé (OOAS / WAHO) , institution spécialisée de la CEDEAO, lance un appel à manifestations d’intérêt pour le recrutement d’un(e) Consultant(e) individuel(le) au poste d’Assistant(e) de Projet au sein de la Direction du Développement Humain et de l’Action Sociale (DDHAS). \n Ce mandat, financé par le Projet SWEDD+ (Projet d’Autonomisation des Femmes et du Dividende Démographique au Sahel+) , s’adresse aux consultants individuels éligibles justifiant de qualifications et d’expériences pertinentes dans l’appui à la gestion de projets de santé et de développement social en Afrique de l’Ouest. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Organisation Ouest Africaine de la Santé (OOAS / WAHO) – CEDEAO \n Intitulé du poste : Consultant(e) Individuel(le) – Assistant(e) de Projet DDHAS \n Financement : Projet SWEDD+ (Sahel Women’s Empowerment and Demographic Dividend Plus) \n Lieu d’affectation : Siège de l’OOAS / Région Ouest-Africaine \n Type de contrat : Consultation Individuelle \n Secteur d’activité : Santé Publique / Santé de la Reproduction & Genre / Développement Social / Management de Projets Internationaux \n Missions principales : \n Appuyer la gestion administrative, technique et opérationnelle des activités du projet SWEDD+ auprès de la DDHAS. \n Faciliter la mise en œuvre, le suivi et la coordination des initiatives liées au développement humain et à l’action sociale. \n Préparer les dossiers techniques, rapports d’avancement et assurer le suivi des réunions et ateliers du projet. \n Profil recherché : Consultants individuels éligibles fournissant les preuves de leurs qualifications académiques et d’expériences pertinentes en gestion de projets régionaux ou de santé/développement. \n Date limite de soumission : Mercredi 29 ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "e de la Santé (OOAS / WAHO) , institution spécialisée de la CEDEAO, lance un appel à manifestations d’intérêt pour le recrutement d’un(e) Consultant(e) individuel(le) au"
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appuyer la gestion administrative, technique et opérationnelle des activités du projet SWEDD+ auprès de la DDHAS.",
+    "Faciliter la mise en œuvre, le suivi et la coordination des initiatives liées au développement humain et à l’action sociale.",
+    "Préparer les dossiers techniques, rapports d’avancement et assurer le suivi des réunions et ateliers du projet.",
+    "Profil recherché : Consultants individuels éligibles fournissant les preuves de leurs qualifications académiques et d’expériences pertinentes en gestion de projets régionaux ou…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant(e) de projet)",
+    "Demande gestion administrative, gestion de projet",
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
    "id": "2c84453d5335",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-ong-raes-conseiller-technique-centre-de-contacts-sante-dakar-session-2026/",
@@ -6519,6 +6620,63 @@
    "exclu": null
   },
   {
+   "id": "e85055d096e5",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-afd-responsable-de-communication-regionale-sahel-dakar-session-2026-2027/",
+   "titre": "Responsable de Communication Régionale Sahel",
+   "entreprise": "AFD",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "L’ Agence Française de Développement (AFD) , institution financière publique au cœur du dispositif français de coopération internationale, recrute un.e Responsable de communication régionale Sahel (H/F) basé.e à Dakar . \n Ce poste s’adresse à un.e professionnel.le de la communication expérimenté.e, doté.e de capacités rédactionnelles de haut niveau et d’une fine compréhension des enjeux de développement durable et de coopération internationale en Afrique de l’Ouest et au Sahel. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Agence Française de Développement (AFD) \n Intitulé du poste : Responsable de communication régionale Sahel (H/F) \n Lieu d’affectation : Dakar (Sénégal) avec couverture de la région Sahel \n Secteur d’activité : Coopération Internationale / Développement Durable / Communication Stratégique & Relations Publiques \n Missions principales : \n Piloter la stratégie de communication régionale de l’AFD pour la zone Sahel. \n Valoriser les projets de développement, leurs résultats et leurs impacts auprès des partenaires et du grand public. \n Faire vivre les partenariats institutionnels et développer la visibilité des actions de l’AFD. \n Profil recherché : \n Expérience : Expérience confirmée en communication institutionnelle, événementielle ou de développement. \n Compétences : Excellentes aptitudes rédactionnelles, maîtrise des outils de communication 360°, connaissance approfondie des enjeux de développement. \n Date de publication : 18 Décembre 2026 \n Modalités de candidature : Postulation directe en ligne sur la plateforme carrières de l’AFD : afd.csod.com \n Missions Principales & Responsabilités \n Rattaché.e à la Direction Régionale et en lien avec la Direction de la Communication du Groupe AFD, le/la Responsable de communication régionale aura pou",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter la stratégie de communication régionale de l’AFD pour la zone Sahel.",
+    "Valoriser les projets de développement, leurs résultats et leurs impacts auprès des partenaires et du grand public.",
+    "Faire vivre les partenariats institutionnels et développer la visibilité des actions de l’AFD.",
+    "Rattaché.e à la Direction Régionale et en lien avec la Direction de la Communication du Groupe AFD, le/la Responsable de communication régionale aura pou"
+   ],
+   "competences": [
+    "Expérience : Expérience confirmée en communication institutionnelle, événementielle ou de développement.",
+    "Compétences : Excellentes aptitudes rédactionnelles, maîtrise des outils de communication 360°, connaissance approfondie des enjeux de développement.",
+    "Date de publication : 18 Décembre 2026",
+    "Modalités de candidature : Postulation directe en ligne sur la plateforme carrières de l’AFD : afd.csod.com"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, création de contenus, stratégie digitale",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "7633a80ab589",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/stagiaire-en-gestion-immobiliere-real-estate-intern/",
@@ -7831,6 +7989,65 @@
     "Le wolof est mentionné : vérifier s'il est obligatoire"
    ],
    "exclu": null
+  },
+  {
+   "id": "1e3fc7213c4f",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-dakar-graphiste-senior-filiale-media-communication-session-2026/",
+   "titre": "Graphiste Senior – Filiale Média / Communication",
+   "entreprise": "Dakar",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Une nouvelle filiale d’une société de la place basée à Dakar recrute un(e) Graphiste Senior (H/F) pour piloter la création visuelle et l’identité de marque de ses projets. \n Ce poste s’adresse à un(e) créatif(ve) expérimenté(e), maîtrisant parfaitement la chaîne graphique, la conception de supports de communication (print et digital) et la déclinaison d’identités visuelles percutantes. \n Fiche Synthétique de l’Offre \n Employeur : Nouvelle filiale d’une Société de la place (Secteur Média / Communication) \n Intitulé du poste : Graphiste Senior (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Graphisme / Infographie / Design Visuel / Communication & Média \n Missions principales : \n Concevoir et décliner l’ensemble des supports visuels de la marque (affiches, flyers, visuels pour réseaux sociaux, présentations corporate et documents de communication). \n Veiller au respect et à la cohérence globale de l’identité visuelle de l’entreprise sur tous les canaux. \n Créer des concepts graphiques innovants adaptés aux campagnes de communication. \n Profil recherché : \n Expérience : Niveau Senior avec une solide maîtrise des logiciels de création graphique (Suite Adobe : Photoshop, Illustrator, InDesign, etc.). \n Qualités : Forte créativité, rigueur visuelle, sens du détail, réactivité et capacité à respecter des délais courts. \n Date limite de candidature : Dimanche 20 Décembre 2026 \n Modalités de candidature : Envoi du CV et portfolio par e-mail à : recrutmedias@gmail.com \n Missions Principales & Responsabilités \n Rattaché(e) au Responsable de la Communication / Marketing, le/la Graphiste Senior aura pour missions : \n Conception & Création Visuelle : \n Réaliser les visuels pour les réseaux sociaux (posts, bannières, stories, carrousels). \n Concevoir les supports p",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-20",
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Concevoir et décliner l’ensemble des supports visuels de la marque (affiches, flyers, visuels pour réseaux sociaux, présentations corporate et documents de communication).",
+    "Veiller au respect et à la cohérence globale de l’identité visuelle de l’entreprise sur tous les canaux.",
+    "Créer des concepts graphiques innovants adaptés aux campagnes de communication.",
+    "Rattaché(e) au Responsable de la Communication / Marketing, le/la Graphiste Senior aura pour missions :",
+    "Conception & Création Visuelle :",
+    "Réaliser les visuels pour les réseaux sociaux (posts, bannières, stories, carrousels)."
+   ],
+   "competences": [
+    "Expérience : Niveau Senior avec une solide maîtrise des logiciels de création graphique (Suite Adobe : Photoshop, Illustrator, InDesign, etc.).",
+    "Qualités : Forte créativité, rigueur visuelle, sens du détail, réactivité et capacité à respecter des délais courts."
+   ],
+   "emails": [
+    "recrutmedias@gmail.com"
+   ],
+   "telephones": [],
+   "score": 69,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (graphiste)",
+    "Demande Photoshop / Illustrator, réseaux sociaux, création de contenus",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Comporte un peu de terrain (flyer)"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "8fd75690033d",
@@ -11799,6 +12016,68 @@
    "exclu": null
   },
   {
+   "id": "e86883ab4240",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-diagne-aluminium-service-commerciale-terrain-secteur-btp-dakar-session-2026/",
+   "titre": "Commercial(e) Terrain – Secteur BTP",
+   "entreprise": "Diagne Aluminium Service",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "La société Diagne Aluminium Service recrute un(e) Commercial(e) Terrain – Secteur BTP (H/F) pour accompagner le développement de ses activités et renforcer son équipe commerciale à Dakar et ses environs . \n Cette opportunité s’adresse à un profil dynamique, sérieux et motivé, souhaitant s’investir dans la prospection terrain, le démarchage d’acteurs du BTP (promoteurs immobiliers, architectes, entreprises de construction) et la commercialisation de services de menuiserie aluminium. Les profils débutants motivés sont pleinement acceptés. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Diagne Aluminium Service \n Intitulé du poste : Commercial(e) Terrain – Secteur BTP (H/F) \n Lieu d’affectation : Dakar et environs (Sénégal) \n Secteur d’activité : BTP / Menuiserie Aluminium / Construction & Architecture / Prospection Commerciale \n Missions principales : \n Prospecter de nouveaux clients et identifier les chantiers dans le secteur du BTP. \n Démarcher les promoteurs immobiliers, architectes, maîtres d’œuvre et entreprises de bâtiment. \n Présenter l’offre et les prestations de menuiserie aluminium de l’entreprise. \n Développer et fidéliser un portefeuille clients. \n Assurer le suivi commercial des prospects jusqu’à la conclusion et le règlement des marchés. \n Profil recherché : \n Qualités : Dynamisme, sérieux, motivation, bon sens de la communication et de la négociation. \n Mobilité : Grande disponibilité pour les déplacements quotidiens sur le terrain. \n Expérience : Une expérience dans le secteur commercial ou le BTP constitue un atout. Les débutants motivés sont acceptés. \n Rémunération : 15 % de commission sur chaque marché apporté, conclu et effectivement payé par le client (calculée sur le montant HT encaissé). \n Date de publication : 18 Décembre 2026 \n Modalité",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Prospecter de nouveaux clients et identifier les chantiers dans le secteur du BTP.",
+    "Démarcher les promoteurs immobiliers, architectes, maîtres d’œuvre et entreprises de bâtiment.",
+    "Présenter l’offre et les prestations de menuiserie aluminium de l’entreprise.",
+    "Développer et fidéliser un portefeuille clients.",
+    "Assurer le suivi commercial des prospects jusqu’à la conclusion et le règlement des marchés."
+   ],
+   "competences": [
+    "Qualités : Dynamisme, sérieux, motivation, bon sens de la communication et de la négociation.",
+    "Mobilité : Grande disponibilité pour les déplacements quotidiens sur le terrain.",
+    "Expérience : Une expérience dans le secteur commercial ou le BTP constitue un atout. Les débutants motivés sont acceptés.",
+    "Rémunération : 15 % de commission sur chaque marché apporté, conclu et effectivement payé par le client (calculée sur le montant HT encaissé).",
+    "Date de publication : 18 Décembre 2026",
+    "Modalité"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 59,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "Ouvert aux débutants",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en btp"
+   ],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "5a522af5d388",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/delegue-medical/",
@@ -13985,6 +14264,53 @@
    "exclu": null
   },
   {
+   "id": "76d00f7434d6",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-allianz-movenow-dakar-10-coachs-et-animateurs-sportifs-communautaires-session-2026-2027/",
+   "titre": "10 Coachs et Animateurs Sportifs Communautaires",
+   "entreprise": "Allianz MoveNow Dakar",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Dans le cadre de l’héritage des Jeux Olympiques de la Jeunesse (JOJ) Dakar 2026 , le programme Allianz MoveNow Dakar — initiative majeure portée par le groupe Allianz en partenariat avec le Comité International Olympique (IOC / CIO) — lance un appel à candidatures pour le recrutement de 10 coachs et animateurs sportifs communautaires . \n Ce programme s’adresse à des encadrants sportifs, éducatifs ou communautaires passionnés souhaitant accompagner le développement personnel, physique et social des jeunes à travers la pratique du sport au sein des quartiers et communes prioritaires de Dakar et Saly. \n Fiche Synthétique de l’Offre \n Programme / Organisation : Allianz MoveNow Dakar (Allianz & International Olympic Committee – IOC) \n Intitulé du poste : Coachs et Animateurs Sportifs Communautaires (H/F) \n Nombre de postes : 10 postes \n Lieu d’affectation / Zones prioritaires : Guédiawaye, Hann Bel-Air, Médina, Mermoz-Sacré-Cœur, Pikine, Sicap-Liberté, Yoff, Diamniadio et Saly Portudal. \n Secteur d’activité : Sport / Éducation / Animation Communautaire / Développement Social / Héritage JOJ 2026 \n Disciplines sportives cibles : \n Athlétisme \n Basketball \n Football \n Handball \n Tennis \n Tennis de table \n Volleyball (Les profils polyvalents capables d’encadrer plusieurs disciplines sont particulièrement recherchés). \n Avantages & Rémunération : \n Formation préalable via un programme de renforcement de capacités . \n Animation de sessions sportives et éducatives rémunérées à compter de janvier 2027 . \n Date limite de candidature : Mardi 06 Janvier 2027 \n Modalités de candidature : Formulaire en ligne officiel : https://movenowdakar.sport-impact.org/ \n Missions Principales & Objectifs \n Rattachés à la coordination du programme Allianz MoveNow Dakar, les 10 coachs et animateurs spo",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-06",
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Rattachés à la coordination du programme Allianz MoveNow Dakar, les 10 coachs et animateurs spo"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 53,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande gestion de projet",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "29cada3df7c9",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-cofina-senegal-caissiere-departement-des-operations-session-2026/",
@@ -14773,6 +15099,55 @@
    "attention": [
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "dd2c2c549b09",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-chai-senegal-36-enquetrices-chefs-dequipe-et-cartographes-enquete-finale-projet-wvlo-session-2026-2027/",
+   "titre": "36 Enquêtrices, Chefs d’Équipe et Cartographes – Enquête Finale Projet WVLO",
+   "entreprise": "CHAI Sénégal",
+   "lieu": "Mbour, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Dans le cadre de l’enquête finale ( Endline ) du projet Women’s Voice and Local Ownership (WVLO) , la Clinton Health Access Initiative (CHAI) recrute au Sénégal 36 agents de terrain : 24 enquêtrices , 08 chefs d’équipe et 04 cartographes . \n Cette mission de terrain se déroulera dans les districts de Mbour, Thiès, Ziguinchor et Bignona . Elle comprend une phase de formation obligatoire de 5 jours en janvier 2027, suivie de la phase de collecte de données sur le terrain. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Clinton Health Access Initiative (CHAI) \n Projet : Women’s Voice and Local Ownership (WVLO) – Enquête finale ( Endline ) \n Postes à pourvoir : 36 personnes de terrain \n 24 Enquêtrices ( postes exclusivement réservés aux femmes , les entretiens portant sur l’expérience des femmes avec les services de santé). \n 08 Chefs d’équipe (H/F) . \n 04 Cartographes (H/F) . \n Lieux de la mission (Districts cibles) : Mbour, Thiès, Ziguinchor et Bignona (Sénégal) . \n Secteur d’activité : Santé Publique / Santé de la Reproduction & Genre / Études & Enquêtes de Terrain / ONG Internationale \n Calendrier de la mission : \n Formation obligatoire : Du 18 au 22 janvier 2027 (5 jours). \n Collecte de données sur le terrain : Du 25 janvier au 18 février 2027 . \n Date limite de candidature : Lundi 04 Janvier 2027 à 17 h 00 (Heure de Dakar / GMT) \n Modalités de candidature : Envoi du dossier par e-mail à : mdsow.ic@clintonhealthaccess.org en précisant l’intitulé du poste dans l’objet de l’e-mail. Site officiel : www.clintonhealthaccess.org \n Détail des Postes & Missions de Terrain \n Rattachés à l’équipe de coordination de la CHAI et aux superviseurs de l’enquête finale WVLO, les agents de terrain exerceront les responsabilités suivantes : \n 24 Enquêtrices (Postes 100 % Fémi",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "mdsow.ic@clintonhealthaccess.org"
+   ],
+   "telephones": [],
+   "score": 50,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande gestion de projet",
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Hors de Dakar (Mbour, Sénégal)"
    ],
    "exclu": null
   },
@@ -16215,6 +16590,62 @@
    ],
    "attention": [
     "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "1b1c98608be4",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-vis-senegal-agent-dentretien-nettoyage-des-bureaux-kaolack-session-2026-2027/",
+   "titre": "Agent d’Entretien & Nettoyage des Bureaux",
+   "entreprise": "VIS Sénégal",
+   "lieu": "Kaolack, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "L’ONG internationale VIS (Volontariato Internazionale per lo Sviluppo) recrute un(e) Agent d’entretien / Nettoyage des bureaux (H/F) sous contrat de prestation de service pour son bureau basé à Kaolack . \n Ce poste s’adresse à un(e) professionnel(le) rigoureux(se), ponctuel(le) et autonome, justifiant d’une expérience préalable dans l’entretien de locaux professionnels ou de bureaux. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : VIS (Volontariato Internazionale per lo Sviluppo) \n Intitulé du poste : Agent d’entretien / Nettoyage des bureaux (H/F) \n Type de contrat : Prestation de service \n Durée du contrat : 11 mois renouvelable \n Date de démarrage : 01 Février 2027 \n Lieu d’affectation : Bureau de VIS à Kaolack (Sénégal) \n Rattachement / Interlocuteur : Assistant Logistique \n Secteur d’activité : ONG Internationale / Entretien & Services Généraux / Logistique \n Missions principales : \n Assurer le nettoyage quotidien des bureaux (trois fois par semaine), salles de réunion et espaces communs. \n Veiller à l’entretien du matériel et du mobilier de bureau. \n Gérer les déchets conformément aux procédures internes de l’ONG. \n Assurer l’approvisionnement en produits d’entretien et signaler les besoins de réassort. \n Assurer l’ouverture et/ou la fermeture du bureau selon les horaires convenus. \n Profil recherché : \n Expérience préalable dans un poste similaire d’agent d’entretien ou de nettoyage de locaux. \n Personne sérieuse, ponctuelle, discrète et capable de travailler en toute autonomie. \n Résidence à Thiès ou proximité immédiate (zone d’attachement). \n Rémunération : Conforme à la grille salariale locale de VIS. \n Date limite de candidature : Dimanche 31 Décembre 2026 \n Modalités de candidature : Dépôt physique du CV au bureau de VIS à Kaolack. \n Missions Pri",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le nettoyage quotidien des bureaux (trois fois par semaine), salles de réunion et espaces communs.",
+    "Veiller à l’entretien du matériel et du mobilier de bureau.",
+    "Gérer les déchets conformément aux procédures internes de l’ONG.",
+    "Assurer l’approvisionnement en produits d’entretien et signaler les besoins de réassort.",
+    "Assurer l’ouverture et/ou la fermeture du bureau selon les horaires convenus."
+   ],
+   "competences": [
+    "Expérience préalable dans un poste similaire d’agent d’entretien ou de nettoyage de locaux.",
+    "Personne sérieuse, ponctuelle, discrète et capable de travailler en toute autonomie.",
+    "Résidence à Thiès ou proximité immédiate (zone d’attachement)."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Hors de Dakar (Kaolack, Sénégal)"
    ],
    "exclu": null
   },
@@ -19120,6 +19551,162 @@
    "exclu": null
   },
   {
+   "id": "07ab91481268",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-chai-senegal-04-cartographes-enquete-finale-projet-wvlo-session-2026-2027/",
+   "titre": "04 Cartographes – Enquête Finale Projet WVLO",
+   "entreprise": "CHAI Sénégal",
+   "lieu": "Mbour, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Dans le cadre du lancement de l’enquête finale ( Endline ) du projet Women’s Voice and Local Ownership (WVLO) , la Clinton Health Access Initiative (CHAI) recrute au Sénégal quatre (04) Cartographes (H/F) pour assurer les opérations de repérage, de délimitation géographique et d’échantillonnage de terrain. \n Les activités se dérouleront dans les districts sanitaires de Mbour, Thiès, Ziguinchor et Bignona . La mission comprend une formation obligatoire de 5 jours du 18 au 22 janvier 2027, suivie du travail cartographique et de collecte sur le terrain du 25 janvier au 18 février 2027. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Clinton Health Access Initiative (CHAI) \n Projet : Women’s Voice and Local Ownership (WVLO) – Enquête finale ( Endline ) \n Intitulé du poste : Cartographes (H/F) \n Nombre de postes : 04 postes \n Type de contrat : CDD / Mission de terrain \n Lieux d’intervention (Districts cibles) : Mbour, Thiès, Ziguinchor et Bignona (Sénégal) \n Secteur d’activité : Cartographie & SIG / Géolocalisation / Études & Enquêtes de Terrain / Santé Publique / ONG Internationale \n Calendrier obligatoire de la mission : \n Formation obligatoire : Du 18 au 22 janvier 2027 (5 jours). \n Travail de terrain & collecte : Du 25 janvier au 18 février 2027 . \n Date de publication : 18 Décembre 2026 \n Date limite de candidature : Lundi 04 Janvier 2027 à 17 h 00 (Heure de Dakar / GMT) \n Modalités de candidature : Transmission du dossier par e-mail à : en précisant l’intitulé exact du poste dans l’objet du mail. Site officiel : www.clintonhealthaccess.org \n Missions Principales & Responsabilités \n Rattachés à la coordination de l’enquête CHAI et en collaboration étroite avec les chefs d’équipe, les 04 Cartographes auront pour missions : \n Repérage & Cartographie des Zones ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Rattachés à la coordination de l’enquête CHAI et en collaboration étroite avec les chefs d’équipe, les 04 Cartographes auront pour missions :",
+    "Repérage & Cartographie des Zones"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Mbour, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "4a6140abd4c3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-sinotec-senegal-chauffeurs-vtc-flotte-de-voitures-electriques-dakar-session-2026/",
+   "titre": "Chauffeurs VTC – Flotte de Voitures Électriques",
+   "entreprise": "SINOTEC Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Dans le cadre du développement de ses activités et de l’expansion de son réseau de transport au Sénégal, l’entreprise SINOTEC Sénégal recrute des Chauffeurs VTC (H/F) sérieux, responsables et expérimentés pour renforcer sa flotte de véhicules à Dakar. \n Cette opportunité s’adresse à des chauffeurs professionnels ayant une expérience confirmée sur les plateformes de transport (Yango ou équivalents) et souhaitant travailler sur une flotte moderne de nouvelles voitures électriques sous un système d’exploitation attractif (versement journalier + primes de performance). \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : SINOTEC Sénégal \n Intitulé du poste : Chauffeurs VTC – Flotte Électrique (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Transport de Personnes / VTC / Mobilité Électrique & Tech \n Matériel mis à disposition : Nouvelles voitures 100 % électriques \n Conditions de travail : \n Régime de travail : 6 jours sur 7 . \n Modèle financier : Système de versement journalier . \n Avantages complémentaires : Bonus et primes de performance attribués aux chauffeurs les plus méritants. \n Profil recherché : \n Expérience : Au moins 02 ans d’expérience pertinente sur Yango ou d’autres plateformes VTC/transport mobile. \n Situation personnelle & Qualités : Être marié(e), faire preuve de maturité, d’un grand sens des responsabilités, de rigueur, de ponctualité et de discipline. \n Compétences techniques : Bonne connaissance des itinéraires de Dakar, maîtrise du métier de VTC et capacité à manipuler et utiliser rapidement de nouvelles applications mobiles. \n Date de publication : 18 Décembre 2026 \n Modalités de candidature : Transmission de la candidature par e-mail à : astou@sinotec.org.cn en détaillant explicitement son expérience dans le transport VTC. \n M",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Expérience : Au moins 02 ans d’expérience pertinente sur Yango ou d’autres plateformes VTC/transport mobile.",
+    "Situation personnelle & Qualités : Être marié(e), faire preuve de maturité, d’un grand sens des responsabilités, de rigueur, de ponctualité et de discipline.",
+    "Compétences techniques : Bonne connaissance des itinéraires de Dakar, maîtrise du métier de VTC et capacité à manipuler et utiliser rapidement de nouvelles applications mobiles.",
+    "Date de publication : 18 Décembre 2026",
+    "Modalités de candidature : Transmission de la candidature par e-mail à : astou@sinotec.org.cn en détaillant explicitement son expérience dans le transport VTC."
+   ],
+   "emails": [
+    "astou@sinotec.org.cn"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
+   "id": "f2eabab7fff6",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-nobtech-assistant-formateur-technicien-it-session-2026/",
+   "titre": "Assistant Formateur & Technicien IT",
+   "entreprise": "NOBTECH",
+   "lieu": "Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "La structure NOBTECH recrute un(e) Assistant(e) Formateur / Technicien(ne) IT (H/F) passionné(e) par l’informatique, les réseaux et le développement. \n Ce poste s’adresse à un profil dynamique, humble, autodidacte et motivé , possédant de bonnes bases techniques et désireux d’apprendre continuellement de nouvelles technologies tout en transmettant ses connaissances aux apprenants et en participant aux projets techniques de l’entreprise. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : NOBTECH \n Intitulé du poste : Assistant(e) Formateur & Technicien(ne) IT (H/F) \n Secteur d’activité : Formation Professionnelle IT / Développement Informatique / Réseaux & Câblage \n Missions principales : \n Assister le formateur principal et animer des sessions de cours en informatique. \n Se former en autonomie sur de nouvelles technologies pour ensuite dispenser des formations. \n Participer activement aux projets techniques (développement, réseaux, câblage, installation). \n Collaborer avec l’équipe sur les différents marchés et projets remportés par l’entreprise. \n Profil recherché : \n Compétences : Bonnes bases solides en informatique, réseaux ou développement logiciel. \n Qualités : Profil autodidacte, capacité d’apprentissage continu, sens de la pédagogie, humilité, curiosité et esprit d’équipe. \n Date de publication : 18 Décembre 2026 \n Modalités de candidature : Postulation directe en ligne sur la plateforme carrières officielle de l’entreprise : https://nobtech.fr/carrieres/ \n Missions Principales & Responsabilités \n Rattaché(e) à l’équipe pédagogique et technique de NOBTECH, le/la titulaire du poste exercera les responsabilités suivantes : \n Animation Pédagogique & Assistance aux Formations : \n Appuyer le formateur principal dans la préparation et le déroulement des cours. ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assister le formateur principal et animer des sessions de cours en informatique.",
+    "Se former en autonomie sur de nouvelles technologies pour ensuite dispenser des formations.",
+    "Participer activement aux projets techniques (développement, réseaux, câblage, installation).",
+    "Collaborer avec l’équipe sur les différents marchés et projets remportés par l’entreprise.",
+    "Rattaché(e) à l’équipe pédagogique et technique de NOBTECH, le/la titulaire du poste exercera les responsabilités suivantes :",
+    "Animation Pédagogique & Assistance aux Formations :"
+   ],
+   "competences": [
+    "Compétences : Bonnes bases solides en informatique, réseaux ou développement logiciel.",
+    "Qualités : Profil autodidacte, capacité d’apprentissage continu, sens de la pédagogie, humilité, curiosité et esprit d’équipe.",
+    "Date de publication : 18 Décembre 2026",
+    "Modalités de candidature : Postulation directe en ligne sur la plateforme carrières officielle de l’entreprise : https://nobtech.fr/carrieres/"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Poste dans tes domaines"
+   ],
+   "attention": [
+    "Demande aussi des compétences en technicien",
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "6593e0ce9237",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/conseillerere-technique-senior/",
@@ -21893,6 +22480,55 @@
    "exclu": null
   },
   {
+   "id": "55ef86f1cbca",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-chai-senegal-08-chefs-dequipe-enquete-finale-projet-wvlo-session-2026-2027/",
+   "titre": "08 Chefs d’Équipe – Enquête Finale Projet WVLO",
+   "entreprise": "CHAI Sénégal",
+   "lieu": "Mbour, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Dans le cadre du déploiement de l’enquête finale ( Endline ) du projet Women’s Voice and Local Ownership (WVLO) , la Clinton Health Access Initiative (CHAI) recrute au Sénégal huit (08) Chefs d’Équipe (H/F) pour encadrer les opérations de collecte de données sur le terrain. \n Cette mission se déroulera dans les districts de Mbour, Thiès, Ziguinchor et Bignona . Elle comprend une phase de formation obligatoire de 5 jours du 18 au 22 janvier 2027, suivie de la collecte sur le terrain du 25 janvier au 18 février 2027. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Clinton Health Access Initiative (CHAI) \n Projet : Women’s Voice and Local Ownership (WVLO) – Enquête finale ( Endline ) \n Intitulé du poste : Chefs d’Équipe (H/F) \n Nombre de postes : 08 postes \n Type de contrat : CDD / Mission de terrain \n Lieux d’affectation (Districts cibles) : Mbour, Thiès, Ziguinchor et Bignona (Sénégal) \n Secteur d’activité : Santé Publique / Santé de la Reproduction / Études & Enquêtes de Terrain / ONG Internationale \n Calendrier obligatoire de la mission : \n Formation obligatoire : Du 18 au 22 janvier 2027 (5 jours). \n Collecte de données sur le terrain : Du 25 janvier au 18 février 2027 . \n Date de publication : 18 Décembre 2026 \n Date limite de candidature : Lundi 04 Janvier 2027 à 17 h 00 (Heure de Dakar / GMT) \n Modalités de candidature : Transmission du dossier par e-mail à : mdsow.ic@clintonhealthaccess.org en précisant l’intitulé exact du poste dans l’objet du mail. \n Missions Principales & Responsabilités \n Rattachés au coordinateur de l’enquête CHAI et aux responsables du projet WVLO, les 08 Chefs d’Équipe auront pour missions principales : \n Supervision & Encadrement de Terrain : \n Coordonner et encadrer au quotidien l’équipe d’enquêtrices déployées dans les ménage",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Rattachés au coordinateur de l’enquête CHAI et aux responsables du projet WVLO, les 08 Chefs d’Équipe auront pour missions principales :",
+    "Supervision & Encadrement de Terrain :",
+    "Coordonner et encadrer au quotidien l’équipe d’enquêtrices déployées dans les ménage"
+   ],
+   "competences": [],
+   "emails": [
+    "mdsow.ic@clintonhealthaccess.org"
+   ],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Mbour, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "fb9459c69dba",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/rmo-senegal-dakar-senegal-cdi-responsable-rh-h-f/",
@@ -23944,6 +24580,115 @@
    "exclu": null
   },
   {
+   "id": "8e70cdb62e8e",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-adn-corp-consultant-odoo-technique-dakar-senegal-session-2026/",
+   "titre": "Consultant Odoo Technique",
+   "entreprise": "ADN Corp",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Le cabinet ADN Corp (AI & Data Nexus) recrute, pour le compte de l’un de ses clients majeurs à Dakar, un(e) Consultant(e) Odoo Technique (H/F) pour intervenir sur le développement, le paramétrage et le déploiement de projets ERP Odoo. \n Ce poste s’adresse à un(e) expert(e) technique et fonctionnel(le) justifiant d’au moins 03 ans d’expérience en intégration et développement Odoo , maîtrisant l’outil Odoo Studio , le développement de modules sur mesure, l’architecture Odoo et idéalement les spécificités du SYSCOHADA. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : ADN Corp (AI & Data Nexus) – pour le compte d’un client \n Intitulé du poste : Consultant(e) Odoo Technique (H/F) \n Lieu d’affectation : Dakar / Sur site (Sénégal) \n Conditions de travail : Temps plein \n Type de contrat : 03 mois renouvelables (démarrage ASAP / Immédiat ) \n Rémunération : Attractive (selon profil et prétentions) \n Secteur d’activité : Ingénierie Logicielle / ERP & Progiciels / Développement Odoo / Conseil IT \n Missions principales : \n Assurer la mise en œuvre technique et le paramétrage d’Odoo du cadrage au démarrage opérationnel. \n Réaliser les développements spécifiques, les personnalisations via Odoo Studio et les intégrations API/interfaces. \n Piloter la reprise des données, les tests de recette technique et former les équipes opérationnelles. \n Profil recherché : \n Expérience : 03 ans minimum d’expérience en développement et intégration technique Odoo. \n Expertise métier & technique : Maîtrise des flux Finance, Achats/Logistique, Ventes/CRM ou RH, développement Python/Odoo et outil Odoo Studio. \n Atouts majeurs : Connaissance du système comptable SYSCOHADA et/ou détention d’une certification officielle Odoo . \n Date de publication : 18 Décembre 2026 \n Modalités de candidature : Trans",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la mise en œuvre technique et le paramétrage d’Odoo du cadrage au démarrage opérationnel.",
+    "Réaliser les développements spécifiques, les personnalisations via Odoo Studio et les intégrations API/interfaces.",
+    "Piloter la reprise des données, les tests de recette technique et former les équipes opérationnelles."
+   ],
+   "competences": [
+    "Expérience : 03 ans minimum d’expérience en développement et intégration technique Odoo.",
+    "Expertise métier & technique : Maîtrise des flux Finance, Achats/Logistique, Ventes/CRM ou RH, développement Python/Odoo et outil Odoo Studio.",
+    "Atouts majeurs : Connaissance du système comptable SYSCOHADA et/ou détention d’une certification officielle Odoo .",
+    "Date de publication : 18 Décembre 2026",
+    "Modalités de candidature : Trans"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "2c82d5f9917a",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-adn-corp-consultant-odoo-fonctionnel-dakar-senegal-session-2026/",
+   "titre": "Consultant Odoo Fonctionnel",
+   "entreprise": "ADN Corp",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Le cabinet ADN Corp (AI & Data Nexus) recrute, pour le compte de l’un de ses clients de référence, un(e) Consultant(e) Odoo Fonctionnel (H/F) pour intervenir sur des projets d’intégration et de transformation digitale. \n Ce poste s’adresse à un(e) expert(e) fonctionnel(le) justifiant d’au moins 03 ans d’expérience en intégration ERP Odoo , maîtrisant le paramétrage, l’outil Odoo Studio, l’animation d’ateliers métier (Finance, CRM, Achats, RH) et idéalement les normes comptables SYSCOHADA. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : ADN Corp (AI & Data Nexus) – pour le compte d’un client \n Intitulé du poste : Consultant(e) Odoo Fonctionnel (H/F) \n Lieu d’affectation : Dakar / Sur site (Sénégal) \n Conditions de travail : Temps plein \n Type de contrat : 03 mois renouvelables (démarrage ASAP / Immédiat ) \n Rémunération : Attractive (selon profil et prétentions) \n Secteur d’activité : Systèmes d’Information / ERP & Progiciels / Conseil IT / Digitalisation \n Missions principales : \n Accompagner les projets d’intégration Odoo du cadrage fonctionnel jusqu’au démarrage opérationnel. \n Animer les ateliers de recueil des besoins avec les équipes métier. \n Réaliser le paramétrage, la reprise des données, la recette et la formation des utilisateurs. \n Profil recherché : \n Expérience : 03 ans minimum d’expérience dans l’intégration fonctionnelle de la solution Odoo. \n Domaines d’expertise : Finance, Achats/Logistique, Ventes/CRM ou Ressources Humaines (RH). \n Compétences clés : Maîtrise d’ Odoo Studio , animation d’ateliers. \n Atouts majeurs : Connaissance des normes SYSCOHADA et/ou détention d’une certification officielle Odoo . \n Date de publication : 18 Décembre 2026 \n Modalités de candidature : Transmission du CV, de la disponibilité et des prétentions financières par ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Accompagner les projets d’intégration Odoo du cadrage fonctionnel jusqu’au démarrage opérationnel.",
+    "Animer les ateliers de recueil des besoins avec les équipes métier.",
+    "Réaliser le paramétrage, la reprise des données, la recette et la formation des utilisateurs."
+   ],
+   "competences": [
+    "Expérience : 03 ans minimum d’expérience dans l’intégration fonctionnelle de la solution Odoo.",
+    "Domaines d’expertise : Finance, Achats/Logistique, Ventes/CRM ou Ressources Humaines (RH).",
+    "Maîtrise d’ Odoo Studio , animation d’ateliers.",
+    "Atouts majeurs : Connaissance des normes SYSCOHADA et/ou détention d’une certification officielle Odoo .",
+    "Date de publication : 18 Décembre 2026",
+    "Modalités de candidature : Transmission du CV, de la disponibilité et des prétentions financières par"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
    "id": "9f0c9bc70907",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/economiste-pays/",
@@ -24921,6 +25666,62 @@
     "Publiée il y a 30 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "5c531713c7bb",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-sojufisc-04-stagiaires-02-fiscalistes-02-juristes-en-droit-des-affaires-session-2026/",
+   "titre": "04 Stagiaires (02 Fiscalistes & 02 Juristes en Droit des Affaires) – Session 2026",
+   "entreprise": "SOJUFISC",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Le cabinet SOJUFISC , spécialisé dans le conseil juridique et fiscal, lance un appel à candidatures pour le recrutement de quatre (04) stagiaires à Dakar. \n Cette opportunité s’adresse à de jeunes diplômés titulaires d’un Master 2 en Droit des Affaires ou en Fiscalité , désireux de développer leurs compétences pratiques et de s’immerger au cœur de dossiers d’entreprises complexes au sein d’un cabinet réputé. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : SOJUFISC (Conseil Juridique et Fiscal) \n Intitulé des postes : \n 02 Fiscalistes Stagiaires (H/F) \n 02 Juristes Stagiaires en Droit des Affaires (H/F) \n Nombre total de postes : 04 postes de stage \n Lieu d’affectation : Dakar (Sénégal) \n Type de contrat : Stage professionnel \n Secteur d’activité : Cabinet de Conseil / Droit des Affaires / Fiscalité / Droit Sociétaire \n Missions principales : \n Effectuer des recherches juridiques et fiscales approfondies sur la réglementation nationale et communautaire (OHADA, UEMOA, Code Général des Impôts). \n Participer à la rédaction d’actes juridiques, de consultations, d’avis fiscaux et de contrats commerciaux. \n Contribuer à l’analyse des dossiers clients, au suivi du contentieux fiscal et aux audits juridiques. \n Préparer les notes de synthèse et assurer la veille juridique et réglementaire. \n Profil recherché : \n Formation : Titulaire d’un Master 2 en Droit des Affaires , en Fiscalité ou diplôme équivalent. \n Qualités : Rigueur, esprit d’analyse, excellentes qualités rédactionnelles, curiosité intellectuelle et goût prononcé pour le travail en équipe. \n Informatique : Solide maîtrise des outils bureautiques (Word, Excel, PowerPoint). \n Processus de sélection : Présélection sur dossier suivie de tests écrites/pratiques et d’un entretien de qualification directement au cabin",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "es sur la réglementation nationale et communautaire (OHADA, UEMOA, Code Général des Impôts).   Participer à la rédaction d’actes juridiques, de consultations, d’avis fisc"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Effectuer des recherches juridiques et fiscales approfondies sur la réglementation nationale et communautaire (OHADA, UEMOA, Code Général des Impôts).",
+    "Participer à la rédaction d’actes juridiques, de consultations, d’avis fiscaux et de contrats commerciaux.",
+    "Contribuer à l’analyse des dossiers clients, au suivi du contentieux fiscal et aux audits juridiques.",
+    "Préparer les notes de synthèse et assurer la veille juridique et réglementaire."
+   ],
+   "competences": [
+    "Formation : Titulaire d’un Master 2 en Droit des Affaires , en Fiscalité ou diplôme équivalent.",
+    "Qualités : Rigueur, esprit d’analyse, excellentes qualités rédactionnelles, curiosité intellectuelle et goût prononcé pour le travail en équipe.",
+    "Informatique : Solide maîtrise des outils bureautiques (Word, Excel, PowerPoint).",
+    "Processus de sélection : Présélection sur dossier suivie de tests écrites/pratiques et d’un entretien de qualification directement au cabin"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, création de contenus",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée",
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (juriste)"
   },
   {
    "id": "eb533f9874bd",
@@ -26296,6 +27097,52 @@
    "attention": [
     "Stage : rémunération non précisée",
     "Publiée il y a 30 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "c3c7a4de65a0",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/appel-a-candidatures-gret-omvs-consultante-etude-faisabilite-valorisation-du-typha-projet-vert-git-session-2027/",
+   "titre": "Appel à Candidatures Gret / OMVS : Consultant(e) Étude Faisabilité & Valorisation du Typha – Projet VERT-GIT",
+   "entreprise": "",
+   "lieu": "Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Dans le cadre du projet VERT-GIT (Valorisation Écologique et Responsable du Typha – Gestion Intégrée des Territoires) , mis en œuvre en collaboration avec l’ Organisation pour la Mise en Valeur du Fleuve Sénégal (OMVS) , l’ONG Gret recherche un.e Consultant.e individuel.le ou cabinet pour une mission d’étude comparative de 3 mois. \n Financé par l’ Union européenne via une délégation de fonds accordée à l’ Agence Française de Développement (AFD) , ce projet vise à améliorer le contrôle et la valorisation économique du typha dans le bassin du fleuve Sénégal (région de Dagana au Sénégal et sud de la Mauritanie). \n Fiche Synthétique de la Mission \n Organisations / Commanditaires : Gret & OMVS (Organisation pour la Mise en Valeur du Fleuve Sénégal) \n Projet : VERT-GIT ( Valorisation Écologique et Responsable du Typha – Gestion Intégrée des Territoires ) \n Bailleurs : Union Européenne & Agence Française de Développement (AFD) \n Intitulé du poste / mandat : Consultant(e) – Étude comparative des filières de valorisation du typha \n Zone géographique d’étude : Bassin du fleuve Sénégal ( Région de Dagana / Sénégal & Sud de la Mauritanie ) \n Durée du mandat : 03 mois (du 1er février au 30 avril 2027 ) \n Budget maximum alloué : 25 000 € TTC (soit 16 398 925 FCFA TTC ) \n Secteur d’activité : Environnement / Économie Circulaire / Développement Durable / Agro-écologie / Consulting \n Missions principales : \n Réaliser une étude comparative approfondie de 4 filières de valorisation du typha : Alimentation du bétail , Biocombustible / Biogaz , Matériaux de construction , Biochar agricole . \n Évaluer la viabilité économique, la faisabilité technique et les impacts socio-environnementaux de chaque filière. \n Date limite de candidature : Dimanche 17 Janvier 2027 à 12h00 GMT \n Modalités de can",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-17",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réaliser une étude comparative approfondie de 4 filières de valorisation du typha : Alimentation du bétail , Biocombustible / Biogaz , Matériaux de construction , Biochar agrico…",
+    "Évaluer la viabilité économique, la faisabilité technique et les impacts socio-environnementaux de chaque filière."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Recruteur non précisé"
    ],
    "exclu": null
   },
@@ -27974,6 +28821,57 @@
    "exclu": null
   },
   {
+   "id": "f87afcd4f905",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-un-chk-programme-force-n-comptable-dakar-session-2026-2027/",
+   "titre": "Comptable",
+   "entreprise": "UN-CHK / Programme FORCE-N",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Le programme FORCE-N Sénégal de l’ Université numérique Cheikh Hamidou KANE (UN-CHK) (ancienne UVS), en partenariat avec la Mastercard Foundation , lance un appel à candidatures pour le recrutement d’un(e) Comptable (H/F) basé(e) à Dakar . \n Ce poste en Contrat à Durée Déterminée (CDD) courra jusqu’en octobre 2027 avec une prise de fonction prévue dès janvier 2027 . Il s’adresse à un(e) professionnel(le) de la gestion financière titulaire d’un Bac+5 avec au moins 5 ans d’expérience et une maîtrise solide des logiciels comptables (notamment QuickBooks ). \n Fiche Synthétique de l’Offre \n Institution / Employeur : Université numérique Cheikh Hamidou KANE (UN-CHK) – Programme FORCE-N (en partenariat avec la Mastercard Foundation) \n Intitulé du poste : Comptable (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Type de contrat : CDD (jusqu’en octobre 2027) \n Prise de fonction : Janvier 2027 \n Secteur d’activité : Enseignement Supérieur / Emploi & Formation des Jeunes / Projets de Développement \n Missions principales : \n Assurer la tenue, la saisie et le suivi rigoureux de la comptabilité du programme FORCE-N. \n Veiller au respect des normes comptables et aux exigences financières du bailleur (Mastercard Foundation). \n Effectuer le suivi des budgets, les rapprochements bancaires et la préparation des états financiers et audits. \n Profil recherché : \n Formation : Bac+5 en Comptabilité , Finance , Gestion , Audit ou domaine équivalent. \n Expérience : Au moins 05 ans d’expérience professionnelle pertinente en comptabilité/gestion financière. \n Outils informatiques : Solide maîtrise du logiciel QuickBooks , d’ Excel et des normes comptables (SYSCOHADA / normes bailleurs). \n Date limite de candidature : Dimanche 31 Décembre 2026 à 23h59 \n Modalités de candidature : Transmission du do",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la tenue, la saisie et le suivi rigoureux de la comptabilité du programme FORCE-N.",
+    "Veiller au respect des normes comptables et aux exigences financières du bailleur (Mastercard Foundation).",
+    "Effectuer le suivi des budgets, les rapprochements bancaires et la préparation des états financiers et audits."
+   ],
+   "competences": [
+    "Formation : Bac+5 en Comptabilité , Finance , Gestion , Audit ou domaine équivalent.",
+    "Expérience : Au moins 05 ans d’expérience professionnelle pertinente en comptabilité/gestion financière.",
+    "Outils informatiques : Solide maîtrise du logiciel QuickBooks , d’ Excel et des normes comptables (SYSCOHADA / normes bailleurs)."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
    "id": "95762f3695d6",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/comptable-cpw8",
@@ -28983,6 +29881,49 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (developpeur)"
+  },
+  {
+   "id": "16d4fb018af7",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/unicef-recrute-01-consultant-national-sbc-social-behavior-change/",
+   "titre": "Consultant national SBC (Social Behavior Change)",
+   "entreprise": "UNICEF",
+   "lieu": "Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "L’UNICEF travaille dans plus de 190 pays et territoires pour sauver la vie des enfants, défendre leurs droits et les aider à réaliser leur plein potentiel, de la petite enfance à l’adolescence. \n À l’UNICEF, nous sommes engagés, passionnés et fiers de ce que nous faisons, aussi longtemps que notre présence est nécessaire. Promouvoir les droits de chaque enfant n’est pas simplement un métier – c’est une vocation. \n L’UNICEF est un lieu où les carrières se construisent : nous offrons à notre personnel des opportunités variées de développement professionnel et personnel, leur permettant de renforcer leur sentiment d’utilité tout en servant les enfants et les communautés à travers le monde, avec en prime un ensemble attractif de rémunérations et d’avantages. \n Nous vous invitons à consulter notre site web (website) pour en savoir plus sur les activités et le mandat de l’UNICEF. \n Termes de référence \n La section SBC de l’UNICEF Sénégal recherche un(e) consultant(e) national(e) pour appuyer la conception, la gestion, le suivi, l’évaluation et la documentation des stratégies SBC en matière de vaccination (y compris la riposte contre la diphtérie), de santé de la mère et de l’enfant, de genre, d’inclusion des enfants et adolescents vivant avec un handicap, d’abandon des MGF et de riposte aux urgences, ainsi que la mise en oeuvre des programmes financés par GAVI, le Pandemic Fund et ATSCALE. \n Si vous souhaitez obtenir de plus d’amples informations sur cette consultance, notamment concernant les livrables détaillés et les résultats attendus, veuillez consulter les Termes de Référence complets ici : Download File TdR Consultant SBC.pdf \n Qualifications minimales requises: (Expérience / connaissances / expertise / compétences requises) \n Education \n Master en sciences sociales (s",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "Consultant national SBC (Social Behavior Change)   L’UNICEF travaille dans plus de 190 pays et territoires pou"
+   },
+   "grande_orga": true,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 31,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
   },
   {
    "id": "e2ac70e1c526",
@@ -30408,6 +31349,59 @@
     "Recruteur non précisé"
    ],
    "exclu": null
+  },
+  {
+   "id": "96d93b901382",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/responsable-de-la-stratégie-et-de-la-transformation_e_165371.html",
+   "titre": "Responsable de la stratégie et de la transformation",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-14",
+   "contrat": "",
+   "description": "Yas Sénégal recrute son/sa prochain Head of Strategy Transformation.\nRattaché(e) directement au CEO, vous serez au cœur de la transformation de l’entreprise avec pour mission de structurer et piloter le Strategy Transformation Office, d’assurer la gouvernance du portefeuille de projets stratégiques et transverses, et de garantir l’exécution efficace des initiatives prioritaires.\nProfil recherché\n• Bac+5 en TIC, école de commerce ou équivalent\n• Minimum 10 ans d’expérience en gestion de projets et programmes\n• Minimum 5 ans d’expérience en management d’équipe ou d’organisation\n• Expérience avérée dans la conduite de programmes de transformation\n• Certification PMP ou PRINCE2 appréciée\n• Excellentes compétences en leadership, analyse et communication\n• Maîtrise du français et de l’anglais\n Pour continuer,",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-29",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Bac+5 en TIC, école de commerce ou équivalent",
+    "Minimum 10 ans d’expérience en gestion de projets et programmes",
+    "Minimum 5 ans d’expérience en management d’équipe ou d’organisation",
+    "Expérience avérée dans la conduite de programmes de transformation",
+    "Certification PMP ou PRINCE2 appréciée",
+    "Excellentes compétences en leadership, analyse et communication"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, gestion de projet",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Recruteur non précisé"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
   },
   {
    "id": "a4f7bee49b49",
@@ -31917,6 +32911,54 @@
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
+   "id": "af0d80fe7acf",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/cimmyt-recrute-01-responsable-principale-des-finances-et-partenaire-strategique/",
+   "titre": "Responsable principal(e) des finances et partenaire stratégique",
+   "entreprise": "CIMMYT",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Responsable principal(e) des finances et partenaire stratégique ( recrutement local). \n Lieu de travail : Sur site \n Département : Opérations \n Type de contrat : Temps plein \n Référence : S26395 \n Lieu d’affectation : Thiès, région de Thiès, Sénégal \n Description du poste \n Le CIMMYT est une organisation internationale à but non lucratif de premier plan, qui s’attache à résoudre dès aujourd’hui les problèmes de demain. Sa mission consiste à améliorer la quantité, la qualité et la fiabilité des systèmes de production agricole et des principales céréales, notamment le maïs, le blé, le triticale, le sorgho, les millets et les cultures associées, grâce à la recherche agronomique appliquée, en particulier dans les pays du Sud, et au développement de partenariats solides. \n Cette approche contribue à améliorer les moyens de subsistance et la résilience de millions de petits agriculteurs disposant de ressources limitées, tout en favorisant la mise en place de systèmes agroalimentaires plus productifs, inclusifs et résilients, dans le respect des limites planétaires. \n Pour plus d’informations, consultez le site cimmyt.org. \n Le/la Responsable principal(e) des finances et partenaire stratégique assure le rôle de principal conseiller financier stratégique auprès des programmes, portefeuilles institutionnels, bureaux et unités qui lui sont confiés. Il/elle supervise leur gestion financière et accompagne leurs responsables dans les questions financières afin de contribuer à la réalisation des objectifs institutionnels. \n Il/elle assure une gestion financière proactive, apporte un appui à la prise de décision et contribue à la gestion des risques tout au long du cycle de vie des subventions et des projets. Son rôle est de permettre aux responsables de programmes et aux scientifique",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le CIMMYT est une organisation internationale à but non lucratif de premier plan, qui s’attache à résoudre dès aujourd’hui les problèmes de demain. Sa mission consiste à amélior…",
+    "Cette approche contribue à améliorer les moyens de subsistance et la résilience de millions de petits agriculteurs disposant de ressources limitées, tout en favorisant la mise e…",
+    "Pour plus d’informations, consultez le site cimmyt.org.",
+    "Le/la Responsable principal(e) des finances et partenaire stratégique assure le rôle de principal conseiller financier stratégique auprès des programmes, portefeuilles instituti…",
+    "Il/elle assure une gestion financière proactive, apporte un appui à la prise de décision et contribue à la gestion des risques tout au long du cycle de vie des subventions et de…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 24,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "9a49f5c0e071",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-african-american-homes-interpretes-multilingues-par-telephone-opi-session-2026/",
@@ -32143,7 +33185,7 @@
    "titre": "Compliance Analyst",
    "entreprise": "Wave",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-20",
+   "date": "2026-11-18",
    "contrat": "CDI",
    "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We are looking for an AML Investigator familiar with money laundering trends and comfortable investigating complex cases to support our Financial Security Team’s mission to prevent, detect, and report suspicious activity. The position will report to our Senegal Compliance Analyst. \n In this role, you'll; \n Perform business relationship due diligence - Review of KYA / KYB / KYC. \n Provide Compliance support on Payments / Agent Ops remediation projects (UBOs, EDD, etc.). \n Perform quality controls on review decisions and share feedback with the team. \n Act as backup on the follow-up of reviews, escalations and complex files when needed. \n Work closely with the compliance leads under the guidance of the payment compliance lead and escalate any suspicious activity i",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -32176,7 +33218,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 28 jours",
+    "Publiée il y a 30 jours",
     "Offre en anglais"
    ],
    "exclu": null
@@ -32225,6 +33267,59 @@
     "Offre en anglais"
    ],
    "exclu": null
+  },
+  {
+   "id": "c364c57d9a4a",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/directeur-trice--des-études_e_165447.html",
+   "titre": "Directeur(trice) des études",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "",
+   "description": "L’IPAMEP Recrute un Directeur des études (H/F).\nPoste de direction\nDans le cadre du renforcement de son équipe pédagogique et du développement de ses activités académiques, l’Institut Privé Africain des Métiers du Pétrole (IPAMEP) lance un appel à candidatures pour le recrutement d’un(e) Directeur(trice) des études.\nProfil recherché\n• Être titulaire d’un diplôme de niveau Bac+5 minimum en ingénierie, sciences de l’éducation, management, pédagogie ou domaine équivalent.\n• Justifier d’au moins 10 années d’expérience professionnelle, dont une expérience significative en gestion pédagogique ou en direction des études.\n• Avoir une bonne connaissance du système d’enseignement technique et professionnel.\nVos principales responsabilités \n• Piloter et coordonner les activités pédagogiques et académiques.\n• Superviser les équipes de formateurs.\n• Garantir la qualité des enseignements et le suivi des apprenants.\n• Organiser les évaluations et le suivi des résultats académiques.\n• Contribuer au développement et à l’amélioration continue de l’offre de formation.\nLieu de travail : Dakar, Sénégal\nDisponibilité : Immédiate\n Pour continuer,",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-20",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter et coordonner les activités pédagogiques et académiques.",
+    "Superviser les équipes de formateurs.",
+    "Garantir la qualité des enseignements et le suivi des apprenants.",
+    "Organiser les évaluations et le suivi des résultats académiques.",
+    "Contribuer au développement et à l’amélioration continue de l’offre de formation."
+   ],
+   "competences": [
+    "Être titulaire d’un diplôme de niveau Bac+5 minimum en ingénierie, sciences de l’éducation, management, pédagogie ou domaine équivalent.",
+    "Justifier d’au moins 10 années d’expérience professionnelle, dont une expérience significative en gestion pédagogique ou en direction des études.",
+    "Avoir une bonne connaissance du système d’enseignement technique et professionnel."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 22,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Recruteur non précisé"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "449d70026b56",
