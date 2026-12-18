@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-18T11:41:02Z",
+ "mis_a_jour": "2026-12-18T16:21:56Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 219
+   "nombre": 233
   },
   {
    "nom": "GoAfrica",
@@ -24,7 +24,7 @@
    "nom": "Africarrières",
    "site": "https://africarrieres.com/senegal/fr/emplois",
    "ok": true,
-   "nombre": 69
+   "nombre": 68
   },
   {
    "nom": "Emploi.Africa",
@@ -764,6 +764,72 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "4f2c7508d3ae",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/lateef-entreprise-dakar-stage-assistante-administrative/",
+   "titre": "Assistante Administrative",
+   "entreprise": "Lateef Entreprise",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Stage",
+   "description": "Missions principale \n Sous la supervision de la direction, la stagiaire aura pour missions : \n Assurer la gestion administrative quotidienne. \n Rédiger et classer les documents administratifs. \n Participer au suivi des opérations comptables (factures, dépenses, paiements). \n Assister dans la gestion logistique et le suivi des stocks. \n Assurer le suivi des courriers et des dossiers. \n Participer à la préparation des rapports et tableaux de suivi. \n Profil recherché \n Être titulaire d’un Bac+2 minimum en gestion, administration, comptabilité ou domaine similaire. \n Avoir de bonnes connaissances en comptabilité et en logistique. \n Maîtriser les outils Microsoft Office : Word, Excel, PowerPoint et Outlook. \n Avoir de bonnes capacités rédactionnelles et organisationnelles. \n Faire preuve de rigueur, de dynamisme, de discrétion et d’autonomie. \n Avoir un bon esprit d’équipe et le sens des responsabilités. \n Informations sur le poste \n Poste : Assistante Administrative Stagiaire \n Lieu : Diamagueune Sicap Mbao , Dakar \n Type de contrat : Stage \n Disponibilité : Immédiate \n Candidature \n Les candidates intéressées sont invitées à envoyer leur CV et lettre de motivation à : \n recrutementlateef@gmail.com \n Objet du mail : Candidature au poste d’Assistante Administrative Stagiaire \n Rejoignez une équipe dynamique et développez vos compétences professionnelles !",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "admin"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la supervision de la direction, la stagiaire aura pour missions :",
+    "Assurer la gestion administrative quotidienne.",
+    "Rédiger et classer les documents administratifs.",
+    "Participer au suivi des opérations comptables (factures, dépenses, paiements).",
+    "Assister dans la gestion logistique et le suivi des stocks.",
+    "Assurer le suivi des courriers et des dossiers."
+   ],
+   "competences": [
+    "Être titulaire d’un Bac+2 minimum en gestion, administration, comptabilité ou domaine similaire.",
+    "Avoir de bonnes connaissances en comptabilité et en logistique.",
+    "Maîtriser les outils Microsoft Office : Word, Excel, PowerPoint et Outlook.",
+    "Avoir de bonnes capacités rédactionnelles et organisationnelles.",
+    "Faire preuve de rigueur, de dynamisme, de discrétion et d’autonomie.",
+    "Avoir un bon esprit d’équipe et le sens des responsabilités."
+   ],
+   "emails": [
+    "recrutementlateef@gmail.com"
+   ],
+   "telephones": [],
+   "score": 87,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistante administrative)",
+    "Demande Pack Office, création de contenus, gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
    "exclu": null
   },
   {
@@ -4197,68 +4263,6 @@
    "exclu": null
   },
   {
-   "id": "35c29bddf543",
-   "source": "Senjob",
-   "url": "https://senjob.com/sn/jobseekers/assistante-administrative_e_165318.html",
-   "titre": "Assistante administrative",
-   "entreprise": "",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-10",
-   "contrat": "",
-   "description": "BAWERS MEDICAL TECHNOLOGIES recrute\nOffre de stage – Assistante administrative\nBAWERS MEDICAL TECHNOLOGY recherche une stagiaire motivée et organisée pour renforcer son équipe administrative.\nMissions\n• Accueillir les visiteurs et répondre aux appels ;\n• Gérer le courrier, les documents et les dossiers administratifs ;\n• Rédiger et mettre en forme des courriers et autres documents ;\n• Saisir et mettre à jour les informations dans les outils de l’entreprise ;\n• Utiliser et actualiser les données du CRM ;\n• Apporter un appui administratif à l’équipe.\nProfil recherché\n• Formation en secrétariat, bureautique ou administration ;\n• Bonne maîtrise du français, à l’écrit comme à l’oral ;\n• Maîtrise des outils bureautiques et des CRM ;\n• Sens de l’organisation, discrétion et bon relationnel ;\n• Sérieuse, ponctuelle et désireuse d’apprendre.\n Pour continuer,",
-   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2026-12-25",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Accueillir les visiteurs et répondre aux appels ;",
-    "Gérer le courrier, les documents et les dossiers administratifs ;",
-    "Rédiger et mettre en forme des courriers et autres documents ;",
-    "Saisir et mettre à jour les informations dans les outils de l’entreprise ;",
-    "Utiliser et actualiser les données du CRM ;",
-    "Apporter un appui administratif à l’équipe."
-   ],
-   "competences": [
-    "Formation en secrétariat, bureautique ou administration ;",
-    "Bonne maîtrise du français, à l’écrit comme à l’oral ;",
-    "Maîtrise des outils bureautiques et des CRM ;",
-    "Sens de l’organisation, discrétion et bon relationnel ;",
-    "Sérieuse, ponctuelle et désireuse d’apprendre.",
-    "Pour continuer,"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 75,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Intitulé dans tes recherches (assistante administrative)",
-    "Demande gestion administrative",
-    "Ouvert aux débutants",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Recruteur non précisé"
-   ],
-   "exclu": null
-  },
-  {
    "id": "794a579c3e70",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-regional-de-la-communication-digitale/",
@@ -5147,6 +5151,57 @@
    "attention": [
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "7deec142e374",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-de-communication-regionale-sahel/",
+   "titre": "Responsable de communication régionale Sahel",
+   "entreprise": "Agence Française de Développement (AFD)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Recrutement | Rejoignez les équipes de l’AFD à Dakar ! 🇸🇳 \n Vous souhaitez mettre votre créativité et votre expertise en communication au service du développement durable et de la coopération internationale ? \n L’AFD – Agence Française de Développement recrute un.e Responsable de communication régionale Sahel (H/F). \n Votre mission : piloter la stratégie de communication régionale, valoriser les projets et leurs impacts, faire vivre les partenariats et développer la visibilité des actions de l’AFD au Sahel. \n Dakar, Sénégal \n Vous disposez d’une expérience confirmée en communication, d’excellentes capacités rédactionnelles et d’une bonne connaissance des enjeux de développement. \n Voir aussi : 11 Modèles de CV professionnels gratuits à télécharger.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter afd.csod.com .",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://afd.csod.com/ux/ats/careersite/5/home/requisition/10923?c=afd&country=sn",
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, création de contenus, stratégie digitale",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -10294,7 +10349,7 @@
    "titre": "Superviseur(e) Call Center",
    "entreprise": "Sama Mbey (myAgro)",
    "lieu": "Sénégal",
-   "date": "2026-12-15",
+   "date": "2026-12-18",
    "contrat": "CDD",
    "description": "Lieu : Sénégal \n Rattachement : Call Center Operations Lead – Département Customer Engagement & CRM \n À propos de myAgro \n myAgro est une entreprise sociale agritech à but non lucratif basée en Afrique de l’Ouest. Nous avons développé un modèle d’épargne mobile qui permet aux agriculteurs d’investir leurs propres fonds dans des semences, des engrais et une formation agricole de qualité afin d’augmenter leurs récoltes et leurs revenus de 50 à 100 %. Notre North Star est d’accompagner 1 million d’agriculteurs en leur fournissant les outils dont ils ont besoin pour prospérer. Notre organisation a reçu la reconnaissance et le soutien de la Skoll Foundation, d’Echoing Green, de la Banque mondiale et de The Audacious Project de TED. Découvrez-en plus auprès de notre fondatrice et CEO ici. \n À propos du poste \n Rattaché(e) au Call Center Operations Lead, le ou la Superviseur(e) Call Center manage une équipe d’environ 15 conseillers clients qui accompagnent les agriculteurs myAgro par téléphone : inscription, paiements, service client et fidélisation. \n Vous êtes responsable de la performance de votre équipe, de la qualité des appels et de la continuité de la production. Vous participez au recrutement et à la formation des agents, puis vous les suivez au quotidien par le coaching, l’écoute d’appels et l’analyse des indicateurs. \n Vos missions \n Veiller à l’atteinte des objectifs qualitatifs et quantitatifs de votre équipe : clients payés, inscrits et finishers, note qualité. \n Vous assurer du respect des processus, des scripts et des normes qualité de myAgro. \n Assurer un rapport d’activité régulier au management, notamment lors du 1:1 hebdomadaire avec votre responsable. \n Manager et animer une équipe d’environ 15 conseillers clients : brief quotidien, revue individuelle chaqu",
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
@@ -12521,63 +12576,6 @@
    "exclu": null
   },
   {
-   "id": "34c4812f9821",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/coordinateur-qhse",
-   "titre": "Coordinateur QHSE",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-11",
-   "contrat": "CDI",
-   "description": "Fonction : SURETE, SECURITE, QUALITE & HSE/HSE \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Coordonnateur Q-HSE a pour mission de mettre en œuvre le système de management Qualité, Hygiène, Sécurité et Environnement au sein du périmètre dédié.\nIl a l'obligation de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Relayer, au sein des métiers, la politique et les objectifs Q-HSE définis par la Direction Générale \n Assurer que les processus du système de management Q-HSE définis par Africa Global Logistics sont mis en œuvre de façon efficace \n Sensibiliser et former les personnels aux méthodes et outils Q-HSE, \n Analyser les non-conformités, définir et préconiser les actions correctives / préventives et s'assurer de leur efficacité, \n Assurer le reporting mensuel des indicateurs de performances et identifier les pistes d'amélioration, \n Conseiller et apporter un appui technique aux services, prestataires et clients \n Gérer la documentation externe et assurer une veille règlementaire de concert avec la Direction juridique \n Assurer la communication interne en organisant des réunions qualité (revue processus, comité de pilotage, revue de direction, réunion interservices, Toolbox meeting, Prejob meeting, …) et au travers des tableaux d'affichage \n Mener des audits internes Q-HSE \n Rendre compte à la hiérarchie, du fonctionnement du système de Management Q-HSE des sites et de tout besoin d'amélioration \n Réaliser toute autre tâche à la demande du supérieur hiérarchique \n PROFIL:\n Être titulaire d'un Bac +3 en qualité/sécurité/environnement\n Avoir une bonne connaissance du management de la",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-03",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "1. MISSIONS:",
-    "Le Coordonnateur Q-HSE a pour mission de mettre en œuvre le système de management Qualité, Hygiène, Sécurité et Environnement au sein du périmètre dédié.",
-    "Il a l'obligation de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite.…",
-    "2. RESPONSABILITES:",
-    "Relayer, au sein des métiers, la politique et les objectifs Q-HSE définis par la Direction Générale",
-    "Assurer que les processus du système de management Q-HSE définis par Africa Global Logistics sont mis en œuvre de façon efficace"
-   ],
-   "competences": [
-    "Être titulaire d'un Bac +3 en qualité/sécurité/environnement",
-    "Avoir une bonne connaissance du management de la"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 58,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Demande aussi des compétences en hse"
-   ],
-   "exclu": null
-  },
-  {
    "id": "0373b37eafc8",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/gestionnaire-de-stocks_e_165329.html",
@@ -13227,6 +13225,63 @@
    ],
    "attention": [
     "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "34c4812f9821",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/coordinateur-qhse",
+   "titre": "Coordinateur QHSE",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-04",
+   "contrat": "CDI",
+   "description": "Fonction : SURETE, SECURITE, QUALITE & HSE/HSE \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Coordonnateur Q-HSE a pour mission de mettre en œuvre le système de management Qualité, Hygiène, Sécurité et Environnement au sein du périmètre dédié.\nIl a l'obligation de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Relayer, au sein des métiers, la politique et les objectifs Q-HSE définis par la Direction Générale \n Assurer que les processus du système de management Q-HSE définis par Africa Global Logistics sont mis en œuvre de façon efficace \n Sensibiliser et former les personnels aux méthodes et outils Q-HSE, \n Analyser les non-conformités, définir et préconiser les actions correctives / préventives et s'assurer de leur efficacité, \n Assurer le reporting mensuel des indicateurs de performances et identifier les pistes d'amélioration, \n Conseiller et apporter un appui technique aux services, prestataires et clients \n Gérer la documentation externe et assurer une veille règlementaire de concert avec la Direction juridique \n Assurer la communication interne en organisant des réunions qualité (revue processus, comité de pilotage, revue de direction, réunion interservices, Toolbox meeting, Prejob meeting, …) et au travers des tableaux d'affichage \n Mener des audits internes Q-HSE \n Rendre compte à la hiérarchie, du fonctionnement du système de Management Q-HSE des sites et de tout besoin d'amélioration \n Réaliser toute autre tâche à la demande du supérieur hiérarchique \n PROFIL:\n Être titulaire d'un Bac +3 en qualité/sécurité/environnement\n Avoir une bonne connaissance du management de la",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-03",
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "1. MISSIONS:",
+    "Le Coordonnateur Q-HSE a pour mission de mettre en œuvre le système de management Qualité, Hygiène, Sécurité et Environnement au sein du périmètre dédié.",
+    "Il a l'obligation de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite.…",
+    "2. RESPONSABILITES:",
+    "Relayer, au sein des métiers, la politique et les objectifs Q-HSE définis par la Direction Générale",
+    "Assurer que les processus du système de management Q-HSE définis par Africa Global Logistics sont mis en œuvre de façon efficace"
+   ],
+   "competences": [
+    "Être titulaire d'un Bac +3 en qualité/sécurité/environnement",
+    "Avoir une bonne connaissance du management de la"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 56,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en hse"
    ],
    "exclu": null
   },
@@ -16281,6 +16336,259 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "240c043653b2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/consultant-pour-la-realisation-dune-etude-comparative/",
+   "titre": "Consultant pour la réalisation d’une étude comparative",
+   "entreprise": "Gret",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Dans le cadre du projet VERT-GIT, en collaboration avec l’Organisation pour la Mise en Valeur du Fleuve Sénégal (OMVS), le Gret recherche un·e consultant·e pour une durée de 3 mois à partir du 1er février 2027. \n Le projet VERT-GIT, Valorisation Ecologique et Responsable du Typha – Gestion Intégrée des Territoires, est financé par l’Union européenne et mis en œuvre via une délégation de fonds à l’AFD – Agence Française de Développement. \n Dans l’objectif d’améliorer le contrôle du typha dans le bassin du fleuve Sénégal (région de Dagana et sud de la Mauritanie), le/la consultant·e sera chargé·e de : \n Réaliser une étude comparative de 4 filières de valorisation du typha (alimentation du bétail, biocombustible/biogaz, construction, biochar agricole) \n Évaluer la viabilité économique, la faisabilité technique et les impacts socio-environnementaux \n 3 mois (1er février au 30 avril 2027) \n Date limite: 17 janvier 2027 à 12h00 GMT | Budget max : 25 000 € TTC (16 398 925 FCFA TTC) \n Voir aussi : Service de rédaction de CV Professionnel.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter gret.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-17",
+   "lien_postuler": "https://gret.org/appel-doffres/une-consultance-pour-la-realisation-dune-etude-comparative-et-de-selection-de-filieres-porteuses-de-valorisation-du-typha-dans-le-bassin-du-fleuve-senegal/?_gl=1*122xill*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiArY7ZBhDqARIsAOXx0o1b75KCRJ1NYcVZk8cGDb7A_QqoscowfOeuMDL0ZNvf201hstzMpfcaAnCcEALw_wcB&gbraid=0AAAAA_T2tp0iH9yKCTkleIZz2DD1Vvm2r",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "f87675e769fb",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/24-enquetrices/",
+   "titre": "24 enquêtrices",
+   "entreprise": "Clinton Health Access Initiative (CHAI)",
+   "lieu": "Mbour, Thiès, Ziguinchor et Bignona, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Clinton Health Access Initiative (CHAI) recrute au Sénégal le personnel de terrain de l’enquête finale (Endline) du projet Women’s Voice and Local Ownership (WVLO) : 24 enquêtrices (postes réservés aux femmes, les entretiens portant sur l’expérience des femmes avec les services de santé), huit chefs d’équipe et quatre cartographes. \n La collecte se déroulera du 25 janvier au 18 février 2027 dans les districts de Mbour, Thiès, Ziguinchor et Bignona, après une formation obligatoire de cinq jours, du 18 au 22 janvier. \n Pour postuler, envoyez votre CV , une lettre de motivation et les pièces justificatives à mdsow.ic@clintonhealthaccess.org au plus tard le 4 janvier 2027 à 17 h 00 (heure de Dakar), en précisant l’intitulé du poste dans l’objet de l’e-mail.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.clintonhealthaccess.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-04",
+   "lien_postuler": "https://www.clintonhealthaccess.org/rfp/senegal-wvlo-staff/",
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "mdsow.ic@clintonhealthaccess.org"
+   ],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Mbour, Thiès, Ziguinchor et Bignona, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "d926c6d5c856",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/agent-de-nettoyage/",
+   "titre": "Agent de nettoyage",
+   "entreprise": "VIS - Volontariato Internazionale per lo Sviluppo",
+   "lieu": "Kaolack, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Départ : 01/02/2027 \nDurée : 11 mois renouvelable \nType de contrat : Prestation de service \nInterlocuteurs : Assistant Logistique \n Principales responsabilités et objectifs \n Nettoyage quotidien des bureaux (trois fois par semaine), salles de réunion, espaces communs \n Entretien du matériel et du mobilier de bureau \n Gestion des déchets selon les procédures internes \n Approvisionnement en produits d’entretien et signalement des besoins \n Ouverture et/ou fermeture du bureau selon les horaires convenus \n Compétences personnelles et aptitudes \n Expérience préalable dans un poste similaire \n Sérieux/se, ponctuel/le et discret/ète \n Capacité à travailler de manière autonome \n Conditions de travail \n Lieu de travail : Bureau de VIS à Kaolack \n Rémunération conforme à la grille salariale locale de VIS \n Procédure de candidature \n Le CV doit être déposé physiquement à l’adresse suivante : Immeuble Serigne B Mbacké, 2iem étage en face CBAO Kaolack, Sénégal – contact : +221 77 359 34 38 \n Date limite d’envoi des candidatures : 31/12/2026. \n Seuls les candidats présélectionnés, correspondant au mieux au profil recherché, seront contactés. Le processus de sélection comprendra un entretien individuel. \n Le processus de sélection est basé sur des critères non discriminatoires, les candidats sont sélectionnés sans distinction d’origine ethnique, de sexe, d’orientation politique et sexuelle, Religion, opinions personnelles. Le VIS applique une tolérance zéro à tout type de violence, d’exploitation ou de maltraitance envers les enfants, Adolescents, jeunes adultes et adultes et/ou autres comportements qui ne respectent pas la dignité humaine \nde la part de son personnel, du personnel partenaire ou d’autres membres du personnel associés à l’ONG.",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Nettoyage quotidien des bureaux (trois fois par semaine), salles de réunion, espaces communs",
+    "Entretien du matériel et du mobilier de bureau",
+    "Gestion des déchets selon les procédures internes",
+    "Approvisionnement en produits d’entretien et signalement des besoins",
+    "Ouverture et/ou fermeture du bureau selon les horaires convenus"
+   ],
+   "competences": [
+    "Expérience préalable dans un poste similaire",
+    "Sérieux/se, ponctuel/le et discret/ète",
+    "Capacité à travailler de manière autonome"
+   ],
+   "emails": [],
+   "telephones": [
+    "773593438"
+   ],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Kaolack, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "5ce757b0ed12",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/deux-2-ingenieurs-des-travaux-statistiques-its/",
+   "titre": "Deux (2) Ingénieurs des travaux statistiques (ITS)",
+   "entreprise": "ANSD",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Contexte \n Le Gouvernement de la République du Sénégal a reçu un financement de la Banque africaine de Développement (BAD), en vue de contribuer à la couverture des coûts du projet de changement d’année de base des comptes nationaux du Sénégal (REBASING). Une partie de ces fonds sera utilisée pour effectuer des paiements au titre des contrats de sept (7) Ingénieurs statisticiens-économistes (ISE) junior, trois (3) Ingénieurs statisticiens-économistes (ISE) senior et deux (2) Ingénieurs des Travaux statistiques (ITS) pour renforcer l’équipe de l’ANSD chargée de l’élaboration des comptes nationaux. \n Services prévus \n Les services prévus au titre de ce contrat comprennent les travaux sur le changement d’année de base des comptes nationaux et les travaux connexes. \n Les experts recrutés seront notamment chargés de : \n Collecter et traiter les sources de données identifiées pour l’élaboration des comptes courants selon la base 2021 ; \n Réaliser les équilibres ressources-emplois des produits et les comptes de branche qui leur seront confiés ; \n Participer aux travaux de synthèse des comptes nationaux des années courantes selon l’année de base 2021 et de rédaction de notes d’analyse sur les comptes nationaux ; \n Participer aux travaux de rétropolation des comptes nationaux ; \n Participer aux travaux d’alignement et de réalisation des comptes nationaux trimestriels et régionaux selon l’année de base 2021 ; \n Participer aux travaux de mise en place d’un outil d’évaluation d’impacts économiques ; \n Participer aux travaux de réalisation de comptes satellites ; \n Contribuer à la réalisation des autres activités de la Division de la Comptabilité nationale. \n Qualifications et profils recherchés \n L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "Ouvert aux débutants",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
+  },
+  {
+   "id": "f7dcfca4786c",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sept-7-ingenieurs-statisticiens-economistes-ise-junior/",
+   "titre": "Sept (7) Ingénieurs statisticiens-économistes (ISE) junior",
+   "entreprise": "ANSD",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Contexte \n Le Gouvernement de la République du Sénégal a reçu un financement de la Banque africaine de Développement (BAD), en vue de contribuer à la couverture des coûts du projet de changement d’année de base des comptes nationaux du Sénégal (REBASING). Une partie de ces fonds sera utilisée pour effectuer des paiements au titre des contrats de sept (7) Ingénieurs statisticiens-économistes (ISE) junior, trois (3) Ingénieurs statisticiens-économistes (ISE) senior et deux (2) Ingénieurs des Travaux statistiques (ITS) pour renforcer l’équipe de l’ANSD chargée de l’élaboration des comptes nationaux. \n Services prévus \n Les services prévus au titre de ce contrat comprennent les travaux sur le changement d’année de base des comptes nationaux et les travaux connexes. \n Les experts recrutés seront notamment chargés de : \n Collecter et traiter les sources de données identifiées pour l’élaboration des comptes courants selon la base 2021 ; \n Réaliser les équilibres ressources-emplois des produits et les comptes de branche qui leur seront confiés ; \n Participer aux travaux de synthèse des comptes nationaux des années courantes selon l’année de base 2021 et de rédaction de notes d’analyse sur les comptes nationaux ; \n Participer aux travaux de rétropolation des comptes nationaux ; \n Participer aux travaux d’alignement et de réalisation des comptes nationaux trimestriels et régionaux selon l’année de base 2021 ; \n Participer aux travaux de mise en place d’un outil d’évaluation d’impacts économiques ; \n Participer aux travaux de réalisation de comptes satellites ; \n Contribuer à la réalisation des autres activités de la Division de la Comptabilité nationale. \n Qualifications et profils recherchés \n L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "Ouvert aux débutants",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
+  },
+  {
    "id": "6dec99da3e25",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-nestle-senegal-deleguee-medicale-departement-nutrition-dakar-session-2026/",
@@ -16650,6 +16958,59 @@
    "exclu": null
   },
   {
+   "id": "48a8dbb01dbe",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-stage-ingenieur-deploiement-b-to-b-fttx/",
+   "titre": "Ingénieur Déploiement B to B FTTX",
+   "entreprise": "Alten Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Stage",
+   "description": "Description de l’entreprise \n Implantée à Dakar, ALTEN Sénégal est la filiale du groupe ALTEN, leader mondial de l’ingénierie et du conseil en technologies. Elle joue aujourd’hui un rôle clé dans l’accompagnement du développement professionnel des ingénieurs en Afrique de l’Ouest, et accompagne la stratégie de développement de ses clients dans les domaines de l’innovation et des systèmes d’information technologiques. \n Notre mission : répondre aux ambitions technologiques de nos clients — grands donneurs d’ordre internationaux — dans les secteurs de l’automobile, du ferroviaire, de l’IT, des télécommunications et des médias. \n Rejoindre ALTEN Sénégal, c’est intégrer un écosystème d’excellence et bénéficier : \n • D’un parcours de carrière personnalisé et évolutif \n • D’une politique ambitieuse de développement des compétences \n • D’un environnement de travail stimulant, collaboratif et porteur de sens \n Description du poste \n Vous serez amené à : \n Coordonner des projets de déploiement de lien FTTX \n Coordonner les équipes intervenantes internes (MER Voix) et externes (clients,équipes techniques, commerciaux et opérateurs externes) \n Gestion des portabilités (planification et suivi des déclenchements) \n Respecter les engagements en termes de qualité, de délais, de coûts et de méthodologies de gestion de projet \n Piloter l’équipe de Mise en Réseaux Voix \n Réaliser des reportings, communiquer régulièrement de l’état d’avancement du projet de déploiement aux clients, commerciaux et acteurs en internes \n S’assurer des bons échanges entre les différents acteurs (Clients – MER Voix – STC – Commerce) \n Suivre au quotidien les commandes workflow et hors workflows planifiées \n Identifier, analyser, et suivre des incidents commandes suite aux échecs \n Suivre les escalades rejets c",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter smrtr.io .",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "lien_postuler": "https://smrtr.io/DdJBS",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Vous serez amené à :",
+    "Coordonner des projets de déploiement de lien FTTX",
+    "Coordonner les équipes intervenantes internes (MER Voix) et externes (clients,équipes techniques, commerciaux et opérateurs externes)",
+    "Gestion des portabilités (planification et suivi des déclenchements)",
+    "Respecter les engagements en termes de qualité, de délais, de coûts et de méthodologies de gestion de projet",
+    "Piloter l’équipe de Mise en Réseaux Voix"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, gestion de projet",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
+  },
+  {
    "id": "60be01b60256",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-patisserie/",
@@ -16898,59 +17259,6 @@
     "Hors de Dakar (Thiès, Sénégal)"
    ],
    "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
-   "id": "48a8dbb01dbe",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/alten-senegal-dakar-senegal-stage-ingenieur-deploiement-b-to-b-fttx/",
-   "titre": "Ingénieur Déploiement B to B FTTX",
-   "entreprise": "Alten Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-14",
-   "contrat": "Stage",
-   "description": "Description de l’entreprise \n Implantée à Dakar, ALTEN Sénégal est la filiale du groupe ALTEN, leader mondial de l’ingénierie et du conseil en technologies. Elle joue aujourd’hui un rôle clé dans l’accompagnement du développement professionnel des ingénieurs en Afrique de l’Ouest, et accompagne la stratégie de développement de ses clients dans les domaines de l’innovation et des systèmes d’information technologiques. \n Notre mission : répondre aux ambitions technologiques de nos clients — grands donneurs d’ordre internationaux — dans les secteurs de l’automobile, du ferroviaire, de l’IT, des télécommunications et des médias. \n Rejoindre ALTEN Sénégal, c’est intégrer un écosystème d’excellence et bénéficier : \n • D’un parcours de carrière personnalisé et évolutif \n • D’une politique ambitieuse de développement des compétences \n • D’un environnement de travail stimulant, collaboratif et porteur de sens \n Description du poste \n Vous serez amené à : \n Coordonner des projets de déploiement de lien FTTX \n Coordonner les équipes intervenantes internes (MER Voix) et externes (clients,équipes techniques, commerciaux et opérateurs externes) \n Gestion des portabilités (planification et suivi des déclenchements) \n Respecter les engagements en termes de qualité, de délais, de coûts et de méthodologies de gestion de projet \n Piloter l’équipe de Mise en Réseaux Voix \n Réaliser des reportings, communiquer régulièrement de l’état d’avancement du projet de déploiement aux clients, commerciaux et acteurs en internes \n S’assurer des bons échanges entre les différents acteurs (Clients – MER Voix – STC – Commerce) \n Suivre au quotidien les commandes workflow et hors workflows planifiées \n Identifier, analyser, et suivre des incidents commandes suite aux échecs \n Suivre les escalades rejets c",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter smrtr.io .",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-14",
-   "lien_postuler": "https://smrtr.io/DdJBS",
-   "domaines": [],
-   "stage": true,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Stage",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Vous serez amené à :",
-    "Coordonner des projets de déploiement de lien FTTX",
-    "Coordonner les équipes intervenantes internes (MER Voix) et externes (clients,équipes techniques, commerciaux et opérateurs externes)",
-    "Gestion des portabilités (planification et suivi des déclenchements)",
-    "Respecter les engagements en termes de qualité, de délais, de coûts et de méthodologies de gestion de projet",
-    "Piloter l’équipe de Mise en Réseaux Voix"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 47,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande Pack Office, gestion de projet",
-    "Ouvert aux débutants",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Stage : rémunération non précisée"
-   ],
-   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "1198b5f055da",
@@ -17518,102 +17826,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (tresorier)"
-  },
-  {
-   "id": "5ce757b0ed12",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/deux-2-ingenieurs-des-travaux-statistiques-its/",
-   "titre": "Deux (2) Ingénieurs des travaux statistiques (ITS)",
-   "entreprise": "ANSD",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-09",
-   "contrat": "CDD",
-   "description": "Contexte \n Le Gouvernement de la République du Sénégal a reçu un financement de la Banque africaine de Développement (BAD), en vue de contribuer à la couverture des coûts du projet de changement d’année de base des comptes nationaux du Sénégal (REBASING). Une partie de ces fonds sera utilisée pour effectuer des paiements au titre des contrats de sept (7) Ingénieurs statisticiens-économistes (ISE) junior, trois (3) Ingénieurs statisticiens-économistes (ISE) senior et deux (2) Ingénieurs des Travaux statistiques (ITS) pour renforcer l’équipe de l’ANSD chargée de l’élaboration des comptes nationaux. \n Services prévus \n Les services prévus au titre de ce contrat comprennent les travaux sur le changement d’année de base des comptes nationaux et les travaux connexes. \n Les experts recrutés seront notamment chargés de : \n Collecter et traiter les sources de données identifiées pour l’élaboration des comptes courants selon la base 2021 ; \n Réaliser les équilibres ressources-emplois des produits et les comptes de branche qui leur seront confiés ; \n Participer aux travaux de synthèse des comptes nationaux des années courantes selon l’année de base 2021 et de rédaction de notes d’analyse sur les comptes nationaux ; \n Participer aux travaux de rétropolation des comptes nationaux ; \n Participer aux travaux d’alignement et de réalisation des comptes nationaux trimestriels et régionaux selon l’année de base 2021 ; \n Participer aux travaux de mise en place d’un outil d’évaluation d’impacts économiques ; \n Participer aux travaux de réalisation de comptes satellites ; \n Contribuer à la réalisation des autres activités de la Division de la Comptabilité nationale. \n Qualifications et profils recherchés \n L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant",
-   "postuler": "",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-09",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 46,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande création de contenus",
-    "Ouvert aux débutants",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (ingenieur)"
-  },
-  {
-   "id": "f7dcfca4786c",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/sept-7-ingenieurs-statisticiens-economistes-ise-junior/",
-   "titre": "Sept (7) Ingénieurs statisticiens-économistes (ISE) junior",
-   "entreprise": "ANSD",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-09",
-   "contrat": "CDD",
-   "description": "Contexte \n Le Gouvernement de la République du Sénégal a reçu un financement de la Banque africaine de Développement (BAD), en vue de contribuer à la couverture des coûts du projet de changement d’année de base des comptes nationaux du Sénégal (REBASING). Une partie de ces fonds sera utilisée pour effectuer des paiements au titre des contrats de sept (7) Ingénieurs statisticiens-économistes (ISE) junior, trois (3) Ingénieurs statisticiens-économistes (ISE) senior et deux (2) Ingénieurs des Travaux statistiques (ITS) pour renforcer l’équipe de l’ANSD chargée de l’élaboration des comptes nationaux. \n Services prévus \n Les services prévus au titre de ce contrat comprennent les travaux sur le changement d’année de base des comptes nationaux et les travaux connexes. \n Les experts recrutés seront notamment chargés de : \n Collecter et traiter les sources de données identifiées pour l’élaboration des comptes courants selon la base 2021 ; \n Réaliser les équilibres ressources-emplois des produits et les comptes de branche qui leur seront confiés ; \n Participer aux travaux de synthèse des comptes nationaux des années courantes selon l’année de base 2021 et de rédaction de notes d’analyse sur les comptes nationaux ; \n Participer aux travaux de rétropolation des comptes nationaux ; \n Participer aux travaux d’alignement et de réalisation des comptes nationaux trimestriels et régionaux selon l’année de base 2021 ; \n Participer aux travaux de mise en place d’un outil d’évaluation d’impacts économiques ; \n Participer aux travaux de réalisation de comptes satellites ; \n Contribuer à la réalisation des autres activités de la Division de la Comptabilité nationale. \n Qualifications et profils recherchés \n L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant",
-   "postuler": "",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-09",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 46,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande création de contenus",
-    "Ouvert aux débutants",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "825820b36f25",
@@ -18411,6 +18623,61 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "3f283887348b",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/netsysteme-informatique-cite-keur-gorgui-en-face-ecole-sacre-coeur-cdd-cdi-prestation-de-services-recrutement-urgent-5-techniciens-experimentes-en-fibre-optique-ftth/",
+   "titre": "(05) Techniciens spécialisés en fibre optique FTTH",
+   "entreprise": "Netsysteme Informatique",
+   "lieu": "Cité keur Gorgui en face ecole sacré coeur",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Netsysteme informatique & télécommunication lance un recrutement urgent de cinq (05) techniciens spécialisés en fibre optique FTTH pour renforcer ses équipes techniques. \n Lieux d’affectation : Thiès, Mbour. \n Profil strictement recherché \n Nous recherchons exclusivement des techniciens ayant déjà une expérience professionnelle pratique dans le secteur de la fibre optique, particulièrement dans le déploiement et les installations FTTH. \n Une expérience préalable sur des projets FTTH est obligatoire. \n Compétences attendues \n Déploiement et installation des réseaux FTTH ; \n Tirage et pose de câbles fibre optique ; \n Raccordement et soudure de fibres optiques ; \n Réalisation des branchements et installations clients ; \n Maîtrise des boîtiers, PBO, PTO et points de branchement ; \n Tests et mesures de fibre optique (OTDR, photomètre, etc.) ; \n Maintenance et dépannage des installations FTTH. \n Important – conditions de candidature \n Cette offre s’adresse exclusivement aux personnes ayant déjà travaillé dans le domaine de la fibre optique et disposant d’une expérience professionnelle pratique sur le terrain. \n Les candidatures de personnes sans expérience pratique dans le secteur de la fibre optique ne seront pas prises en compte. \n Candidature \n Envoyez votre CV ou contactez-nous : fibre@netsys-info.com \n Téléphones : 77 541 62 12 / 77 646 00 49",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nous recherchons exclusivement des techniciens ayant déjà une expérience professionnelle pratique dans le secteur de la fibre optique, particulièrement dans le déploiement et le…",
+    "Une expérience préalable sur des projets FTTH est obligatoire.",
+    "Déploiement et installation des réseaux FTTH ;",
+    "Tirage et pose de câbles fibre optique ;",
+    "Raccordement et soudure de fibres optiques ;",
+    "Réalisation des branchements et installations clients ;"
+   ],
+   "emails": [
+    "fibre@netsys-info.com"
+   ],
+   "telephones": [
+    "775416212",
+    "776460049"
+   ],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "Ouvert aux débutants",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "27b42648b777",
@@ -19705,6 +19972,166 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "7dd162093dab",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/2-juristes-stagiaires-en-droit-des-affaires/",
+   "titre": "2 juristes stagiaires en droit des affaires",
+   "entreprise": "SOJUFISC",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Stage",
+   "description": "Le cabinet recrute quatre stagiaires ! \n Nous recherchons : \n 2 fiscalistes stagiaires \n2 juristes stagiaires en droit des affaires \n Profil recherché \n Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent \n Rigueur, esprit d’analyse et qualité rédactionnelle \n Curiosité intellectuelle et goût du travail en équipe \n Bonne maîtrise des outils bureautiques \n Processus de sélection \n Les candidats présélectionnés seront conviés au cabinet pour passer des tests. \n Comment postuler ? \n Envoyez votre CV et une lettre de motivation à sojufisc@sojufisc.sn , \nen précisant en objet « Stage – Fiscaliste » ou « Stage – Juriste », au plus tard le 31 décembre 2026.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent",
+    "Rigueur, esprit d’analyse et qualité rédactionnelle",
+    "Curiosité intellectuelle et goût du travail en équipe",
+    "Bonne maîtrise des outils bureautiques",
+    "Processus de sélection",
+    "Les candidats présélectionnés seront conviés au cabinet pour passer des tests."
+   ],
+   "emails": [
+    "sojufisc@sojufisc.sn"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": "Métier technique hors de ton profil (juriste)"
+  },
+  {
+   "id": "0ef51b8821a2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/2-fiscalistes-stagiaires/",
+   "titre": "2 fiscalistes stagiaires",
+   "entreprise": "SOJUFISC",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Stage",
+   "description": "Le cabinet recrute quatre stagiaires ! \n Nous recherchons : \n 2 fiscalistes stagiaires \n2 juristes stagiaires en droit des affaires \n Profil recherché \n Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent \n Rigueur, esprit d’analyse et qualité rédactionnelle \n Curiosité intellectuelle et goût du travail en équipe \n Bonne maîtrise des outils bureautiques \n Processus de sélection \n Les candidats présélectionnés seront conviés au cabinet pour passer des tests. \n Comment postuler ? \n Envoyez votre CV et une lettre de motivation à sojufisc@sojufisc.sn , \nen précisant en objet « Stage – Fiscaliste » ou « Stage – Juriste », au plus tard le 31 décembre 2026.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent",
+    "Rigueur, esprit d’analyse et qualité rédactionnelle",
+    "Curiosité intellectuelle et goût du travail en équipe",
+    "Bonne maîtrise des outils bureautiques",
+    "Processus de sélection",
+    "Les candidats présélectionnés seront conviés au cabinet pour passer des tests."
+   ],
+   "emails": [
+    "sojufisc@sojufisc.sn"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": "Métier technique hors de ton profil (fiscaliste)"
+  },
+  {
+   "id": "6a5b762c2e5c",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-comptable-3/",
+   "titre": "Stagiaire comptable",
+   "entreprise": "Everllence Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Stage",
+   "description": "À propos de nous \n Everllence, anciennement connue sous le nom de MAN Energy Solutions, est un fournisseur de premier plan de solutions de propulsion, de décarbonation et d’efficacité énergétique destinées au transport maritime, au secteur de l’énergie et à l’industrie. \n Fidèle à sa devise « Moving big things to zero » (Faire avancer les grandes industries vers zéro émission), l’entreprise accompagne les secteurs clés de l’économie mondiale dans la réduction des émissions difficiles à éliminer. \n Ses technologies contribuent de manière mesurable à la réussite de la transition énergétique mondiale. \n Basée en Allemagne, Everllence emploie environ 15 000 personnes réparties sur plus de 140 sites à travers le monde. \n Votre nouveau rôle \n Le/la stagiaire participera à la préparation des rapprochements de comptes, à la tenue des grands livres comptables, au suivi des clôtures périodiques et à l’élaboration des rapports financiers mensuels. Il/elle apportera également son soutien aux activités d’audit. \n Nous recherchons un(e) étudiant(e) ou jeune diplômé(e) très motivé(e), organisé(e) et soucieux(se) de l’amélioration continue, capable de dépasser les attentes. \n Vos principales responsabilités \n Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frais, grand livre, etc.). \n Participer à la préparation des dossiers de paiements internationaux. \n Enregistrer les opérations comptables sous supervision. \n Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie). \n Participer au calcul des impôts et à la préparation des déclarations fiscales. \n Veiller au ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frai…",
+    "Participer à la préparation des dossiers de paiements internationaux.",
+    "Enregistrer les opérations comptables sous supervision.",
+    "Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie).",
+    "Participer au calcul des impôts et à la préparation des déclarations fiscales.",
+    "Veiller au"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "6593e0ce9237",
@@ -21654,58 +22081,6 @@
    "exclu": null
   },
   {
-   "id": "6a5b762c2e5c",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-comptable-3/",
-   "titre": "Stagiaire comptable",
-   "entreprise": "Everllence Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-08",
-   "contrat": "Stage",
-   "description": "À propos de nous \n Everllence, anciennement connue sous le nom de MAN Energy Solutions, est un fournisseur de premier plan de solutions de propulsion, de décarbonation et d’efficacité énergétique destinées au transport maritime, au secteur de l’énergie et à l’industrie. \n Fidèle à sa devise « Moving big things to zero » (Faire avancer les grandes industries vers zéro émission), l’entreprise accompagne les secteurs clés de l’économie mondiale dans la réduction des émissions difficiles à éliminer. \n Ses technologies contribuent de manière mesurable à la réussite de la transition énergétique mondiale. \n Basée en Allemagne, Everllence emploie environ 15 000 personnes réparties sur plus de 140 sites à travers le monde. \n Votre nouveau rôle \n Le/la stagiaire participera à la préparation des rapprochements de comptes, à la tenue des grands livres comptables, au suivi des clôtures périodiques et à l’élaboration des rapports financiers mensuels. Il/elle apportera également son soutien aux activités d’audit. \n Nous recherchons un(e) étudiant(e) ou jeune diplômé(e) très motivé(e), organisé(e) et soucieux(se) de l’amélioration continue, capable de dépasser les attentes. \n Vos principales responsabilités \n Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frais, grand livre, etc.). \n Participer à la préparation des dossiers de paiements internationaux. \n Enregistrer les opérations comptables sous supervision. \n Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie). \n Participer au calcul des impôts et à la préparation des déclarations fiscales. \n Veiller au ",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": true,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Stage",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frai…",
-    "Participer à la préparation des dossiers de paiements internationaux.",
-    "Enregistrer les opérations comptables sous supervision.",
-    "Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie).",
-    "Participer au calcul des impôts et à la préparation des déclarations fiscales.",
-    "Veiller au"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 42,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "Ouvert aux débutants",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Stage : rémunération non précisée"
-   ],
-   "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
    "id": "b1482b43e617",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/referent-thematique-pays-education/",
@@ -22525,6 +22900,54 @@
    ],
    "attention": [
     "Hors de Dakar (Mbour, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "d24fe30a5794",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/08-chefs-dequipe/",
+   "titre": "(08) Chefs d’équipe",
+   "entreprise": "Clinton Health Access Initiative (CHAI)",
+   "lieu": "Mbour, Thiès, Ziguinchor et Bignona, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Clinton Health Access Initiative (CHAI) recrute au Sénégal le personnel de terrain de l’enquête finale (Endline) du projet Women’s Voice and Local Ownership (WVLO) : 24 enquêtrices (postes réservés aux femmes, les entretiens portant sur l’expérience des femmes avec les services de santé), huit chefs d’équipe et quatre cartographes. \n La collecte se déroulera du 25 janvier au 18 février 2027 dans les districts de Mbour, Thiès, Ziguinchor et Bignona, après une formation obligatoire de cinq jours, du 18 au 22 janvier. \n Pour postuler, envoyez votre CV , une lettre de motivation et les pièces justificatives à mdsow.ic@clintonhealthaccess.org au plus tard le 4 janvier 2027 à 17 h 00 (heure de Dakar), en précisant l’intitulé du poste dans l’objet de l’e-mail.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.clintonhealthaccess.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-04",
+   "lien_postuler": "https://www.clintonhealthaccess.org/rfp/senegal-wvlo-staff/",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "mdsow.ic@clintonhealthaccess.org"
+   ],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Mbour, Thiès, Ziguinchor et Bignona, Sénégal)"
    ],
    "exclu": null
   },
@@ -24689,61 +25112,13 @@
    "exclu": null
   },
   {
-   "id": "9f0c9bc70907",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/economiste-pays/",
-   "titre": "Economiste Pays",
-   "entreprise": "Banque islamique de développement (BID)",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "CDD",
-   "description": "Identifiant de la demande : 5974 \n Présentation du poste \n Unité opérationnelle : Complexe des opérations \n Département : Pôle régional de Dakar \n Pays : Sénégal \n Lieu d’affectation : Dakar, Sénégal \n Grade : P4 \n Type de contrat : Contrat à durée déterminée \n Date limite de candidature : 31 décembre 2026 \n Objectif du poste \n L’Économiste pays (CE) est un membre clé de l’équipe du Pôle régional chargé de garantir la réussite de l’engagement de la Banque auprès du pays membre. \n Il assure la direction technique du processus d’élaboration de la Stratégie de partenariat avec le pays membre (MCPS) et du Cadre d’engagement pays (CEF). Il apporte également l’appui et la coordination nécessaires afin de garantir la qualité des processus d’élaboration de ces deux documents et des documents qui en découlent. Cela implique notamment de coordonner et d’affiner les contributions de l’ensemble des parties prenantes internes et externes. \n Il fournit un appui technique à toutes les interventions stratégiques, opérationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiels sur le portefeuille existant de la Banque islamique de développement (BID). \n En outre, il examine régulièrement les nouvelles politiques, stratégies et plans nationaux de développement des pays membres afin d’orienter la programmation du Pôle régional en fonction des secteurs prioritaires et des domaines d’intervention définis par ces pays. \n Il joue également le rôle de centre de connaissances et de ressources pour le Groupe de la BID dans le domaine des solutions économiques et de développement. À ce titre, il fournit une vue d’ensemble des données macroéconomiques à l’échelle nationale, des tendances ",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.isdb.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2026-12-31",
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://careers.isdb.org/job/Country-Economist/1379466055/",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": true,
-    "ouvert": false,
-    "extrait": "rationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiel"
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 38,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Condition de nationalité à vérifier"
-   ],
-   "exclu": "Métier technique hors de ton profil (economiste)"
-  },
-  {
    "id": "104c6ceb2c70",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/mmbc-dakar-cdi-directeur-dhotel/",
    "titre": "Directeur d’Hotel",
    "entreprise": "MMBC",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "contrat": "CDI",
    "description": "Dans le cadre de l’ouverture prochaine d’un hôtel 4 étoiles situé au cœur de Dakar, nous recherchons un Directeur d’Hôtel expérimenté pour assurer le lancement, la gestion et le développement de l’établissement. \n Principales missions \n Piloter la préouverture et la mise en exploitation de l’hôtel. \n Superviser l’ensemble des services hôteliers, d’hébergement et de restauration (F&B). \n Recruter, former et encadrer les équipes. \n Assurer la gestion opérationnelle, commerciale et financière de l’établissement. \n Optimiser les revenus, maîtriser les coûts et garantir la rentabilité. \n Garantir la qualité des prestations et la satisfaction de la clientèle. \n Profil recherché \n Formation supérieure en management hôtelier ou équivalent. \n Minimum 5 ans d’expérience dans des fonctions de management hôtelier, idéalement au sein d’ établissements 4 ou 5 étoiles. \n Expérience confirmée en hébergement et en restauration (F&B). \n Solides compétences en gestion financière, commerciale et humaine. \n Leadership, rigueur, autonomie et sens du service. \n Maîtrise du français et de l’anglais. \n Une expérience en ouverture d’hôtel serait un atout majeur. \n Rémunération attractive selon profil et expérience. \n Les candidats intéressés sont invités à transmettre leur CV, leurs références professionnelles et leurs prétentions salariales, en précisant en objet : « Directeur d’Hôtel ». \n Merci d’envoyer CV et référence à: \n jobs@mmbc-sn.com \n avec Objet: DH-2026-01",
    "postuler": "Formulaire de candidature directement sur la page de l'offre.",
@@ -24798,6 +25173,54 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "9f0c9bc70907",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/economiste-pays/",
+   "titre": "Economiste Pays",
+   "entreprise": "Banque islamique de développement (BID)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-17",
+   "contrat": "CDD",
+   "description": "Identifiant de la demande : 5974 \n Présentation du poste \n Unité opérationnelle : Complexe des opérations \n Département : Pôle régional de Dakar \n Pays : Sénégal \n Lieu d’affectation : Dakar, Sénégal \n Grade : P4 \n Type de contrat : Contrat à durée déterminée \n Date limite de candidature : 31 décembre 2026 \n Objectif du poste \n L’Économiste pays (CE) est un membre clé de l’équipe du Pôle régional chargé de garantir la réussite de l’engagement de la Banque auprès du pays membre. \n Il assure la direction technique du processus d’élaboration de la Stratégie de partenariat avec le pays membre (MCPS) et du Cadre d’engagement pays (CEF). Il apporte également l’appui et la coordination nécessaires afin de garantir la qualité des processus d’élaboration de ces deux documents et des documents qui en découlent. Cela implique notamment de coordonner et d’affiner les contributions de l’ensemble des parties prenantes internes et externes. \n Il fournit un appui technique à toutes les interventions stratégiques, opérationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiels sur le portefeuille existant de la Banque islamique de développement (BID). \n En outre, il examine régulièrement les nouvelles politiques, stratégies et plans nationaux de développement des pays membres afin d’orienter la programmation du Pôle régional en fonction des secteurs prioritaires et des domaines d’intervention définis par ces pays. \n Il joue également le rôle de centre de connaissances et de ressources pour le Groupe de la BID dans le domaine des solutions économiques et de développement. À ce titre, il fournit une vue d’ensemble des données macroéconomiques à l’échelle nationale, des tendances ",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.isdb.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.isdb.org/job/Country-Economist/1379466055/",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "rationnelles et programmatiques du Pôle régional auprès des pays membres, notamment en examinant et en cartographiant les impacts macroéconomiques et sectoriels potentiel"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (economiste)"
   },
   {
    "id": "4d63adee4c7a",
@@ -27101,6 +27524,58 @@
    "exclu": null
   },
   {
+   "id": "b51ba5faa68f",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-equipop-chargee-de-plaidoyer-afrique-de-louest-dakar-session-2027/",
+   "titre": "Chargé(e) de Plaidoyer Afrique de l’Ouest",
+   "entreprise": "Equipop",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "L’association féministe de solidarité internationale Equipop recrute un(e) Chargé(e) de plaidoyer Afrique de l’Ouest (H/F) sous contrat à durée déterminée (CDD) d’un an, préférablement basé(e) à Dakar . \n Ce poste s’adresse à un(e) professionnel(le) engagé(e), titulaire d’un Bac+5 en sciences politiques ou sciences sociales, disposant d’au moins 2 ans d’expérience dans l’égalité femmes-hommes, la santé et le développement international, et désireux/se d’agir pour le respect des droits sexuels et reproductifs en Afrique de l’Ouest. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Equipop (Association féministe de solidarité internationale) \n Intitulé du poste : Chargé(e) de plaidoyer Afrique de l’Ouest (H/F) \n Type de contrat : Contrat à Durée Déterminée (CDD) de 01 an \n Lieu d’affectation : Préférablement basé(e) à Dakar (Sénégal) avec déplacements occasionnels (nationaux, régionaux et internationaux) \n Rattachement hiérarchique : Responsable du pôle plaidoyer \n Secteur d’activité : ONG Internationale / Droits des Femmes & Égalité de Genre / Santé et Droits Sexuels et Reproductifs (DSSR) / Plaidoyer \n Missions principales : \n Contribuer à la production de connaissances de l’écosystème féministe en Afrique de l’Ouest (positionnements collectifs, notes stratégiques). \n S’impliquer dans la mise en œuvre de la stratégie de plaidoyer régionale et l’accompagnement des partenaires de première ligne. \n Participer aux espaces de plaidoyer régionaux/internationaux et accroître la visibilité d’Equipop. \n Profil recherché : \n Formation : Diplôme supérieur de niveau Bac+5 (Sciences politiques, Développement/Coopération, Sciences sociales ou domaine proche). \n Expérience : Au moins 02 ans d’expérience dans l’égalité femmes-hommes, la santé et le développement international",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "ployeur : Equipop (Association féministe de solidarité internationale)   Intitulé du poste : Chargé(e) de plaidoyer Afrique de l’Ouest (H/F)   Type de contrat : Contrat à"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Contribuer à la production de connaissances de l’écosystème féministe en Afrique de l’Ouest (positionnements collectifs, notes stratégiques).",
+    "S’impliquer dans la mise en œuvre de la stratégie de plaidoyer régionale et l’accompagnement des partenaires de première ligne.",
+    "Participer aux espaces de plaidoyer régionaux/internationaux et accroître la visibilité d’Equipop."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur de niveau Bac+5 (Sciences politiques, Développement/Coopération, Sciences sociales ou domaine proche).",
+    "Expérience : Au moins 02 ans d’expérience dans l’égalité femmes-hommes, la santé et le développement international"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
    "id": "c3c7a4de65a0",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/appel-a-candidatures-gret-omvs-consultante-etude-faisabilite-valorisation-du-typha-projet-vert-git-session-2027/",
@@ -28261,6 +28736,108 @@
    "exclu": null
   },
   {
+   "id": "26b2ce1fbeb7",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-netsysteme-informatique-02-techniciens-seniors-en-electricite-dakar-session-2026/",
+   "titre": "02 Techniciens Seniors en Électricité",
+   "entreprise": "Netsysteme Informatique",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "La société Netsysteme Informatique lance un recrutement pour deux (02) Techniciens Seniors en Électricité (H/F) afin de renforcer ses équipes techniques d’intervention à Dakar et sur le terrain. \n Ce poste s’adresse exclusivement à des professionnels qualifiés, expérimentés et immédiatement opérationnels , justifiant d’une solide expérience pratique sur le terrain en installations électriques (courant fort et courant faible), câblage, vidéosurveillance et équipements de sécurité. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Netsysteme Informatique \n Intitulé du poste : Techniciens Seniors en Électricité (H/F) \n Nombre de postes : 02 postes \n Lieu d’affectation : Dakar (Sénégal) avec déplacements possibles sur les différents sites d’intervention. \n Type de contrat : CDD avec possibilité d’évolution vers un CDI selon les performances et le professionnalisme. \n Conditions de travail : Temps plein, matériel et équipements de travail mis à disposition par l’entreprise. \n Disponibilité : Immédiate ou à convenir. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Secteur d’activité : Électricité Générale / Courant Fort & Courant Faible / Vidéosurveillance IP / Sécurité Électronique / Infrastructures \n Missions principales : \n Poser, câbler et raccorder l’ensemble des équipements électriques sur les sites d’intervention. \n Réaliser le câblage et les raccordements électriques (courant fort et courant faible). \n Installer et paramétrer les systèmes de vidéosurveillance et les équipements de sécurité. \n Diagnostiquer, rechercher et résoudre rapidement les pannes et dysfonctionnements électriques. \n Profil recherché : \n Expérience : Technicien qualifié avec une solide expérience pratique et avérée sur le terrain (les candidatures de débutan",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Poser, câbler et raccorder l’ensemble des équipements électriques sur les sites d’intervention.",
+    "Réaliser le câblage et les raccordements électriques (courant fort et courant faible).",
+    "Installer et paramétrer les systèmes de vidéosurveillance et les équipements de sécurité.",
+    "Diagnostiquer, rechercher et résoudre rapidement les pannes et dysfonctionnements électriques."
+   ],
+   "competences": [
+    "Expérience : Technicien qualifié avec une solide expérience pratique et avérée sur le terrain (les candidatures de débutan"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande montage vidéo",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "9abf439478ff",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-netsysteme-informatique-02-techniciens-seniors-en-reseaux-informatiques-dakar-session-2026/",
+   "titre": "02 Techniciens Seniors en Réseaux Informatiques",
+   "entreprise": "Netsysteme Informatique",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "La société Netsysteme Informatique recrute deux (02) Techniciens Seniors en Réseaux Informatiques (H/F) pour renforcer ses équipes techniques d’intervention à Dakar et sur le terrain. \n Ce recrutement s’adresse exclusivement à des professionnels qualifiés et immédiatement opérationnels , justifiant d’une solide expérience pratique sur le terrain en installation réseau, vidéosurveillance IP, câblage structuré, fibre optique et contrôle d’accès. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Netsysteme Informatique \n Intitulé du poste : Techniciens Seniors en Réseaux Informatiques (H/F) \n Nombre de postes : 02 postes \n Lieu d’affectation : Dakar (Sénégal) avec déplacements possibles sur les différents sites d’intervention. \n Type de contrat : CDD avec possibilité d’évolution vers un CDI selon les performances et le professionnalisme. \n Conditions de travail : Temps plein, moyens et équipements de travail mis à disposition par l’entreprise. \n Disponibilité : Immédiate ou à convenir. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Secteur d’activité : Réseaux & Télécommunications / Vidéosurveillance IP / Sécurité Électronique / Câblage Structuré \n Missions principales : \n Poser, configurer et maintenir des caméras de vidéosurveillance IP. \n Effectuer le tirage et le raccordement de câbles réseau (RJ45) et de fibre optique. \n Assurer le sertissage et la confection des connecteurs réseau. \n Installer et paramétrer des switches et points d’accès Wi-Fi. \n Poser et configurer les systèmes de contrôle d’accès. \n Diagnostiquer et dépanner rapidement les pannes d’infrastructures réseau. \n Profil recherché : \n Expérience : Professionnel expérimenté et immédiatement opérationnel (expérience réelle de terrain obligatoire, les candidatures de ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Poser, configurer et maintenir des caméras de vidéosurveillance IP.",
+    "Effectuer le tirage et le raccordement de câbles réseau (RJ45) et de fibre optique.",
+    "Assurer le sertissage et la confection des connecteurs réseau.",
+    "Installer et paramétrer des switches et points d’accès Wi-Fi.",
+    "Poser et configurer les systèmes de contrôle d’accès.",
+    "Diagnostiquer et dépanner rapidement les pannes d’infrastructures réseau."
+   ],
+   "competences": [
+    "Expérience : Professionnel expérimenté et immédiatement opérationnel (expérience réelle de terrain obligatoire, les candidatures de"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande montage vidéo",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
    "id": "dda80530ef9c",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/african-american-homes-recherche-des-interpretes-multilingues/",
@@ -28870,6 +29447,145 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
+   "id": "1482e99c9e82",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/deux-02-techniciens-seniors-en-reseaux-informatiques-axgn",
+   "titre": "Deux (02) techniciens seniors en réseaux informatiques",
+   "entreprise": "Netsystème Informatique",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses équipes techniques, Netsysteme informatique recrute des professionnels expérimentés pour les postes suivants : \n Deux (02) techniciens seniors en réseaux informatiques \n Installation et configuration de caméras de vidéosurveillance IP. \n Tirage et raccordement de câbles réseau et fibre optique. \n Sertissage et confection de connecteurs RJ45. \n Installation et configuration de switches et points d’accès Wi-Fi. \n Installation de systèmes de contrôle d’accès. \n Diagnostic et dépannage des infrastructures réseau. \n Profil recherché \n Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur domaine. Les candidats doivent faire preuve d’autonomie, de rigueur, de ponctualité, d’un bon sens des responsabilités et d’une capacité à travailler en équipe et à intervenir sur différents sites. \n Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant pas aux compétences techniques demandées ne seront pas retenues. \n Conditions du poste \n Type de contrat : CDD, avec possibilité d’évolution vers un CDI selon les performances. \n Lieu de travail : Dakar, avec déplacements possibles sur les différents sites d’intervention. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Disponibilité : Immédiate ou à convenir. \n Temps de travail : Temps plein, selon le planning des interventions. \n Moyens de travail : Mise à disposition des équipements et outils nécessaires aux interventions. \n Évolution professionnelle : Possibilité d’évolution selon les résultats et le professionnalisme. \n Dossier de ca",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-17",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur doma…",
+    "Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande montage vidéo",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "7978c68a6547",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/deux-02-techniciens-seniors-en-electricite-tgrj",
+   "titre": "Deux (02) techniciens seniors en électricité",
+   "entreprise": "Netsystème Informatique",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses équipes techniques, Netsysteme informatique recrute des professionnels expérimentés pour les postes suivants : \n Deux (02) techniciens seniors en électricité \n Installation et raccordement d’équipements électriques. \n Réalisation de câblage et de raccordements électriques. \n Installation de systèmes de vidéosurveillance et d’équipements de sécurité. \n Maîtrise des installations électriques en courant fort et courant faible. \n Diagnostic et résolution des pannes électriques. \n Profil recherché \n Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur domaine. Les candidats doivent faire preuve d’autonomie, de rigueur, de ponctualité, d’un bon sens des responsabilités et d’une capacité à travailler en équipe et à intervenir sur différents sites. \n Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant pas aux compétences techniques demandées ne seront pas retenues. \n Conditions du poste \n Type de contrat : CDD, avec possibilité d’évolution vers un CDI selon les performances. \n Lieu de travail : Dakar, avec déplacements possibles sur les différents sites d’intervention. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Disponibilité : Immédiate ou à convenir. \n Temps de travail : Temps plein, selon le planning des interventions. \n Moyens de travail : Mise à disposition des équipements et outils nécessaires aux interventions. \n Évolution professionnelle : Possibilité d’évolution selon les résultats et le professionnalisme. \n Dossier de candidature \n Les candidats intéressés",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-17",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur doma…",
+    "Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande montage vidéo",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "60e28644af9e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/trois-3-ingenieurs-statisticiens-economistes-ise-senior/",
+   "titre": "Trois (3) Ingénieurs statisticiens-économistes (ISE) sénior",
+   "entreprise": "ANSD",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDD",
+   "description": "Contexte \n Le Gouvernement de la République du Sénégal a reçu un financement de la Banque africaine de Développement (BAD), en vue de contribuer à la couverture des coûts du projet de changement d’année de base des comptes nationaux du Sénégal (REBASING). Une partie de ces fonds sera utilisée pour effectuer des paiements au titre des contrats de sept (7) Ingénieurs statisticiens-économistes (ISE) junior, trois (3) Ingénieurs statisticiens-économistes (ISE) senior et deux (2) Ingénieurs des Travaux statistiques (ITS) pour renforcer l’équipe de l’ANSD chargée de l’élaboration des comptes nationaux. \n Services prévus \n Les services prévus au titre de ce contrat comprennent les travaux sur le changement d’année de base des comptes nationaux et les travaux connexes. \n Les experts recrutés seront notamment chargés de : \n Collecter et traiter les sources de données identifiées pour l’élaboration des comptes courants selon la base 2021 ; \n Réaliser les équilibres ressources-emplois des produits et les comptes de branche qui leur seront confiés ; \n Participer aux travaux de synthèse des comptes nationaux des années courantes selon l’année de base 2021 et de rédaction de notes d’analyse sur les comptes nationaux ; \n Participer aux travaux de rétropolation des comptes nationaux ; \n Participer aux travaux d’alignement et de réalisation des comptes nationaux trimestriels et régionaux selon l’année de base 2021 ; \n Participer aux travaux de mise en place d’un outil d’évaluation d’impacts économiques ; \n Participer aux travaux de réalisation de comptes satellites ; \n Contribuer à la réalisation des autres activités de la Division de la Comptabilité nationale. \n Qualifications et profils recherchés \n L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-09",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "95762f3695d6",
@@ -30170,53 +30886,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
-   "id": "60e28644af9e",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/trois-3-ingenieurs-statisticiens-economistes-ise-senior/",
-   "titre": "Trois (3) Ingénieurs statisticiens-économistes (ISE) sénior",
-   "entreprise": "ANSD",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-09",
-   "contrat": "CDD",
-   "description": "Contexte \n Le Gouvernement de la République du Sénégal a reçu un financement de la Banque africaine de Développement (BAD), en vue de contribuer à la couverture des coûts du projet de changement d’année de base des comptes nationaux du Sénégal (REBASING). Une partie de ces fonds sera utilisée pour effectuer des paiements au titre des contrats de sept (7) Ingénieurs statisticiens-économistes (ISE) junior, trois (3) Ingénieurs statisticiens-économistes (ISE) senior et deux (2) Ingénieurs des Travaux statistiques (ITS) pour renforcer l’équipe de l’ANSD chargée de l’élaboration des comptes nationaux. \n Services prévus \n Les services prévus au titre de ce contrat comprennent les travaux sur le changement d’année de base des comptes nationaux et les travaux connexes. \n Les experts recrutés seront notamment chargés de : \n Collecter et traiter les sources de données identifiées pour l’élaboration des comptes courants selon la base 2021 ; \n Réaliser les équilibres ressources-emplois des produits et les comptes de branche qui leur seront confiés ; \n Participer aux travaux de synthèse des comptes nationaux des années courantes selon l’année de base 2021 et de rédaction de notes d’analyse sur les comptes nationaux ; \n Participer aux travaux de rétropolation des comptes nationaux ; \n Participer aux travaux d’alignement et de réalisation des comptes nationaux trimestriels et régionaux selon l’année de base 2021 ; \n Participer aux travaux de mise en place d’un outil d’évaluation d’impacts économiques ; \n Participer aux travaux de réalisation de comptes satellites ; \n Contribuer à la réalisation des autres activités de la Division de la Comptabilité nationale. \n Qualifications et profils recherchés \n L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant",
-   "postuler": "",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-09",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "L’Agence nationale de la Statistique et de la Démographie (ANSD) invite les Consultant"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 31,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande création de contenus",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "5de6d22a7709",
