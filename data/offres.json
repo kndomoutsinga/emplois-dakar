@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-18T16:21:56Z",
+ "mis_a_jour": "2026-12-18T20:06:38Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -24,7 +24,7 @@
    "nom": "Africarrières",
    "site": "https://africarrieres.com/senegal/fr/emplois",
    "ok": true,
-   "nombre": 68
+   "nombre": 69
   },
   {
    "nom": "Emploi.Africa",
@@ -41,8 +41,9 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": true,
-   "nombre": 10
+   "ok": false,
+   "nombre": 0,
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
@@ -2567,7 +2568,7 @@
    "titre": "Insight Sales-Customer Service",
    "entreprise": "AGL — Africa Global Logistics",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "contrat": "CDI",
    "description": "Fonction : COMMERCIAL & MARKETING/CSS (Customer Sales Support) \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Commercial Insight Sales & Back Office a pour missions de contribue au développement et à la fidélisation du portefeuille clients. Il pilote les actions de prospection et de vente par téléphone et promeut les nouvelles offres (nouveaux produits et services). Il recommande des offres de transports et de prestations locales appropriée aux clients-prospects en fonction de leurs besoins-attentes et propose des solutions alternatives si cela est nécessaire. \nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les procédures opérationnelles spécifiques ; \n Echanger les informations commerciales avec le réseau AGL ; \n Suivre les demandes de cotations et d'informations formulées par les clients et prospects jusqu'à extinction des actions ; \n Participer aux relances des clients et prospects dans le cadre des demandes de cotations. \n Assurer le suivi et pilotage du produit groupage en interface avec l'agence expéditrice ; \n Communiquer périodiquement sur la liste clients et prospects groupage, l'actualité les concernant ; \n Communiquer les statistiques périodiques, reporting mensuel demandés par la hiérarchie ; \n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les pro",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -5169,8 +5170,8 @@
     "marketing"
    ],
    "date_limite": null,
-   "lien_postuler": "https://afd.csod.com/ux/ats/careersite/5/home/requisition/10923?c=afd&country=sn",
    "vu_le": "2026-12-18",
+   "lien_postuler": "https://afd.csod.com/ux/ats/careersite/5/home/requisition/10923?c=afd&country=sn",
    "domaines": [
     "marketing"
    ],
@@ -16350,8 +16351,8 @@
     "autres"
    ],
    "date_limite": "2027-01-17",
-   "lien_postuler": "https://gret.org/appel-doffres/une-consultance-pour-la-realisation-dune-etude-comparative-et-de-selection-de-filieres-porteuses-de-valorisation-du-typha-dans-le-bassin-du-fleuve-senegal/?_gl=1*122xill*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiArY7ZBhDqARIsAOXx0o1b75KCRJ1NYcVZk8cGDb7A_QqoscowfOeuMDL0ZNvf201hstzMpfcaAnCcEALw_wcB&gbraid=0AAAAA_T2tp0iH9yKCTkleIZz2DD1Vvm2r",
    "vu_le": "2026-12-18",
+   "lien_postuler": "https://gret.org/appel-doffres/une-consultance-pour-la-realisation-dune-etude-comparative-et-de-selection-de-filieres-porteuses-de-valorisation-du-typha-dans-le-bassin-du-fleuve-senegal/?_gl=1*122xill*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiArY7ZBhDqARIsAOXx0o1b75KCRJ1NYcVZk8cGDb7A_QqoscowfOeuMDL0ZNvf201hstzMpfcaAnCcEALw_wcB&gbraid=0AAAAA_T2tp0iH9yKCTkleIZz2DD1Vvm2r",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -16396,8 +16397,8 @@
     "autres"
    ],
    "date_limite": "2027-01-04",
-   "lien_postuler": "https://www.clintonhealthaccess.org/rfp/senegal-wvlo-staff/",
    "vu_le": "2026-12-18",
+   "lien_postuler": "https://www.clintonhealthaccess.org/rfp/senegal-wvlo-staff/",
    "domaines": [
     "petits"
    ],
@@ -22918,8 +22919,8 @@
     "autres"
    ],
    "date_limite": "2027-01-04",
-   "lien_postuler": "https://www.clintonhealthaccess.org/rfp/senegal-wvlo-staff/",
    "vu_le": "2026-12-18",
+   "lien_postuler": "https://www.clintonhealthaccess.org/rfp/senegal-wvlo-staff/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -23592,7 +23593,7 @@
    "titre": "d'un(e) consultant(e) individuel(le) - Cartographie régionale l'enseignement e des STEM",
    "entreprise": "UNESCO",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-18",
+   "date": "2026-10-19",
    "contrat": "CDI",
    "description": ">Description longue\r\nType de contrat : Consultant \n Niveau : Level 3 - Senior \n Unité : Secteur de l'éducation (ED) \n Lieu d'affectation : Dakar \n Lieu du travail : À distance \n Durée du contrat : 3 mois \n Recrutement ouvert à : Candidats externes \n Date limite de candidature (minuit, heure de UTC±0 (UTC)) : 15/11/2026 \n CONTEXTE ET JUSTIFICATION\r\nLa sous-région se répartit en deux configurations opérationnelles \n Le Bureau régional recherche un(e) consultant(e) régional(e) chargé(e) de piloter l'ensemble de cet exercice de cartographie, de l'adaptation et traduction du questionnaire à la production du rapport final de résultats. \n Description longue\r\nOBJECTIF DE LA MISSION \n Objectif global : produire une cartographie régionale de l'enseignement des STEM en Afrique de l'Ouest, alimentant une base de données comparative harmonisée entre les 15 pays couverts. \n Objectifs spécifiques \n Proposer une méthodologie de collecte de données comprenant, au minimum, pour chaque pays, une liste des institutions/personnes à consulter, un nombre minimum de réponses, un outil de collecte en ligne, les procédures de collecte et les moyens de contrôle de la qualité ; \n Traduit le questionnaire en trois versions linguistiques (français, anglais, portugais), en veillant à assurer la comparabilité des données entre les différentes versions. \n Élaborer et appliquer une méthodologie de traitement, d'analyse et de présentation des données collectées ; \n Produire un rapport préliminaire, puis un rapport final, présentant les résultats de la cartographie régionale. \n PORTÉE GÉOGRAPHIQUE ET DISPOSITIF DE MISE EN ŒUVRE\r\nLa mission couvre les 15 pays d'Afrique de l'Ouest notamment Bénin, Burkina Faso, Cabo Verde, Côte d'Ivoire, Gambie, Ghana, Guinée, Guinée-Bissau, Liberia, Mali, Niger, Nigeria, S",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -23625,7 +23626,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 30 jours"
+    "Publiée il y a 60 jours"
    ],
    "exclu": null
   },
@@ -32217,6 +32218,50 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
+   ],
+   "exclu": null
   },
   {
    "id": "cd165e3dfd58",
