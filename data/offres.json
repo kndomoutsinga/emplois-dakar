@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T01:23:45Z",
+ "mis_a_jour": "2026-12-19T08:02:31Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -17,9 +17,8 @@
   {
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='senjob.com', port=443): Read timed out. (read timeout=30)"
+   "ok": true,
+   "nombre": 115
   },
   {
    "nom": "Africarrières",
@@ -44,7 +43,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
@@ -8703,7 +8702,7 @@
    "titre": "Finance Assistant, G6",
    "entreprise": "United Nations Office for West Africa and the Sahel",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-21",
+   "date": "2026-11-19",
    "contrat": "CDI",
    "description": "Org. Setting and Reporting \n This position is located in UNOWAS Special Political Mission. The Finance and Budget Assistant reports to the Chief Finance and Budget Officer (CFBO); provides accurate and timely support to the development of budget proposals and administration of approved budget, processing and disbursement of payments to staff members, vendors, accurate recording of financial transactions and preparation of bank reconciliations. \n Responsibilities \n Within delegated authority, the Finance and Budget Assistant will be responsible for the following: • Ensures that staff and non-staff members 'entitlements are paid on time and accurately. • Review and provides additional supporting documents to support bank reconciliations of mission house banks. • Reviews and analyzes receivables, payables and all open items and implement corrective actions including UNDP IOV’s. • Verifies that relevant supporting documents have been provided and certified by a duly designated certifying officer for goods and services received, to ensure conformity and adherence to applicable United Nations rules and regulations. • Processes the disbursement and release of payments by cheques, cash or wire transfer in accordance with UN financial regulations and rules. • Reviews obligations for goods and services to ensure correct objects of expenditure have ben charged and liaise with the responsible section for corrections if necessary. • Notifies payees on status of payments and investigate complaints of non-receipt. • Assists with cash management including the preparation of cash flow replenishments; maintains records of incoming and outgoing cash in the cashier's imprest account; monitors cheque stock and cash receipt for replenishments. • Assists in the preparation of budget proposal ",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -8739,7 +8738,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 28 jours"
+    "Publiée il y a 30 jours"
    ],
    "exclu": null
   },
@@ -16661,6 +16660,60 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (ingenieur)"
+  },
+  {
+   "id": "75f7eee34746",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/deux--02--chefs-d’agence_e_165455.html",
+   "titre": "Deux (02) Chefs d’agence",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "",
+   "description": "Nous recherchons notre futur(e) Chef d’agence (H/F) !\nVous êtes passionné(e) par le management, le développement commercial et la satisfaction client ? Vous aimez relever des challenges, fédérer une équipe et transformer les objectifs en résultats concrets ?\nCette opportunité est faite pour vous !\nVotre mission\nPiloter la performance de votre agence, développer les ventes, accompagner votre équipe au quotidien et garantir une expérience client exceptionnelle.\nLe profil recherché\nBac+3/4 minimum en Commerce, Marketing, Gestion, Finance ou domaine équivalent.\n3 à 4 ans d’expérience en management commercial, gestion d’agence ou relation client.\nLeadership, esprit d’équipe et forte orientation résultats.\nUne expérience dans les télécommunications, la distribution ou le retail est un atout.\n Pour continuer,",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-02",
+   "vu_le": "2026-12-19",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Bac+3/4 minimum en Commerce, Marketing, Gestion, Finance ou domaine équivalent.",
+    "3 à 4 ans d’expérience en management commercial, gestion d’agence ou relation client.",
+    "Leadership, esprit d’équipe et forte orientation résultats.",
+    "Une expérience dans les télécommunications, la distribution ou le retail est un atout.",
+    "Pour continuer,"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande relation client",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Recruteur non précisé"
+   ],
+   "exclu": null
   },
   {
    "id": "6dec99da3e25",
@@ -27364,8 +27417,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://jobs.unicef.org/jobs/consultant-national-sbc-social-behavior-change-sbc-dakar-senegal-12-mois-bureau-teletravail-mission-597662-senegal-dakar",
    "vu_le": "2026-12-19",
+   "lien_postuler": "https://jobs.unicef.org/jobs/consultant-national-sbc-social-behavior-change-sbc-dakar-senegal-12-mois-bureau-teletravail-mission-597662-senegal-dakar",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -29255,6 +29308,52 @@
    "exclu": null
   },
   {
+   "id": "5e465fccca5d",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/deux-02-techniciens-seniors-en-electricite-wpgt",
+   "titre": "Deux (02) techniciens seniors en électricité",
+   "entreprise": "Netsystème Informatique",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-19",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses équipes techniques, Netsysteme informatique recrute des professionnels expérimentés pour les postes suivants : \n Deux (02) techniciens seniors en électricité \n Installation et raccordement d’équipements électriques. \n Réalisation de câblage et de raccordements électriques. \n Installation de systèmes de vidéosurveillance et d’équipements de sécurité. \n Maîtrise des installations électriques en courant fort et courant faible. \n Diagnostic et résolution des pannes électriques. \n Profil recherché \n Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur domaine. Les candidats doivent faire preuve d’autonomie, de rigueur, de ponctualité, d’un bon sens des responsabilités et d’une capacité à travailler en équipe et à intervenir sur différents sites. \n Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant pas aux compétences techniques demandées ne seront pas retenues. \n Conditions du poste \n Type de contrat : CDD, avec possibilité d’évolution vers un CDI selon les performances. \n Lieu de travail : Dakar, avec déplacements possibles sur les différents sites d’intervention. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Disponibilité : Immédiate ou à convenir. \n Temps de travail : Temps plein, selon le planning des interventions. \n Moyens de travail : Mise à disposition des équipements et outils nécessaires aux interventions. \n Évolution professionnelle : Possibilité d’évolution selon les résultats et le professionnalisme. \n Dossier de candidature \n Les candidats intéressés",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-18",
+   "vu_le": "2026-12-19",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur doma…",
+    "Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande montage vidéo",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
    "id": "f87afcd4f905",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-un-chk-programme-force-n-comptable-dakar-session-2026-2027/",
@@ -29315,52 +29414,6 @@
    "date": "2026-12-18",
    "contrat": "CDD",
    "description": "Dans le cadre du renforcement de ses équipes techniques, Netsysteme informatique recrute des professionnels expérimentés pour les postes suivants : \n Deux (02) techniciens seniors en réseaux informatiques \n Installation et configuration de caméras de vidéosurveillance IP. \n Tirage et raccordement de câbles réseau et fibre optique. \n Sertissage et confection de connecteurs RJ45. \n Installation et configuration de switches et points d’accès Wi-Fi. \n Installation de systèmes de contrôle d’accès. \n Diagnostic et dépannage des infrastructures réseau. \n Profil recherché \n Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur domaine. Les candidats doivent faire preuve d’autonomie, de rigueur, de ponctualité, d’un bon sens des responsabilités et d’une capacité à travailler en équipe et à intervenir sur différents sites. \n Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant pas aux compétences techniques demandées ne seront pas retenues. \n Conditions du poste \n Type de contrat : CDD, avec possibilité d’évolution vers un CDI selon les performances. \n Lieu de travail : Dakar, avec déplacements possibles sur les différents sites d’intervention. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Disponibilité : Immédiate ou à convenir. \n Temps de travail : Temps plein, selon le planning des interventions. \n Moyens de travail : Mise à disposition des équipements et outils nécessaires aux interventions. \n Évolution professionnelle : Possibilité d’évolution selon les résultats et le professionnalisme. \n Dossier de ca",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-17",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur doma…",
-    "Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant…"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 33,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande montage vidéo",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (technicien)"
-  },
-  {
-   "id": "7978c68a6547",
-   "source": "Emploi.Africa",
-   "url": "https://emploi.africa/fr/jobs/deux-02-techniciens-seniors-en-electricite-tgrj",
-   "titre": "Deux (02) techniciens seniors en électricité",
-   "entreprise": "Netsystème Informatique",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDD",
-   "description": "Dans le cadre du renforcement de ses équipes techniques, Netsysteme informatique recrute des professionnels expérimentés pour les postes suivants : \n Deux (02) techniciens seniors en électricité \n Installation et raccordement d’équipements électriques. \n Réalisation de câblage et de raccordements électriques. \n Installation de systèmes de vidéosurveillance et d’équipements de sécurité. \n Maîtrise des installations électriques en courant fort et courant faible. \n Diagnostic et résolution des pannes électriques. \n Profil recherché \n Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur domaine. Les candidats doivent faire preuve d’autonomie, de rigueur, de ponctualité, d’un bon sens des responsabilités et d’une capacité à travailler en équipe et à intervenir sur différents sites. \n Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant pas aux compétences techniques demandées ne seront pas retenues. \n Conditions du poste \n Type de contrat : CDD, avec possibilité d’évolution vers un CDI selon les performances. \n Lieu de travail : Dakar, avec déplacements possibles sur les différents sites d’intervention. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Disponibilité : Immédiate ou à convenir. \n Temps de travail : Temps plein, selon le planning des interventions. \n Moyens de travail : Mise à disposition des équipements et outils nécessaires aux interventions. \n Évolution professionnelle : Possibilité d’évolution selon les résultats et le professionnalisme. \n Dossier de candidature \n Les candidats intéressés",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
    "cat_site": [],
    "date_limite": "2027-01-17",
@@ -32803,8 +32856,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter apply.workable.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://apply.workable.com/cimmyt-1/j/9F869E95C5/",
    "vu_le": "2026-12-19",
+   "lien_postuler": "https://apply.workable.com/cimmyt-1/j/9F869E95C5/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
