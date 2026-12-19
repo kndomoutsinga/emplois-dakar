@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-19T08:02:31Z",
+ "mis_a_jour": "2026-12-19T11:03:52Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 205
+   "nombre": 206
   },
   {
    "nom": "GoAfrica",
@@ -41,9 +41,8 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
+   "ok": true,
+   "nombre": 10
   },
   {
    "nom": "Opportunités du Monde",
@@ -1538,6 +1537,68 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "5355e5ee4547",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/ikd-holding-hann-maristes-cdd-stage-assistante-de-gestion-et-dorganisation/",
+   "titre": "Assistant(e) de gestion et d’organisation",
+   "entreprise": "IKD Holding",
+   "lieu": "Hann Maristes",
+   "date": "2026-12-19",
+   "contrat": "CDD",
+   "description": "Dans le cadre du développement de nos activités et de l’ouverture prochaine de nouveaux instituts de beauté, nous recherchons une Assistant(e) de gestion et d’organisation. \n Vos missions : \n Organiser les activités : rédiger et améliorer les procédures internes, créer et actualiser les documents de travail et optimiser les méthodes d’organisation. \n Suivre les activités : concevoir, actualiser et exploiter des tableaux de suivi et de bord sur Excel. \n Gérer la trésorerie : saisir les encaissements et décaissements, contrôler les dépenses et justificatifs. \n Assister le directeur : gérer l’agenda, organiser les réunions et assurer le suivi des décisions. \n Profil recherché \n Bac+2 à Bac+3 en gestion, administration ou management. \n Bonne maîtrise d’ Excel  : formules, fonctions recherche, tableaux croisés dynamiques et reporting. \n Connaissances en gestion financière et bonnes capacités rédactionnelles. \n Rigueur, esprit d’analyse et envie d’apprendre. \n Envoyez votre candidature à : Recrutement_ikdholding@outlook.com",
+   "postuler": "",
+   "cat_site": [
+    "admin",
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-19",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Organiser les activités : rédiger et améliorer les procédures internes, créer et actualiser les documents de travail et optimiser les méthodes d’organisation.",
+    "Suivre les activités : concevoir, actualiser et exploiter des tableaux de suivi et de bord sur Excel.",
+    "Gérer la trésorerie : saisir les encaissements et décaissements, contrôler les dépenses et justificatifs.",
+    "Assister le directeur : gérer l’agenda, organiser les réunions et assurer le suivi des décisions."
+   ],
+   "competences": [
+    "Bac+2 à Bac+3 en gestion, administration ou management.",
+    "Bonne maîtrise d’ Excel  : formules, fonctions recherche, tableaux croisés dynamiques et reporting.",
+    "Rigueur, esprit d’analyse et envie d’apprendre.",
+    "Envoyez votre candidature à : Recrutement_ikdholding@outlook.com"
+   ],
+   "emails": [
+    "recrutement_ikdholding@outlook.com"
+   ],
+   "telephones": [],
+   "score": 84,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant(e) de gestion)",
+    "Demande Pack Office, création de contenus",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Hann Maristes)"
+   ],
    "exclu": null
   },
   {
@@ -7386,6 +7447,50 @@
    "attention": [
     "Publiée il y a 30 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "d5c884535ee2",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/ifaid-recrute-01-charge-e-de-projets-volontariats-internationaux/",
+   "titre": "Chargé.e de projets Volontariats internationaux",
+   "entreprise": "IFAID",
+   "lieu": "Sénégal",
+   "date": "2026-12-19",
+   "contrat": "",
+   "description": "Depuis 1986, IFAID est une association engagée qui accompagne les individus et les organisations dans leurs projets, du local à l’international. \n Composée de 12 professionnels et d’un conseil d’administration, IFAID met son expertise et son réseau au service de l’accompagnement des transitions sociales, économiques et environnementales. \n Notre action s’articule autour de trois volets : \n La formation : plus de 1000 professionnels formés et un titre certifiant de niveau Bac+5 au métier de Coordonnateur de Projet de Solidarités (COPS). \n Le volontariat international : 200 volontaires accompagnés depuis 2011. \n L’accompagnement de structures de l’ESS : près de 2000 organisations soutenues depuis 2003 en Gironde, via le Dispositif Local d’Accompagnement (DLA) et le réseau Guid’Asso. \n IFAID s’appuie sur un réseau de partenaires et de professionnels qu’il contribue à développer, et favorise l’émergence de dynamiques collectives au service d’une économie plus sociale et plus solidaire et du développement durable. \n Dans le cadre d’un remplacement, IFAID recrute un.e chargé.e de projets de volontariats internationaux. \n Expériences / Formation \n Pratique de la mobilité internationale en solidarité internationale \n Connaissance des organisations institutionnelles territoriales \n Connaissance des enjeux de la solidarité internationale \n Capacité à constituer et gérer un réseau partenarial \n Connaissance du statut VSI/VSI-R \n Salaire \n Poste en CDI à temps plein 37h semaine avec acquisition d’1 RTT/mois \n Date de prise de poste : Dès que possible \n Rémunération selon la classification de la convention collective des organismes de Formation \n Palier 16 / Indice 248/ 30 890.70 € brut annuel. \n Annualisation du temps de travail, charte de télétravail \n 13ème mois, tickets restaura",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-19",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 70,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -29354,6 +29459,52 @@
    "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
+   "id": "e2ead24e6b99",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/deux-02-techniciens-seniors-en-reseaux-informatiques-t5h4",
+   "titre": "Deux (02) techniciens seniors en réseaux informatiques",
+   "entreprise": "Netsystème Informatique",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-19",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses équipes techniques, Netsysteme informatique recrute des professionnels expérimentés pour les postes suivants : \n Deux (02) techniciens seniors en réseaux informatiques \n Installation et configuration de caméras de vidéosurveillance IP. \n Tirage et raccordement de câbles réseau et fibre optique. \n Sertissage et confection de connecteurs RJ45. \n Installation et configuration de switches et points d’accès Wi-Fi. \n Installation de systèmes de contrôle d’accès. \n Diagnostic et dépannage des infrastructures réseau. \n Profil recherché \n Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur domaine. Les candidats doivent faire preuve d’autonomie, de rigueur, de ponctualité, d’un bon sens des responsabilités et d’une capacité à travailler en équipe et à intervenir sur différents sites. \n Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant pas aux compétences techniques demandées ne seront pas retenues. \n Conditions du poste \n Type de contrat : CDD, avec possibilité d’évolution vers un CDI selon les performances. \n Lieu de travail : Dakar, avec déplacements possibles sur les différents sites d’intervention. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Disponibilité : Immédiate ou à convenir. \n Temps de travail : Temps plein, selon le planning des interventions. \n Moyens de travail : Mise à disposition des équipements et outils nécessaires aux interventions. \n Évolution professionnelle : Possibilité d’évolution selon les résultats et le professionnalisme. \n Dossier de ca",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-18",
+   "vu_le": "2026-12-19",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur doma…",
+    "Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande montage vidéo",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
    "id": "f87afcd4f905",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-un-chk-programme-force-n-comptable-dakar-session-2026-2027/",
@@ -29403,52 +29554,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
-   "id": "1482e99c9e82",
-   "source": "Emploi.Africa",
-   "url": "https://emploi.africa/fr/jobs/deux-02-techniciens-seniors-en-reseaux-informatiques-axgn",
-   "titre": "Deux (02) techniciens seniors en réseaux informatiques",
-   "entreprise": "Netsystème Informatique",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDD",
-   "description": "Dans le cadre du renforcement de ses équipes techniques, Netsysteme informatique recrute des professionnels expérimentés pour les postes suivants : \n Deux (02) techniciens seniors en réseaux informatiques \n Installation et configuration de caméras de vidéosurveillance IP. \n Tirage et raccordement de câbles réseau et fibre optique. \n Sertissage et confection de connecteurs RJ45. \n Installation et configuration de switches et points d’accès Wi-Fi. \n Installation de systèmes de contrôle d’accès. \n Diagnostic et dépannage des infrastructures réseau. \n Profil recherché \n Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur domaine. Les candidats doivent faire preuve d’autonomie, de rigueur, de ponctualité, d’un bon sens des responsabilités et d’une capacité à travailler en équipe et à intervenir sur différents sites. \n Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant pas aux compétences techniques demandées ne seront pas retenues. \n Conditions du poste \n Type de contrat : CDD, avec possibilité d’évolution vers un CDI selon les performances. \n Lieu de travail : Dakar, avec déplacements possibles sur les différents sites d’intervention. \n Rémunération : Selon le profil, l’expérience et les compétences techniques. \n Disponibilité : Immédiate ou à convenir. \n Temps de travail : Temps plein, selon le planning des interventions. \n Moyens de travail : Mise à disposition des équipements et outils nécessaires aux interventions. \n Évolution professionnelle : Possibilité d’évolution selon les résultats et le professionnalisme. \n Dossier de ca",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-17",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "Netsysteme informatique recherche exclusivement des techniciens qualifiés, expérimentés et immédiatement opérationnels, disposant d’une solide expérience pratique dans leur doma…",
-    "Important : Ce recrutement s’adresse uniquement aux professionnels justifiant d’une expérience réelle sur le terrain. Les candidatures de débutants ou de personnes ne répondant…"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 33,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande montage vidéo",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "60e28644af9e",
@@ -32154,6 +32259,47 @@
    "exclu": "Métier technique hors de ton profil (developpeur)"
   },
   {
+   "id": "9e7fae8c37ed",
+   "source": "Ma Carrière Pro",
+   "url": "https://macarrierepro.net/poste/directeurtrice-des-etudes/",
+   "titre": "Directeur(trice) des études",
+   "entreprise": "Institut Privé Africain des Métiers du Pétrole (IPAMEP)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-19",
+   "contrat": "",
+   "description": "L’IPAMEP Recrute un Directeur des études (H/F). Poste de direction Dans le cadre du renforcement de son équipe pédagogique et du développement de ses activités académiques, l’Institut Privé Africain des Métiers du Pétrole (IPAMEP) lance un appel à candidatures pour le recrutement d’un(e) Directeur(trice) des études. Profil recherché Être titulaire d’un diplôme de niveau Bac+5 […]",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-19",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "481974a49586",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
@@ -32194,6 +32340,50 @@
    ],
    "attention": [
     "Offre en anglais"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "68469e25a11d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
+   "titre": "HI recruits 01 Emergency Humanitarian Access and Security Manager – Lyon",
+   "entreprise": "",
+   "lieu": "Sénégal",
+   "date": "2026-12-19",
+   "contrat": "",
+   "description": "Date souhaitée de démarrage : dès que possible \n Durée : CDD – 3 mois \n Handicap International / Humanité & Inclusion (HI) est une association de solidarité internationale indépendante et impartiale, qui intervient dans les situations de pauvreté et d’exclusion, de conflits et de catastrophes. Œuvrant aux côtés des personnes handicapées et vulnérabilisées, elle agit et témoigne pour répondre à leurs besoins essentiels et améliorer leurs conditions de vie. Elle s’engage à promouvoir le respect de leur dignité et de leurs droits fondamentaux. Depuis sa création en 1982, HI a mis en place des programmes de développement dans plus de 55 pays et intervient dans de nombreuses situations d’urgence. Aujourd’hui, nous avons un budget d’environ 200 millions d’euros, avec 4000 employés dans le monde. \n Chez Handicap International, nous croyons fermement en l’importance de l’inclusion et de la diversité au sein de notre structure. C’est pourquoi nous sommes engagés dans une politique handicap afin de favoriser l’accueil et l’intégration de personnes en situation de handicap. \n Merci d’indiquer si vous avez besoin d’un aménagement particulier, y compris pour participer aux 1ers entretiens. \n Retrouvez plus d’informations sur l’association : . \n CONTEXTE : \n Atlas Logistique est une unité opérationnelle de HI, qui soutient les acteurs humanitaires depuis 1993. Atlas Logistique (AL) facilite, optimise et accélère l’acheminement de l’aide dans les situations d’urgence et en contexte de crise chronique. Sa mission est d’ouvrir l’espace humanitaire vers les populations dans le besoin et d’optimiser les chaînes d’approvisionnement humanitaire. \n L’une des évolutions majeures du mandat de Atlas Logistique est de contribuer à maintenir et développer l’accès humanitaire vers les communautés ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-19",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Recruteur non précisé"
    ],
    "exclu": null
   },
@@ -33908,59 +34098,6 @@
     "Offre en anglais"
    ],
    "exclu": null
-  },
-  {
-   "id": "c364c57d9a4a",
-   "source": "Senjob",
-   "url": "https://senjob.com/sn/jobseekers/directeur-trice--des-études_e_165447.html",
-   "titre": "Directeur(trice) des études",
-   "entreprise": "",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "",
-   "description": "L’IPAMEP Recrute un Directeur des études (H/F).\nPoste de direction\nDans le cadre du renforcement de son équipe pédagogique et du développement de ses activités académiques, l’Institut Privé Africain des Métiers du Pétrole (IPAMEP) lance un appel à candidatures pour le recrutement d’un(e) Directeur(trice) des études.\nProfil recherché\n• Être titulaire d’un diplôme de niveau Bac+5 minimum en ingénierie, sciences de l’éducation, management, pédagogie ou domaine équivalent.\n• Justifier d’au moins 10 années d’expérience professionnelle, dont une expérience significative en gestion pédagogique ou en direction des études.\n• Avoir une bonne connaissance du système d’enseignement technique et professionnel.\nVos principales responsabilités \n• Piloter et coordonner les activités pédagogiques et académiques.\n• Superviser les équipes de formateurs.\n• Garantir la qualité des enseignements et le suivi des apprenants.\n• Organiser les évaluations et le suivi des résultats académiques.\n• Contribuer au développement et à l’amélioration continue de l’offre de formation.\nLieu de travail : Dakar, Sénégal\nDisponibilité : Immédiate\n Pour continuer,",
-   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2026-12-20",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Piloter et coordonner les activités pédagogiques et académiques.",
-    "Superviser les équipes de formateurs.",
-    "Garantir la qualité des enseignements et le suivi des apprenants.",
-    "Organiser les évaluations et le suivi des résultats académiques.",
-    "Contribuer au développement et à l’amélioration continue de l’offre de formation."
-   ],
-   "competences": [
-    "Être titulaire d’un diplôme de niveau Bac+5 minimum en ingénierie, sciences de l’éducation, management, pédagogie ou domaine équivalent.",
-    "Justifier d’au moins 10 années d’expérience professionnelle, dont une expérience significative en gestion pédagogique ou en direction des études.",
-    "Avoir une bonne connaissance du système d’enseignement technique et professionnel."
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 22,
-   "niveau": "faible",
-   "pourquoi": [
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Recruteur non précisé"
-   ],
-   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "449d70026b56",
