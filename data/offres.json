@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T14:18:27Z",
+ "mis_a_jour": "2026-12-19T18:33:40Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -10,8 +10,9 @@
   {
    "nom": "GoAfrica",
    "site": "https://www.goafricaonline.com/sn/emploi",
-   "ok": true,
-   "nombre": 149
+   "ok": false,
+   "nombre": 0,
+   "erreur": "403 Client Error: Forbidden for url: https://www.goafricaonline.com/sn/emploi"
   },
   {
    "nom": "Senjob",
@@ -23,7 +24,7 @@
    "nom": "Africarrières",
    "site": "https://africarrieres.com/senegal/fr/emplois",
    "ok": true,
-   "nombre": 69
+   "nombre": 68
   },
   {
    "nom": "Emploi.Africa",
@@ -40,9 +41,8 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
+   "ok": true,
+   "nombre": 10
   },
   {
    "nom": "Opportunités du Monde",
@@ -17817,53 +17817,6 @@
    "exclu": null
   },
   {
-   "id": "76d00f7434d6",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-allianz-movenow-dakar-10-coachs-et-animateurs-sportifs-communautaires-session-2026-2027/",
-   "titre": "10 Coachs et Animateurs Sportifs Communautaires",
-   "entreprise": "Allianz MoveNow Dakar",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "",
-   "description": "Dans le cadre de l’héritage des Jeux Olympiques de la Jeunesse (JOJ) Dakar 2026 , le programme Allianz MoveNow Dakar — initiative majeure portée par le groupe Allianz en partenariat avec le Comité International Olympique (IOC / CIO) — lance un appel à candidatures pour le recrutement de 10 coachs et animateurs sportifs communautaires . \n Ce programme s’adresse à des encadrants sportifs, éducatifs ou communautaires passionnés souhaitant accompagner le développement personnel, physique et social des jeunes à travers la pratique du sport au sein des quartiers et communes prioritaires de Dakar et Saly. \n Fiche Synthétique de l’Offre \n Programme / Organisation : Allianz MoveNow Dakar (Allianz & International Olympic Committee – IOC) \n Intitulé du poste : Coachs et Animateurs Sportifs Communautaires (H/F) \n Nombre de postes : 10 postes \n Lieu d’affectation / Zones prioritaires : Guédiawaye, Hann Bel-Air, Médina, Mermoz-Sacré-Cœur, Pikine, Sicap-Liberté, Yoff, Diamniadio et Saly Portudal. \n Secteur d’activité : Sport / Éducation / Animation Communautaire / Développement Social / Héritage JOJ 2026 \n Disciplines sportives cibles : \n Athlétisme \n Basketball \n Football \n Handball \n Tennis \n Tennis de table \n Volleyball (Les profils polyvalents capables d’encadrer plusieurs disciplines sont particulièrement recherchés). \n Avantages & Rémunération : \n Formation préalable via un programme de renforcement de capacités . \n Animation de sessions sportives et éducatives rémunérées à compter de janvier 2027 . \n Date limite de candidature : Mardi 06 Janvier 2027 \n Modalités de candidature : Formulaire en ligne officiel : https://movenowdakar.sport-impact.org/ \n Missions Principales & Objectifs \n Rattachés à la coordination du programme Allianz MoveNow Dakar, les 10 coachs et animateurs spo",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": "2027-01-06",
-   "vu_le": "2026-12-18",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Rattachés à la coordination du programme Allianz MoveNow Dakar, les 10 coachs et animateurs spo"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 53,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Demande gestion de projet",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "29cada3df7c9",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-cofina-senegal-caissiere-departement-des-operations-session-2026/",
@@ -18407,6 +18360,58 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue"
    ],
+   "exclu": null
+  },
+  {
+   "id": "5c3e645d2313",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/10-coachs-et-animateurs-sportifs-communautaires-jhub",
+   "titre": "10 coachs et animateurs sportifs communautaires",
+   "entreprise": "Allianz MoveNow Dakar",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-19",
+   "contrat": "CDD",
+   "description": "Allianz MoveNow Dakar 🇸🇳 Appel à candidatures ! \n Coachs et animateurs sportifs communautaires \n Dans le cadre de l’héritage des Jeux Olympiques de la Jeunesse Dakar 2026, le programme Allianz MoveNow Dakar, une initiative portée par Allianz en partenariat avec l’International Olympic Committee – IOC, recherche 10 coachs et animateurs sportifs communautaires pour accompagner le développement personnel, physique et social des jeunes à travers le sport. \n Zones prioritaires : Guédiawaye, Hann Bel-Air, Médina, Mermoz-Sacré-Cœur, Pikine, Sicap-Liberté, Yoff, Diamniadio et Saly Portudal. \n Disciplines sportives recherchées : athlétisme, basketball, football, handball, tennis, tennis de table et volleyball. Les profils polyvalents, capables d’encadrer plusieurs disciplines, sont particulièrement recherchés. \n Vous avez une expérience dans l’encadrement sportif, éducatif ou communautaire et souhaitez contribuer positivement au développement des jeunes à travers le sport ? \n Les candidats retenus bénéficieront d’un programme de renforcement de capacités avant d’assurer l’animation de sessions sportives et éducatives rémunérées à compter de janvier 2027. \n Les candidatures féminines ainsi que celles des volontaires, coachs et encadrants ayant contribué aux Jeux Olympiques de la Jeunesse Dakar 2026 sont vivement encouragées ! \n Date limite de candidature : 6 janvier 2027. \n Voir aussi : Créer un CV professionnel gratuitement . \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Niveau d'études : Aucun prérequis \n Compétences requises \n Animation communautaire \n Coaching sportif \n Encadrement des jeunes \n Encadrement sportif \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-06",
+   "vu_le": "2026-12-19",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Animation communautaire",
+    "Coaching sportif",
+    "Encadrement des jeunes",
+    "Encadrement sportif",
+    "Langues demandées",
+    "Français · Professionnel"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -39333,50 +39338,6 @@
    "exclu": "Métier technique hors de ton profil (engineer)"
   },
   {
-   "id": "481974a49586",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
-   "titre": "Merchant Opening Territory Supervisor",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
-   "contrat": "CDI",
-   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-16",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "68469e25a11d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
@@ -39417,6 +39378,50 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
    ],
    "exclu": null
   },
