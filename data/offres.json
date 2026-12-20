@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-20T19:39:02Z",
+ "mis_a_jour": "2026-12-20T23:38:49Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 198
+   "nombre": 199
   },
   {
    "nom": "GoAfrica",
@@ -17,8 +17,9 @@
   {
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
-   "ok": true,
-   "nombre": 114
+   "ok": false,
+   "nombre": 0,
+   "erreur": "HTTPSConnectionPool(host='senjob.com', port=443): Max retries exceeded with url: /sn/offres-d-emploi.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='s"
   },
   {
    "nom": "Africarrières",
@@ -4938,6 +4939,66 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "50d38bfa3291",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sunda-international-dakar-senegal-cdd-commercial-junior-h-f/",
+   "titre": "Commercial Junior",
+   "entreprise": "Sunda International",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-20",
+   "contrat": "CDD",
+   "description": "SOFTCARE fabrique et vend des produits d’hygiène (couches pour bébés, serviettes hygiéniques). Nous recrutons plusieurs profils de commerciaux juniors, jeunes diplômés. \n Vos missions \n Visiter les grossistes, distributeurs et points de vente de votre secteur. \n Présenter les produits, prendre les commandes et suivre les paiements. \n Fidéliser les clients et en trouver de nouveaux. \n Veiller à la visibilité, aux prix et aux stocks en magasin. \n Atteindre vos objectifs et rendre compte à votre hierarchie. \n Profil \n Diplôme Bac+2 ou Bac+3 en commerce, vente ou marketing, ou une première expérience à acquérir dans la vente. \n Un stage en vente ou en relation client est un atout. \n Vous parlez français et wolof. \n Vous êtes dynamique, à l’aise à l’oral et aimez le terrain.",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-20",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Visiter les grossistes, distributeurs et points de vente de votre secteur.",
+    "Présenter les produits, prendre les commandes et suivre les paiements.",
+    "Fidéliser les clients et en trouver de nouveaux.",
+    "Veiller à la visibilité, aux prix et aux stocks en magasin.",
+    "Atteindre vos objectifs et rendre compte à votre hierarchie."
+   ],
+   "competences": [
+    "Diplôme Bac+2 ou Bac+3 en commerce, vente ou marketing, ou une première expérience à acquérir dans la vente.",
+    "Un stage en vente ou en relation client est un atout.",
+    "Vous parlez français et wolof.",
+    "Vous êtes dynamique, à l’aise à l’oral et aimez le terrain."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande relation client",
+    "Ouvert aux débutants",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
    "exclu": null
   },
   {
