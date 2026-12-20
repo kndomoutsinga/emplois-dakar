@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T12:24:59Z",
+ "mis_a_jour": "2026-12-20T18:30:18Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -24,7 +24,7 @@
    "nom": "Africarrières",
    "site": "https://africarrieres.com/senegal/fr/emplois",
    "ok": true,
-   "nombre": 68
+   "nombre": 65
   },
   {
    "nom": "Emploi.Africa",
@@ -24729,6 +24729,55 @@
    "exclu": null
   },
   {
+   "id": "5a0d4e3a8eb6",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
+   "titre": "Psychologue",
+   "entreprise": "medecin",
+   "lieu": "Dakar Et Ros..., Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Consultance, Prestation",
+   "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-21",
+   "vu_le": "2026-12-20",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresse…",
+    "Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur disp…",
+    "Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de…",
+    "Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les t…",
+    "Collecter des statistiques et contrôler les données relatives aux activités en santé mentale",
+    "Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un poi…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "07ab91481268",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-chai-senegal-04-cartographes-enquete-finale-projet-wvlo-session-2026-2027/",
@@ -31166,57 +31215,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
-  },
-  {
-   "id": "5a0d4e3a8eb6",
-   "source": "Senjob",
-   "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
-   "titre": "Psychologue",
-   "entreprise": "",
-   "lieu": "Dakar Et R..., Sénégal",
-   "date": "2026-12-18",
-   "contrat": "Consultance, Prestation",
-   "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
-   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2026-12-21",
-   "vu_le": "2026-12-20",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "À négocier",
-   "salaire_min": null,
-   "missions": [
-    "Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresse…",
-    "Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur disp…",
-    "Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de…",
-    "Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les t…",
-    "Collecter des statistiques et contrôler les données relatives aux activités en santé mentale",
-    "Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un poi…"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 38,
-   "niveau": "faible",
-   "pourquoi": [
-    "Prestation / mission",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Recruteur non précisé"
-   ],
-   "exclu": null
   },
   {
    "id": "9f0c9bc70907",
@@ -39348,50 +39346,6 @@
    "exclu": "Métier technique hors de ton profil (engineer)"
   },
   {
-   "id": "481974a49586",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
-   "titre": "Merchant Opening Territory Supervisor",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
-   "contrat": "CDI",
-   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-16",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "68469e25a11d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
@@ -39432,6 +39386,50 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
    ],
    "exclu": null
   },
