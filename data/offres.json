@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T18:30:18Z",
+ "mis_a_jour": "2026-12-20T19:39:02Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -41,9 +41,8 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
+   "ok": true,
+   "nombre": 10
   },
   {
    "nom": "Opportunités du Monde",
@@ -24685,7 +24684,7 @@
    "url": "https://senjob.com/sn/jobseekers/travailleur-se--social-e---activitÉs-de-dÉbarquements_e_165452.html",
    "titre": "Travailleur(se) social(e) /activités de débarquements",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar \nType de contrat : Contrat de Prestation \nNiveau : Selon la grille salariale de MSF\nDate de début prévue : selon les besoins des activités de débarquement.\nResponsable Direct : Protection Manager \nResponsabilités\n• Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services juridiques, la protection, le logement, les besoins socioéconomiques, la sécurité alimentaire et l'accès à d'autres services essentiels au-delà de la portée du projet.\n• Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médicale et SM)\n• Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés pour répondre aux besoins sociaux critiques identifiés lors de l'évaluation (assistance et protection), et assurer un suivi personnalisé.\n• Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressources communautaires existantes). Contribuer à l'évaluation de la qualité et de la sécurité des services de soutien existants, ainsi qu'à l'identification des services non disponibles. \n• Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes des services soutenant les efforts de plaidoyer potentiels. \n• Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail\n• Collecter",
@@ -39226,7 +39225,7 @@
    "titre": "Directeur(trice) des études",
    "entreprise": "Institut Privé Africain des Métiers du Pétrole (IPAMEP)",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "contrat": "",
    "description": "L’IPAMEP Recrute un Directeur des études (H/F). Poste de direction Dans le cadre du renforcement de son équipe pédagogique et du développement de ses activités académiques, l’Institut Privé Africain des Métiers du Pétrole (IPAMEP) lance un appel à candidatures pour le recrutement d’un(e) Directeur(trice) des études. Profil recherché Être titulaire d’un diplôme de niveau Bac+5 […]",
    "postuler": "",
