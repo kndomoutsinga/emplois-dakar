@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T05:05:42Z",
+ "mis_a_jour": "2026-12-20T11:11:47Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -42,8 +42,9 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": true,
-   "nombre": 10
+   "ok": false,
+   "nombre": 0,
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
