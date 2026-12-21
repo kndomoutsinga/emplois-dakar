@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-21T13:36:40Z",
+ "mis_a_jour": "2026-12-21T15:31:04Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 208
+   "nombre": 209
   },
   {
    "nom": "GoAfrica",
@@ -2820,8 +2820,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter forms.gle .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://forms.gle/rw3x3KM4R4KhRpfHA",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://forms.gle/rw3x3KM4R4KhRpfHA",
    "domaines": [
     "admin",
     "commercial"
@@ -8199,8 +8199,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://www.michaelpageafrica.com/fr/job-detail/board-member-senegal-industrie-miniere/ref/jn-112026-7155847",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://www.michaelpageafrica.com/fr/job-detail/board-member-senegal-industrie-miniere/ref/jn-112026-7155847",
    "domaines": [
     "admin"
    ],
@@ -8254,8 +8254,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://www.michaelpageafrica.com/fr/job-detail/charge-de-projet-automatisation-usinage-fh-senegal/ref/jn-122026-7156793",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://www.michaelpageafrica.com/fr/job-detail/charge-de-projet-automatisation-usinage-fh-senegal/ref/jn-122026-7156793",
    "domaines": [
     "admin"
    ],
@@ -8314,8 +8314,8 @@
     "autres"
    ],
    "date_limite": "2027-01-04",
-   "lien_postuler": "https://careers.britishcouncil.org/careers/job/563705893193107?domain=britishcouncil.org&hl=fr",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://careers.britishcouncil.org/careers/job/563705893193107?domain=britishcouncil.org&hl=fr",
    "domaines": [
     "admin"
    ],
@@ -8362,8 +8362,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://tbinstitute.wd3.myworkdayjobs.com/en-US/TBI/job/Mission-300-CDMU--Compact-Delivery---Monitoring-Unit--Deputy-Coordinator-Maternity-Cover_JR002345",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://tbinstitute.wd3.myworkdayjobs.com/en-US/TBI/job/Mission-300-CDMU--Compact-Delivery---Monitoring-Unit--Deputy-Coordinator-Maternity-Cover_JR002345",
    "domaines": [
     "admin"
    ],
@@ -8410,8 +8410,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/31-chef-de-projet-epc-minier-hf",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/31-chef-de-projet-epc-minier-hf",
    "domaines": [
     "admin"
    ],
@@ -8449,6 +8449,60 @@
    ],
    "attention": [],
    "exclu": null
+  },
+  {
+   "id": "c56982ee94b7",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/500-conseillers-commerciaux-terrain/",
+   "titre": "500 Conseillers commerciaux terrain",
+   "entreprise": "ANPEJ",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "CDD",
+   "description": "L’ANPEJ recrute 500 conseillers commerciaux terrain pour le compte d’un partenaire. \n Profil \n BFEM, BAC, BAC+1 ou BAC+2 \n Maîtrise de la vente et de la négociation \n Aisance relationnelle, écoute et esprit d’équipe \n Pour postuler \n Inscription obligatoire sur le SIME : www.emploijeunes.sn \n Envoyez votre CV et votre lettre de motivation à candidature@anpej.sn \n Mettre en objet : « Candidature conseiller commercial terrain » \n Date limite : 26/12/2026.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-21",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "BFEM, BAC, BAC+1 ou BAC+2",
+    "Maîtrise de la vente et de la négociation",
+    "Aisance relationnelle, écoute et esprit d’équipe",
+    "Pour postuler",
+    "Inscription obligatoire sur le SIME : www.emploijeunes.sn",
+    "Envoyez votre CV et votre lettre de motivation à candidature@anpej.sn"
+   ],
+   "emails": [
+    "candidature@anpej.sn"
+   ],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Prospection sur le terrain"
   },
   {
    "id": "a54735114f3a",
@@ -18025,8 +18079,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter redfoxexecutive.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://redfoxexecutive.com/jobs/farms-workshop-manager-senegal-west-africa/",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://redfoxexecutive.com/jobs/farms-workshop-manager-senegal-west-africa/",
    "domaines": [
     "commercial"
    ],
@@ -22731,8 +22785,8 @@
     "autres"
    ],
    "date_limite": "2026-12-24",
-   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23438",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23438",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -24129,8 +24183,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.sicpa.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://jobs.sicpa.com/job/Operational-Driver/1468033133/",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://jobs.sicpa.com/job/Operational-Driver/1468033133/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -24179,8 +24233,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.sicpa.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://jobs.sicpa.com/job/Admin-Driver/1468032633/",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://jobs.sicpa.com/job/Admin-Driver/1468032633/",
    "domaines": [
     "admin"
    ],
@@ -25691,7 +25745,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
@@ -31820,8 +31874,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38581",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38581",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -36228,8 +36282,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "http://docs.google.com/forms/d/e/1FAIpQLSfE01okNUyampCE8WhdFZt6tOGk-u1FS6DUD4N_7a3rlLpp9w/viewform",
    "vu_le": "2026-12-21",
+   "lien_postuler": "http://docs.google.com/forms/d/e/1FAIpQLSfE01okNUyampCE8WhdFZt6tOGk-u1FS6DUD4N_7a3rlLpp9w/viewform",
    "domaines": [],
    "stage": false,
    "experience_ans": 10,
@@ -37213,8 +37267,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.michaelpageafrica.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.michaelpageafrica.com/fr/job-detail/group-cfo-senegal-industrie-fh/ref/jn-122026-7168169",
    "vu_le": "2026-12-21",
+   "lien_postuler": "https://www.michaelpageafrica.com/fr/job-detail/group-cfo-senegal-industrie-fh/ref/jn-122026-7168169",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
