@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-21T15:31:04Z",
+ "mis_a_jour": "2026-12-21T22:50:24Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 209
+   "nombre": 210
   },
   {
    "nom": "GoAfrica",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 111
+   "nombre": 114
   },
   {
    "nom": "Africarrières",
@@ -8503,6 +8503,54 @@
    ],
    "attention": [],
    "exclu": "Prospection sur le terrain"
+  },
+  {
+   "id": "e0bedc45f272",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/specialiste-commerciale/",
+   "titre": "Spécialiste commercial(e)",
+   "entreprise": "Ambassade des États-Unis à Dakar",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "CDD",
+   "description": "Spécialiste commercial(e) – Ambassade des États-Unis à Dakar. \n Numéro de l’offre : DAKAR-2026-052 \nInstitution recruteuse : Ambassade des États-Unis à Dakar \nIntitulé du poste : Spécialiste commercial(e) (tous les candidats intéressés) \nLieu d’affectation : Dakar, Sénégal \nNombre de postes : 1 \nPériode de publication : Du 21 décembre 2026 au 10 janvier 2027 \nCatégorie / Grade : LE-1510-10 \nRémunération annuelle : 27 243 149 FCFA \nType de contrat : Permanent \nTemps de travail : Temps plein – 40 heures par semaine \nPossibilité de télétravail : Non \nÉvolution professionnelle : LE-10 \nPoste de supervision : Non \nFrais de réinstallation pris en charge : Non \n Présentation du poste \n Voie de recrutement \n Le poste est ouvert au public. \n Personnes pouvant postuler : Tous les candidats intéressés, quelle que soit leur provenance. \n Pour les USEFM, le grade FP correspondant est FP-5 (grades 5 à 14). Le salaire FP effectivement autorisé est déterminé par Washington, D.C. \n Habilitation de sécurité requise : Public Trust – enquête de vérification des antécédents. \n Présentation générale \n La Mission des États-Unis au Sénégal recherche des candidats éligibles et qualifiés pour occuper le poste de Spécialiste commercial(e) au sein de la section économique et commerciale. \n L’Ambassade encourage les candidats à prendre connaissance des huit qualités attendues des employés affectés à l’étranger : \n Sang-froid et intégrité : rester calme, efficace et honnête dans les situations de pression. \n Adaptabilité culturelle : collaborer avec respect avec des personnes de cultures, d’origines et de milieux différents. \n Adaptation au changement et esprit d’initiative : relever de nouveaux défis et veiller à accomplir les missions selon des standards élevés. \n Expérience et motivation : mettre",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter erajobs.state.gov .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rkvuazjnpt0&returnToSearch=true&jnum=79943&orgId=17",
+   "vu_le": "2026-12-21",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "a54735114f3a",
@@ -25604,6 +25652,48 @@
    "exclu": "Métier technique hors de ton profil (chauffeur)"
   },
   {
+   "id": "0c3da888f7cd",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/chauffeur_e_165479.html",
+   "titre": "Chauffeur",
+   "entreprise": "cadiac",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-20",
+   "contrat": "Consultance, Prestation",
+   "description": "1. IDENTIFICATION DU POSTE \nIntitulé du poste \nChauffeur \nStructure \nLieu d'exercice \nCADIAC INVEST \nSiège — Cité Ataya, Bât. 5 Nord Foire, Dakar, Sénégal, et déplacements selon \nles besoins du Client \nRattachement \nType de contrat \nPrésidente Directrice Générale \nDate de prise de poste \nContrat de prestation de services de 6 mois renouvelable.\n2. FINALITÉ DU POSTE \nLe Chauffeur assure le transport de la Présidente Directrice Générale et de toute autre personne désignée par \nCADIAC INVEST, dans des conditions optimales de sécurité, de ponctualité et de confort. \nIl occupe un rôle central dans : – La mobilité quotidienne de la Direction Générale et de ses invités ; – L'entretien, la propreté et le bon état du véhicule mis à sa disposition ; – Le respect des règles de sécurité routière ; – La discrétion et la confidentialité liées à la proximité avec la Direction. \nIl contribue à l'efficacité de l'agenda de la Direction et à la qualité de l'image de CADIAC INVEST auprès de ses \npartenaires. \n3. MISSIONS PRINCIPALES \nA. Transport de la Direction et des personnes désignées – Assurer le transport de la Présidente Directrice Générale ou de toute autre personne désignée par le \nClient ; – Conduire vers les rendez-vous, réunions, chantiers, administrations, banques, aéroport et autres lieux \nde déplacement ; – Planifier les itinéraires afin de respecter les horaires convenus et anticiper les contraintes de circulation; – Accueillir les passagers avec courtoisie et veiller à leur confort et à leur sécurité ; – Effectuer, à la demande, des courses administratives : dépôt ou retrait de plis, documents et colis. \nB. Entretien et suivi du véhicule – Veiller à la propreté et au bon état du véhicule mis à sa disposition ; – Effectuer les contrôles courants avant chaque départ : carbur",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-19",
+   "vu_le": "2026-12-21",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
    "id": "37d12cd5b8a6",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-20348-stagiaire-developpeurse-webxr-threejs-dakar",
@@ -25696,7 +25786,7 @@
    "url": "https://senjob.com/sn/jobseekers/travailleur-se--social-e---activitÉs-de-dÉbarquements_e_165452.html",
    "titre": "Travailleur(se) social(e) /activités de débarquements",
    "entreprise": "medecin",
-   "lieu": "Dakar Et R..., Sénégal",
+   "lieu": "Dakar Et Ros..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar \nType de contrat : Contrat de Prestation \nNiveau : Selon la grille salariale de MSF\nDate de début prévue : selon les besoins des activités de débarquement.\nResponsable Direct : Protection Manager \nResponsabilités\n• Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services juridiques, la protection, le logement, les besoins socioéconomiques, la sécurité alimentaire et l'accès à d'autres services essentiels au-delà de la portée du projet.\n• Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médicale et SM)\n• Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés pour répondre aux besoins sociaux critiques identifiés lors de l'évaluation (assistance et protection), et assurer un suivi personnalisé.\n• Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressources communautaires existantes). Contribuer à l'évaluation de la qualité et de la sécurité des services de soutien existants, ainsi qu'à l'identification des services non disponibles. \n• Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes des services soutenant les efforts de plaidoyer potentiels. \n• Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail\n• Collecter",
@@ -31074,6 +31164,95 @@
    "exclu": null
   },
   {
+   "id": "79594eac00d4",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/sableur_e_165481.html",
+   "titre": "Sableur",
+   "entreprise": "contenuloc",
+   "lieu": "Gandon, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "",
+   "description": "Description du poste\nFonction : Sableur\nEtendue : Site Site\nDépartement : Projet Gazoduc GTA – Gandon CCGT / Département Construction\nDiscipline: Préparation de surface / Sablage industriel / Traitement anticorrosion\nResponsabilités :\n• Réaliser les opérations de sablage des surfaces métalliques et des structures conformément aux spécifications techniques du Projet.\n• Préparer les surfaces avant l’application des systèmes de peinture et de protection anticorrosion.\n• Utiliser les équipements de sablage, régler les paramètres de projection et sélectionner les abrasifs adaptés aux travaux.\n• Contrôler visuellement la qualité des surfaces préparées et signaler toute non-conformité.\n• Appliquer strictement les procédures HSE, porter les EPI requis et maintenir les équipements et la zone de travail en bon état.\nTâches principales :\nPréparation Examiner les surfaces à traiter, identifier les salissures, la rouille, les anciennes peintures et préparer la zone de travail conformément aux instructions reçues.\nSablage Réaliser le décapage par projection d’abrasifs sur les surfaces métalliques, en respectant les paramètres et méthodes définis dans les spécifications du Projet.\nÉquipements Vérifier avant utilisation l’état de la sableuse, des flexibles, raccords, buses, compresseur et dispositifs de sécurité ; signaler toute anomalie.\nAbrasifs Utiliser les abrasifs autorisés et adaptés aux travaux ; vérifier leur état et assurer leur stockage et leur manipulation conformément aux consignes.\nQualité Contrôler visuellement le degré de propreté et l’aspect des surfaces préparées ; veiller au respect du profil de rugosité demandé et signaler les écarts.\nProtection Protéger les équipements, installations et surfaces adjacentes contre les projections et éviter toute contamination des sur",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-26",
+   "vu_le": "2026-12-21",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Fonction : Sableur",
+    "Etendue : Site Site",
+    "Département : Projet Gazoduc GTA – Gandon CCGT / Département Construction",
+    "Discipline: Préparation de surface / Sablage industriel / Traitement anticorrosion",
+    "Réaliser les opérations de sablage des surfaces métalliques et des structures conformément aux spécifications techniques du Projet.",
+    "Préparer les surfaces avant l’application des systèmes de peinture et de protection anticorrosion."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "Hors de Dakar (Gandon, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "7b6559c4cd84",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/reveteur_e_165480.html",
+   "titre": "Reveteur",
+   "entreprise": "contenuloc",
+   "lieu": "Saintlouis, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "",
+   "description": "FICHE DE POSTE\nREVÊTEUR (H/F) – 2 POSTES À POURVOIR\nProjet : Projet Gazoduc GTA – Centrale électrique Gandon CCGT\nEntreprise : SICILSALDO GROUP SÉNÉGAL\nDépartement : Construction\nLieu d’affectation : Sites du projet – Gandon / Saint-Louis / Louga\nNombre de postes : 02\nType de contrat : Selon les dispositions contractuelles du projet\nRattachement hiérarchique : Chef d’équipe Revêtement / Superviseur Revêtement.\n1. MISSION PRINCIPALE\nLe Revêteur est chargé d’effectuer les travaux de préparation des surfaces et d’application des revêtements de protection sur les conduites, équipements et structures métalliques du projet, conformément aux spécifications techniques, aux procédures de qualité et aux exigences HSSE&S.\nIl contribue notamment à la protection anticorrosion des installations et à la durabilité des ouvrages réalisés.\n2. RESPONSABILITÉS ET TÂCHES PRINCIPALES\n* Effectuer les opérations de préparation et de nettoyage des surfaces métalliques avant application du revêtement.\n* Réaliser les opérations de décapage, ponçage et autres traitements de surface suivant les procédures applicables.\n* Préparer les produits de revêtement conformément aux fiches techniques des fabricants.\n* Appliquer les différentes couches de peinture ou de revêtement anticorrosion selon les spécifications techniques.\n* Respecter les épaisseurs, les temps de séchage et les conditions d’application prescrites.\n* Vérifier visuellement la qualité des surfaces traitées et signaler toute anomalie.\n* Participer aux contrôles qualité des travaux de revêtement.\n* Protéger les surfaces traitées contre toute détérioration.\n* Assurer le nettoyage et l’entretien des outils et équipements utilisés.\n* Respecter les consignes de sécurité et les procédures HSSE&S applicables sur le chantier.\n* Signaler immédiatem",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-26",
+   "vu_le": "2026-12-21",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "Hors de Dakar (Saintlouis, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "c9075010c495",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-19992-responsable-de-travaux",
@@ -31906,6 +32085,112 @@
     "Condition de nationalité à vérifier"
    ],
    "exclu": null
+  },
+  {
+   "id": "c5d666d9938c",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/deux--2--juristes-stagiaires-en-droit-des-affaires_e_165490.html",
+   "titre": "Deux (2) juristes stagiaires en droit des affaires",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "",
+   "description": "= Le cabinet recrute quatre stagiaires !\nNous recherchons :\n2 fiscalistes stagiaires\n2 juristes stagiaires en droit des affaires\nProfil recherché\n• Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent\n• Rigueur, esprit d’analyse et qualité rédactionnelle\n• Curiosité intellectuelle et goût du travail en équipe\n• Bonne maîtrise des outils bureautiques\nProcessus de sélection\nLes candidats présélectionnés seront conviés au cabinet pour passer des tests.\n Pour continuer,",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-21",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent",
+    "Rigueur, esprit d’analyse et qualité rédactionnelle",
+    "Curiosité intellectuelle et goût du travail en équipe",
+    "Bonne maîtrise des outils bureautiques",
+    "Processus de sélection",
+    "Les candidats présélectionnés seront conviés au cabinet pour passer des tests."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée",
+    "Recruteur non précisé"
+   ],
+   "exclu": "Métier technique hors de ton profil (juriste)"
+  },
+  {
+   "id": "896820e5d9f9",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/deux--2--fiscalistes-stagiaires_e_165489.html",
+   "titre": "Deux (2) fiscalistes stagiaires",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "",
+   "description": "= Le cabinet recrute quatre stagiaires !\nNous recherchons :\n2 fiscalistes stagiaires\n2 juristes stagiaires en droit des affaires\nProfil recherché\n• Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent\n• Rigueur, esprit d’analyse et qualité rédactionnelle\n• Curiosité intellectuelle et goût du travail en équipe\n• Bonne maîtrise des outils bureautiques\nProcessus de sélection\nLes candidats présélectionnés seront conviés au cabinet pour passer des tests.\n Pour continuer,",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-21",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Titulaire d’un Master 2 en droit des affaires, en fiscalité ou d’un diplôme équivalent",
+    "Rigueur, esprit d’analyse et qualité rédactionnelle",
+    "Curiosité intellectuelle et goût du travail en équipe",
+    "Bonne maîtrise des outils bureautiques",
+    "Processus de sélection",
+    "Les candidats présélectionnés seront conviés au cabinet pour passer des tests."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée",
+    "Recruteur non précisé"
+   ],
+   "exclu": "Métier technique hors de ton profil (fiscaliste)"
   },
   {
    "id": "0e5ef551e673",
@@ -33159,6 +33444,108 @@
     "Publiée il y a 33 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "96894992d011",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/chauffeur-vtc_e_165497.html",
+   "titre": "Chauffeur VTC",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "",
+   "description": "Dans le cadre du développement de nos activités, nous recrutons des chauffeurs VTC sérieux, responsables et expérimentés pour renforcer notre flotte.\nProfil recherché\n• Avoir au minimum 2 ans d’expérience sur Yango ou d’autres plateformes de transport.\n• Être marié et avoir le sens des responsabilités.\n• Être sérieux, ponctuel, rigoureux et discipliné.\n• Être capable d’apprendre et d’utiliser une nouvelle application mobile.\n• Avoir une bonne connaissance du métier de chauffeur VTC.\nConditions de travail\n• Système de versement journalier.\n• Travail 6 jours sur 7.\nProfil idéal\nNous recherchons des chauffeurs motivés, stables et engagés, capables de respecter les règles de l’entreprise et de contribuer au développement de notre activité.\n Pour continuer,",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-05",
+   "vu_le": "2026-12-21",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Avoir au minimum 2 ans d’expérience sur Yango ou d’autres plateformes de transport.",
+    "Être marié et avoir le sens des responsabilités.",
+    "Être sérieux, ponctuel, rigoureux et discipliné.",
+    "Être capable d’apprendre et d’utiliser une nouvelle application mobile.",
+    "Avoir une bonne connaissance du métier de chauffeur VTC.",
+    "Nous recherchons des chauffeurs motivés, stables et engagés, capables de respecter les règles de l’entreprise et de contribuer au développement de notre activité."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Recruteur non précisé"
+   ],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
+   "id": "182f3c4d2e75",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/cinq--05--techniciens-spécialisés-en-fibre-optique-ftth_e_165491.html",
+   "titre": "Cinq (05) Techniciens spécialisés en fibre optique FTTH",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-21",
+   "contrat": "",
+   "description": "Netsysteme informatique & télécommunication lance un recrutement urgent de cinq (05) techniciens spécialisés en fibre optique FTTH pour renforcer ses équipes techniques.\nLieux d’affectation : Thiès, Mbour.\nProfil strictement recherché\n• Nous recherchons exclusivement des techniciens ayant déjà une expérience professionnelle pratique dans le secteur de la fibre optique, particulièrement dans le déploiement et les installations FTTH.\n• Une expérience préalable sur des projets FTTH est obligatoire.\nCompétences attendues\n• Déploiement et installation des réseaux FTTH ;\n• Tirage et pose de câbles fibre optique ;\n• Raccordement et soudure de fibres optiques ;\n• Réalisation des branchements et installations clients ;\n• Maîtrise des boîtiers, PBO, PTO et points de branchement ;\n• Tests et mesures de fibre optique (OTDR, photomètre, etc.) ;\n• Maintenance et dépannage des installations FTTH.\nImportant – conditions de candidature\nCette offre s’adresse exclusivement aux personnes ayant déjà travaillé dans le domaine de la fibre optique et disposant d’une expérience professionnelle pratique sur le terrain.\nLes candidatures de personnes sans expérience pratique dans le secteur de la fibre optique ne seront pas prises en compte.\n Pour continuer,",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-07",
+   "vu_le": "2026-12-21",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Nous recherchons exclusivement des techniciens ayant déjà une expérience professionnelle pratique dans le secteur de la fibre optique, particulièrement dans le déploiement et le…",
+    "Une expérience préalable sur des projets FTTH est obligatoire.",
+    "Déploiement et installation des réseaux FTTH ;",
+    "Tirage et pose de câbles fibre optique ;",
+    "Raccordement et soudure de fibres optiques ;",
+    "Réalisation des branchements et installations clients ;"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Recruteur non précisé"
+   ],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "e72d2bbdd7c5",
@@ -40620,50 +41007,6 @@
    "exclu": "Métier technique hors de ton profil (engineer)"
   },
   {
-   "id": "481974a49586",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
-   "titre": "Merchant Opening Territory Supervisor",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
-   "contrat": "CDI",
-   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-16",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "68469e25a11d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
@@ -40704,6 +41047,50 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
    ],
    "exclu": null
   },
