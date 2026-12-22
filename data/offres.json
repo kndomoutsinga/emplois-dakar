@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-22T15:59:51Z",
+ "mis_a_jour": "2026-12-22T21:07:24Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 224
+   "nombre": 225
   },
   {
    "nom": "GoAfrica",
@@ -18921,6 +18921,63 @@
    "exclu": null
   },
   {
+   "id": "a02b076ad585",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sinotec-rue-ng-89-cdd-responsable-des-operations/",
+   "titre": "Responsable des opérations",
+   "entreprise": "SINOTEC",
+   "lieu": "RUE NG-89",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Assurer la coordination, la supervision et l’optimisation de l’ensemble des activités opérationnelles de l’entreprise, notamment l’exploitation de la plateforme VIVGO, la gestion des chauffeurs, le suivi de la flotte automobile et le développement du réseau de partenaires, dans le respect des objectifs de performance et des procédures internes. \n Attributions et responsabilités \n Supervision des opérations \n Organiser et superviser les activités quotidiennes liées à l’exploitation de la plateforme VIVGO. \n Assurer le suivi des recettes, des versements, des paiements et des performances des chauffeurs. \n Contrôler les indicateurs opérationnels, notamment le nombre de courses, le taux de finalisation et les revenus générés. \n Identifier les dysfonctionnements et mettre en œuvre les mesures correctives nécessaires. \n Veiller au respect des procédures internes et des règles de fonctionnement de l’entreprise. \n Gestion et encadrement des chauffeurs \n Superviser le recrutement, l’intégration et la formation des chauffeurs. \n Assurer le suivi administratif et opérationnel des chauffeurs. \n Contrôler le respect des obligations contractuelles, des règles de conduite et des consignes de sécurité. \n Assurer le suivi des primes, cautions, pénalités et éventuels impayés. \n Gérer les réclamations et veiller à la résolution des difficultés rencontrées par les chauffeurs et les clients. \n Gestion de la flotte automobile et des équipements \n Superviser la gestion et le suivi du parc automobile de l’entreprise. \n Veiller à l’entretien, aux réparations, aux inspections et à la sécurité des véhicules. \n Coordonner les démarches administratives relatives aux véhicules, notamment l’immatriculation, les transferts de propriété et les assurances. \n Superviser la gestion des bornes de recharge ",
+   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Supervision des opérations",
+    "Organiser et superviser les activités quotidiennes liées à l’exploitation de la plateforme VIVGO.",
+    "Assurer le suivi des recettes, des versements, des paiements et des performances des chauffeurs.",
+    "Contrôler les indicateurs opérationnels, notamment le nombre de courses, le taux de finalisation et les revenus générés.",
+    "Identifier les dysfonctionnements et mettre en œuvre les mesures correctives nécessaires.",
+    "Veiller au respect des procédures internes et des règles de fonctionnement de l’entreprise."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 53,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande gestion administrative, gestion de projet",
+    "CDD"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Hors de Dakar (RUE NG-89)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "17dc78ce2745",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-seneasy-partenaire-culinaire-animateurtrice-dateliers-gastronomiques-dakar-session-2026-2027/",
@@ -20984,56 +21041,6 @@
    "exclu": null
   },
   {
-   "id": "0c46b75dfff0",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/magasinier-61",
-   "titre": "Magasinier",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-08",
-   "contrat": "CDI",
-   "description": "Fonction : FREIGHT FORWARDING/OPERATIONS FREIGHT FORWARDING \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.\nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ; \n Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ; \n Il inspecte la marchandise afin de s'assurer qu'elle est intègre et établit des réserves au besoin ; \n Le magasinier signe les bordereaux et les dossiers administratifs correspondants ; \n Il veille à ce que toute la marchandise soit bien stockée dans le respect des règles et procédures applicables, coordonne les réceptions ainsi que les enlèvements ; \n Le magasinier doit là encore s'assurer que la marchandise soit conforme avec la documentation présentée ; \n Il signe les b/l de réception et de livraison ; \n Il effectue toute tâche connexe à la demande de la hiérarchie. \n3. PROFIL:\n Bac + 2 ou validation des acquis en Transport Logistique ou équivalent ; \n Bonne maîtrise de Microsoft Office ; \n Bon usage des moyens de communication ; \n Organisé ; \n Leader naturel ; \n Capacité de prise d'initiative ; \n Orienté solution ; \n Capacité de piloter une équipe vers la réalisation d'un objectif commun ; \n Procédures Opérationnelles Standa",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-31",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "1. MISSIONS:",
-    "Le magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.",
-    "Il a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures e…",
-    "2. RESPONSABILITES:",
-    "Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ;",
-    "Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ;"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 50,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Demande Pack Office, gestion administrative",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (magasinier)"
-  },
-  {
    "id": "20f9ba87f9e9",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-international-staffing-company-techniciens-de-surface-secteur-oil-gas-keur-massar-dakar-session-2026/",
@@ -21303,6 +21310,56 @@
    ],
    "attention": [],
    "exclu": null
+  },
+  {
+   "id": "0c46b75dfff0",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/magasinier-61",
+   "titre": "Magasinier",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDI",
+   "description": "Fonction : FREIGHT FORWARDING/OPERATIONS FREIGHT FORWARDING \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.\nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ; \n Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ; \n Il inspecte la marchandise afin de s'assurer qu'elle est intègre et établit des réserves au besoin ; \n Le magasinier signe les bordereaux et les dossiers administratifs correspondants ; \n Il veille à ce que toute la marchandise soit bien stockée dans le respect des règles et procédures applicables, coordonne les réceptions ainsi que les enlèvements ; \n Le magasinier doit là encore s'assurer que la marchandise soit conforme avec la documentation présentée ; \n Il signe les b/l de réception et de livraison ; \n Il effectue toute tâche connexe à la demande de la hiérarchie. \n3. PROFIL:\n Bac + 2 ou validation des acquis en Transport Logistique ou équivalent ; \n Bonne maîtrise de Microsoft Office ; \n Bon usage des moyens de communication ; \n Organisé ; \n Leader naturel ; \n Capacité de prise d'initiative ; \n Orienté solution ; \n Capacité de piloter une équipe vers la réalisation d'un objectif commun ; \n Procédures Opérationnelles Standa",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-31",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "1. MISSIONS:",
+    "Le magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.",
+    "Il a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures e…",
+    "2. RESPONSABILITES:",
+    "Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ;",
+    "Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 50,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Demande Pack Office, gestion administrative",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (magasinier)"
   },
   {
    "id": "14e35380ac8d",
@@ -26808,7 +26865,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
@@ -44779,8 +44836,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://fco.tal.net/vx/appcentre-ext/brand-2/spa-1/candidate/so/pm/4/pl/1/opp/28007-28007-Programme-Manager-EO-DKR/en-GB",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://fco.tal.net/vx/appcentre-ext/brand-2/spa-1/candidate/so/pm/4/pl/1/opp/28007-28007-Programme-Manager-EO-DKR/en-GB",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
