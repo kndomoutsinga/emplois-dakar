@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-22T13:04:17Z",
+ "mis_a_jour": "2026-12-22T15:59:51Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 223
+   "nombre": 224
   },
   {
    "nom": "GoAfrica",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 111
+   "nombre": 113
   },
   {
    "nom": "Africarrières",
@@ -13466,8 +13466,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
    "cat_site": [],
    "date_limite": "2026-12-27",
-   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6062?c=axian-group",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6062?c=axian-group",
    "domaines": [
     "commercial"
    ],
@@ -13514,8 +13514,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
    "cat_site": [],
    "date_limite": "2026-12-27",
-   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6062?c=axian-group",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6062?c=axian-group",
    "domaines": [
     "commercial"
    ],
@@ -14000,8 +14000,8 @@
     "marketing"
    ],
    "date_limite": "2026-12-27",
-   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6063?c=axian-group",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6063?c=axian-group",
    "domaines": [
     "commercial"
    ],
@@ -14048,8 +14048,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.cauridor.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.cauridor.com/job/senior-agent-users-growth-associate/",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://www.cauridor.com/job/senior-agent-users-growth-associate/",
    "domaines": [
     "commercial"
    ],
@@ -15460,8 +15460,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job221.istaffingcompany.net .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://job221.istaffingcompany.net/emploi/44/responsable-commercial-gms-grande-et-moyenne-surface",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://job221.istaffingcompany.net/emploi/44/responsable-commercial-gms-grande-et-moyenne-surface",
    "domaines": [
     "commercial"
    ],
@@ -15783,8 +15783,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
    "cat_site": [],
    "date_limite": "2026-12-26",
-   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6060?c=axian-group",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6060?c=axian-group",
    "domaines": [
     "commercial"
    ],
@@ -21536,8 +21536,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter sencoptic.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://sencoptic.com/carrieres",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://sencoptic.com/carrieres",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -22395,8 +22395,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.unicef.org .",
    "cat_site": [],
    "date_limite": "2026-12-25",
-   "lien_postuler": "https://jobs.unicef.org/jobs/supply-logistics-specialist-p-3-ta-6-months-00139953-dakar-regional-office-senegal-west-and-central-africa-region-wcar-senegal-dakar",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://jobs.unicef.org/jobs/supply-logistics-specialist-p-3-ta-6-months-00139953-dakar-regional-office-senegal-west-and-central-africa-region-wcar-senegal-dakar",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -25079,6 +25079,55 @@
    "exclu": null
   },
   {
+   "id": "0d214b1ea6b2",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/consultant-individuel-q8ef",
+   "titre": "Consultant individuel",
+   "entreprise": "COPERES",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Dans le cadre de la réalisation de l’étude « État des énergies renouvelables au Sénégal 2026 », le COPERES lance un appel à candidatures pour le recrutement d’un consultant individuel ou d’une petite équipe. \n Mission : réaliser une étude de référence indépendante sur le secteur des énergies renouvelables au Sénégal. \n Durée de la mission : 17 semaines. \n Dossier de candidature : offre technique et offre financière en FCFA HT. \n Date limite de soumission : 2 janvier 2027 à 17h00. \n Consultez les termes de référence pour découvrir les qualifications requises, les missions et les modalités de candidature. \n Le COPERES invite les consultants qualifiés à soumettre leur candidature. \n Voir aussi : Créer un CV professionnel gratuitement \n Type de contrat : CDD · 4 mois \n Mode de travail : Présentiel \n Expérience : Senior · 5 ans et plus \n Niveau d'études : Bac+5 (Master, ingénieur) \n Compétences requises \n Analyse de données \n Énergies renouvelables \n Études sectorielles \n Langues demandées \n Français · Professionnel \n Anglais · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-02",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Analyse de données",
+    "Énergies renouvelables",
+    "Études sectorielles",
+    "Langues demandées",
+    "Français · Professionnel",
+    "Anglais · Professionnel"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "e22b450073bb",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/chauffeur-operationnel/",
@@ -26314,8 +26363,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Stagiaire-Humanitaire_JR54779",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Stagiaire-Humanitaire_JR54779",
    "domaines": [],
    "stage": true,
    "experience_ans": null,
@@ -26692,6 +26741,104 @@
    "salaire": "",
    "salaire_min": null,
    "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "239928d0ff71",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/travailleur-se--social-e---activitÉs-de-dÉbarquements_e_165452.html",
+   "titre": "Travailleur(se) social(e) /activités de débarquements",
+   "entreprise": "medecin",
+   "lieu": "Dakar Et Ros..., Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Consultance, Prestation",
+   "description": "Lieu de travail : Dakar \nType de contrat : Contrat de Prestation \nNiveau : Selon la grille salariale de MSF\nDate de début prévue : selon les besoins des activités de débarquement.\nResponsable Direct : Protection Manager \nResponsabilités\n• Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services juridiques, la protection, le logement, les besoins socioéconomiques, la sécurité alimentaire et l'accès à d'autres services essentiels au-delà de la portée du projet.\n• Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médicale et SM)\n• Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés pour répondre aux besoins sociaux critiques identifiés lors de l'évaluation (assistance et protection), et assurer un suivi personnalisé.\n• Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressources communautaires existantes). Contribuer à l'évaluation de la qualité et de la sécurité des services de soutien existants, ainsi qu'à l'identification des services non disponibles. \n• Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes des services soutenant les efforts de plaidoyer potentiels. \n• Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail\n• Collecter",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-27",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services jur…",
+    "Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médic…",
+    "Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés p…",
+    "Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressource…",
+    "Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes d…",
+    "Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "5a0d4e3a8eb6",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
+   "titre": "Psychologue",
+   "entreprise": "medecin",
+   "lieu": "Dakar Et Ros..., Sénégal",
+   "date": "2026-12-18",
+   "contrat": "Consultance, Prestation",
+   "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-27",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresse…",
+    "Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur disp…",
+    "Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de…",
+    "Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les t…",
+    "Collecter des statistiques et contrôler les données relatives aux activités en santé mentale",
+    "Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un poi…"
+   ],
    "competences": [],
    "emails": [],
    "telephones": [],
@@ -38179,8 +38326,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.ldc.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.ldc.com/careers/join-ldc/job-details/?id=951da6a2-6401-4b49-aa9a-e301b4a1e398",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://www.ldc.com/careers/join-ldc/job-details/?id=951da6a2-6401-4b49-aa9a-e301b4a1e398",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -39203,8 +39350,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.cauridor.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.cauridor.com/job/fpa-director-senegal/",
    "vu_le": "2026-12-22",
+   "lien_postuler": "https://www.cauridor.com/job/fpa-director-senegal/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -42666,50 +42813,6 @@
    "exclu": "Métier technique hors de ton profil (engineer)"
   },
   {
-   "id": "481974a49586",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
-   "titre": "Merchant Opening Territory Supervisor",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
-   "contrat": "CDI",
-   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-16",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "68469e25a11d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
@@ -42750,6 +42853,50 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
    ],
    "exclu": null
   },
@@ -44613,6 +44760,55 @@
    ],
    "attention": [
     "Publiée il y a 30 jours",
+    "Offre en anglais"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "628e3cd3b4d5",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/british-embassy-dakar-dakar-senegal-cdd-programme-manager-eo-dkr/",
+   "titre": "Programme Manager EO (DKR)",
+   "entreprise": "British Embassy Dakar",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "The British Government is an inclusive and diversity-friendly employer. We value difference, promote equality and challenge discrimination, enhancing our organisational capability. We welcome and encourage applications from people of all backgrounds. We do not discriminate on the basis of disability, race, colour, ethnicity, gender identity, religion, sexual orientation, age, veteran status or other category protected by law. We promote family-friendly flexible working opportunities, where operational and security needs allow. The FCDO operates an agile workforce and to facilitate this, you may be required to undertake other duties from time to time, as we may reasonably require. \n Job Category: : Foreign, Commonwealth and Development Office (Policy & Political roles) \n Job Subcategory: Programme / Project Delivery \n Main Purpose of the job: \n British Embassy Dakar has transformed from a Very Small Embassy/Post (VSEP) 10 years ago, to an embassy of nearly 70 staff today, including 18 UKBS (UK Staff) \n and 3 PAGs (Partners Across Government) (which includes regional colleagues working on the Sahel and the wider West Africa region). Over the last few years, the bilateral relationship with Senegal has grown considerably, built around 3 priority objectives of: shared growth, mutual security and sustainable development. HMA (His Majesty’s Ambassador) \n Dakar is also accredited in Guinea-Bissau, and the embassy undertakes light touch political, defence, security and climate work there. \n The British Embassy (BE) in Dakar is seeking to appoint a motivated, bilingual Programme Manager to support high-quality programme coordination and administration. The role sits within BE Dakar’s hard-working and friendly Growth & Development team, supporting the delivery of programmes, inclu",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter fco.tal.net .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://fco.tal.net/vx/appcentre-ext/brand-2/spa-1/candidate/so/pm/4/pl/1/opp/28007-28007-Programme-Manager-EO-DKR/en-GB",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 22,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
     "Offre en anglais"
    ],
    "exclu": null
