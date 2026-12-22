@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-22T06:51:47Z",
+ "mis_a_jour": "2026-12-22T13:04:17Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 205
+   "nombre": 223
   },
   {
    "nom": "GoAfrica",
@@ -43,7 +43,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
@@ -9077,6 +9077,61 @@
    "exclu": null
   },
   {
+   "id": "2dfc6e1d4115",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-world-vision-senegal-stagiaire-en-affaires-humanitaires-gestion-de-donnees-dakar-session-2026-2027/",
+   "titre": "Stagiaire en Affaires Humanitaires & Gestion de Données",
+   "entreprise": "World Vision Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de ses activités régionales et nationales, l’organisation humanitaire internationale World Vision recrute un(e) Stagiaire en Affaires Humanitaires (H/F) pour appuyer sa Direction des Affaires Humanitaires basée à Dakar. \n Ce stage s’adresse à un(e) jeune diplômé(e) ou professionnel(le) débutant(e) (Bac+3 à Bac+5 en Management, Sciences Politiques, Développement Communautaire, Santé, WASH ou Agronomie), passionné(e) par le secteur humanitaire et désireux/se d’acquérir une expérience pratique en gestion des données d’alerte précoce, appui logistique et suivi des projets. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : World Vision International \n Intitulé du poste : Stagiaire en Affaires Humanitaires – Gestion de Données & Administration (H/F) \n Type de contrat : Stage professionnel (avec rapport de stage à produire en fin de contrat) \n Lieu d’affectation : Dakar (Sénégal) \n Rattachement hiérarchique : Directeur des Affaires Humanitaires \n Secteur d’activité : Humanitaire / Développement International / Gestion des Risques & Catastrophes / ONG \n Missions principales : \n Assurer la veille, la collecte et le suivi des données d’alerte précoce et d’évolution des contextes humanitaires (via ReliefWeb, FewsNet, FAO Early Warning, etc.). \n Cartographier et mettre à jour les informations sur les acteurs humanitaires, bailleurs de fonds et opportunités de partenariat. \n Administrer et alimenter les plateformes de travail collaboratif internes (MS Teams, Box). \n Apporter un appui logistique et administratif lors de la préparation des ateliers, réunions et voyages (prise de notes, rapports, gestion financière). \n Profil recherché : \n Formation : Diplôme universitaire (Bac+3/5) en Management , Sciences Politiques , Développement Communautair",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "admin"
+   ],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la veille, la collecte et le suivi des données d’alerte précoce et d’évolution des contextes humanitaires (via ReliefWeb, FewsNet, FAO Early Warning, etc.).",
+    "Cartographier et mettre à jour les informations sur les acteurs humanitaires, bailleurs de fonds et opportunités de partenariat.",
+    "Administrer et alimenter les plateformes de travail collaboratif internes (MS Teams, Box).",
+    "Apporter un appui logistique et administratif lors de la préparation des ateliers, réunions et voyages (prise de notes, rapports, gestion financière)."
+   ],
+   "competences": [
+    "Formation : Diplôme universitaire (Bac+3/5) en Management , Sciences Politiques , Développement Communautair"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": null
+  },
+  {
    "id": "4575014ad7a9",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/aubaine-mermoz-prestation-de-services-commercial-2/",
@@ -11313,6 +11368,62 @@
    "exclu": null
   },
   {
+   "id": "22de95819dff",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-yas-senegal-superviseure-des-ventes-directes-fibre-fwa-dakar-session-2026-2027/",
+   "titre": "Superviseur(e) des Ventes Directes – Fibre & FWA",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du développement accéléré de ses activités Fixed Broadband , la société de télécommunications Yas Sénégal (Groupe AXIAN) recrute un(e) Superviseur(e) des ventes directes – Fibre et accès fixe sans fil (FWA) en Contrat à Durée Indéterminée ( CDI ) à Dakar. \n Ce poste s’adresse à un(e) professionnel(le) passionné(e) par le terrain et le management commercial (Bac+3 à Bac+5 en Commerce, Marketing ou Gestion), doté(e) d’une solide expérience dans l’encadrement des équipes de vente directe (Door-to-Door / Porte-à-porte et Télévente / Telesales) et désireux/se d’accélérer l’acquisition de nouveaux abonnés Internet fixe au Sénégal. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Yas Sénégal (Groupe AXIAN) \n Équipe / Pôle : Fixed Broadband (Fibre Optique & FWA) \n Intitulé du poste : Superviseur(e) des ventes directes – Fibre et FWA (H/F) \n Type de contrat : Contrat à Durée Indéterminée (CDI) \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Internet Fixe (Fibre & FWA) / Ventes Directes / Door-to-Door (D2D) / Telesales \n Missions principales : \n Développer la force de vente directe terrain et à distance sur l’ensemble du périmètre. \n Encadrer, coacher et animer au quotidien les équipes de prospection en porte-à-porte ( Door-to-Door ) et de télévente ( Telesales ). \n Définir les plans de tournée, suivre les objectifs d’acquisition et accélérer le recrutement de nouveaux clients Fibre et FWA. \n Veiller à l’atteinte des performances commerciales et à la qualité des ventes réalisées. \n Profil recherché : \n Formation : Diplôme supérieur (Bac+3 à Bac+5) en Commerce , Marketing , Gestion ou domaine équivalent. \n Expérience : Expérience confirmée en management commercial, vente directe terr",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Développer la force de vente directe terrain et à distance sur l’ensemble du périmètre.",
+    "Encadrer, coacher et animer au quotidien les équipes de prospection en porte-à-porte ( Door-to-Door ) et de télévente ( Telesales ).",
+    "Définir les plans de tournée, suivre les objectifs d’acquisition et accélérer le recrutement de nouveaux clients Fibre et FWA.",
+    "Veiller à l’atteinte des performances commerciales et à la qualité des ventes réalisées."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur (Bac+3 à Bac+5) en Commerce , Marketing , Gestion ou domaine équivalent.",
+    "Expérience : Expérience confirmée en management commercial, vente directe terr"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 68,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "0ecad44289ba",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-23752-assistant-administratif-principal",
@@ -13343,6 +13454,102 @@
    "exclu": null
   },
   {
+   "id": "6e17558b4299",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/superviseure-des-ventes-directes-fibre-et-acces-fixe-sans-fil-fwa/",
+   "titre": "Superviseur(e) des ventes directes – Fibre et accès fixe sans fil (FWA)",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDI",
+   "description": "Yas Senegal recrute – Rejoignez notre équipe Fixed Broaband ! \n Vous êtes passionné(e) par la vente terrain et le management commercial ? Vous aurez pour mission de développer la force de vente directe, encadrer les équipes Door-to-Door et Telesales et accélérer l’acquisition de nouveaux clients. \n Dans le cadre du développement de nos activités Fibre et FWA, nous recherchons de nouveaux talents pour accompagner notre ambition commerciale et renforcer nos équipes. \n Nos profils recherchés \n Formation supérieure en Commerce, Marketing, Gestion ou domaine équivalent, selon le poste. \n Expérience confirmée en management commercial, vente directe, développement de partenariats ou distribution. \n Leadership, esprit d’initiative et forte orientation résultats. \n Capacité à fédérer des équipes et à développer des relations commerciales durables. \n Rejoignez Yas Senegal et participez à la transformation du marché de l’Internet fixe au Sénégal ! \n Date limite: 27 Décembre 2026. \n Voir aussi : 11 Modèles de CV professionnels gratuits.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
+   "cat_site": [],
+   "date_limite": "2026-12-27",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6062?c=axian-group",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 65,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "0b28e02734b4",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-commerciale-internet-fixe-haut-debit/",
+   "titre": "Responsable commercial(e) – Internet fixe haut débit",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDI",
+   "description": "Yas Senegal recrute – Rejoignez notre équipe Fixed Broaband ! \n Vous avez une solide expérience en management commercial multicanal ? Vous serez chargé(e) de définir la stratégie commerciale Fibre et FWA, piloter les canaux de vente directe et indirecte et garantir l’atteinte des objectifs de performance. \n Dans le cadre du développement de nos activités Fibre et FWA, nous recherchons de nouveaux talents pour accompagner notre ambition commerciale et renforcer nos équipes. \n Nos profils recherchés \n Formation supérieure en Commerce, Marketing, Gestion ou domaine équivalent, selon le poste. \n Expérience confirmée en management commercial, vente directe, développement de partenariats ou distribution. \n Leadership, esprit d’initiative et forte orientation résultats. \n Capacité à fédérer des équipes et à développer des relations commerciales durables. \n Rejoignez Yas Senegal et participez à la transformation du marché de l’Internet fixe au Sénégal ! \n Date limite: 27 Décembre 2026. \n Voir aussi : 11 Modèles de CV professionnels gratuits.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
+   "cat_site": [],
+   "date_limite": "2026-12-27",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6062?c=axian-group",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 65,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "7c02feb9891d",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/specialiste-en-gestion-de-projets-international-hub-regional-de-dakar/",
@@ -13777,6 +13984,167 @@
     "Publiée il y a 32 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "62b1d9a1913a",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/superviseure-des-ventes-indirectes-et-des-partenariats-fibre-et-acces-fixe-sans-fil-fwa/",
+   "titre": "Superviseur(e) des ventes indirectes et des partenariats – Fibre et accès fixe sans fil (FWA)",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Yas Senegal recrute – Rejoignez notre équipe Fixed Broaband ! \n Vous avez une expérience en développement commercial et gestion de partenariats ? Vous serez chargé(e) de développer notre réseau de distribution indirecte, renforcer les partenariats immobiliers et accroître la commercialisation de nos offres Fibre et FWA. \n Dans le cadre du développement de nos activités Fibre et FWA, nous recherchons de nouveaux talents pour accompagner notre ambition commerciale et renforcer nos équipes. \n Nos profils recherchés \n Formation supérieure en Commerce, Marketing, Gestion ou domaine équivalent, selon le poste. \n Expérience confirmée en management commercial, vente directe, développement de partenariats ou distribution. \n Leadership, esprit d’initiative et forte orientation résultats. \n Capacité à fédérer des équipes et à développer des relations commerciales durables. \n Rejoignez Yas Senegal et participez à la transformation du marché de l’Internet fixe au Sénégal ! \n Date limite: 27 Décembre 2026. \n Voir aussi : 11 Modèles de CV professionnels gratuits.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": "2026-12-27",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6063?c=axian-group",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 64,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "b258e84a615b",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-senior-du-developpement-commercial-et-de-la-croissance-des-agents-et-des-utilisateurs-bdo/",
+   "titre": "Responsable senior du développement commercial et de la croissance des agents et des utilisateurs (BDO)",
+   "entreprise": "Cauridor",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDI",
+   "description": "Description du poste \n Ce poste consiste à développer le réseau d’agents, à assurer leur recrutement, leur intégration et leur utilisation active, tout en stimulant la croissance du nombre d’utilisateurs et du volume des transactions au Sénégal. \n Le/La Responsable senior sera chargé(e) de constituer et de gérer des réseaux de prospection commerciale sur le terrain, de recruter et fidéliser des agents performants, de soutenir les initiatives marketing et d’acquisition d’utilisateurs, ainsi que de collaborer étroitement avec les partenaires locaux de paiement et les commerçants afin d’accélérer le développement de Cauridor sur le marché sénégalais. \n Vos principales responsabilités \n Développement et gestion du réseau d’agents \n Identifier, prospecter et recruter de nouveaux points de service d’agents ainsi que des commerçants partenaires stratégiques dans les principales régions du Sénégal. \n Assurer l’intégration rapide des nouveaux agents, leur formation et la mise en place des dispositifs opérationnels nécessaires afin de garantir leur activation immédiate. \n Suivre les performances transactionnelles des agents, la disponibilité de leurs liquidités (float) et le respect des accords de niveau de service (SLA), tout en leur apportant un accompagnement actif pour résoudre les difficultés rencontrées sur le terrain. \n Mettre en œuvre des stratégies de fidélisation et des systèmes d’incitation afin de maintenir un niveau élevé d’activité au sein du réseau d’agents. \n Croissance du nombre d’utilisateurs et activation du marché local \n Stimuler l’acquisition de nouveaux utilisateurs et l’adoption des transactions à travers des actions de proximité, des campagnes marketing menées conjointement avec les agents et des interactions directes avec les clients. \n Collaborer avec l",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.cauridor.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.cauridor.com/job/senior-agent-users-growth-associate/",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Ce poste consiste à développer le réseau d’agents, à assurer leur recrutement, leur intégration et leur utilisation active, tout en stimulant la croissance du nombre d’utilisate…",
+    "Le/La Responsable senior sera chargé(e) de constituer et de gérer des réseaux de prospection commerciale sur le terrain, de recruter et fidéliser des agents performants, de sout…",
+    "Développement et gestion du réseau d’agents",
+    "Identifier, prospecter et recruter de nouveaux points de service d’agents ainsi que des commerçants partenaires stratégiques dans les principales régions du Sénégal.",
+    "Assurer l’intégration rapide des nouveaux agents, leur formation et la mise en place des dispositifs opérationnels nécessaires afin de garantir leur activation immédiate.",
+    "Suivre les performances transactionnelles des agents, la disponibilité de leurs liquidités (float) et le respect des accords de niveau de service (SLA), tout en leur apportant u…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 64,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection, relation client",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "d1e09dca2a9d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-yas-senegal-superviseure-des-ventes-indirectes-et-des-partenariats-fibre-fwa-dakar-session-2026-2027/",
+   "titre": "Superviseur(e) des Ventes Indirectes et des Partenariats – Fibre & FWA",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de ses activités Fixed Broadband , la société de télécommunications Yas Sénégal (Groupe AXIAN) recrute un(e) Superviseur(e) des ventes indirectes et des partenariats – Fibre et accès fixe sans fil (FWA) en contrat à durée déterminée ( CDD ) à Dakar. \n Ce poste s’adresse à un(e) professionnel(le) expérimenté(e) en développement commercial et gestion de partenariats (Bac+3 à Bac+5 en Commerce, Marketing ou Gestion), désireux/se de participer activement à l’extension du réseau de distribution indirecte et au développement des partenariats stratégiques (notamment immobiliers) pour les offres Fibre et FWA. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Yas Sénégal (Groupe AXIAN) \n Équipe / Pôle : Fixed Broadband (Fibre Optique & FWA) \n Intitulé du poste : Superviseur(e) des ventes indirectes et des partenariats – Fibre et FWA (H/F) \n Type de contrat : Contrat à Durée Déterminée (CDD) \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Internet Fixe (Fibre & FWA) / Ventes Indirectes / Partenariats Immobiliers \n Missions principales : \n Développer et animer le réseau de distribution indirecte pour les offres Fibre et FWA. \n Initier, négocier et renforcer les partenariats stratégiques, notamment avec les acteurs de l’immobilier (promoteurs, syndics, gestionnaires). \n Stimuler la commercialisation et la pénétration des offres Internet fixe sur le marché sénégalais. \n Encadrer les partenaires distributeurs et veiller au respect des objectifs de vente. \n Profil recherché : \n Formation : Diplôme supérieur (Bac+3 à Bac+5) en Commerce , Marketing , Gestion ou domaine équivalent. \n Expérience : Expérience confirmée en développement commercial, gestion de partenariats, vente",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Développer et animer le réseau de distribution indirecte pour les offres Fibre et FWA.",
+    "Initier, négocier et renforcer les partenariats stratégiques, notamment avec les acteurs de l’immobilier (promoteurs, syndics, gestionnaires).",
+    "Stimuler la commercialisation et la pénétration des offres Internet fixe sur le marché sénégalais.",
+    "Encadrer les partenaires distributeurs et veiller au respect des objectifs de vente."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur (Bac+3 à Bac+5) en Commerce , Marketing , Gestion ou domaine équivalent.",
+    "Expérience : Expérience confirmée en développement commercial, gestion de partenariats, vente"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 64,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
   },
   {
    "id": "79040d2ce9b8",
@@ -15080,6 +15448,70 @@
    "exclu": null
   },
   {
+   "id": "c30f9edcb638",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-commercial-gms-grande-et-moyenne-surface/",
+   "titre": "Responsable commercial GMS (Grande et Moyenne Surface)",
+   "entreprise": "International Staffing Company",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Responsable Commercial GMS (H/F) \nSecteur: Agroalimentaire \n Le poste \n Rattaché(e) au Directeur Commercial, vous développez les ventes de l’entreprise dans les canaux Modern Trade (GMS) et HoReCa. Vous gérez le portefeuille clients, vous encadrez l’équipe GMS et vous veillez au recouvrement des sommes dues. \n Vos missions \n Référencer tous les produits éligibles dans les enseignes et atteindre les objectifs de vente fixés \n Élaborer un plan d’animation commerciale pour assurer la présence de nos produits lors des temps forts du calendrier \n Garantir la visibilité en magasin par un merchandising efficace et vérifier la bonne présentation des produits \n Effectuer des visites terrain régulières et contrôler les stocks chez les clients \n Prospecter pour agrandir le portefeuille et piloter l’ouverture de compte des nouveaux clients \n Animer des revues périodiques avec les clients clés \n Traiter les requêtes et réclamations clients \n Suivre le recouvrement des factures à échéance \n Produire des rapports d’activité et un rapport de veille concurrentielle \n Manager et coacher l’équipe GMS \n Votre profil \n Bac +3 en domaine commercial \n Minimum 3 ans d’expérience sur un poste similaire \n Très bon communicant et négociateur, capable de définir et de dérouler une stratégie commerciale \n Bonne maîtrise d’ Excel et PowerPoint, esprit d’analyse et de synthèse \n Maîtrise des stratégies de développement des canaux de distribution \n L’anglais est un plus \n Vos qualités \n Diplomate mais ferme, orienté(e) résultats, intègre, curieux(se), adaptable, rigoureux(se) et organisé(e), à l’aise sous pression.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job221.istaffingcompany.net .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://job221.istaffingcompany.net/emploi/44/responsable-commercial-gms-grande-et-moyenne-surface",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Référencer tous les produits éligibles dans les enseignes et atteindre les objectifs de vente fixés",
+    "Élaborer un plan d’animation commerciale pour assurer la présence de nos produits lors des temps forts du calendrier",
+    "Garantir la visibilité en magasin par un merchandising efficace et vérifier la bonne présentation des produits",
+    "Effectuer des visites terrain régulières et contrôler les stocks chez les clients",
+    "Prospecter pour agrandir le portefeuille et piloter l’ouverture de compte des nouveaux clients",
+    "Animer des revues périodiques avec les clients clés"
+   ],
+   "competences": [
+    "Bac +3 en domaine commercial",
+    "Minimum 3 ans d’expérience sur un poste similaire",
+    "Très bon communicant et négociateur, capable de définir et de dérouler une stratégie commerciale",
+    "Bonne maîtrise d’ Excel et PowerPoint, esprit d’analyse et de synthèse",
+    "Maîtrise des stratégies de développement des canaux de distribution",
+    "L’anglais est un plus"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 61,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "1a9ff71ae4d6",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-20493-commercial-senior-hf-dakar",
@@ -15337,6 +15769,62 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "424be8187a58",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-des-operations-commerciales/",
+   "titre": "Responsable des opérations commerciales",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Yas Senegal recherche son/sa futur(e) HEAD OF SALES OPERATIONS ! \n Vous avez une solide expérience en Trade Marketing, en pilotage budgétaire et en management d’équipes ? Vous êtes animé(e) par la performance, l’innovation et l’excellence opérationnelle ? \nCette opportunité est faite pour vous ! \n Votre mission \n Définir et piloter la stratégie Trade Marketing, optimiser les investissements commerciaux, renforcer la visibilité de notre marque et garantir la performance de notre réseau de distribution. \n Le profil recherché \n Bac+5 en Marketing, Commerce, Gestion ou domaine équivalent. \n 8 à 10 ans d’expérience en Trade Marketing, marketing opérationnel et/ou ventes et distribution. \n 3 à 5 ans minimum d’expérience en management de managers. \n Solide expérience en gestion budgétaire (CAPEX, OPEX, A&P) et pilotage du ROI. \n Leadership, esprit analytique et forte orientation résultats. \n Envie de relever le challenge ? \n Rejoignez Yas Senegal et contribuez à façonner l’avenir de notre performance commerciale ! \n Date limite: 26 Décembre 2026. \n Voir aussi : 11 Modèles de CV professionnels gratuits.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter axian-group.csod.com .",
+   "cat_site": [],
+   "date_limite": "2026-12-26",
+   "lien_postuler": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6060?c=axian-group",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 8,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Bac+5 en Marketing, Commerce, Gestion ou domaine équivalent.",
+    "8 à 10 ans d’expérience en Trade Marketing, marketing opérationnel et/ou ventes et distribution.",
+    "3 à 5 ans minimum d’expérience en management de managers.",
+    "Solide expérience en gestion budgétaire (CAPEX, OPEX, A&P) et pilotage du ROI.",
+    "Leadership, esprit analytique et forte orientation résultats.",
+    "Envie de relever le challenge ?"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 60,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (8 ans demandés)"
   },
   {
    "id": "efbd9db68747",
@@ -16838,6 +17326,59 @@
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
+   "id": "b7cd71902e1d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-yas-senegal-equipe-fixed-broadband-fibre-fwa-dakar-session-2026-2027/",
+   "titre": "Équipe Fixed Broadband – Fibre & FWA",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du développement stratégique de ses activités et de la transformation du marché de l’Internet fixe au Sénégal, Yas Sénégal (Groupe AXIAN) recrute des talents pour renforcer son équipe Fixed Broadband (Fibre Optique & FWA – Fixed Wireless Access) . \n Cette opportunité s’adresse à des professionnel(le)s de la vente et du management commercial multicanal (Bac+3 à Bac+5 en Commerce, Marketing ou Gestion), disposant d’une expérience confirmée en pilotage de canaux de vente directe/indirecte et désireux/ses d’accompagner l’ambition commerciale d’un opérateur télécom majeur. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Yas Sénégal (Groupe AXIAN) \n Équipe / Pôle : Fixed Broadband (Fibre Optique & FWA) \n Intitulé des postes : Cadres & Managers Commerciaux Multicanaux (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Télécommunications / Internet Fixe (FTTH & FWA) / Ventes & Distribution / Management Commercial \n Missions principales : \n Définir et mettre en œuvre la stratégie commerciale pour les offres Internet Fixe (Fibre et FWA). \n Piloter et animer les canaux de vente directe ainsi que le réseau de distribution indirecte. \n Développer des partenariats commerciaux stratégiques et durables. \n Garantir l’atteinte et le dépassement des objectifs de performance et d’acquisition de clients. \n Profil recherché : \n Formation : Diplôme supérieur (Bac+3 à Bac+5) en Commerce , Marketing , Gestion des Entreprises ou équivalent. \n Expérience : Expérience confirmée en management commercial, vente directe, développement de partenariats ou gestion de réseaux de distribution. \n Compétences & Qualités : Leadership affirmé, esprit d’initiative, orientation résultats et aptitude à fédérer des équipes multidisciplinaires. \n Date limite de candidature ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir et mettre en œuvre la stratégie commerciale pour les offres Internet Fixe (Fibre et FWA).",
+    "Piloter et animer les canaux de vente directe ainsi que le réseau de distribution indirecte.",
+    "Développer des partenariats commerciaux stratégiques et durables.",
+    "Garantir l’atteinte et le dépassement des objectifs de performance et d’acquisition de clients."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur (Bac+3 à Bac+5) en Commerce , Marketing , Gestion des Entreprises ou équivalent.",
+    "Expérience : Expérience confirmée en management commercial, vente directe, développement de partenariats ou gestion de réseaux de distribution.",
+    "Compétences & Qualités : Leadership affirmé, esprit d’initiative, orientation résultats et aptitude à fédérer des équipes multidisciplinaires."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 57,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "43ddc65afbb3",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/directeurtrice-de-lacquisition-et-de-la-gestion-des-ressources/",
@@ -17408,6 +17949,63 @@
    "exclu": null
   },
   {
+   "id": "763a58c812a4",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-international-staffing-company-responsable-commercial-gms-horeca-agroalimentaire-dakar-session-2026-2027/",
+   "titre": "Responsable Commercial GMS & HoReCa – Agroalimentaire",
+   "entreprise": "International Staffing Company",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Le cabinet de recrutement International Staffing Company recherche un(e) Responsable Commercial GMS (Grandes et Moyennes Surfaces) & HoReCa (H/F) pour le compte d’une entreprise majeure du secteur agroalimentaire . \n Rattaché(e) directement au Directeur Commercial, ce poste s’adresse à un(e) professionnel(le) diplômé(e) d’un Bac+3 en commerce , justifiant d’au moins 3 ans d’expérience dans le développement des ventes Modern Trade (GMS) et HoReCa , avec une solide maîtrise de la négociation, du merchandising et du management d’équipe. \n Fiche Synthétique de l’Offre \n Cabinet / Recruteur : International Staffing Company \n Intitulé du poste : Responsable Commercial GMS & HoReCa (H/F) \n Secteur d’activité : Agroalimentaire / Distribution Moderne (GMS) / Restauration & Hôtellerie (HoReCa) / Commerce \n Lieu d’affectation : Dakar (Sénégal) \n Rattachement hiérarchique : Directeur Commercial \n Missions principales : \n Référencer l’ensemble des produits éligibles dans les enseignes de la grande distribution et atteindre les objectifs de vente fixés. \n Concevoir et déployer le plan d’animation commerciale lors des temps forts du calendrier marketing. \n Garantir une visibilité optimale en magasin grâce à un merchandising efficace et contrôler l’état des stocks chez les clients. \n Prospecter activement pour élargir le portefeuille, piloter l’ouverture des nouveaux comptes et animer les revues de performance clients. \n Assurer le suivi du recouvrement des factures à échéance, traiter les réclamations et produire les rapports de veille concurrentielle. \n Encadrer, former et coacher l’équipe commerciale GMS. \n Profil recherché : \n Formation : Diplôme supérieur de niveau Bac+3 dans le domaine commercial, de la vente ou du marketing. \n Expérience : 03 ans d’expérience minimum sur un post",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Référencer l’ensemble des produits éligibles dans les enseignes de la grande distribution et atteindre les objectifs de vente fixés.",
+    "Concevoir et déployer le plan d’animation commerciale lors des temps forts du calendrier marketing.",
+    "Garantir une visibilité optimale en magasin grâce à un merchandising efficace et contrôler l’état des stocks chez les clients.",
+    "Prospecter activement pour élargir le portefeuille, piloter l’ouverture des nouveaux comptes et animer les revues de performance clients.",
+    "Assurer le suivi du recouvrement des factures à échéance, traiter les réclamations et produire les rapports de veille concurrentielle.",
+    "Encadrer, former et coacher l’équipe commerciale GMS."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur de niveau Bac+3 dans le domaine commercial, de la vente ou du marketing.",
+    "Expérience : 03 ans d’expérience minimum sur un post"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 56,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "898020ca08c4",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-topwork-chef-de-projet-construction-miniere-industrielle-freelance-session-2026-2027/",
@@ -17755,6 +18353,61 @@
     "Publiée il y a 39 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "54cf13dcb937",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-yas-senegal-head-of-sales-operations-dakar-session-2026-2027/",
+   "titre": "Head of Sales Operations",
+   "entreprise": "Yas Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "La société de télécommunications Yas Sénégal (Groupe AXIAN) recherche son/sa futur(e) Head of Sales Operations (H/F) pour piloter sa stratégie commerciale et renforcer l’efficacité de ses réseaux de distribution à Dakar. \n Ce poste de haut niveau s’adresse à un(e) cadre émérite titulaire d’un Bac+5 , justifiant de 8 à 10 ans d’expérience en Trade Marketing et Ventes, dont 3 à 5 ans minimum en management de managers , avec une maîtrise confirmée du pilotage budgétaire et de l’orientation résultats. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Yas Sénégal (Groupe AXIAN) \n Intitulé du poste : Head of Sales Operations (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Télécommunications / Ventes & Distribution / Trade Marketing / Direction Commerciale \n Missions principales : \n Définir et piloter la stratégie globale de Trade Marketing et de marketing opérationnel. \n Optimiser la gestion des investissements commerciaux et mesurer le retour sur investissement (ROI). \n Renforcer la visibilité de la marque Yas sur les points de vente et les canaux de distribution. \n Garantir la performance globale, le développement et la structuration du réseau de distribution. \n Profil recherché : \n Formation : Diplôme supérieur de niveau Bac+5 en Marketing , Commerce , Gestion ou domaine équivalent. \n Expérience : 8 à 10 ans d’expérience professionnelle en Trade Marketing, marketing opérationnel ou ventes/distribution. \n Management : 3 à 5 ans minimum d’expérience en management de managers . \n Gestion financière : Solide expertise en gestion budgétaire ( CAPEX, OPEX, A&P ) et suivi des indicateurs de rentabilité (ROI). \n Aptitudes : Leadership affirmé, esprit analytique et orientation résultats. \n Date limite de candidature : Samedi 26 Décembre 2026 \n Modalités ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-26",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 8,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir et piloter la stratégie globale de Trade Marketing et de marketing opérationnel.",
+    "Optimiser la gestion des investissements commerciaux et mesurer le retour sur investissement (ROI).",
+    "Renforcer la visibilité de la marque Yas sur les points de vente et les canaux de distribution.",
+    "Garantir la performance globale, le développement et la structuration du réseau de distribution."
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur de niveau Bac+5 en Marketing , Commerce , Gestion ou domaine équivalent.",
+    "Expérience : 8 à 10 ans d’expérience professionnelle en Trade Marketing, marketing opérationnel ou ventes/distribution.",
+    "Management : 3 à 5 ans minimum d’expérience en management de managers .",
+    "Gestion financière : Solide expertise en gestion budgétaire ( CAPEX, OPEX, A&P ) et suivi des indicateurs de rentabilité (ROI).",
+    "Leadership affirmé, esprit analytique et orientation résultats."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 55,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (8 ans demandés)"
   },
   {
    "id": "6dfa2be3ac53",
@@ -18952,6 +19605,171 @@
     "Publiée il y a 30 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "0bd6aeae4c01",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/personnel-de-restauration/",
+   "titre": "Personnel de restauration",
+   "entreprise": "Mandarine",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Recrutement | écolodge à Toubab dialaw. \n Rejoignez notre équipe ! \n Dans le cadre du renforcement de nos équipes, notre écolodge situé à Toubab Dialaw recherche des professionnels motivés et qualifiés pour pourvoir les postes suivants : \n Profil recherché \n Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée. \n Sens de l’accueil et du service. \n Dynamisme, rigueur et esprit d’équipe. \n Localisation \n Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Comment postuler ? \n Les candidats intéressés sont invités à transmettre leur CV par e-mail à l’adresse suivante : emploi@mandarine-sn.com \n Merci de préciser impérativement dans votre candidature : \n Le poste recherché ; Votre lieu de résidence. \n Vous souhaitez rejoindre une équipe dynamique dans un cadre hôtelier privilégié ? Nous attendons votre candidature !",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée.",
+    "Sens de l’accueil et du service.",
+    "Dynamisme, rigueur et esprit d’équipe.",
+    "Localisation",
+    "Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes."
+   ],
+   "emails": [
+    "emploi@mandarine-sn.com"
+   ],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "5b611a145399",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/aides-de-cuisine/",
+   "titre": "Aides de cuisine",
+   "entreprise": "Mandarine",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Recrutement | écolodge à Toubab dialaw. \n Rejoignez notre équipe ! \n Dans le cadre du renforcement de nos équipes, notre écolodge situé à Toubab Dialaw recherche des professionnels motivés et qualifiés pour pourvoir les postes suivants : \n Profil recherché \n Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée. \n Sens de l’accueil et du service. \n Dynamisme, rigueur et esprit d’équipe. \n Localisation \n Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Comment postuler ? \n Les candidats intéressés sont invités à transmettre leur CV par e-mail à l’adresse suivante : emploi@mandarine-sn.com \n Merci de préciser impérativement dans votre candidature : \n Le poste recherché ; Votre lieu de résidence. \n Vous souhaitez rejoindre une équipe dynamique dans un cadre hôtelier privilégié ? Nous attendons votre candidature !",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée.",
+    "Sens de l’accueil et du service.",
+    "Dynamisme, rigueur et esprit d’équipe.",
+    "Localisation",
+    "Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes."
+   ],
+   "emails": [
+    "emploi@mandarine-sn.com"
+   ],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "bcea9d2b838e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/femmes-et-valets-de-chambre/",
+   "titre": "Femmes et valets de chambre",
+   "entreprise": "Mandarine",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Recrutement | écolodge à Toubab dialaw. \n Rejoignez notre équipe ! \n Dans le cadre du renforcement de nos équipes, notre écolodge situé à Toubab Dialaw recherche des professionnels motivés et qualifiés pour pourvoir les postes suivants : \n Profil recherché \n Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée. \n Sens de l’accueil et du service. \n Dynamisme, rigueur et esprit d’équipe. \n Localisation \n Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Comment postuler ? \n Les candidats intéressés sont invités à transmettre leur CV par e-mail à l’adresse suivante : emploi@mandarine-sn.com \n Merci de préciser impérativement dans votre candidature : \n Le poste recherché ; Votre lieu de résidence. \n Vous souhaitez rejoindre une équipe dynamique dans un cadre hôtelier privilégié ? Nous attendons votre candidature !",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée.",
+    "Sens de l’accueil et du service.",
+    "Dynamisme, rigueur et esprit d’équipe.",
+    "Localisation",
+    "Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes."
+   ],
+   "emails": [
+    "emploi@mandarine-sn.com"
+   ],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "40298d6c3025",
@@ -20706,6 +21524,220 @@
    "exclu": null
   },
   {
+   "id": "c0d51230aaab",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/chargee-de-facturation-et-referentiels-it/",
+   "titre": "Chargé(e) de facturation et référentiels IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDI",
+   "description": "Chargé(e) de facturation et référentiels IT \nVous tenez à jour les données qui alimentent la refacturation des services IT et produisez les reportings récurrents. \n Activités principales \n Mettre à jour le catalogue de services et les référentiels (clients, Business Units, sites) \n Vérifier les inventaires et signaler les anomalies \n Enregistrer et suivre les réclamations de facturation \n Produire les reportings et indicateurs récurrents \n Compétences exigées \n Formation en finance , contrôle de gestion ou gestion \n Excel avancé, rigueur et sens du contrôle \n Compétences appréciées \n Power BI, ServiceNow, notions de contrôle de gestion IT ou de facturation. Une formation sera assurée.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter sencoptic.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://sencoptic.com/carrieres",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Mettre à jour le catalogue de services et les référentiels (clients, Business Units, sites)",
+    "Vérifier les inventaires et signaler les anomalies",
+    "Enregistrer et suivre les réclamations de facturation",
+    "Produire les reportings et indicateurs récurrents"
+   ],
+   "competences": [
+    "Formation en finance , contrôle de gestion ou gestion",
+    "Excel avancé, rigueur et sens du contrôle",
+    "Power BI, ServiceNow, notions de contrôle de gestion IT ou de facturation. Une formation sera assurée."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "d9907e01e729",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-chargee-de-donnees-cmdb-dakar-session-2026-2027/",
+   "titre": "Chargé(e) de Données CMDB",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "La société Senoptic recrute un(e) Chargé(e) de données CMDB (H/F) en contrat CDD / CDI à Dakar. \n Ce poste s’adresse aux diplômé(e)s juniors ou en début de carrière (0 à 3 ans d’expérience) issus de formations en informatique, systèmes d’information ou data analysis, désireux/ses de s’investir dans le contrôle, le nettoyage et la fiabilisation des données de la CMDB ( Configuration Management Database ) du groupe. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Chargé(e) de données CMDB (H/F) \n Type de contrat : CDD / CDI \n Lieu d’affectation : Dakar (Sénégal) \n Expérience requise : 0 à 3 ans d’expérience (débutants et profils juniors acceptés) \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Data Quality / Support Utilisateurs / ServiceNow CMDB \n Missions principales : \n Fiabiliser et nettoyer au quotidien les données de la CMDB. \n Réaliser les contrôles de complétude, d’exactitude et de cohérence des éléments de configuration. \n Traiter les demandes d’assistance des filiales et accompagner les utilisateurs. \n Suivre les indicateurs de couverture et de qualité des bases de données. \n Profil recherché : \n Formation : Diplôme supérieur (Bac+3 à Bac+5) en Informatique , Systèmes d’Information , Gestion de Données / Data ou domaine équivalent. \n Compétences exigées : Maîtrise d’ Excel avancé , rigueur méthodique, précision et sens aigu du service client. \n Compétences appréciées : Premières notions sur ServiceNow , Power BI ou les concepts ITIL (remarque : une formation ServiceNow sera assurée par l’entreprise) . \n Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com \n Missions Principales & Responsabilités \n Rattaché(e) à l’é",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Fiabiliser et nettoyer au quotidien les données de la CMDB.",
+    "Réaliser les contrôles de complétude, d’exactitude et de cohérence des éléments de configuration.",
+    "Traiter les demandes d’assistance des filiales et accompagner les utilisateurs.",
+    "Suivre les indicateurs de couverture et de qualité des bases de données.",
+    "Rattaché(e) à l’é"
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur (Bac+3 à Bac+5) en Informatique , Systèmes d’Information , Gestion de Données / Data ou domaine équivalent.",
+    "Compétences exigées : Maîtrise d’ Excel avancé , rigueur méthodique, précision et sens aigu du service client.",
+    "Compétences appréciées : Premières notions sur ServiceNow , Power BI ou les concepts ITIL (remarque : une formation ServiceNow sera assurée par l’entreprise) .",
+    "Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Ouvert aux débutants",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "352ae2332827",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mandarine-ecolodge-personnel-de-restauration-toubab-dialaw-session-2026-2027/",
+   "titre": "Personnel de Restauration",
+   "entreprise": "Mandarine Ecolodge",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du développement et du renforcement de ses équipes de service, l’établissement touristique Mandarine Ecolodge , situé à Toubab Dialaw , recrute du Personnel de Restauration (H/F) en Contrat à Durée Déterminée ( CDD ). \n Cette opportunité s’adresse à des professionnel(le)s de la restauration et du service en salle (serveurs, serveuses, commis de salle, agents de restauration) motivé(e)s, qualifié(e)s et passionné(e)s par l’accueil. Une priorité absolue sera accordée aux personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Mandarine Ecolodge \n Intitulé du poste : Personnel de Restauration / Service en Salle (H/F) \n Type de contrat : Contrat à Durée Déterminée (CDD) \n Lieu d’affectation : Toubab Dialaw (Sénégal) \n Zone géographique prioritaire : Candidat(e)s résidant à Yenne, Toubab Dialaw et communes environnantes. \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Hôtellerie / Restauration / Écotourisme / Service en Salle & Gastronomie \n Missions principales : \n Assurer la mise en place de la salle de restaurant et l’aménagement des tables. \n Accueillir chaleureusement la clientèle, présenter le menu et conseiller sur les spécialités. \n Prendre les commandes et assurer le service des plats et des boissons avec courtoisie et efficacité. \n Veiller à la satisfaction constante des clients tout au long de leur repas. \n Débarrasser les tables, assurer le nettoyage et maintenir la salle propre et ordonnée. \n Profil recherché : \n Formation / Expérience : Formation en hôtellerie/restauration et/ou expérience professionnelle confirmée dans le service en salle ou la restauration. \n Qualités : Sens aigu de l’accueil et du service, dynamisme, rigueur, amabilité, ponctualité ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la mise en place de la salle de restaurant et l’aménagement des tables.",
+    "Accueillir chaleureusement la clientèle, présenter le menu et conseiller sur les spécialités.",
+    "Prendre les commandes et assurer le service des plats et des boissons avec courtoisie et efficacité.",
+    "Veiller à la satisfaction constante des clients tout au long de leur repas.",
+    "Débarrasser les tables, assurer le nettoyage et maintenir la salle propre et ordonnée."
+   ],
+   "competences": [
+    "Formation / Expérience : Formation en hôtellerie/restauration et/ou expérience professionnelle confirmée dans le service en salle ou la restauration.",
+    "Qualités : Sens aigu de l’accueil et du service, dynamisme, rigueur, amabilité, ponctualité"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "d5cc663aafae",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-analyste-gouvernance-de-la-facturation-it-dakar-session-2026-2027/",
+   "titre": "Analyste Gouvernance de la Facturation IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "La société Senoptic recrute un(e) Analyste Gouvernance de la Facturation IT (H/F) en Contrat à Durée Indéterminée ( CDI ) à Dakar. \n Rattaché(e) au pôle de gouvernance et de gestion des services informatiques, ce poste a pour objectif principal de fiabiliser l’ensemble des données de facturation IT du groupe et d’assurer le traitement, le suivi et la résolution complète des réclamations émanant des différentes filiales. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Analyste Gouvernance de la Facturation IT (H/F) \n Type de contrat : Contrat à Durée Indéterminée (CDI) \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Finance IT / Contrôle de Gestion / Data Governance \n Missions principales : \n Contrôler la cohérence entre le catalogue de services IT, les référentiels de données et la facturation. \n Qualifier, traiter et suivre les réclamations de facturation émanant des filiales jusqu’à leur résolution complète. \n Consolider les hypothèses de volumes et d’unités d’œuvre pour les besoins budgétaires. \n Concevoir, faire évoluer et maintenir les tableaux de bord décisionnels sous Power BI . \n Administrer les workflows ServiceNow liés aux processus commerciaux et financiers IT. \n Profil recherché : \n Compétences exigées : Solides connaissances en Billing & chargeback , cost allocation , contrôle de gestion IT, contrôle de qualité des données, Power BI , Excel avancé et ServiceNow . \n Compétences appréciées : Maîtrise d’ Anaplan (ou outil EPM/ERP équivalent), du Master Data Management (MDM), des processus ITIL et du reporting exécutif. \n Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com \n",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Contrôler la cohérence entre le catalogue de services IT, les référentiels de données et la facturation.",
+    "Qualifier, traiter et suivre les réclamations de facturation émanant des filiales jusqu’à leur résolution complète.",
+    "Consolider les hypothèses de volumes et d’unités d’œuvre pour les besoins budgétaires.",
+    "Concevoir, faire évoluer et maintenir les tableaux de bord décisionnels sous Power BI .",
+    "Administrer les workflows ServiceNow liés aux processus commerciaux et financiers IT."
+   ],
+   "competences": [
+    "Compétences exigées : Solides connaissances en Billing & chargeback , cost allocation , contrôle de gestion IT, contrôle de qualité des données, Power BI , Excel avancé et Servi…",
+    "Compétences appréciées : Maîtrise d’ Anaplan (ou outil EPM/ERP équivalent), du Master Data Management (MDM), des processus ITIL et du reporting exécutif.",
+    "Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "0b65fbb3c637",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-22483-teleconseiller-dakar",
@@ -21349,6 +22381,57 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "73509d5e8d6e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/specialiste-des-approvisionnements-et-de-la-logistique-p-3/",
+   "titre": "Spécialiste des approvisionnements et de la logistique (P-3)",
+   "entreprise": "UNICEF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Date limite de candidature : 25 décembre 2026 à 23 h 55 GMT \n Présentation de l’UNICEF \n L’UNICEF intervient dans plus de 190 pays et territoires pour sauver la vie des enfants, défendre leurs droits et les aider à réaliser pleinement leur potentiel, de la petite enfance jusqu’à l’adolescence. \n À l’UNICEF, nous sommes engagés, passionnés et fiers de notre mission aussi longtemps que notre présence sera nécessaire. Promouvoir les droits de chaque enfant n’est pas simplement un emploi : c’est une vocation. \n L’UNICEF est un environnement où les carrières se construisent. Nous offrons à notre personnel diverses possibilités de développement professionnel et personnel, afin de renforcer le sens de leur engagement au service des enfants et des communautés partout dans le monde. \n Nous accueillons toutes les personnes qui souhaitent s’épanouir au sein d’un environnement diversifié et engagé, tout en bénéficiant d’une rémunération et d’avantages sociaux attractifs. \n Pour en savoir plus sur nos activités, consultez notre site : https://www.unicef.org/ \n Pour chaque enfant, un défenseur de ses droits. \n Comment pouvez-vous faire la différence ? \n Le/la Spécialiste des approvisionnements et de la logistique relève du/de la Représentant(e) adjoint(e) chargé(e) des opérations. \n Il/elle est responsable de la gestion des chaînes d’approvisionnement et des opérations de réponse aux urgences, ainsi que de certains éléments des opérations d’approvisionnement de plus grande envergure. \n Les activités liées à la chaîne d’approvisionnement comprennent notamment : \n La planification ; \n Les achats et l’approvisionnement ; \n La passation et la gestion des contrats ; \n Le dédouanement ; \n L’entreposage ; \n Le transport et la distribution à l’intérieur du pays ; \n Le suivi des fournitures, ",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.unicef.org .",
+   "cat_site": [],
+   "date_limite": "2026-12-25",
+   "lien_postuler": "https://jobs.unicef.org/jobs/supply-logistics-specialist-p-3-ta-6-months-00139953-dakar-regional-office-senegal-west-and-central-africa-region-wcar-senegal-dakar",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "La planification ;",
+    "Les achats et l’approvisionnement ;",
+    "La passation et la gestion des contrats ;",
+    "Le dédouanement ;",
+    "L’entreposage ;",
+    "Le transport et la distribution à l’intérieur du pays ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "240c043653b2",
@@ -22716,6 +23799,59 @@
    "attention": [
     "Publiée il y a 30 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "0f469ea558c3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-referent-cmdb-et-apm-servicenow-dakar-session-2026-2027/",
+   "titre": "Référent CMDB et APM ServiceNow",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "La société Senoptic recrute un(e) Référent(e) CMDB et APM ServiceNow (H/F) en contrat CDD / CDI à Dakar. \n En tant que référent(e) fonctionnel(le) et méthodologique de la CMDB ( Configuration Management Database ) et de l’ APM ( Application Portfolio Management ) pour l’ensemble du groupe, vous serez le chef d’orchestre de la gouvernance des données de la cartographie applicative et des actifs informatiques. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Référent(e) CMDB et APM ServiceNow (H/F) \n Type de contrat : CDD / CDI \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Gouvernance SI / ServiceNow / ITSM \n Missions principales : \n Contribuer aux roadmaps stratégiques CMDB et APM et faire évoluer le modèle de gouvernance des données. \n Définir les objectifs de qualité, de complétude et de fiabilité des données du système d’information. \n Porter et représenter les exigences des parties prenantes (gestion du backlog, recettes/tests, habilitations, documentation). \n Animer les groupes de travail sur les modèles de données et définir les processus de support et de contrôle. \n Élaborer les analyses, tableaux de bord et recommandations d’optimisation pour les comités de pilotage. \n Profil recherché : \n Expertise ServiceNow : Maîtrise éprouvée des modules ServiceNow CMDB, APM et ITSM . \n Gestion des actifs & Gouvernance : Solides compétences en IT Asset Management (Configuration Management, Asset Lifecycle) et Data Governance (Data Quality, Data Lineage, Master Data Management). \n Frameworks & Processus : Maîtrise des bonnes pratiques ITIL, de la gouvernance des processus et du Risk Management. \n Outils décisionnels : Expertise s",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Contribuer aux roadmaps stratégiques CMDB et APM et faire évoluer le modèle de gouvernance des données.",
+    "Définir les objectifs de qualité, de complétude et de fiabilité des données du système d’information.",
+    "Porter et représenter les exigences des parties prenantes (gestion du backlog, recettes/tests, habilitations, documentation).",
+    "Animer les groupes de travail sur les modèles de données et définir les processus de support et de contrôle.",
+    "Élaborer les analyses, tableaux de bord et recommandations d’optimisation pour les comités de pilotage."
+   ],
+   "competences": [
+    "Expertise ServiceNow : Maîtrise éprouvée des modules ServiceNow CMDB, APM et ITSM .",
+    "Gestion des actifs & Gouvernance : Solides compétences en IT Asset Management (Configuration Management, Asset Lifecycle) et Data Governance (Data Quality, Data Lineage, Master…",
+    "Frameworks & Processus : Maîtrise des bonnes pratiques ITIL, de la gouvernance des processus et du Risk Management.",
+    "Outils décisionnels : Expertise s"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -25164,6 +26300,228 @@
    "exclu": null
   },
   {
+   "id": "a22d9ca6c4bd",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-humanitaire/",
+   "titre": "Stagiaire humanitaire",
+   "entreprise": "World Vision",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "Stage",
+   "description": "Sous la supervision et avec l’appui du Directeur des Affaires Humanitaires, le/la stagiaire aura à apprendre et soutenir le département dans les tâches suivantes : \n Gestion des données et de l’information : \n Suivi et collecte des données utiles d’alerte précoce et d’évolution des contextes humanitaires des différents pays à travers les sites internationaux de gestion de catastrophes (Reliefweb, Humanitarianresponse.info, InfoRisk, FewsNet, FAO Early Warning, etc.) \n Collecte, organisation et mise à jour des informations sur les acteurs humanitaires (y compris les bailleurs de fonds de la région) et les opportunités diverses de collaboration \n Mise à jour régulière des informations sur les plateformes internes de collaboration (Ms Teams, Box et …) \n Administration \n Appui logistique dans la préparation et la mise en œuvre des ateliers et les réunions humanitaires divers (suivi des participants, collaboration avec le département admin pour les questions logistiques, gestion de la prise de notes et des rapports d’atelier) \n Appui à la préparation des rapports financiers d’atelier et/ou de voyage \n Conduite de toute autre tâche telle que requise par le superviseur \n Le stagiaire produira un rapport de stage en fin de contrat incluant entre autres les apprentissages et les recommandations \n Qualifications requises \n Etre titulaire d’un diplôme universitaire en management, sciences politiques, développement communautaire, administration des entreprises ou dans les secteurs techniques tels que la Santé, le WASH, l’Agronomie, l’Agroéconomie etc. \n Avoir une bonne compréhension de la gestion des cycles de projets \n Avoir une excellente maîtrise de la langue française \n Démontrer une bonne maîtrise de l’outil informatique et de la gestion des données \n Disposer d’une première e",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter worldvision.wd1.myworkdayjobs.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://worldvision.wd1.myworkdayjobs.com/fr-FR/WorldVisionInternational/job/Stagiaire-Humanitaire_JR54779",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Etre titulaire d’un diplôme universitaire en management, sciences politiques, développement communautaire, administration des entreprises ou dans les secteurs techniques tels qu…",
+    "Avoir une bonne compréhension de la gestion des cycles de projets",
+    "Avoir une excellente maîtrise de la langue française",
+    "Démontrer une bonne maîtrise de l’outil informatique et de la gestion des données",
+    "Disposer d’une première e"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "74b7f7de34d3",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/managers-en-hotellerie/",
+   "titre": "Managers en hôtellerie",
+   "entreprise": "Mandarine",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Recrutement | écolodge à Toubab dialaw. \n Rejoignez notre équipe ! \n Dans le cadre du renforcement de nos équipes, notre écolodge situé à Toubab Dialaw recherche des professionnels motivés et qualifiés pour pourvoir les postes suivants : \n Profil recherché \n Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée. \n Sens de l’accueil et du service. \n Dynamisme, rigueur et esprit d’équipe. \n Localisation \n Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Comment postuler ? \n Les candidats intéressés sont invités à transmettre leur CV par e-mail à l’adresse suivante : emploi@mandarine-sn.com \n Merci de préciser impérativement dans votre candidature : \n Le poste recherché ; Votre lieu de résidence. \n Vous souhaitez rejoindre une équipe dynamique dans un cadre hôtelier privilégié ? Nous attendons votre candidature !",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée.",
+    "Sens de l’accueil et du service.",
+    "Dynamisme, rigueur et esprit d’équipe.",
+    "Localisation",
+    "Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes."
+   ],
+   "emails": [
+    "emploi@mandarine-sn.com"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "94433497eca7",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsables-daccueil/",
+   "titre": "Responsables d’accueil",
+   "entreprise": "Mandarine",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Recrutement | écolodge à Toubab dialaw. \n Rejoignez notre équipe ! \n Dans le cadre du renforcement de nos équipes, notre écolodge situé à Toubab Dialaw recherche des professionnels motivés et qualifiés pour pourvoir les postes suivants : \n Profil recherché \n Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée. \n Sens de l’accueil et du service. \n Dynamisme, rigueur et esprit d’équipe. \n Localisation \n Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Comment postuler ? \n Les candidats intéressés sont invités à transmettre leur CV par e-mail à l’adresse suivante : emploi@mandarine-sn.com \n Merci de préciser impérativement dans votre candidature : \n Le poste recherché ; Votre lieu de résidence. \n Vous souhaitez rejoindre une équipe dynamique dans un cadre hôtelier privilégié ? Nous attendons votre candidature !",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée.",
+    "Sens de l’accueil et du service.",
+    "Dynamisme, rigueur et esprit d’équipe.",
+    "Localisation",
+    "Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes."
+   ],
+   "emails": [
+    "emploi@mandarine-sn.com"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "323291db697c",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mandarine-ecolodge-postes-hotellerie-restauration-toubab-dialaw-session-2026-2027/",
+   "titre": "Postes Hôtellerie & Restauration",
+   "entreprise": "Mandarine Ecolodge",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de ses équipes et du développement de ses activités, l’établissement touristique Mandarine Ecolodge , situé à Toubab Dialaw , lance une campagne de recrutement pour pourvoir plusieurs postes dans le secteur de l’hôtellerie et de la restauration. \n Cette opportunité s’adresse à des professionnel(le)s motivé(e)s, qualifié(e)s et passionné(e)s par les métiers du service, justifiant d’une formation et/ou d’une expérience réussie en hôtellerie. Une priorité absolue sera accordée aux candidat(e)s résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Mandarine Ecolodge \n Intitulé des postes : Métiers de l’Hôtellerie & Restauration (H/F) \n Lieu d’affectation : Toubab Dialaw (Sénégal) \n Zone géographique prioritaire : Candidat(e)s résidant à Yenne, Toubab Dialaw et communes environnantes. \n Secteur d’activité : Hôtellerie / Restauration / Écotourisme / Hébergement & Service Client \n Missions principales : \n Assurer l’accueil, le service et la prise en charge des clients au sein de l’écolodge. \n Veiller à la qualité des prestations (hébergement, restauration, accueil) selon les standards hôteliers. \n Garantir le respect des règles d’hygiène, de propreté et d’organisation de l’établissement. \n Collaborer activement avec l’équipe pour offrir une expérience client privilégiée. \n Profil recherché : \n Formation / Expérience : Formation diplômante et/ou expérience professionnelle avérée dans le secteur hôtelier obligatoire. \n Qualités professionnelles : Sens aigu de l’accueil et du service client, dynamisme, rigueur opérationnelle et excellent esprit d’équipe. \n Date de publication : 22 Décembre 2026 \n Modalités de candidature : Transmission du CV par e-mail à : emploi@mandarine-sn.co",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer l’accueil, le service et la prise en charge des clients au sein de l’écolodge.",
+    "Veiller à la qualité des prestations (hébergement, restauration, accueil) selon les standards hôteliers.",
+    "Garantir le respect des règles d’hygiène, de propreté et d’organisation de l’établissement.",
+    "Collaborer activement avec l’équipe pour offrir une expérience client privilégiée."
+   ],
+   "competences": [
+    "Formation / Expérience : Formation diplômante et/ou expérience professionnelle avérée dans le secteur hôtelier obligatoire.",
+    "Qualités professionnelles : Sens aigu de l’accueil et du service client, dynamisme, rigueur opérationnelle et excellent esprit d’équipe.",
+    "Date de publication : 22 Décembre 2026",
+    "Modalités de candidature : Transmission du CV par e-mail à : emploi@mandarine-sn.co"
+   ],
+   "emails": [
+    "emploi@mandarine-sn.co"
+   ],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Prestation / mission"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "1d49e12ca095",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-globefine-chauffeurs-vtc-flotte-de-transport-dakar-session-2026-2027/",
@@ -26434,6 +27792,61 @@
     "Publiée il y a 33 jours"
    ],
    "exclu": "Métier technique hors de ton profil (comptabilite)"
+  },
+  {
+   "id": "09c935652937",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-analyste-cmdb-et-qualite-des-donnees-dakar-session-2026-2027/",
+   "titre": "Analyste CMDB et Qualité des Données",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "La société Senoptic recrute un(e) Analyst CMDB et Qualité des Données (H/F) en Contrat à Durée Indéterminée ( CDI ) à Dakar. \n Justifiant de 3 à 7 ans d’expérience , vous aurez pour mission principale d’améliorer la qualité et la fiabilité des données de la CMDB ( Configuration Management Database ) du groupe et d’accompagner activement l’ensemble des filiales dans l’application rigoureuse des standards informatiques de l’entreprise. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Analyste CMDB et Qualité des Données (H/F) \n Type de contrat : Contrat à Durée Indéterminée (CDI) \n Lieu d’affectation : Dakar (Sénégal) \n Expérience requise : 3 à 7 ans d’expérience professionnelle \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Data Quality / ServiceNow CMDB / Power BI \n Missions principales : \n Définir les règles de qualité des données et mettre en place des dispositifs de contrôles automatisés. \n Analyser les écarts de données, identifier les causes racines d’anomalies et conduire les plans de remédiation. \n Animer et piloter les campagnes de remédiation et de nettoyage de données auprès des filiales. \n Concevoir, développer et faire évoluer les tableaux de bord décisionnels sous Power BI . \n Profil recherché : \n Compétences exigées : Maîtrise éprouvée de ServiceNow CMDB , du Data Quality Management , des contrôles de données, de Power BI et d’ Excel avancé . \n Compétences appréciées : Connaissances des modules ServiceNow APM et ITSM, des bonnes pratiques ITIL , de l’ IT Asset Management (ITAM) et de Power Automate . \n Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com \n Missions Principales & Responsabilités \n Rattaché(e) ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir les règles de qualité des données et mettre en place des dispositifs de contrôles automatisés.",
+    "Analyser les écarts de données, identifier les causes racines d’anomalies et conduire les plans de remédiation.",
+    "Animer et piloter les campagnes de remédiation et de nettoyage de données auprès des filiales.",
+    "Concevoir, développer et faire évoluer les tableaux de bord décisionnels sous Power BI .",
+    "Rattaché(e)"
+   ],
+   "competences": [
+    "Compétences exigées : Maîtrise éprouvée de ServiceNow CMDB , du Data Quality Management , des contrôles de données, de Power BI et d’ Excel avancé .",
+    "Compétences appréciées : Connaissances des modules ServiceNow APM et ITSM, des bonnes pratiques ITIL , de l’ IT Asset Management (ITAM) et de Power Automate .",
+    "Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
   },
   {
    "id": "81cf180fa24c",
@@ -28496,6 +29909,163 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "66cfe4da19a4",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-groupe-yellitaare-sarl-chef-comptable-kedougou-session-2026-2027/",
+   "titre": "Chef Comptable",
+   "entreprise": "Groupe Yellitaare SARL",
+   "lieu": "Kédougou, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Le Groupe Yellitaare SARL renforce ses équipes opérationnelles et lance un appel à candidatures pour le recrutement d’un(e) Chef Comptable (H/F) basé(e) à Kédougou . \n Cette opportunité s’adresse à un(e) professionnel(le) de la comptabilité et de la finance, titulaire d’un diplôme de niveau Bac+4/5 , justifiant d’une expérience avérée et capable de piloter l’intégralité des opérations comptables et fiscales du groupe. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Groupe Yellitaare SARL \n Intitulé du poste : Chef Comptable (H/F) \n Lieu d’affectation : Kédougou (Sénégal) \n Secteur d’activité : Comptabilité / Finance / Audit / Gestion Financière d’Entreprise \n Missions principales : \n Superviser et coordonner l’ensemble des opérations comptables quotidiennes de la structure. \n Garantir la fiabilité, la régularité et la ponctualité des clôtures comptables périodiques et annuelles. \n Assurer la gestion, la déclaration et le suivi rigoureux de toutes les obligations fiscales et sociales. \n Superviser la tenue des livres comptables, des bilans et des états financiers. \n Profil recherché : \n Formation : Diplôme supérieur de niveau Bac+4 ou Bac+5 en Comptabilité , Finance , Audit ou domaine équivalent. \n Compétences & Aptitudes : Profil expérimenté, grande rigueur méthodologique, excellent sens de l’organisation et capacité de supervision. \n Date limite de candidature : Samedi 02 Janvier 2027 \n Modalités de candidature : Transmission du CV et de la lettre de motivation aux adresses e-mail : drh.yellitaare@yellitaare.com et yellitaare@yellitaare.com (Objet obligatoire : « Candidature – Chef comptable ») . \n Missions Principales & Responsabilités \n Rattaché(e) à la Direction Générale ou Financière du Groupe Yellitaare SARL à Kédougou, le/la Chef Comptable aura pour res",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-02",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Superviser et coordonner l’ensemble des opérations comptables quotidiennes de la structure.",
+    "Garantir la fiabilité, la régularité et la ponctualité des clôtures comptables périodiques et annuelles.",
+    "Assurer la gestion, la déclaration et le suivi rigoureux de toutes les obligations fiscales et sociales.",
+    "Superviser la tenue des livres comptables, des bilans et des états financiers.",
+    "Rattaché(e) à la Direction Générale ou Financière du Groupe Yellitaare SARL à Kédougou, le/la Chef Comptable aura pour res"
+   ],
+   "competences": [
+    "Formation : Diplôme supérieur de niveau Bac+4 ou Bac+5 en Comptabilité , Finance , Audit ou domaine équivalent.",
+    "Compétences & Aptitudes : Profil expérimenté, grande rigueur méthodologique, excellent sens de l’organisation et capacité de supervision."
+   ],
+   "emails": [
+    "drh.yellitaare@yellitaare.com",
+    "yellitaare@yellitaare.com"
+   ],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office"
+   ],
+   "attention": [
+    "Hors de Dakar (Kédougou, Sénégal)"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
+   "id": "4e2aa35983fb",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mandarine-ecolodge-femmes-et-valets-de-chambre-toubab-dialaw-session-2026-2027/",
+   "titre": "Femmes et Valets de Chambre",
+   "entreprise": "Mandarine Ecolodge",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de son équipe d’hébergement et de gouvernance d’étages, l’établissement touristique Mandarine Ecolodge , situé à Toubab Dialaw , recrute des Femmes et Valets de Chambre (H/F) en Contrat à Durée Déterminée ( CDD ). \n Cette opportunité s’adresse à des professionnel(le)s motivé(e)s, rigoureux(se)s et soigneux(se)s, justifiant d’une formation et/ou d’une expérience réussie dans le secteur hôtelier. Une priorité absolue sera accordée aux personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Mandarine Ecolodge \n Intitulé du poste : Femmes et Valets de Chambre (H/F) \n Type de contrat : Contrat à Durée Déterminée (CDD) \n Lieu d’affectation : Toubab Dialaw (Sénégal) \n Zone géographique prioritaire : Candidat(e)s résidant à Yenne, Toubab Dialaw et communes environnantes. \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Hôtellerie / Écotourisme / Hébergement / Gouvernance d’Étages & Housekeeping \n Missions principales : \n Assurer le nettoyage, la remise en état et l’entretien quotidien des chambres, bungalows et espaces communs. \n Effectuer le changement du linge de lit et de maison, et veiller au réapprovisionnement des produits d’accueil. \n Contrôler l’état des équipements dans les chambres et signaler immédiatement toute anomalie ou dégradation. \n Veiller au respect strict des normes d’hygiène et de propreté propres à l’établissement. \n Profil recherché : \n Formation / Expérience : Formation en hôtellerie et/ou expérience professionnelle avérée en gouvernance d’étages ou entretien hôtelier. \n Qualités : Sens aigu de l’accueil, discrétion, rigueur, sens du détail, dynamisme et esprit d’équipe. \n Modalités de candidature : Transmission du CV par e-mail à",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le nettoyage, la remise en état et l’entretien quotidien des chambres, bungalows et espaces communs.",
+    "Effectuer le changement du linge de lit et de maison, et veiller au réapprovisionnement des produits d’accueil.",
+    "Contrôler l’état des équipements dans les chambres et signaler immédiatement toute anomalie ou dégradation.",
+    "Veiller au respect strict des normes d’hygiène et de propreté propres à l’établissement."
+   ],
+   "competences": [
+    "Formation / Expérience : Formation en hôtellerie et/ou expérience professionnelle avérée en gouvernance d’étages ou entretien hôtelier.",
+    "Qualités : Sens aigu de l’accueil, discrétion, rigueur, sens du détail, dynamisme et esprit d’équipe.",
+    "Modalités de candidature : Transmission du CV par e-mail à"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "b61c14368488",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mandarine-ecolodge-aides-de-cuisine-toubab-dialaw-session-2026-2027/",
+   "titre": "Aides de Cuisine",
+   "entreprise": "Mandarine Ecolodge",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de son pôle Restauration, l’établissement touristique Mandarine Ecolodge , situé à Toubab Dialaw , recrute des Aides de Cuisine (H/F) en Contrat à Durée Déterminée ( CDD ). \n Cette opportunité s’adresse à des candidat(e)s motivé(e)s, rigoureux(se)s et passionné(e)s par les métiers de la restauration, justifiant d’une formation et/ou d’une expérience pratique en cuisine. Une priorité absolue sera accordée aux personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Mandarine Ecolodge \n Intitulé du poste : Aide de Cuisine (H/F) \n Type de contrat : Contrat à Durée Déterminée (CDD) \n Lieu d’affectation : Toubab Dialaw (Sénégal) \n Zone géographique prioritaire : Candidat(e)s résidant à Yenne, Toubab Dialaw et communes environnantes. \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Hôtellerie / Restauration / Écotourisme / Cuisine & Gastronomie \n Missions principales : \n Assister les chefs cuisiniers dans la préparation des ingrédients et des plats. \n Effectuer les travaux d’épluchage, de découpe et de mise en place des denrées alimentaires. \n Assurer la plonge, le nettoyage et la désinfection des ustensiles, équipements et plans de travail. \n Veiller au respect strict des normes d’hygiène alimentaire et de sécurité en cuisine. \n Participer au rangement et à la gestion des stocks de produits frais et d’épicerie. \n Profil recherché : \n Formation / Expérience : Formation en restauration/hôtellerie et/ou expérience probante comme aide de cuisine ou commis. \n Qualités professionnelles : Sens de l’hygiène, dynamisme, rigueur opérationnelle, ponctualité et bon esprit d’équipe. \n Modalités de candidature : Transmission du CV par e-mail à : \n Mentions obligatoi",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assister les chefs cuisiniers dans la préparation des ingrédients et des plats.",
+    "Effectuer les travaux d’épluchage, de découpe et de mise en place des denrées alimentaires.",
+    "Assurer la plonge, le nettoyage et la désinfection des ustensiles, équipements et plans de travail.",
+    "Veiller au respect strict des normes d’hygiène alimentaire et de sécurité en cuisine.",
+    "Participer au rangement et à la gestion des stocks de produits frais et d’épicerie."
+   ],
+   "competences": [
+    "Formation / Expérience : Formation en restauration/hôtellerie et/ou expérience probante comme aide de cuisine ou commis.",
+    "Qualités professionnelles : Sens de l’hygiène, dynamisme, rigueur opérationnelle, ponctualité et bon esprit d’équipe.",
+    "Modalités de candidature : Transmission du CV par e-mail à :",
+    "Mentions obligatoi"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "deb07c44e7b5",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-20350-employe-mbour",
@@ -29612,6 +31182,105 @@
    "attention": [
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "b47688b593b2",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-coperes-consultant-cabinet-etude-etat-des-energies-renouvelables-au-senegal-2026-session-2026-2027/",
+   "titre": "Consultant / Cabinet – Étude « État des Énergies Renouvelables au Sénégal 2026 »",
+   "entreprise": "COPERES",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Le COPERES (Conseil Patronal des Énergies Renouvelables du Sénégal) lance un appel à candidatures pour la sélection d’un consultant individuel ou d’une petite équipe d’experts chargé(e) de réaliser l’étude stratégique de référence : « État des énergies renouvelables au Sénégal 2026 » . \n Cette mission d’une durée de 17 semaines vise à produire un diagnostic indépendant, exhaustif et prospectif sur la situation, les opportunités, les contraintes et les perspectives d’avenir du secteur des énergies renouvelables au Sénégal. \n Fiche Synthétique de l’Offre \n Organisation / Commanditaire : COPERES (Conseil Patronal des Énergies Renouvelables du Sénégal) \n Intitulé du poste / Prestation : Consultant individuel ou Petite équipe de consultants experts \n Objet de la mission : Réalisation de l’étude de référence indépendante « État des énergies renouvelables au Sénégal 2026 » \n Durée de la mission : 17 semaines \n Lieu d’exécution : Sénégal (Dakar & Régions) \n Secteur d’activité : Énergies Renouvelables (Solaire, Éolien, Biomasse, Hydroélectricité) / Transition Énergétique / Études & Conseil \n Composantes du dossier de candidature : \n Offre technique (Méthodologie, compréhension des TDR, calendrier de travail, CV des intervenants). \n Offre financière (Détaillée et libellée en FCFA Hors Taxes – HT ). \n Date et heure limites de soumission : Samedi 02 Janvier 2027 à 17h00 (Heure locale) \n Consultation des Termes de Référence (TDR) : Document officiel disponible en ligne via le lien Google Drive : https://drive.google.com/file/d/16FJHN-4BqCsvkMepeAF9X1sy7Lq8KPC9/view?usp=drive_link \n Missions Principales & Objectifs de l’Étude \n Sous la supervision du COPERES, le/la consultant(e) ou l’équipe retenu(e) aura pour responsabilités : \n Diagnostic & Cartographie du Secteur : \n Réaliser un é",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la supervision du COPERES, le/la consultant(e) ou l’équipe retenu(e) aura pour responsabilités :",
+    "Diagnostic & Cartographie du Secteur :",
+    "Réaliser un é"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "d6a9ff975e37",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mandarine-ecolodge-responsables-daccueil-toubab-dialaw-session-2026-2027/",
+   "titre": "Responsables d’Accueil",
+   "entreprise": "Mandarine Ecolodge",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du développement et du renforcement de ses équipes d’hébergement et de réception, l’établissement touristique Mandarine Ecolodge , situé à Toubab Dialaw , recrute des Responsables d’Accueil (H/F) en Contrat à Durée Déterminée ( CDD ). \n Cette opportunité s’adresse à des professionnel(le)s de la réception et du service hôtelier motivé(e)s, qualifié(e)s et doté(e)s d’un sens aigu de l’hospitalité. Une priorité absolue sera accordée aux personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Mandarine Ecolodge \n Intitulé du poste : Responsable d’Accueil / Chargé(e) de Réception (H/F) \n Type de contrat : Contrat à Durée Déterminée (CDD) \n Lieu d’affectation : Toubab Dialaw (Sénégal) \n Zone géographique prioritaire : Candidat(e)s résidant à Yenne, Toubab Dialaw et communes environnantes. \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Hôtellerie / Écotourisme / Réception & Accueil Client / Services Touristiques \n Missions principales : \n Assurer l’accueil physique et téléphonique chaleureux des clients, visiteurs et résidents de l’écolodge. \n Effectuer les opérations de check-in (enregistrements des arrivées) et de check-out (départs et facturation). \n Informer les clients sur les services de l’établissement, les activités touristiques et les spécificités de la région. \n Coordonner les demandes des clients avec les équipes d’hébergement, de restauration et d’entretien. \n Gérer les réservations, la caisse de réception et le suivi des remarques ou réclamations de la clientèle. \n Profil recherché : \n Formation / Expérience : Formation diplômante en hôtellerie/tourisme et/ou expérience professionnelle confirmée en réception ou accueil hôtelier. \n Qualités : Sens dévelop",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer l’accueil physique et téléphonique chaleureux des clients, visiteurs et résidents de l’écolodge.",
+    "Effectuer les opérations de check-in (enregistrements des arrivées) et de check-out (départs et facturation).",
+    "Informer les clients sur les services de l’établissement, les activités touristiques et les spécificités de la région.",
+    "Coordonner les demandes des clients avec les équipes d’hébergement, de restauration et d’entretien.",
+    "Gérer les réservations, la caisse de réception et le suivi des remarques ou réclamations de la clientèle."
+   ],
+   "competences": [
+    "Formation / Expérience : Formation diplômante en hôtellerie/tourisme et/ou expérience professionnelle confirmée en réception ou accueil hôtelier."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -30920,6 +32589,68 @@
    "exclu": null
   },
   {
+   "id": "392a62ec940e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/manager-de-centrale/",
+   "titre": "Manager de Centrale",
+   "entreprise": "ARESS Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "ARESS Sénégal recherche son/sa futur(e) Manager de Centrale pour piloter notre point de vente à Dakar. \n Vous aimez le commerce, le contact client et vous avez l’âme d’un(e) leader ? Ce poste en CDD de 6 mois, rattaché au Responsable Commercial OTC, est fait pour vous ! \n Ce que vous ferez au quotidien \n Animer la vente et offrir un excellent parcours client à nos clients B2B et B2C \n Mettre en valeur l’espace de vente et lancer des opérations commerciales \n Gérer la Centrale : stocks, inventaires, caisse et remises en banque \n Suivre vos indicateurs (visites, taux de transformation, chiffre d’affaires) et assurer le reporting \n Créer des vidéos et animations pour promouvoir nos produits solaires \n Le profil que nous recherchons \n BAC+2 en marketing, action commerciale, administration ou management \n 1 à 2 ans d’expérience comme commercial(e) ou responsable de boutique \n Une expérience dans le solaire est un atout \n Français et wolof courants, à l’aise avec les outils informatiques \n ARESS s’engage en faveur de l’égalité des chances : les candidatures féminines sont vivement encouragées ! \n Date limite de candidature : 6 janvier 2027. \n Poste basé à : Dakar \n Pour postuler, soumettez votre CV , votre lettre de motivation et vos diplômes via ce formulaire : \n https://forms.gle/Tr9wZqDBaSbAJwM4A",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-06",
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": 1,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Animer la vente et offrir un excellent parcours client à nos clients B2B et B2C",
+    "Mettre en valeur l’espace de vente et lancer des opérations commerciales",
+    "Gérer la Centrale : stocks, inventaires, caisse et remises en banque",
+    "Suivre vos indicateurs (visites, taux de transformation, chiffre d’affaires) et assurer le reporting",
+    "Créer des vidéos et animations pour promouvoir nos produits solaires"
+   ],
+   "competences": [
+    "BAC+2 en marketing, action commerciale, administration ou management",
+    "1 à 2 ans d’expérience comme commercial(e) ou responsable de boutique",
+    "Une expérience dans le solaire est un atout",
+    "Français et wolof courants, à l’aise avec les outils informatiques",
+    "ARESS s’engage en faveur de l’égalité des chances : les candidatures féminines sont vivement encouragées !"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 39,
+   "niveau": "faible",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office, montage vidéo",
+    "1 an d'expérience demandé",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Wolof exigé"
+   ],
+   "exclu": null
+  },
+  {
    "id": "79594eac00d4",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/sableur_e_165481.html",
@@ -31791,6 +33522,60 @@
    "attention": [
     "Stage : rémunération non précisée",
     "Publiée il y a 28 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "c9e80698543b",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-responsable-gouvernance-de-la-facturation-it-session-2026-2027/",
+   "titre": "Responsable Gouvernance de la Facturation IT",
+   "entreprise": "Senoptic",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre de l’optimisation et de la structuration de ses services informatiques et financiers, la société Senoptic recrute un(e) Responsable Gouvernance de la Facturation IT (H/F) . \n En tant que référent(e) central(e) du processus de refacturation des services IT du groupe auprès de l’ensemble de ses filiales, vous serez l’interlocuteur(trice) privilégié(e) des directions financières des filiales, des équipes centrales et des responsables informatiques internationaux. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Responsable Gouvernance de la Facturation IT (H/F) \n Secteur d’activité : Télécommunications / Technologies de l’Information / Finance IT / Gouvernance & Data Management \n Missions principales : \n Piloter le catalogue de services IT, les clés de répartition budgétaire et les règles de tarification ( chargeback ). \n Superviser la cohérence entre le catalogue de services, les référentiels de données et la facturation effective. \n Analyser les écarts, évaluer les risques financiers et consolider les hypothèses d’exercices budgétaires. \n Élaborer le reporting exécutif et animer les comités de suivi de gouvernance. \n Porter les démarches d’amélioration continue, d’automatisation des workflows et d’intégration des outils d’IA. \n Profil recherché : \n Expertise métier : Solides compétences en Billing & chargeback , allocation des coûts, contrôle de gestion IT et analyse financière. \n Data & Processus : Maîtrise du Data Quality Management, du Master Data Management (MDM) et des processus ITSM / ITIL. \n Outils informatiques : Maîtrise de ServiceNow , Power BI , Excel avancé , Anaplan (ou équivalent ERP/EPM) et Microsoft 365. \n Savoir-être : Capacités éprouvées de coordination internationale de multiples parties prenantes e",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter le catalogue de services IT, les clés de répartition budgétaire et les règles de tarification ( chargeback ).",
+    "Superviser la cohérence entre le catalogue de services, les référentiels de données et la facturation effective.",
+    "Analyser les écarts, évaluer les risques financiers et consolider les hypothèses d’exercices budgétaires.",
+    "Élaborer le reporting exécutif et animer les comités de suivi de gouvernance.",
+    "Porter les démarches d’amélioration continue, d’automatisation des workflows et d’intégration des outils d’IA."
+   ],
+   "competences": [
+    "Expertise métier : Solides compétences en Billing & chargeback , allocation des coûts, contrôle de gestion IT et analyse financière.",
+    "Data & Processus : Maîtrise du Data Quality Management, du Master Data Management (MDM) et des processus ITSM / ITIL.",
+    "Outils informatiques : Maîtrise de ServiceNow , Power BI , Excel avancé , Anaplan (ou équivalent ERP/EPM) et Microsoft 365.",
+    "Savoir-être : Capacités éprouvées de coordination internationale de multiples parties prenantes e"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, gestion de projet"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -33256,6 +35041,114 @@
     "Demande aussi des compétences en plombier",
     "Hors de Dakar (Sindia, Thiès, Sénégal .)",
     "Publiée il y a 34 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "589bbff2b68d",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/un-etablissement-de-restauration-et-sportif-de-la-place-plateau-dakar-cdd-jardinier-confirme-technicien-horticole/",
+   "titre": "Jardinier confirmé (Technicien horticole)",
+   "entreprise": "Un établissement de restauration et sportif de la place",
+   "lieu": "Plateau, Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de notre équipe technique et de l’entretien de nos espaces extérieurs, notre complexe de restauration et sportif recherche un Jardinier confirmé, passionné par les végétaux et disposant d’une solide expérience dans l’entretien et l’aménagement de grands espaces paysagers. \n Le candidat retenu sera responsable de la gestion, de l’entretien et de la valorisation d’un domaine paysager d’environ 2000m2. \n Missions principales \n Sous la responsabilité de la Direction Technique, vos principales missions seront : \n Gestion et entretien des espaces verts \n Assurer l’entretien général et régulier de l’ensemble du jardin. \n Maîtriser les techniques de taille, de tonte, de désherbage et de fertilisation. \n Assurer les soins adaptés aux différentes espèces végétales : arbres, arbustes, fleurs, plantes ornementales et gazons. \n Identifier et traiter les maladies, parasites et autres problèmes phytosanitaires. \n Veiller à la bonne santé et à l’esthétique générale des espaces verts. \n Gestion du système d’arrosage \n Assurer l’exploitation, le contrôle et la maintenance des installations d’arrosage automatique, notamment les systèmes de goutte-à-goutte. \n Diagnostiquer et résoudre les dysfonctionnements : fuites, bouchages, pertes de pression et problèmes de programmation. \n Optimiser la consommation d’eau et adapter les fréquences d’arrosage aux besoins des végétaux et aux conditions climatiques. \n Aménagement et valorisation paysagère \n Proposer des idées d’aménagement et d’embellissement des espaces verts. \n Concevoir et réaliser de nouveaux massifs, plantations et compositions végétales. \n Proposer des espèces végétales adaptées au climat local et à l’environnement de l’établissement. \n Participer à l’amélioration continue de l’esthétique et de l’attra",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la responsabilité de la Direction Technique, vos principales missions seront :",
+    "Gestion et entretien des espaces verts",
+    "Assurer l’entretien général et régulier de l’ensemble du jardin.",
+    "Maîtriser les techniques de taille, de tonte, de désherbage et de fertilisation.",
+    "Assurer les soins adaptés aux différentes espèces végétales : arbres, arbustes, fleurs, plantes ornementales et gazons.",
+    "Identifier et traiter les maladies, parasites et autres problèmes phytosanitaires."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en technicien"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "0fe1daa0de99",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mandarine-ecolodge-managers-en-hotellerie-toubab-dialaw-session-2026-2027/",
+   "titre": "Managers en Hôtellerie",
+   "entreprise": "Mandarine Ecolodge",
+   "lieu": "Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "Dans le cadre du renforcement de son encadrement et du développement de son établissement touristique, Mandarine Ecolodge , situé à Toubab Dialaw , recrute des Managers en Hôtellerie (H/F) en Contrat à Durée Déterminée ( CDD ). \n Ce poste d’encadrement s’adresse à des professionnel(le)s de l’hôtellerie et de la restauration, justifiant d’une solide formation et/ou d’une expérience réussie en management d’équipes et en pilotage d’établissement hôtelier. Une priorité absolue sera accordée aux candidat(e)s résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Mandarine Ecolodge \n Intitulé du poste : Manager en Hôtellerie / Cadre d’Exploitation Hôtelière (H/F) \n Type de contrat : Contrat à Durée Déterminée (CDD) \n Lieu d’affectation : Toubab Dialaw (Sénégal) \n Zone géographique prioritaire : Candidat(e)s résidant à Yenne, Toubab Dialaw et communes environnantes. \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Hôtellerie / Restauration / Écotourisme / Management & Direction d’Établissement \n Missions principales : \n Superviser et coordonner l’ensemble des opérations quotidiennes de l’écolodge (hébergement, restauration, accueil, entretien). \n Encadrer, animer et former les équipes opérationnelles (réception, gouvernance, salle, cuisine). \n Veiller au maintien de normes élevées d’hygiène, de propreté, de sécurité et de qualité de service. \n Offrir un accueil chaleureux, gérer la relation client et traiter avec réactivité les demandes ou réclamations. \n Assurer le suivi budgétaire, le contrôle des stocks et l’optimisation des performances de l’établissement. \n Profil recherché : \n Formation / Expérience : Diplôme supérieur en hôtellerie/restauration ou expérience professionnelle significat",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Superviser et coordonner l’ensemble des opérations quotidiennes de l’écolodge (hébergement, restauration, accueil, entretien).",
+    "Encadrer, animer et former les équipes opérationnelles (réception, gouvernance, salle, cuisine).",
+    "Veiller au maintien de normes élevées d’hygiène, de propreté, de sécurité et de qualité de service.",
+    "Offrir un accueil chaleureux, gérer la relation client et traiter avec réactivité les demandes ou réclamations.",
+    "Assurer le suivi budgétaire, le contrôle des stocks et l’optimisation des performances de l’établissement."
+   ],
+   "competences": [
+    "Formation / Expérience : Diplôme supérieur en hôtellerie/restauration ou expérience professionnelle significat"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande relation client",
+    "CDD"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -36274,6 +38167,57 @@
    "exclu": null
   },
   {
+   "id": "52166ce54e3c",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/comptable-senior-senior-accountant/",
+   "titre": "Comptable senior (Senior Accountant)",
+   "entreprise": "Louis Dreyfus Company (LDC)",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDI",
+   "description": "Date de prise de fonction : 1er décembre 2026. \n Présentation de l’entreprise \n Louis Dreyfus Company est un acteur majeur du négoce et de la transformation de produits agricoles. \n Ses activités couvrent l’ensemble de la chaîne de valeur, de la production agricole à la consommation finale. Présente dans un large éventail de secteurs d’activité, l’entreprise s’appuie sur son rayonnement international et son vaste réseau d’actifs pour servir ses clients et consommateurs à travers le monde. \n Organisée selon une structure matricielle composée de six régions géographiques et de dix plateformes d’activité, Louis Dreyfus Company est présente dans plus de 100 pays et emploie environ 18 000 personnes dans le monde. \n Description du poste \n Principales responsabilités \n Comptabilité \n Effectuer les rapprochements de comptes et assurer la tenue du grand livre comptable. \n Réaliser les analyses mensuelles et les revues du bilan. \n Collaborer avec l’équipe SBS sur les rapprochements comptables et les écritures de journal. \n Trésorerie \n Fournir quotidiennement des informations sur les entrées et sorties de trésorerie. \n Assurer la liaison avec les banques concernant les transactions et les documents administratifs. \n Contribuer à la gestion des flux de trésorerie et du fonds de roulement. \n Reporting financier \n Préparer et examiner les états financiers et les rapports financiers. \n Gérer les processus de clôture mensuelle et annuelle des comptes. \n Analyser les écarts budgétaires. \n Participer à l’élaboration des budgets et des prévisions financières. \n Fournir des analyses et des informations financières pertinentes au/à la Superviseur(e) comptable Afrique de l’Ouest (WAF). \n Conformité réglementaire et contrôle interne \n Examiner les états financiers et les rapports afin de s’a",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.ldc.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.ldc.com/careers/join-ldc/job-details/?id=951da6a2-6401-4b49-aa9a-e301b4a1e398",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Comptabilité",
+    "Effectuer les rapprochements de comptes et assurer la tenue du grand livre comptable.",
+    "Réaliser les analyses mensuelles et les revues du bilan.",
+    "Collaborer avec l’équipe SBS sur les rapprochements comptables et les écritures de journal.",
+    "Trésorerie",
+    "Fournir quotidiennement des informations sur les entrées et sorties de trésorerie."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 34,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
    "id": "9d254af4f4ba",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/phoenix-consulting-group-sn-dakar-cdi-directeur-general-directrice-generale-h-f/",
@@ -37245,6 +39189,57 @@
     "Publiée il y a 28 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "3ba3996f07d0",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/directeurtrice-de-la-planification-et-de-lanalyse-financieres-fpa-director/",
+   "titre": "Directeur(trice) de la planification et de l’analyse financières (FP&A Director)",
+   "entreprise": "Cauridor",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Description du poste \n Le/La Directeur(trice) de la planification et de l’analyse financières transforme les résultats du groupe en décisions stratégiques. Il/Elle planifie et prévoit les performances financières, les analyse et les présente à l’équipe de direction. Il/Elle pilote également la transformation de la fonction finance, notamment la mise en place d’un nouvel ERP, et supervise la gestion financière du siège. \n À ce titre, il/elle est un partenaire clé du Directeur financier (CFO) pour le pilotage de la performance, la planification et la conduite du changement. \n Vos principales responsabilités \n Planification et pilotage de la performance \n Piloter l’élaboration du budget annuel et des prévisions financières en collaboration avec les responsables de département et les directeurs généraux des filiales. \n Préparer et présenter chaque mois le reporting de gestion au CFO et à l’équipe de direction, selon un calendrier fixe. \n Analyser les performances et les écarts par entité, corridor, canal de distribution et produit, puis formuler des recommandations. \n Collaborer avec les équipes chargées de la sécurisation des revenus (Revenue Assurance) et les équipes opérationnelles sur les marges et la politique tarifaire. \n Accompagner les départements du siège et l’équipe de direction dans la prise de décisions ayant un impact financier. \n Transformation de la fonction finance et ERP \n Sélectionner le système ERP et le partenaire chargé de sa mise en œuvre, puis superviser le déploiement du projet : périmètre, budget, étapes clés et comité de pilotage. \n Définir et améliorer les processus financiers ainsi que la gestion des données, en collaboration avec les équipes comptabilité, trésorerie, sécurisation des revenus, technologie et ressources humaines. \n Piloter les au",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.cauridor.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.cauridor.com/job/fpa-director-senegal/",
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le/La Directeur(trice) de la planification et de l’analyse financières transforme les résultats du groupe en décisions stratégiques. Il/Elle planifie et prévoit les performances…",
+    "À ce titre, il/elle est un partenaire clé du Directeur financier (CFO) pour le pilotage de la performance, la planification et la conduite du changement.",
+    "Planification et pilotage de la performance",
+    "Piloter l’élaboration du budget annuel et des prévisions financières en collaboration avec les responsables de département et les directeurs généraux des filiales.",
+    "Préparer et présenter chaque mois le reporting de gestion au CFO et à l’équipe de direction, selon un calendrier fixe.",
+    "Analyser les performances et les écarts par entité, corridor, canal de distribution et produit, puis formuler des recommandations."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "043eaff462ae",
@@ -38885,48 +40880,6 @@
    "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
-   "id": "2acdac1da57b",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-senior-24",
-   "titre": "Senior Accountant",
-   "entreprise": "Louis Dreyfus Company",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-15",
-   "contrat": "CDI",
-   "description": "Main responsibilities : \n Accounting: Reconcile accounts, maintain the general ledger, conduct monthly balance-sheet review analysis, and collaborate with the SBS team on reconciliations and journal entries. \n Treasury: Provide daily information on cash inflows and outflows, liaise with banks on transactions and administrative documents, and assist with cashflow and working-capital management. \n Reporting: Prepare and review financial statements and reports, manage month-end and year-end close processes, analyze budget variances, contribute to budgeting and forecasting, and provide financial insights to the WAF Accounting Supervisor. \n Statutory / Internal Control: Review financial statements and reports for compliance with GAAP and internal policies, participate in audits, liaise with external auditors, follow up on internal-control recommendations, and support process improvement. \n Development Program: Participate in the Africa Finance Development Program to help strengthen financial practices and professional development across the region. \n Problem solving: \n Investigates and resolves account, balance-sheet, journal-entry, cashflow and reporting discrepancies; analyzes budget variances and financial data; applies accounting principles and internal policies; follows up audit and control recommendations; and provides practical insights to the WAF Accounting Supervisor. \n Dimension and context: \n Financial : Supports general-ledger accuracy, financial reporting, cashflow and working-capital monitoring, budgeting and forecasting for the Senegal accounting function. Specific annual monetary values and salary range are to be confirmed by HR and the latest approved budget. \n Staff : No direct reports specified. The role reports to the WAF Accounting Supervisor and collabo",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-06",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 31,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
    "id": "5de6d22a7709",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/directeurtrice-de-projet-fci-senegal/",
@@ -40246,6 +42199,48 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (architecte)"
+  },
+  {
+   "id": "2acdac1da57b",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-senior-24",
+   "titre": "Senior Accountant",
+   "entreprise": "Louis Dreyfus Company",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDI",
+   "description": "Main responsibilities : \n Accounting: Reconcile accounts, maintain the general ledger, conduct monthly balance-sheet review analysis, and collaborate with the SBS team on reconciliations and journal entries. \n Treasury: Provide daily information on cash inflows and outflows, liaise with banks on transactions and administrative documents, and assist with cashflow and working-capital management. \n Reporting: Prepare and review financial statements and reports, manage month-end and year-end close processes, analyze budget variances, contribute to budgeting and forecasting, and provide financial insights to the WAF Accounting Supervisor. \n Statutory / Internal Control: Review financial statements and reports for compliance with GAAP and internal policies, participate in audits, liaise with external auditors, follow up on internal-control recommendations, and support process improvement. \n Development Program: Participate in the Africa Finance Development Program to help strengthen financial practices and professional development across the region. \n Problem solving: \n Investigates and resolves account, balance-sheet, journal-entry, cashflow and reporting discrepancies; analyzes budget variances and financial data; applies accounting principles and internal policies; follows up audit and control recommendations; and provides practical insights to the WAF Accounting Supervisor. \n Dimension and context: \n Financial : Supports general-ledger accuracy, financial reporting, cashflow and working-capital monitoring, budgeting and forecasting for the Senegal accounting function. Specific annual monetary values and salary range are to be confirmed by HR and the latest approved budget. \n Staff : No direct reports specified. The role reports to the WAF Accounting Supervisor and collabo",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-06",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "a4f7bee49b49",
@@ -42870,6 +44865,53 @@
     "Offre en anglais"
    ],
    "exclu": null
+  },
+  {
+   "id": "ee6971d0bab9",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-prytanee-militaire-de-saint-louis-04-professeurs-maths-allemand-informatique-robotique-ia-session-2026/",
+   "titre": "04 Professeurs",
+   "entreprise": "Prytanée Militaire de Saint-Louis",
+   "lieu": "Saint-Louis, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "",
+   "description": "En application de l’article 5 du décret n°2021-826 du 15 juin 2021 portant statut du Prytanée Militaire Charles NTCHORERE (PMS) de Saint-Louis , l’ Inspection d’Académie de Saint-Louis lance un appel à candidature pour le recrutement de quatre (04) professeurs d’enseignement secondaire ou moyen . \n Ce recrutement s’adresse exclusivement aux enseignants (PES ou PEM) actuellement en service dans l’académie de Saint-Louis et justifiant d’au moins cinq (05) ans d’expérience professionnelle . \n Fiche Synthétique de l’Offre \n Organisme Recruteur : Inspection d’Académie de Saint-Louis (Ministère de l’Éducation Nationale) \n Établissement d’accueil : Prytanée Militaire Charles NTCHORERE de Saint-Louis (PMS) \n Cadre Réglementaire : Article 5 du décret n°2021-826 du 15 juin 2021 \n Postes à pourvoir (04 postes) : \n 01 Professeur de Mathématiques \n 01 Professeur d’Allemand \n 01 Professeur d’Informatique \n 01 Professeur spécialisé en Robotique et en Intelligence Artificielle (IA) \n Lieu d’affectation : Saint-Louis (Sénégal) \n Profil requis : Professeur d’Enseignement Secondaire (PES) ou Professeur d’Enseignement Moyen (PEM) servant dans l’académie de Saint-Louis. \n Expérience exigée : 05 ans d’expérience minimum . \n Période de dépôt des dossiers : Du 21 au 31 Décembre 2026 (délai de rigueur) . \n Modalités de transmission : Par courrier électronique aux adresses : iasaintlouis@education.sn et diretudpms@armee.sn . \n Conditions d’Éligibilité & Profil Recherché \n Les candidat(e)s intéressé(e)s doivent remplir strictement l’ensemble des conditions suivantes : \n Statut & Ancienneté : \n Être titulaire du statut de Professeur d’Enseignement Secondaire (PES) ou de Professeur d’Enseignement Moyen (PEM) . \n Être obligatoirement en service dans le ressort de l’Académie de Saint-Louis . \n Justif",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "pection d’Académie de Saint-Louis (Ministère de l’Éducation Nationale)   Établissement d’accueil : Prytanée Militaire Charles NTCHORERE de Saint-Louis (PMS)   Cadre Régle"
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "iasaintlouis@education.sn",
+    "diretudpms@armee.sn"
+   ],
+   "telephones": [],
+   "score": 17,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative"
+   ],
+   "attention": [
+    "Hors de Dakar (Saint-Louis, Sénégal)",
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Métier technique hors de ton profil (professeur)"
   },
   {
    "id": "765c987f81a8",
