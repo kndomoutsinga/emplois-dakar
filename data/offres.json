@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-23T19:06:36Z",
+ "mis_a_jour": "2026-12-23T20:59:28Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -28123,7 +28123,7 @@
    "url": "https://senjob.com/sn/jobseekers/travailleur-se--social-e---activitÉs-de-dÉbarquements_e_165452.html",
    "titre": "Travailleur(se) social(e) /activités de débarquements",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar \nType de contrat : Contrat de Prestation \nNiveau : Selon la grille salariale de MSF\nDate de début prévue : selon les besoins des activités de débarquement.\nResponsable Direct : Protection Manager \nResponsabilités\n• Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services juridiques, la protection, le logement, les besoins socioéconomiques, la sécurité alimentaire et l'accès à d'autres services essentiels au-delà de la portée du projet.\n• Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médicale et SM)\n• Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés pour répondre aux besoins sociaux critiques identifiés lors de l'évaluation (assistance et protection), et assurer un suivi personnalisé.\n• Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressources communautaires existantes). Contribuer à l'évaluation de la qualité et de la sécurité des services de soutien existants, ainsi qu'à l'identification des services non disponibles. \n• Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes des services soutenant les efforts de plaidoyer potentiels. \n• Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail\n• Collecter",
@@ -33780,6 +33780,65 @@
    ],
    "attention": [
     "Publiée il y a 35 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "077939e5f539",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/responsable-gouvernance-de-lobsolescence-it-hcmy",
+   "titre": "Responsable gouvernance de l’obsolescence IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "CDD",
+   "description": "Vous définissez les méthodes de gestion de l’obsolescence du groupe et pilotez leur application par les filiales. \n Activités principales \n Définir les méthodologies d’analyse d’obsolescence et les principes de priorisation et de remédiation \n Construire et suivre les feuilles de route et consolider les engagements des entités (coûts, risques) \n Construire des modèles de prévision et des scénarios d’atterrissage pluriannuels \n Réaliser des analyses avancées : anomalies, causes, risques, efficacité des remédiations \n Développer les indicateurs stratégiques et préparer les COPIL et COMOP \n Coordonner équipes centrales, cybersécurité, IT locaux et fournisseurs (Microsoft, AWS) \n Compétences exigées \n Obsolescence Management technique et applicatif, y compris cloud, Asset Lifecycle Management \n Fondamentaux infrastructure et cloud (IaaS, PaaS, SaaS, FaaS, conteneurs), endpoint management, vulnérabilités \n ServiceNow CMDB et APM, Application Portfolio Management \n IT Governance, ITIL, Risk Management, Roadmap Management \n Power BI (Power Query, DAX), Excel avancé, Power Automate, WIZ \n Reporting exécutif, support aux comités de direction, capacité de synthèse \n Animation de communautés internationales, obtenir des engagements sans lien hiérarchique \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Senior · 5 ans et plus \n Compétences requises \n Gestion de l’obsolescence IT \n ITIL \n Power BI \n ServiceNow \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-22",
+   "vu_le": "2026-12-23",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir les méthodologies d’analyse d’obsolescence et les principes de priorisation et de remédiation",
+    "Construire et suivre les feuilles de route et consolider les engagements des entités (coûts, risques)",
+    "Construire des modèles de prévision et des scénarios d’atterrissage pluriannuels",
+    "Réaliser des analyses avancées : anomalies, causes, risques, efficacité des remédiations",
+    "Développer les indicateurs stratégiques et préparer les COPIL et COMOP",
+    "Coordonner équipes centrales, cybersécurité, IT locaux et fournisseurs (Microsoft, AWS)"
+   ],
+   "competences": [
+    "Obsolescence Management technique et applicatif, y compris cloud, Asset Lifecycle Management",
+    "Fondamentaux infrastructure et cloud (IaaS, PaaS, SaaS, FaaS, conteneurs), endpoint management, vulnérabilités",
+    "ServiceNow CMDB et APM, Application Portfolio Management",
+    "IT Governance, ITIL, Risk Management, Roadmap Management",
+    "Power BI (Power Query, DAX), Excel avancé, Power Automate, WIZ",
+    "Reporting exécutif, support aux comités de direction, capacité de synthèse"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -45785,8 +45844,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSdtQq3_Qdjm4v2rH9uhorqK8pwDLh74VKwxWcQyntPAL20yvQ/viewform",
    "vu_le": "2026-12-23",
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSdtQq3_Qdjm4v2rH9uhorqK8pwDLh74VKwxWcQyntPAL20yvQ/viewform",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
