@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-23T12:45:04Z",
+ "mis_a_jour": "2026-12-23T19:06:36Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 226
+   "nombre": 228
   },
   {
    "nom": "GoAfrica",
@@ -4576,6 +4576,58 @@
    "attention": [
     "Publiée il y a 37 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "9cdce8279284",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-cefi-dakar-charge-administratif-ecr-dakar-2026/",
+   "titre": "Chargé(e) Administratif(ve) ECR",
+   "entreprise": "CEFI DAKAR",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "Le CEFI DAKAR , référent de la prévention et de la sécurité incendie au Sénégal et entreprise certifiée ISO 9001, recrute un(e) Chargé(e) Administratif(ve) Études, Conceptions et Réalisation – ECR (H/F) à Dakar. \n Au cœur d’une structure en pleine croissance couvrant l’ensemble des métiers de la sécurité incendie (prévention, formation, vérification, maintenance, études et réalisations), vous aurez pour rôle de piloter la gestion administrative du pôle ECR, d’assurer le montage des appels d’offres, le suivi financier des chantiers ainsi que la gestion des achats sous l’ERP Odoo. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : CEFI DAKAR (Certifié ISO 9001) \n Intitulé du poste : Chargé(e) Administratif(ve) ECR (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Formation requise : Bac+5 (Master) en Administration des affaires, Gestion, Achats/Logistique, Droit des affaires ou équivalent. \n Expérience requise : 2 à 3 ans minimum sur un poste polyvalent (assistant(e) de gestion, contrôle de gestion chantier, assistant(e) administratif et financier). \n Secteur d’activité : Sécurité Incendie / BTP & Chantiers / Ingénierie / Administration & Gestion / Achats \n Missions principales : \n Gestion administrative du pôle ECR et montage complet des dossiers d’appels d’offres (AO). \n Suivi financier et budgétaire des chantiers en étroite collaboration avec la Responsable Administrative et Financière (RAF). \n Gestion des achats chantiers et exploitation quotidienne de l’ERP Odoo . \n Profil recherché : \n Compétences techniques : Maîtrise du montage d’appels d’offres, notions solides en gestion d’achats/administration, maîtrise experte du Pack Office (Excel, Word, PowerPoint) et aisance sur Odoo. \n Qualités personnelles : Rigueur, grande polyvalence, sens aigu de l’organisation, to",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gestion administrative du pôle ECR et montage complet des dossiers d’appels d’offres (AO).",
+    "Suivi financier et budgétaire des chantiers en étroite collaboration avec la Responsable Administrative et Financière (RAF).",
+    "Gestion des achats chantiers et exploitation quotidienne de l’ERP Odoo ."
+   ],
+   "competences": [
+    "Compétences techniques : Maîtrise du montage d’appels d’offres, notions solides en gestion d’achats/administration, maîtrise experte du Pack Office (Excel, Word, PowerPoint) et…",
+    "Qualités personnelles : Rigueur, grande polyvalence, sens aigu de l’organisation, to"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 76,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, gestion administrative",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -10123,58 +10175,6 @@
    "exclu": null
   },
   {
-   "id": "0828b0a13d50",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/chef-de-projet-streamline",
-   "titre": "Chef de Projet Streamline",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDI",
-   "description": "Fonction : FINANCE & AUDIT/SI FINANCIER \n Type de contrat : CDI \n Description du poste : \n1. Gouvernance et périmètre\nNommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.\nConfirmer les entités, activités, sites, utilisateurs et processus inclus dans le\ndéploiement.\nDésigner une équipe dédiée au nettoyage des données et réserver la capacité des\néquipes Finance.\nÉtablir les décisions, dépendances, risques, responsables et mécanismes d'escalade.\nConfirmer le calendrier du projet avec les périodes de clôture comptable et les\ncontraintes opérationnelles locales. \n 2. Données et migration\nInventorier le plan de comptes, centres de coûts et de profit, immobilisations,\nfournisseurs, clients/Business Partners et données bancaires.\n( Identifier les doublons, comptes inactifs, données manquantes et incohérences ;\nattribuer les corrections à des responsables métier.\nDémarrer le nettoyage le plus tôt possible (le retour d'expérience recommande de\nl'anticiper d'au moins un an).\nConfirmer les règles de correspondance entre les systèmes sources et SAP, y compris\nles dimensions analytiques et données locales.\nMettre à jour les Business Inputs avant le chargement des objets dans SAP.\nPréparer les rapprochements des soldes, comptes bancaires, caisses et postes\nouverts clients/fournisseurs.\nExécuter et documenter les chargements de test, les contrôles quantitatifs et\nqualitatifs, puis la validation métier.\nPrévoir un dry run avec des données représentatives et une marge de 3 à 5 jours au- delà de l'estimation de migration. \n 3. Processus, exigences locales et interfaces\nOrganiser les ateliers Fit/Gap avec les équipes Finance, opérations, IT et référents\nlocaux.\nConfirmer les exigences réglementaires, fiscales. documentaires et de facturation\nappl",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-25",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "1. Gouvernance et périmètre",
-    "Nommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.",
-    "Confirmer les entités, activités, sites, utilisateurs et processus inclus dans le",
-    "déploiement.",
-    "Désigner une équipe dédiée au nettoyage des données et réserver la capacité des",
-    "équipes Finance."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 71,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "9ccd91368d46",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/gestionnaire-marrins",
@@ -10285,6 +10285,63 @@
    ],
    "attention": [
     "Publiée il y a 30 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "500529b460d9",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-chargee-de-gestion-de-lobsolescence-et-remediation-it-dakar-session-2026-2027/",
+   "titre": "Chargé(e) de Gestion de l’Obsolescence et Remédiation IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "La société Senoptic recrute un(e) Chargé(e) de Gestion de l’Obsolescence et Remédiation IT (H/F) en contrat CDD / CDI à Dakar. \n Justifiant de 3 à 7 ans d’expérience , vous aurez pour rôle d’accompagner les filiales du groupe dans la construction et l’exécution de leur plan annuel de gestion de l’obsolescence informatique, de consolider les feuilles de route technologiques et d’assurer le suivi rigoureux des comités de pilotage. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Chargé(e) de Gestion de l’Obsolescence et Remédiation IT (H/F) \n Type de contrat : CDD / CDI \n Lieu d’affectation : Dakar (Sénégal) \n Expérience requise : 3 à 7 ans d’expérience professionnelle \n Date de publication : 23 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / IT Asset Management / Gouvernance SI / Power BI \n Missions principales : \n Co-construire avec les filiales leur plan annuel de gestion de l’obsolescence dans le respect des enveloppes budgétaires. \n Collecter, contrôler et consolider les roadmaps par filiale, technologie et application. \n Assurer le suivi opérationnel des actions jusqu’à leur clôture, documenter les blocages et gérer les escalades. \n Préparer les dossiers et supports de présentation pour les comités de pilotage (COPIL) et comités opérationnels (COMOP). \n Profil recherché : \n Compétences exigées : Maîtrise de la gestion de l’obsolescence et du cycle de vie des actifs IT ( Asset Lifecycle Management ), solides fondamentaux en infrastructure & cloud, maîtrise de Power BI et d’ Excel avancé . \n Compétences appréciées : Connaissances des modules ServiceNow CMDB et APM , des pratiques ITIL , de Power Automate et notions de gestion des vulnérabilités. \n Modalités de candidature : Postulation d",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Co-construire avec les filiales leur plan annuel de gestion de l’obsolescence dans le respect des enveloppes budgétaires.",
+    "Collecter, contrôler et consolider les roadmaps par filiale, technologie et application.",
+    "Assurer le suivi opérationnel des actions jusqu’à leur clôture, documenter les blocages et gérer les escalades.",
+    "Préparer les dossiers et supports de présentation pour les comités de pilotage (COPIL) et comités opérationnels (COMOP)."
+   ],
+   "competences": [
+    "Compétences exigées : Maîtrise de la gestion de l’obsolescence et du cycle de vie des actifs IT ( Asset Lifecycle Management ), solides fondamentaux en infrastructure & cloud, m…",
+    "Compétences appréciées : Connaissances des modules ServiceNow CMDB et APM , des pratiques ITIL , de Power Automate et notions de gestion des vulnérabilités.",
+    "Modalités de candidature : Postulation d"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 70,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
    ],
    "exclu": null
   },
@@ -12291,6 +12348,60 @@
    "exclu": null
   },
   {
+   "id": "0828b0a13d50",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/chef-de-projet-streamline",
+   "titre": "Chef de Projet Streamline",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-25",
+   "contrat": "CDI",
+   "description": "Fonction : FINANCE & AUDIT/SI FINANCIER \n Type de contrat : CDI \n Description du poste : \n1. Gouvernance et périmètre\nNommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.\nConfirmer les entités, activités, sites, utilisateurs et processus inclus dans le\ndéploiement.\nDésigner une équipe dédiée au nettoyage des données et réserver la capacité des\néquipes Finance.\nÉtablir les décisions, dépendances, risques, responsables et mécanismes d'escalade.\nConfirmer le calendrier du projet avec les périodes de clôture comptable et les\ncontraintes opérationnelles locales. \n 2. Données et migration\nInventorier le plan de comptes, centres de coûts et de profit, immobilisations,\nfournisseurs, clients/Business Partners et données bancaires.\n( Identifier les doublons, comptes inactifs, données manquantes et incohérences ;\nattribuer les corrections à des responsables métier.\nDémarrer le nettoyage le plus tôt possible (le retour d'expérience recommande de\nl'anticiper d'au moins un an).\nConfirmer les règles de correspondance entre les systèmes sources et SAP, y compris\nles dimensions analytiques et données locales.\nMettre à jour les Business Inputs avant le chargement des objets dans SAP.\nPréparer les rapprochements des soldes, comptes bancaires, caisses et postes\nouverts clients/fournisseurs.\nExécuter et documenter les chargements de test, les contrôles quantitatifs et\nqualitatifs, puis la validation métier.\nPrévoir un dry run avec des données représentatives et une marge de 3 à 5 jours au- delà de l'estimation de migration. \n 3. Processus, exigences locales et interfaces\nOrganiser les ateliers Fit/Gap avec les équipes Finance, opérations, IT et référents\nlocaux.\nConfirmer les exigences réglementaires, fiscales. documentaires et de facturation\nappl",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "1. Gouvernance et périmètre",
+    "Nommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.",
+    "Confirmer les entités, activités, sites, utilisateurs et processus inclus dans le",
+    "déploiement.",
+    "Désigner une équipe dédiée au nettoyage des données et réserver la capacité des",
+    "équipes Finance."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 68,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Publiée il y a 28 jours"
+   ],
+   "exclu": null
+  },
+  {
    "id": "6aaf45bbee99",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/assistant-administratif-fs5",
@@ -12551,6 +12662,49 @@
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
    ],
+   "exclu": null
+  },
+  {
+   "id": "65e6c531cf69",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/solthis-sn-recrute-01-assistant-logistique/",
+   "titre": "Assistant logistique",
+   "entreprise": "Solthis SN",
+   "lieu": "Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "Solthis est une ONG de santé mondiale, créée il y a 20 ans, qui agit pour la prévention et l’accès à des soins de qualité pour toutes et tous, en renforçant durablement les systèmes et services de santé. Nous intervenons sur les enjeux de la santé des femmes, des mères et des enfants, et sur les grandes pandémies, VIH/sida, tuberculose. ONG de développement, Solthis est présente en Afrique de l’Ouest avec 6 bureaux pays et qui, en partenariat avec les acteurs locaux, déploie des projets comprenant à la fois des volets de recherche opérationnelle, de renforcement des capacités, et de plaidoyer. \n Solthis applique une politique de non-discrimination à l’embauche fondée uniquement sur les compétences, le niveau d’expérience et le savoir-être de ses candidat·e·s et ne fonde en aucun cas ses critères de sélection sur des notions telles que le genre, l’âge, la nationalité, l’origine ethnique, l’orientation sexuelle, l’appartenance religieuse ou encore l’état de santé (pathologie et/ou handicap). Nous vous encourageons donc, toutes et tous, à proposer votre candidature. \n Afin de mener à bien nos projets au Sénégal, nous recherchons : \n un.e Assistant.e logistique \n Durée du contrat : 12 mois renouvelable \n Statut : National \n Base d’affectation : Dakar \n Disponibilité : Février 2027 \n Solthis est une ONG engagée pour l’accès à la santé pour toutes et tous, notamment dans les domaines du VIH, des DSSR, de la santé maternelle et infantile, et des systèmes de santé résilients. \n Elle intervient au Sénégal depuis 2018; et depuis 2021 solthis mène, avec le soutien de l’AFD (Agence Française de Développement), en consortium avec Equipop , le RAES (Réseau Africain d’Education pour la Santé et la citoyenneté) et le JED , un Projet d’amélioration pour l’accès aux droits à la santé sex",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 67,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -13701,6 +13855,63 @@
    "attention": [
     "Publiée il y a 35 jours",
     "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "fffffaec4705",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-lead-responsable-gestion-de-lobsolescence-et-gouvernance-it-dakar-session-2026-2027/",
+   "titre": "Lead / Responsable Gestion de l’Obsolescence et Gouvernance IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "La société Senoptic recrute un(e) Lead / Responsable Gestion de l’Obsolescence et Gouvernance IT (H/F) en contrat CDD / CDI à Dakar. \n Au cœur de la stratégie de transformation et de gouvernance du système d’information du groupe, vous serez chargé(e) de définir les méthodes de gestion de l’obsolescence technique et applicative à l’échelle du groupe et de piloter leur mise en œuvre rigoureuse au sein de l’ensemble des filiales. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Lead / Responsable Gestion de l’Obsolescence et Gouvernance IT (H/F) \n Type de contrat : CDD / CDI \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 23 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Asset Lifecycle Management / Gouvernance SI / Cloud & Cybersécurité \n Missions principales : \n Définir les méthodologies globales d’analyse de l’obsolescence, ainsi que les principes de priorisation et de remédiation. \n Construire et suivre les feuilles de route technologiques et consolider les engagements des entités (coûts, risques). \n Élaborer des modèles de prévision et des scénarios d’atterrissage pluriannuels. \n Réaliser des analyses avancées (anomalies, causes racines, cartographie des risques, efficacité des remédiations). \n Développer les indicateurs stratégiques et préparer les dossiers décisionnels pour les COPIL et COMOP . \n Coordonner les équipes centrales, la cybersécurité, les responsables IT locaux et les grands éditeurs/fournisseurs (Microsoft, AWS). \n Profil recherché : \n Expertise Métier : Maîtrise avérée de l’ Obsolescence Management (technique & applicatif), du Cloud (IaaS, PaaS, SaaS, FaaS, conteneurs) et de l’ Asset Lifecycle Management . \n Outillage & Solutique : Pratique experte de Se",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir les méthodologies globales d’analyse de l’obsolescence, ainsi que les principes de priorisation et de remédiation.",
+    "Construire et suivre les feuilles de route technologiques et consolider les engagements des entités (coûts, risques).",
+    "Élaborer des modèles de prévision et des scénarios d’atterrissage pluriannuels.",
+    "Réaliser des analyses avancées (anomalies, causes racines, cartographie des risques, efficacité des remédiations).",
+    "Développer les indicateurs stratégiques et préparer les dossiers décisionnels pour les COPIL et COMOP .",
+    "Coordonner les équipes centrales, la cybersécurité, les responsables IT locaux et les grands éditeurs/fournisseurs (Microsoft, AWS)."
+   ],
+   "competences": [
+    "Expertise Métier : Maîtrise avérée de l’ Obsolescence Management (technique & applicatif), du Cloud (IaaS, PaaS, SaaS, FaaS, conteneurs) et de l’ Asset Lifecycle Management .",
+    "Outillage & Solutique : Pratique experte de Se"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 65,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -15629,6 +15840,62 @@
    "attention": [
     "Publiée il y a 44 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "0d78e75ce9e8",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-oshun-spa-receptionniste-spa-de-luxe-dakar-session-2026-2027/",
+   "titre": "Réceptionniste Spa de Luxe",
+   "entreprise": "Oshun Spa",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "L’établissement d’exception Oshun Spa , référence dédiée à la beauté, au raffinement et au bien-être à Dakar, recrute une Réceptionniste Spa (H/F) en contrat à durée indéterminée ( CDI ) à disponibilité immédiate ou à convenir. \n Véritable ambassadrice de l’art de recevoir, la personne retenue sera le premier visage de l’établissement. Elle aura pour mission de garantir un accueil chaleureux, sur-mesure et personnalisé, répondant aux standards les plus élevés d’une clientèle haut de gamme et exigeante. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Oshun Spa \n Intitulé du poste : Réceptionniste Spa / Ambassadrice Accueil & Vente (H/F) \n Type de contrat : Contrat à Durée Indéterminée (CDI) \n Disponibilité : Immédiate ou à convenir \n Lieu d’affectation : Dakar (Sénégal) \n Expérience requise : 2 à 3 ans minimum dans un établissement haut de gamme (hôtel 4/5 étoiles, spa de luxe ou palace). \n Secteur d’activité : Hôtellerie de Luxe / Beauté & Bien-être / Accueil & Relation Client / Spa \n Missions principales : \n Accueillir la clientèle avec élégance, courtoisie, diplomatie et discrétion. \n Offrir un conseil avisé en présentant l’ensemble de la carte des soins, rituels et prestations du Spa. \n Gérer les réservations, l’optimisation des rendez-vous et la coordination avec les esthéticiennes et le Spa Manager. \n Assurer les encaissements, la facturation et participer à la vente des forfaits et produits de beauté. \n Veiller à la tenue irréprochable de la réception et maintenir la confidentialité absolue des données clients. \n Profil recherché : \n Formation : Diplôme en Hôtellerie , Tourisme , Accueil ou Relation Client . \n Langues : Maîtrise parfaite du français et très bon niveau en anglais . \n Aptitudes : Présentation irréprochable, excellente élocution, maîtrise d",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Accueillir la clientèle avec élégance, courtoisie, diplomatie et discrétion.",
+    "Offrir un conseil avisé en présentant l’ensemble de la carte des soins, rituels et prestations du Spa.",
+    "Gérer les réservations, l’optimisation des rendez-vous et la coordination avec les esthéticiennes et le Spa Manager.",
+    "Assurer les encaissements, la facturation et participer à la vente des forfaits et produits de beauté.",
+    "Veiller à la tenue irréprochable de la réception et maintenir la confidentialité absolue des données clients."
+   ],
+   "competences": [
+    "Formation : Diplôme en Hôtellerie , Tourisme , Accueil ou Relation Client .",
+    "Langues : Maîtrise parfaite du français et très bon niveau en anglais .",
+    "Présentation irréprochable, excellente élocution, maîtrise d"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 62,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office, relation client, gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -19075,6 +19342,69 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "e0f0a7141999",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/2-chauffeurs-administratifs-ujta",
+   "titre": "2 Chauffeurs administratifs",
+   "entreprise": "Sunda International",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "CDD",
+   "description": "SUNSTEEL SN LIMITED RECRUTE 2 CHAUFFEURS ADMINISTRATIFS (H/F) à Dakar, dès que possible. \n Vos missions \n Assurer les déplacements professionnels, les transferts et l’accueil du personnel, dans le respect du code de la route \n Vérifier chaque jour l’état du véhicule, veiller à sa propreté et signaler toute panne \n Saisir les sorties, le kilométrage et la consommation dans le système de gestion des véhicules \n Livrer des documents et du petit matériel \n Gérer les incidents routiers et respecter la confidentialité \n Exécuter les autres tâches confiées \n Votre profil \n Niveau secondaire professionnel \n Permis de conduire valide \n 3 ans d’expérience minimum comme chauffeur à Dakar \n Bonne connaissance du réseau routier local \n À l’aise avec un téléphone ou un ordinateur pour la saisie de données \n Bon niveau de Français \n Sérieux, sens des responsabilités et bonne présentation \n Casier judiciaire vierge \n Disponible pour des horaires flexibles \n Pour postuler, envoyez votre CV et une copie de votre permis \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Niveau d'études : CAP / BEP / BFEM \n Compétences requises \n Code de la route \n Conduite automobile \n Saisie de données \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-22",
+   "vu_le": "2026-12-23",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer les déplacements professionnels, les transferts et l’accueil du personnel, dans le respect du code de la route",
+    "Vérifier chaque jour l’état du véhicule, veiller à sa propreté et signaler toute panne",
+    "Saisir les sorties, le kilométrage et la consommation dans le système de gestion des véhicules",
+    "Livrer des documents et du petit matériel",
+    "Gérer les incidents routiers et respecter la confidentialité",
+    "Exécuter les autres tâches confiées"
+   ],
+   "competences": [
+    "Niveau secondaire professionnel",
+    "Permis de conduire valide",
+    "3 ans d’expérience minimum comme chauffeur à Dakar",
+    "Bonne connaissance du réseau routier local",
+    "À l’aise avec un téléphone ou un ordinateur pour la saisie de données",
+    "Bon niveau de Français"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 54,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en chauffeur",
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
    "id": "04cf8e93337a",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-de-latelier-mecanique-agricole-farms-workshop-manager/",
@@ -21897,6 +22227,60 @@
    "exclu": "Métier technique hors de ton profil (infirmier)"
   },
   {
+   "id": "2000be9daba4",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-senoptic-chargee-de-suivi-et-remediation-it-dakar-session-2026-2027/",
+   "titre": "Chargé(e) de Suivi et Remédiation IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "La société Senoptic recrute un(e) Chargé(e) de Suivi et Remédiation IT (H/F) en contrat CDD / CDI à Dakar. \n Accessible aux profils ayant de 0 à 3 ans d’expérience , ce poste s’adresse aux diplômé(e)s en informatique ou systèmes d’information. Vous aurez pour mission principale de suivre l’avancement des plans de remédiation informatique, de relancer les équipes IT locales et de tenir à jour les indicateurs de couverture du groupe. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Chargé(e) de Suivi et Remédiation IT (H/F) \n Type de contrat : CDD / CDI \n Lieu d’affectation : Dakar (Sénégal) \n Expérience requise : 0 à 3 ans d’expérience (ouvert aux jeunes diplômés et débutants) \n Date de publication : 23 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Gouvernance SI / Data Quality \n Missions principales : \n Suivre rigoureusement les actions de remédiation et relancer les équipes IT locales et filiales. \n Mettre à jour les indicateurs clés de couverture et de qualité des données du système d’information. \n Participer activement aux campagnes de communication et de sensibilisation vers les filiales. \n Profil recherché : \n Formation : Diplôme en Informatique ou Systèmes d’Information . \n Compétences exigées : Maîtrise d’ Excel avancé , excellent sens de l’organisation et rigueur de suivi. \n Compétences appréciées : Notions d’infrastructure et de cloud, notions de Power BI et ServiceNow (remarque : une formation sur ces outils sera assurée par l’entreprise) . \n Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com \n Missions Principales & Responsabilités \n Rattaché(e) au pôle de gouvernance et de qualité des systèmes d’information de Senoptic, le/la Chargé(",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Suivre rigoureusement les actions de remédiation et relancer les équipes IT locales et filiales.",
+    "Mettre à jour les indicateurs clés de couverture et de qualité des données du système d’information.",
+    "Participer activement aux campagnes de communication et de sensibilisation vers les filiales.",
+    "Rattaché(e) au pôle de gouvernance et de qualité des systèmes d’information de Senoptic, le/la Chargé("
+   ],
+   "competences": [
+    "Formation : Diplôme en Informatique ou Systèmes d’Information .",
+    "Compétences exigées : Maîtrise d’ Excel avancé , excellent sens de l’organisation et rigueur de suivi.",
+    "Compétences appréciées : Notions d’infrastructure et de cloud, notions de Power BI et ServiceNow (remarque : une formation sur ces outils sera assurée par l’entreprise) .",
+    "Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Ouvert aux débutants",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "a5f2a619efed",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/analyste-cmdb-et-qualite-des-donnees-ke8a",
@@ -22888,6 +23272,61 @@
     "Formation en informatique ou systèmes d’information",
     "Excel avancé, sens de l’organisation et du suivi",
     "Notions d’infrastructure et de cloud, Power BI, ServiceNow. Une formation sera assurée."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "375aed24a25a",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/analyste-roadmaps-dobsolescence-2x8x",
+   "titre": "Analyste roadmaps d’obsolescence",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "CDD",
+   "description": "Expérience : 3 à 7 ans \n Vous consolidez les plans de remédiation des filiales et suivez leur exécution. \n Activités principales \n Construire avec les filiales leur plan annuel de gestion de l’obsolescence, dans le respect du budget \n Collecter et consolider les roadmaps par filiale, technologie et application, et contrôler la qualité des données \n Suivre les actions jusqu’à leur clôture, documenter les blocages et remonter les escalades \n Préparer les supports des COPIL et COMOP \n Compétences exigées \n Gestion de l’obsolescence et du cycle de vie des actifs IT \n Fondamentaux infrastructure et cloud \n Power BI et Excel avancé \n Compétences appréciées \n ServiceNow CMDB et APM, ITIL, Power Automate, notions de vulnérabilités \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Compétences requises \n Excel avancé \n Gestion de l’obsolescence IT \n Power BI \n ServiceNow \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-22",
+   "vu_le": "2026-12-23",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Construire avec les filiales leur plan annuel de gestion de l’obsolescence, dans le respect du budget",
+    "Collecter et consolider les roadmaps par filiale, technologie et application, et contrôler la qualité des données",
+    "Suivre les actions jusqu’à leur clôture, documenter les blocages et remonter les escalades",
+    "Préparer les supports des COPIL et COMOP"
+   ],
+   "competences": [
+    "Gestion de l’obsolescence et du cycle de vie des actifs IT",
+    "Fondamentaux infrastructure et cloud",
+    "Power BI et Excel avancé",
+    "ServiceNow CMDB et APM, ITIL, Power Automate, notions de vulnérabilités",
+    "Excel avancé",
+    "Gestion de l’obsolescence IT"
    ],
    "emails": [],
    "telephones": [],
@@ -27733,7 +28172,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et R..., Sénégal",
+   "lieu": "Dakar Et Ros..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
@@ -28298,55 +28737,6 @@
    "exclu": "Métier technique hors de ton profil (tresorier)"
   },
   {
-   "id": "ac098e8a6c94",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-tresorerie",
-   "titre": "Comptable Trésorerie",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-09",
-   "contrat": "CDI",
-   "description": "Fonction : FINANCE & AUDIT/TRESORERIE \n Type de contrat : CDI \n Description du poste : \nL'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.\n2. RESPONSABILITES:\n Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ; \n Apurement des suspens sur les rapprochements bancaires ; \n Suivi du fichier d'estimation des agios bancaires ; \n Remises à l'encaissement chèques ou effets ; \n Procéder à la demande de règlement suivant l'échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ; \n Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ; \n Vérification Tickets agios et tous autres frais financiers avant comptabilisation ; \n Suivi portefeuille des effets ; \n Préparation des négociations avec les banquiers : volumes de flux par banque, état des conditions en vigueur, comparatif des offres, propositions d'amélioration ; \n Tenue, pour chaque compte, de la grille des conditions négociées : taux débiteurs et créditeurs, commissions, frais de tenue de compte, dates de valeur, frais sur transferts et opérations de change ; \n Contrôle mensuel des relevés et des arrêtés de compte au regard des conditions négociées, chiffrage des écarts (agios, commissions, dates de valeur) et suivi des réclamations jusqu'à leur régularisation ; \n Suivi de l'application des nouvelles conditions après chaque négociation et alerte dès qu'une banque s'en écarte ; \n Conception et mise à jour sous Power BI du tableau de bord des conditions bancaires : écarts constatés, réclamations en cours, sommes récupérées et économies obtenues, par banque et par compte ; \n Production sous Power BI des tableaux de bord de trésorerie ",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-01",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "L'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.",
-    "2. RESPONSABILITES:",
-    "Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ;",
-    "Apurement des suspens sur les rapprochements bancaires ;",
-    "Suivi du fichier d'estimation des agios bancaires ;",
-    "Remises à l'encaissement chèques ou effets ;"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 44,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
    "id": "22128a6e8abd",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/bceao-dakar-senegal-cdi-charge-du-developpement-des-competences/",
@@ -28545,6 +28935,55 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
+   "id": "ac098e8a6c94",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-tresorerie",
+   "titre": "Comptable Trésorerie",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDI",
+   "description": "Fonction : FINANCE & AUDIT/TRESORERIE \n Type de contrat : CDI \n Description du poste : \nL'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.\n2. RESPONSABILITES:\n Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ; \n Apurement des suspens sur les rapprochements bancaires ; \n Suivi du fichier d'estimation des agios bancaires ; \n Remises à l'encaissement chèques ou effets ; \n Procéder à la demande de règlement suivant l'échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ; \n Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ; \n Vérification Tickets agios et tous autres frais financiers avant comptabilisation ; \n Suivi portefeuille des effets ; \n Préparation des négociations avec les banquiers : volumes de flux par banque, état des conditions en vigueur, comparatif des offres, propositions d'amélioration ; \n Tenue, pour chaque compte, de la grille des conditions négociées : taux débiteurs et créditeurs, commissions, frais de tenue de compte, dates de valeur, frais sur transferts et opérations de change ; \n Contrôle mensuel des relevés et des arrêtés de compte au regard des conditions négociées, chiffrage des écarts (agios, commissions, dates de valeur) et suivi des réclamations jusqu'à leur régularisation ; \n Suivi de l'application des nouvelles conditions après chaque négociation et alerte dès qu'une banque s'en écarte ; \n Conception et mise à jour sous Power BI du tableau de bord des conditions bancaires : écarts constatés, réclamations en cours, sommes récupérées et économies obtenues, par banque et par compte ; \n Production sous Power BI des tableaux de bord de trésorerie ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-01",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "L'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.",
+    "2. RESPONSABILITES:",
+    "Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ;",
+    "Apurement des suspens sur les rapprochements bancaires ;",
+    "Suivi du fichier d'estimation des agios bancaires ;",
+    "Remises à l'encaissement chèques ou effets ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "2923c0aadf80",
@@ -33345,6 +33784,52 @@
    "exclu": null
   },
   {
+   "id": "b4d812de6838",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/vaste-campagne-de-recrutement-dakar-dem-dikk-plus-de-635-postes-a-pourvoir-dakar-session-decembre-2026/",
+   "titre": "Vaste Campagne de Recrutement Dakar Dem Dikk : Plus de 635 Postes à Pourvoir",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "La société nationale de transport public Dakar Dem Dikk lance une campagne de recrutement massive et sans précédent pour pourvoir plus de 635 postes au sein de ses différents départements opérationnels, techniques, médicaux et administratifs à Dakar. \n Cette grande vague de recrutement s’adresse aussi bien aux profils de terrain (conducteurs, receveurs, techniciens), aux professionnels de santé (infirmiers d’État) qu’aux cadres supérieurs et ingénieurs (informatique, développement logiciel, comptabilité générale et comptabilité analytique). \n Fiche Synthétique Globale de la Campagne \n Entreprise / Employeur : Dakar Dem Dikk (Dem Dikk) \n Nombre total de postes : Plus de 635 postes ouverts \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Transport Public / Logistique / Maintenance / Santé / IT & Systèmes d’Information / Finance & Comptabilité \n Postes à pourvoir : \n 300 Receveurs (H/F) \n 269 Conducteurs de bus (H/F) \n 62 Techniciens en Mécanique Automobile (H/F) \n 02 Infirmiers d’État (H/F) \n 02 Développeurs Informatiques (H/F) \n Cadres Supérieurs en Comptabilité Générale (H/F) (Plusieurs postes) \n Cadres Supérieurs en Comptabilité Analytique (H/F) (Plusieurs postes) \n Cadres Supérieurs en Informatique (H/F) (Plusieurs postes) \n Période de dépôt des dossiers : Du samedi 26 au mercredi 30 Décembre 2026 à 18h00 précis \n Modalités de dépôt (au choix) : \n Par e-mail : recrutement@demdikk.sn \n Dépôt physique : Direction Générale de Dakar Dem Dikk, sise au Km 4,5 Boulevard Cheikh Ahmadou Kara MBACKE à Mermoz (Dakar) . \n Détail des Postes et Profils Recherchés \n 1. Receveurs de Bus (300 Postes) \n Missions : Vente et contrôle des titres de transport à bord des véhicules, gestion de caisse et reddition des recettes, accueil et orientation des usagers. \n Profil : Nivea",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "recrutement@demdikk.sn"
+   ],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
    "id": "ed65b38ebf73",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-lateef-entreprise-machiniste-specialise-senegal-session-2026/",
@@ -34747,58 +35232,6 @@
    ],
    "attention": [
     "Hors de Dakar (Diass, Thiès, Sénégal)"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "61edad0cd5dd",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/regional-vertical-manager-rvm-aid-relief-healthcare-afrique-de-louest-centrale",
-   "titre": "Regional Vertical Manager (Rvm) Aid & & Relief Healthcare - West & Central Africa",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
-   "contrat": "CDI",
-   "description": "Fonction : COMMERCIAL & MARKETING/MANAGEMENT COMMERCIAL & MARKETING \n Type de contrat : CDI \n Description du poste : \nMISSIONS\nWe are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ Head of Vertical Healthcare / Aid&Relief. You will lead the commercial development and the regional coordination of both verticals, building on AGL's historical footprint and on the strong synergies between pharmaceutical, institutional and humanitarian flows that characterise the region.\nYour day-to-day missions will include:\nStrategy & Commercial Development\n Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated approach. \n Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors). \n Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing. \n Coordinate local multi-vertical commercial teams across the region and drive Aid & Relief and Healthcare skill development. \nRegional Coordination & Process Harmonisation\n Harmonise commercial and operational processes across the region: quotation standards, tender governance, pricing discipline and pipeline reporting. \n Coordinate multi-country teams and act as the regional focal point for the key global accounts of both verticals. \n Lead medium-term field missions (2 weeks minimum) in key countries of the scope, notably Nigeria, DRC and Chad, to structure local Aid & Relief / Healthcare capabilities. \nAid & Relief Development & Public Health Syne",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-25",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "We are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ…",
-    "Your day-to-day missions will include:",
-    "Strategy & Commercial Development",
-    "Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated…",
-    "Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors).",
-    "Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 39,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -38009,6 +38442,59 @@
    "attention": [
     "Hors de Dakar (Kaffrine, Fatick et Diourbel, Sénégal)",
     "Publiée il y a 27 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "61edad0cd5dd",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/regional-vertical-manager-rvm-aid-relief-healthcare-afrique-de-louest-centrale",
+   "titre": "Regional Vertical Manager (Rvm) Aid & & Relief Healthcare - West & Central Africa",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-25",
+   "contrat": "CDI",
+   "description": "Fonction : COMMERCIAL & MARKETING/MANAGEMENT COMMERCIAL & MARKETING \n Type de contrat : CDI \n Description du poste : \nMISSIONS\nWe are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ Head of Vertical Healthcare / Aid&Relief. You will lead the commercial development and the regional coordination of both verticals, building on AGL's historical footprint and on the strong synergies between pharmaceutical, institutional and humanitarian flows that characterise the region.\nYour day-to-day missions will include:\nStrategy & Commercial Development\n Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated approach. \n Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors). \n Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing. \n Coordinate local multi-vertical commercial teams across the region and drive Aid & Relief and Healthcare skill development. \nRegional Coordination & Process Harmonisation\n Harmonise commercial and operational processes across the region: quotation standards, tender governance, pricing discipline and pipeline reporting. \n Coordinate multi-country teams and act as the regional focal point for the key global accounts of both verticals. \n Lead medium-term field missions (2 weeks minimum) in key countries of the scope, notably Nigeria, DRC and Chad, to structure local Aid & Relief / Healthcare capabilities. \nAid & Relief Development & Public Health Syne",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "We are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ…",
+    "Your day-to-day missions will include:",
+    "Strategy & Commercial Development",
+    "Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated…",
+    "Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors).",
+    "Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Publiée il y a 28 jours"
    ],
    "exclu": null
   },
@@ -44296,50 +44782,6 @@
    "exclu": "Métier technique hors de ton profil (engineer)"
   },
   {
-   "id": "481974a49586",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
-   "titre": "Merchant Opening Territory Supervisor",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
-   "contrat": "CDI",
-   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-16",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "68469e25a11d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
@@ -44380,6 +44822,50 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
    ],
    "exclu": null
   },
@@ -45283,6 +45769,97 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
+   "id": "c34d45a62dd5",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-prestation-de-services-it-consultant/",
+   "titre": "IT Consultant",
+   "entreprise": "Sama Mbey (myAgro)",
+   "lieu": "Dakar, Senegal",
+   "date": "2026-12-23",
+   "contrat": "Prestation de Services",
+   "description": "Voici l’intégralité du texte des trois pages du document, dans sa langue originale, sans modification du contenu. \n Terms of reference \n IT Consultant \n Location of Assignment: Dakar, Senegal \n Contract Type: Consultancy Agreement \n Duration: [To be confirmed] \n myAgro Focal Point: Engineering team, operational departments, call-center teams and field teams \n Consultancy fee: FCFA 10,000 per hour \n Maximum engagement: 15 hours per month \n About myAgro \n myAgro is a non-profit agritech social enterprise based in West Africa. We have developed a mobile savings model that allows farmers to invest their own funds in high-quality seed, fertilizer, and agricultural training to increase their harvest and income by 50-100%. Our North Star is to support 1 million farmers, providing them with the tools they need to prosper. Our organization has received recognition and support from Skoll Foundation, Echoing Green, World Bank, and The Audacious Project from TED. Learn more from our founder and CEO here. \n Purpose of the Consultancy \n myAgro is seeking an IT Consultant to provide technical expertise and operational support for its IT infrastructure and systems in Senegal. \n The consultancy aims to ensure the reliability, security and continuity of IT services supporting office, Call Center and field operations. \n The consultant will perform the assignment independently, in accordance with the agreed scope of services, deliverables and timelines set out in these Terms of Reference. \n Scope of Services \n The consultant will provide services in the following areas: \n Provide Level 1 and Level 2 technical support for office, Call Center and field teams. \n Diagnose and resolve issues related to computers, mobile devices, software, connectivity and IT equipment. \n Maintain and troublesho",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter docs.google.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://docs.google.com/forms/d/e/1FAIpQLSdtQq3_Qdjm4v2rH9uhorqK8pwDLh74VKwxWcQyntPAL20yvQ/viewform",
+   "vu_le": "2026-12-23",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 26,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "3653b0c2b0b2",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/it-consultant_e_165526.html",
+   "titre": "IT Consultant",
+   "entreprise": "myagro",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "",
+   "description": "Location of Assignment: Dakar, Senegal \nContract Type: Consultancy \nAgreement Duration: [To be confirmed] \nmyAgro Focal Point: Engineering team, operational departments, call-center teams and field teams \nConsultancy fee: FCFA 10,000 per hour \nMaximum engagement: 15 hours per month \nAbout myAgro \nmyAgro is a non-profit agritech social enterprise based in West Africa. We have developed a mobile savings model that allows farmers to invest their own funds in high-quality seed, fertilizer, and agricultural training to increase their harvest and income by 50-100%. \nOur North Star is to support 1 million farmers, providing them with the tools they need to prosper. Our organization has received recognition and support from Skoll Foundation, Echoing Green, World Bank, and The Audacious Project from TED. Learn more from our founder and CEO here. \nPurpose of the Consultancy \nmyAgro is seeking an IT Consultant to provide technical expertise and operational support for its IT infrastructure and systems in Senegal. \nThe consultancy aims to ensure the reliability, security and continuity of IT services supporting office, Call Center and field operations. \nThe consultant will perform the assignment independently, in accordance with the agreed scope of services, deliverables and timelines set out in these Terms of Reference. \nScope of Services \nThe consultant will provide services in the following areas: \n- Provide Level 1 and Level 2 technical support for office, Call Center and field teams. \n- Diagnose and resolve issues related to computers, mobile devices, software, connectivity and IT equipment. \n- Maintain and troubleshoot LAN/Wi-Fi infrastructure, routers, switches, firewalls and related network equipment. \n- Support the configuration and maintenance of Fortigate, Peplink, Sopho",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-20",
+   "vu_le": "2026-12-23",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 26,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
+   ],
+   "exclu": null
   },
   {
    "id": "92edc5d4de8e",
@@ -46839,6 +47416,60 @@
    ],
    "attention": [
     "Hors de Dakar (Djilor, Sénégal)",
+    "Anglais avancé demandé"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "9fad417c9d19",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/global-hiring-dakar-prestation-de-services-appel-a-candidatures-formateurs-experts/",
+   "titre": "Formateurs et experts",
+   "entreprise": "GLOBAL HIRING",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "Prestation de Services",
+   "description": "Dans le cadre du développement de ses activités, un cabinet lance un appel à candidatures à destination de professionnels expérimentés, passionnés par la transmission des savoirs et le développement des compétences. \n Ils recherchent des profils capables de concevoir et d’animer des formations pratiques, interactives et andragogiques, axées sur le partage d’expériences, les mises en situation, les études de cas et l’acquisition de compétences directement applicables en milieu professionnel. \n Modules de formation recherchés \n Nous recherchons des formateurs spécialisés dans les domaines suivants : \n Communication interpersonnelle \n Leadership \n Communication des organisations \n Négociation commerciale \n Management d’équipe \n Finance \n Stratégie \n Gouvernance \n Diplomatie \n Intelligence artificielle (IA) \n Anglais professionnel \n Mandarin \n Profils recherchés \n Les candidats devront idéalement justifier : \n D’une expertise avérée dans le domaine de formation concerné ; \n D’une expérience professionnelle significative ; \n D’une expérience en animation de formations, coaching ou accompagnement professionnel; \n D’une bonne capacité de transmission et d’adaptation à différents publics ; \n D’une approche pédagogique orientée vers la pratique et les résultats. \n Dossier de candidature \n Les personnes intéressées sont invitées à transmettre un dossier comprenant : \n Un CV actualisé ; \n Les références professionnelles et expériences pertinentes en lien avec le module concerné ; \n Le lien vers leur profil LinkedIn ; \n Toute référence ou réalisation permettant d’apprécier leur expertise et leur expérience en formation. \n Modalités de soumission \n Les candidatures sont à transmettre par e-mail à : globalhiringsn@gmail.com \n Objet obligatoire : Candidature formateur – intitulé du mo",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-23",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Les candidats devront idéalement justifier :",
+    "D’une expertise avérée dans le domaine de formation concerné ;",
+    "D’une expérience professionnelle significative ;",
+    "D’une expérience en animation de formations, coaching ou accompagnement professionnel;",
+    "D’une bonne capacité de transmission et d’adaptation à différents publics ;",
+    "D’une approche pédagogique orientée vers la pratique et les résultats."
+   ],
+   "emails": [
+    "globalhiringsn@gmail.com"
+   ],
+   "telephones": [],
+   "score": 11,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
     "Anglais avancé demandé"
    ],
    "exclu": "Poste de direction ou très expérimenté"
