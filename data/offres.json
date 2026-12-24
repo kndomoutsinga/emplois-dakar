@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T12:52:35Z",
+ "mis_a_jour": "2026-12-24T17:21:20Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 110
+   "nombre": 111
   },
   {
    "nom": "Africarrières",
@@ -41,9 +41,8 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
+   "ok": true,
+   "nombre": 10
   },
   {
    "nom": "Opportunités du Monde",
@@ -3511,6 +3510,62 @@
    "exclu": null
   },
   {
+   "id": "c9b32e649606",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-senegal-02-conseillers-commerciaux-en-assurances-dakar-session-2026-2027/",
+   "titre": "02 Conseillers Commerciaux en Assurances",
+   "entreprise": "Topwork Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "",
+   "description": "Le cabinet de recrutement Topwork Sénégal recrute pour le compte d’un acteur majeur du secteur financier et des assurances 02 Conseillers Commerciaux en Assurances (H/F) en contrat à durée indéterminée ( CDI ) à Dakar. \n Dédiée aux professionnels de la vente et du courtage en assurances, cette opportunité s’adresse à des profils expérimentés, autonomes et rigoureux, dotés d’une maîtrise confirmée des produits et mécanismes d’assurance ainsi que de la réglementation du secteur au Sénégal. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : Topwork Sénégal (pour le compte d’une compagnie d’assurances / cabinet de courtage) \n Intitulé du poste : Conseillers Commerciaux en Assurances / Chargés de Portefeuille (H/F) \n Nombre de postes disponibles : 02 postes \n Type de contrat : Contrat à Durée Indéterminée (CDI) \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 23 Décembre 2026 \n Date limite de candidature : Lundi 04 Janvier 2027 \n Secteur d’activité : Assurances / Courtage en Assurances / Banque & Services Financiers / Vente & Prospection \n Missions principales : \n Prospecter de nouveaux clients et développer le portefeuille commercial de l’entreprise. \n Analyser les besoins des clients et leur proposer des solutions d’assurance sur-mesure. \n Gérer le suivi des contrats, l’accompagnement client et la fidélisation. \n Traiter les demandes, réclamations et opérations du service après-vente (SAV). \n Assurer le suivi des encaissements et participer activement au recouvrement. \n Effectuer le reporting régulier de l’activité commerciale et collaborer avec les équipes techniques. \n Profil recherché : \n Formation : Formation commerciale, juridique ou technique (Bac+3 à Bac+5 apprécié). \n Expérience : Expérience professionnelle confirmée dans la vente en assurance ou ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-24",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Prospecter de nouveaux clients et développer le portefeuille commercial de l’entreprise.",
+    "Analyser les besoins des clients et leur proposer des solutions d’assurance sur-mesure.",
+    "Gérer le suivi des contrats, l’accompagnement client et la fidélisation.",
+    "Traiter les demandes, réclamations et opérations du service après-vente (SAV).",
+    "Assurer le suivi des encaissements et participer activement au recouvrement.",
+    "Effectuer le reporting régulier de l’activité commerciale et collaborer avec les équipes techniques."
+   ],
+   "competences": [
+    "Formation : Formation commerciale, juridique ou technique (Bac+3 à Bac+5 apprécié).",
+    "Expérience : Expérience professionnelle confirmée dans la vente en assurance ou"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 79,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection, relation client",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "f328bb5737bb",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-22083-ingenieur-technico-commercial-reseaux-et-infrastructure-it",
@@ -5243,8 +5298,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://drc.ngo/jobs/job/?id=177468",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://drc.ngo/jobs/job/?id=177468",
    "domaines": [
     "admin"
    ],
@@ -5290,8 +5345,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter topwork-international.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/34-technicocommercial-assurance-hf",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/34-technicocommercial-assurance-hf",
    "domaines": [
     "commercial"
    ],
@@ -19431,6 +19486,60 @@
    "exclu": null
   },
   {
+   "id": "29c81886c96c",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/responsable-de-la-communication-sur-le-terrain_e_165155.html",
+   "titre": "Responsable de la communication sur le terrain",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDD",
+   "description": "Lieu de travail : Dakar, Mauritanie et Gambie\nType de contrat : CDI (six mois, avec possibilité de renouvellement en fonction des performances)\nNiveau : 10 selon la grille salariale de MSF\nDate de début prévue : 01/01/2027\nResponsable hiérarchique : Chef de Mission\nResponsable fonctionnel : Responsable de la communication, HQ\nObjectif principal\nMSF utilise la communication publique pour soutenir son action médico-humanitaire, témoigner des crises dans lesquelles elle intervient, faire connaître ses activités et maintenir le soutien du public à sa mission sociale. Le responsable de la communication sur le terrain (FCM) définit, dirige et met en œuvre des stratégies de communication qui soutiennent directement les programmes médico-humanitaires et la mission sociale de MSF.\nAu sein de la mission « Migration atlantique », le FCM veille à ce que les communications reflètent les besoins médicaux, psychologiques et sociaux des personnes en déplacement ainsi que les réalités de la route migratoire atlantique vers les îles Canaries. Ce poste contribue à une compréhension précise, opportune et responsable par le public des risques et des conséquences humanitaires associés aux traversées sur cette route, notamment la violence, les disparitions et les décès, tout en protégeant la dignité, la sécurité, la vie privée et l’autonomie des personnes concernées.\nResponsabilités\nA. Stratégie de communication opérationnelle, témoignages et positionnement\nDéfinir, mettre en œuvre et réviser régulièrement la stratégie de communication de la mission avec le chef de mission et le responsable de la communication, en veillant à ce qu’elle soit alignée sur les priorités opérationnelles, les données médicales et humanitaires, ainsi que les politiques de MSF.\nTraduire les priorités opérationnelles ",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-24",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "A. Stratégie de communication opérationnelle, témoignages et positionnement",
+    "Définir, mettre en œuvre et réviser régulièrement la stratégie de communication de la mission avec le chef de mission et le responsable de la communication, en veillant à ce qu’…",
+    "Traduire les priorités opérationnelles"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 56,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande stratégie digitale",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Publiée il y a 23 jours",
+    "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
    "id": "86be63923dd7",
    "source": "Africarrières",
    "url": "https://africarrieres.com/senegal/fr/emplois/assistante-administratif-ve-principal-e",
@@ -24876,49 +24985,6 @@
    "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
-   "id": "eacd22a1eddf",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/charge-de-liaison-de-projet",
-   "titre": "Project Liaison Officer",
-   "entreprise": "UNESCO",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-10",
-   "contrat": "CDI",
-   "description": ">JOB DETAILS\r\nType of contract : Service Contract \n Level : SC6 \n Hiring Unit : Communication and Information Sector (CI) \n Duty Station : Dakar \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 25/12/2026 \n ORGANIZATIONAL CONTEXT\r\nThese include normative frameworks such as the 2019 Recommendation on Open Educational Resources (OER) and the 2021 Recommendation on Open Science, as well as initiatives supporting Open Access, Open Data and Free and Open Source Software (FOSS). Open Solutions are digital public goods shared under open licenses, enabling their reuse, adaptation and redistribution while respecting intellectual property rights. \n It supports multilingual, inclusive and interoperable knowledge infrastructures linking Open Access with Open Data, FOSS and OER.Long Description\r\nUnder the authority of Office Director, the direct supervision of the West Africa Advisor for Communication and Information (ACI) and in coordination with the Headquarters Project Manager and Project Coordinator, the incumbent will serve as the regional liaison and contribute to the planning, implementation, operational coordination, monitoring and reporting of regional activities against approved-workplan, while facilitating collaboration for the development of research outputs and associated knowledge products with project partners and technical expert consultants. \n MAIN TASKS AND SERVICES\r\n1. Liaison and stakeholders’ coordination \n Facilitate consultations on priorities, institutional readiness and participation in pilot activities; document partner feedback and follow up on agreed actions. Support inclusive participation, with attention to women, youth, persons with disabilities, mar",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-08",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 47,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "3461909fe00a",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-pulse-axian-group-nouvelles-opportunites-de-carriere-senegal-madagascar-session-fin-2026/",
@@ -25024,6 +25090,49 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
+   "id": "eacd22a1eddf",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/charge-de-liaison-de-projet",
+   "titre": "Project Liaison Officer",
+   "entreprise": "UNESCO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-03",
+   "contrat": "CDI",
+   "description": ">JOB DETAILS\r\nType of contract : Service Contract \n Level : SC6 \n Hiring Unit : Communication and Information Sector (CI) \n Duty Station : Dakar \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 25/12/2026 \n ORGANIZATIONAL CONTEXT\r\nThese include normative frameworks such as the 2019 Recommendation on Open Educational Resources (OER) and the 2021 Recommendation on Open Science, as well as initiatives supporting Open Access, Open Data and Free and Open Source Software (FOSS). Open Solutions are digital public goods shared under open licenses, enabling their reuse, adaptation and redistribution while respecting intellectual property rights. \n It supports multilingual, inclusive and interoperable knowledge infrastructures linking Open Access with Open Data, FOSS and OER.Long Description\r\nUnder the authority of Office Director, the direct supervision of the West Africa Advisor for Communication and Information (ACI) and in coordination with the Headquarters Project Manager and Project Coordinator, the incumbent will serve as the regional liaison and contribute to the planning, implementation, operational coordination, monitoring and reporting of regional activities against approved-workplan, while facilitating collaboration for the development of research outputs and associated knowledge products with project partners and technical expert consultants. \n MAIN TASKS AND SERVICES\r\n1. Liaison and stakeholders’ coordination \n Facilitate consultations on priorities, institutional readiness and participation in pilot activities; document partner feedback and follow up on agreed actions. Support inclusive participation, with attention to women, youth, persons with disabilities, mar",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-08",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "60dcdb834450",
@@ -26850,8 +26959,8 @@
     "autres"
    ],
    "date_limite": "2026-12-30",
-   "lien_postuler": "https://jobs.unicef.org/jobs/child-protection-specialist-p-3-ta-364-days-139954-dakar-senegal-wcar-senegal-dakar",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://jobs.unicef.org/jobs/child-protection-specialist-p-3-ta-364-days-139954-dakar-senegal-wcar-senegal-dakar",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -26893,8 +27002,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.deloitte.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-8952&icid=top_results",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-8952&icid=top_results",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -26922,6 +27031,58 @@
    ],
    "attention": [],
    "exclu": null
+  },
+  {
+   "id": "fb0073d15df1",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/ingenieur-integrateur-de-solution-it-g8b5",
+   "titre": "Ingénieur intégrateur de solution IT",
+   "entreprise": "GOS Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "CDD",
+   "description": "GOS SÉNÉGAL recrute Ingénieur intégrateur de solution IT. \n Enjeu : sécuriser le revenu d’orange mea grâce aux technologies data et à l’automatisation des contrôles \n Mission principale \n Le CSP Fraud & Revenue Assurance recherche un(e) Intégrateur(trice) de Solutions IT pour concevoir, déployer et maintenir des solutions de lutte contre la fraude et de sécurisation des revenus sur les activités Télécom et Mobile Money des filiales du Groupe en Afrique et au Moyen-Orient. \n Vous serez au cœur de la collaboration entre les équipes métiers et techniques pour garantir des solutions fiables, sécurisées et performantes. \n Qualifications et expérience \n Diplôme d’ingénieur ou équivalent (Bac+3/5) en Informatique. \n Maîtrise des environnements Cloud, conteneurs, bases de données, Big Data, systèmes Linux, scripting et programmation Python, ainsi que des outils de supervision, avec des connaissances en GitOps et en intégration de solutions d’IA/ Machine Learning. \n Le candidat idéal justifie d’une expérience professionnelle de 3 à 6 ans en tant qu’ingénieur IT, avec une solide compréhension des enjeux de Revenue Assurance, Fraude ou exploitation de plateformes Télécom / Mobile Money. \n La Maîtrise de l’anglais est exigée. \n Merci d’envoyer vos Curriculums Vitaes et lettres de motivation , et préciser le titre du poste en objet du mail. \n Date limite des candidatures: 05 janvier 2026. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Niveau d'études : Bac+3 (Licence) \n Compétences requises \n Big Data \n Cloud \n Linux \n Python \n Langues demandées \n Français · Professionnel \n Anglais · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-05",
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le CSP Fraud & Revenue Assurance recherche un(e) Intégrateur(trice) de Solutions IT pour concevoir, déployer et maintenir des solutions de lutte contre la fraude et de sécurisat…",
+    "Vous serez au cœur de la collaboration entre les équipes métiers et techniques pour garantir des solutions fiables, sécurisées et performantes."
+   ],
+   "competences": [
+    "Diplôme d’ingénieur ou équivalent (Bac+3/5) en Informatique.",
+    "Maîtrise des environnements Cloud, conteneurs, bases de données, Big Data, systèmes Linux, scripting et programmation Python, ainsi que des outils de supervision, avec des conna…",
+    "Le candidat idéal justifie d’une expérience professionnelle de 3 à 6 ans en tant qu’ingénieur IT, avec une solide compréhension des enjeux de Revenue Assurance, Fraude ou exploi…",
+    "La Maîtrise de l’anglais est exigée.",
+    "Merci d’envoyer vos Curriculums Vitaes et lettres de motivation , et préciser le titre du poste en objet du mail.",
+    "Big Data"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
    "id": "a07ee8e206f0",
@@ -30027,6 +30188,100 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "525e7b5bcf2f",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/unicef-recrute-01-specialiste-de-la-protection-de-lenfance-a-dakar/",
+   "titre": "Spécialiste de la protection de l’enfance à Dakar",
+   "entreprise": "UNICEF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "",
+   "description": "Spécialiste de la protection de l’enfance (P-3) – Contrat temporaire de 364 jours. \n Organisation : UNICEF \n Lieu d’affectation : Dakar, Sénégal – Bureau régional pour l’Afrique de l’Ouest et du Centre (WCAR) \n Référence du poste : 597787 \n Numéro du poste : 139954 \n Type de contrat : Nomination temporaire (Temporary Appointment) \n Durée du contrat : 364 jours \n Date limite de candidature : 30 décembre 2026 à 23 h 55 GMT \n Présentation de l’UNICEF \n L’UNICEF intervient dans plus de 190 pays et territoires afin de sauver la vie des enfants, de défendre leurs droits et de les aider à réaliser pleinement leur potentiel, de la petite enfance jusqu’à l’adolescence. \n À l’UNICEF, nous sommes engagés, passionnés et fiers de notre mission, aussi longtemps que notre action sera nécessaire. Promouvoir les droits de chaque enfant n’est pas simplement un emploi : c’est une véritable vocation. \n L’UNICEF est un environnement où chacun peut construire sa carrière. Nous offrons à notre personnel diverses possibilités de développement professionnel et personnel, lui permettant de renforcer son engagement et son sens de la mission tout en servant les enfants et les communautés du monde entier. \n Nous accueillons toutes les personnes qui souhaitent s’épanouir au sein d’une culture diversifiée et engagée, assortie d’une rémunération et d’avantages sociaux attractifs. \n Pour en savoir davantage sur nos activités, consultez notre [site web](https://www.unicef.org/?utm_source=chatgpt.com). \n Pour chaque enfant, le droit à un avenir. \n Notre mission \n La mission fondamentale et première de l’UNICEF est de promouvoir les droits de chaque enfant, partout dans le monde et dans toutes les actions de l’organisation, qu’il s’agisse de ses programmes, de ses activités de plaidoyer ou de ses opératio",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-30",
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "Intérim",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "a5bc4e0f884a",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-actionaid-senegal-consultante-project-associate-justice-climatique-et-miniere-kedougou-session-2026-2027/",
+   "titre": "Consultant(e) Project Associate – Justice Climatique et Minière",
+   "entreprise": "ActionAid Sénégal",
+   "lieu": "Kédougou, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "",
+   "description": "L’organisation internationale ActionAid Sénégal recrute un(e) Consultant(e) Project Associate – Justice Climatique et Minière (H/F) basé(e) à Kédougou . \n Dans le cadre du déploiement de son projet stratégique axé sur la justice climatique, la personne retenue aura pour mission d’accompagner les communautés locales affectées par l’exploitation aurifère (notamment les femmes, les jeunes, les agricultrices et les groupes marginalisés) afin de renforcer leur résilience face aux impacts environnementaux et miniers. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : ActionAid Sénégal \n Intitulé du poste : Consultant(e) Project Associate – Justice Climatique et Minière (H/F) \n Lieu d’affectation : Kédougou (Sénégal) \n Durée du contrat : 1 an (renouvelable) \n Date et heure limite de candidature : Mardi 06 Janvier 2027 à 17h00 (Heure de Dakar) \n Secteur d’activité : ONG Internationale / Justice Climatique / Droits Humains / Développement Communautaire / Secteur Minier & Environnement \n Missions principales : \n Accompagner les communautés impactées par l’exploitation minière et aurifère à Kédougou. \n Renforcer la résilience climatique des populations et participer aux initiatives de restauration des terres dégradées. \n Promouvoir l’inclusivité et la participation active des femmes, jeunes et groupes vulnérables aux processus décisionnels liés à leur environnement et leurs moyens de subsistance. \n Profil recherché : \n Formation supérieure en Sciences Environnementales , Droit Minier , Sociologie , Développement Communautaire ou Gestion de Projets ONG . \n Solide expérience du terrain dans la région de Kédougou et compétences en accompagnement communautaire. \n Note importante : Les candidatures féminines ainsi que les résidents de la région de Kédougou sont fortement encou",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Accompagner les communautés impactées par l’exploitation minière et aurifère à Kédougou.",
+    "Renforcer la résilience climatique des populations et participer aux initiatives de restauration des terres dégradées.",
+    "Promouvoir l’inclusivité et la participation active des femmes, jeunes et groupes vulnérables aux processus décisionnels liés à leur environnement et leurs moyens de subsistance."
+   ],
+   "competences": [
+    "Formation supérieure en Sciences Environnementales , Droit Minier , Sociologie , Développement Communautaire ou Gestion de Projets ONG .",
+    "Solide expérience du terrain dans la région de Kédougou et compétences en accompagnement communautaire.",
+    "Note importante : Les candidatures féminines ainsi que les résidents de la région de Kédougou sont fortement encou"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "Prestation / mission"
+   ],
+   "attention": [
+    "Hors de Dakar (Kédougou, Sénégal)"
+   ],
    "exclu": null
   },
   {
@@ -33948,8 +34203,8 @@
     "autres"
    ],
    "date_limite": "2027-01-06",
-   "lien_postuler": "https://senegal.actionaid.org/jobs/2027/appel-candidatures-consultante-project-associate-justice-climatique-et-miniere-kedougou",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://senegal.actionaid.org/jobs/2027/appel-candidatures-consultante-project-associate-justice-climatique-et-miniere-kedougou",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -36606,8 +36861,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.deloitte.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-8860&icid=top_results",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-8860&icid=top_results",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -42717,8 +42972,8 @@
     "autres"
    ],
    "date_limite": "2027-01-04",
-   "lien_postuler": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39923?c=worldbankgroup",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39923?c=worldbankgroup",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -42749,6 +43004,57 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "e378bc4e5783",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-fgi-controleurse-permanente-dakar-session-2026-2027/",
+   "titre": "Contrôleur(se) Permanent(e)",
+   "entreprise": "FGI",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "",
+   "description": "La société Finance Gestion et Intermédiation (FGI) , acteur de référence dans le secteur de l’ingénierie financière, de la gestion d’actifs et de l’intermédiation sur le marché financier régional (BRVM), recrute un(e) Contrôleur(se) Permanent(e) (H/F) basé(e) à Dakar. \n Rattaché(e) directement au Directeur Général, la personne retenue jouera un rôle stratégique dans la protection des actifs, la maîtrise des risques opérationnels et le maintien de la conformité réglementaire stricte de l’ensemble des activités de la SGI. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Finance Gestion et Intermédiation (FGI) \n Intitulé du poste : Contrôleur(se) Permanent(e) / Responsable Conformité & Contrôle Interne (H/F) \n Rattachement hiérarchique : Rattaché(e) directement au Directeur Général \n Lieu d’affectation : Dakar (Sénégal) \n Date limite de candidature : Dimanche 31 Janvier 2027 \n Secteur d’activité : Finance de Marché / Société de Gestion et d’Intermédiation (SGI) / Bourse (BRVM) / Conformité & Contrôle Interne \n Missions principales : \n Veiller au respect des procédures internes et du cadre réglementaire régissant le marché financier (AMF-UMOA / CREPMF, BRVM). \n Garantir la maîtrise des risques opérationnels, financiers et de non-conformité. \n Assurer la surveillance continue des opérations de marché, des portefeuilles et de la gestion d’actifs. \n Rédiger les rapports de contrôle et formuler des recommandations à destination de la Direction Générale. \n Profil recherché : \n Formation : Bac+5 (Master 2, DESS, Diplôme Grande École) en Finance , Audit & Contrôle de Gestion , Droit Financier & Bancaire ou équivalent. \n Expérience : Expérience probante en contrôle permanent, conformité, contrôle interne ou audit, acquise au sein d’une SGI, d’une banque, d’une société de g",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-31",
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "t du cadre réglementaire régissant le marché financier (AMF-UMOA / CREPMF, BRVM).   Garantir la maîtrise des risques opérationnels, financiers et de non-conformité.   Ass"
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Veiller au respect des procédures internes et du cadre réglementaire régissant le marché financier (AMF-UMOA / CREPMF, BRVM).",
+    "Garantir la maîtrise des risques opérationnels, financiers et de non-conformité.",
+    "Assurer la surveillance continue des opérations de marché, des portefeuilles et de la gestion d’actifs.",
+    "Rédiger les rapports de contrôle et formuler des recommandations à destination de la Direction Générale."
+   ],
+   "competences": [
+    "Formation : Bac+5 (Master 2, DESS, Diplôme Grande École) en Finance , Audit & Contrôle de Gestion , Droit Financier & Bancaire ou équivalent.",
+    "Expérience : Expérience probante en contrôle permanent, conformité, contrôle interne ou audit, acquise au sein d’une SGI, d’une banque, d’une société de g"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
   },
   {
    "id": "3ba3996f07d0",
@@ -44969,8 +45275,8 @@
     "autres"
    ],
    "date_limite": "2027-01-15",
-   "lien_postuler": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39975?c=worldbankgroup",
    "vu_le": "2026-12-24",
+   "lien_postuler": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39975?c=worldbankgroup",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -45445,6 +45751,55 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "8416a53a003a",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-deloitte-senegal-senior-consultant-risk-advisory-dakar-session-2026-2027/",
+   "titre": "Senior Consultant Risk Advisory",
+   "entreprise": "Deloitte Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "",
+   "description": "Présent dans 19 pays d’Afrique francophone avec plus de 1 400 collaborateurs, le cabinet international Deloitte recrute pour sa filiale Deloitte Sénégal un(e) Senior Consultant Risk Advisory (H/F) basé(e) à Dakar. \n Au sein du pôle Risk Advisory, vous interviendrez auprès de grands comptes nationaux et internationaux pour comprendre leurs métiers, cartographier leurs risques et les accompagner dans la conception, la structuration et le renforcement de leurs dispositifs de contrôle interne, d’audit et de continuité d’activité. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Deloitte Sénégal (#TeamDeloitte) \n Intitulé du poste : Senior Consultant Risk Advisory (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Risk Advisory / Audit Interne / Contrôle Interne / Management des Risques / Conseil en Gestion \n Expérience minimale : 3 ans d’expérience professionnelle au minimum en cabinet de conseil ou en entreprise sur des fonctions de gestion des risques, contrôle interne ou audit interne. \n Formation requise : Bac+5 d’une école d’ingénieurs ou d’université. \n Certifications (atouts) : CIA, CRMA, COSO IC, COSO ERM, ISO 31000, etc. \n Missions principales : \n Élaborer et formaliser les procédures opérationnelles et de contrôle (narratifs et logigrammes). \n Concevoir et mettre à jour les cartographies des risques de l’entreprise. \n Accompagner les organisations dans la structuration et l’amélioration de leur système de contrôle interne. \n Rédiger des plans d’audit interne fondés sur les risques et piloter des missions d’audit ou d’inspection (outsourcing / co-sourcing). \n Concevoir et animer des sessions de formation et de renforcement de capacités sur le contrôle et l’audit interne. \n Mettre en place, tester et évaluer les plans de continuité d’activité",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Élaborer et formaliser les procédures opérationnelles et de contrôle (narratifs et logigrammes).",
+    "Concevoir et mettre à jour les cartographies des risques de l’entreprise.",
+    "Accompagner les organisations dans la structuration et l’amélioration de leur système de contrôle interne.",
+    "Rédiger des plans d’audit interne fondés sur les risques et piloter des missions d’audit ou d’inspection (outsourcing / co-sourcing).",
+    "Concevoir et animer des sessions de formation et de renforcement de capacités sur le contrôle et l’audit interne.",
+    "Mettre en place, tester et évaluer les plans de continuité d’activité"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (3 ans demandés)"
   },
   {
    "id": "e2ac70e1c526",
@@ -46166,50 +46521,6 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
-   "id": "481974a49586",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
-   "titre": "Merchant Opening Territory Supervisor",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
-   "contrat": "CDI",
-   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-16",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "68469e25a11d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
@@ -46250,6 +46561,50 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
    ],
    "exclu": null
   },
@@ -47292,6 +47647,48 @@
    ],
    "attention": [
     "Offre en anglais"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "cf3f9fff9508",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/appel-a-candidatures-men-selection-de-formateurs-dans-les-crfpe-session-2026-2027/",
+   "titre": "Appel à Candidatures MEN : Sélection de Formateurs dans les CRFPE",
+   "entreprise": "",
+   "lieu": "Sénégal",
+   "date": "2026-12-24",
+   "contrat": "",
+   "description": "Dans la perspective de la rentrée 2026 et en application du décret n° 2020-795 du 19 mars 2020 fixant les règles d’organisation et de fonctionnement des Centres Régionaux de Formation des Personnels de l’Éducation (CRFPE) , le Ministère de l’Éducation Nationale (MEN) lance un appel à candidatures pour la sélection de Formateurs (H/F) . \n Cet appel s’adresse aux inspecteurs de l’Enseignement élémentaire , aux inspecteurs de l’Enseignement moyen secondaire ainsi qu’aux professeurs de l’Enseignement secondaire désireux de s’investir dans la formation initiale et continue des personnels enseignants du Sénégal. \n Fiche Synthétique de l’Appel à Candidatures \n Institution / Recruteur : Ministère de l’Éducation Nationale (MEN) – République du Sénégal \n Intitulé de la sélection : Sélection de candidats aux fonctions de Formateur dans les CRFPE \n Cibles concernées : \n Inspecteurs de l’Enseignement élémentaire \n Inspecteurs de l’Enseignement moyen secondaire \n Professeurs de l’Enseignement secondaire \n Lieu d’affectation : Ensembles des CRFPE sur le territoire national (mobilité nationale obligatoire). \n Date limite impérative de dépôt : Dimanche 31 Décembre 2026 à 23h59 \n Plateforme de dépôt : Portail officiel MIRADOR ( https://mirador.education.gouv.sn ) \n Disciplines & Spécialités Ouvertes \n La sélection concerne les disciplines et domaines de formation suivants : \n Didactiques et Pédagogie du Préscolaire et de l’Élémentaire ; \n Histoire et Géographie ; \n Éducation Physique et Sportive (EPS) ; \n Philosophie ; \n Sciences Physiques, Mathématiques, Sciences de la Vie et de la Terre (SVT) ; \n Lettres Modernes ; \n Arabe et Enseignement Coranique (Daara) ; \n Langues Vivantes : Anglais, Espagnol, Allemand, Portugais, Russe, Italien ; \n Éducation Artistique et Musicale ; \n Économie Fam",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2026-12-31",
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 26,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Recruteur non précisé"
    ],
    "exclu": null
   },
