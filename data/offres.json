@@ -1,17 +1,18 @@
 {
- "mis_a_jour": "2026-12-24T00:29:18Z",
+ "mis_a_jour": "2026-12-24T08:59:34Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 228
+   "nombre": 215
   },
   {
    "nom": "GoAfrica",
    "site": "https://www.goafricaonline.com/sn/emploi",
-   "ok": true,
-   "nombre": 149
+   "ok": false,
+   "nombre": 0,
+   "erreur": "403 Client Error: Forbidden for url: https://www.goafricaonline.com/sn/emploi"
   },
   {
    "nom": "Senjob",
@@ -9314,6 +9315,54 @@
    "exclu": null
   },
   {
+   "id": "bbb100f68b49",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/oshop-dakar-prestation-de-services-commerciaux-a-temps-partiel-h-f/",
+   "titre": "Commerciaux à temps partiel",
+   "entreprise": "Oshop",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "Prestation de Services",
+   "description": "Nous sommes une service de création de boutiques en ligne, recrute des commerciaux à temps partiel. \n Ton rôle : aider les commerçants à créer leur boutique en ligne et à recevoir leurs commandes sur WhatsApp. \n Tes missions \n Aller à la rencontre des boutiques et des commerçants \n Présenter O’shop et faire des démonstrations \n Accompagner l’ouverture des boutiques en ligne \n Suivre tes clients et tes objectifs \n Ton profil \n À l’aise à l’oral et persuasif(ve) \n Tu connais le commerce local \n Autonome et motivé(e) par les résultats \n Tu as un smartphone et tu aimes le digital \n Rémunération attractive \n Pour postuler sur oshopstudio.com/partenaires , envoie ton CV à l’adresse : contact@oshopstudio.com , avec quelques lignes sur ton expérience de vente.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-24",
+   "domaines": [
+    "commercial",
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "contact@oshopstudio.com"
+   ],
+   "telephones": [],
+   "score": 71,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "2dec7705d0e9",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-20423-assistant-commercial-oiipc",
@@ -11709,6 +11758,54 @@
    "exclu": null
   },
   {
+   "id": "3ffa5b6dd436",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/charge-de-projet-2/",
+   "titre": "Chargé de projet",
+   "entreprise": "grdr",
+   "lieu": "Ziguinchor, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "CDD",
+   "description": "Lieu d’affectation : Ziguinchor avec des déplacements réguliers en Guinée Bissau (Canchungo). \n Type de contrat : Contrat à Durée Déterminée (CDD) de 12 mois de droit local avec possibilité de renouvellement sous conditions \n Date souhaitée de prise de fonction : 25 janvier 2027 \n Rémunération : selon la grille salariale du Grdr \n Présentation du Grdr et du projet \n Le Grdr Migration – Citoyenneté – Solidarités est une organisation de solidarité internationale engagée dans des dynamiques de développement territorial, de citoyenneté et de coopération entre les territoires. \nLa troisième phase du projet « Habiter et mieux vivre dans les non lotis » est mise en œuvre par un consortium réunissant CRAterre, UrbaSEN, le Grdr et urbaMonde. Elle intervient sur deux territoires : Ziguinchor au Sénégal et Canchungo en Guinée-Bissau. Elle vise à améliorer les conditions de vie dans les quartiers précaires d’Afrique de l’Ouest, en combinant amélioration des conditions de vie, construction durable et citoyenneté. \nLe projet s’articule autour de trois objectifs spécifiques : (i) accompagner les acteurs.trices des territoires à coproduire des outils territoriaux d’aide à la décision et améliorer le cadre de vie dans les quartiers précaires de Ziguinchor ; (ii) soutenir l’éco-construction raisonnée et l’architecture locale à travers des initiatives de formation et d’accompagnement à l’auto construction ; (iii) renforcer les capacités des fédérations et accompagner le plaidoyer institutionnel pour la reconnaissance du réseau des fédérations des habitants dans les cadres d’échanges institutionnels. \n Missions principales \n Sous la responsabilité du coordinateur de la cellule de Ziguinchor et en lien avec les équipes et partenaires concernés, le/la Chargé-e de projet assure la coordinatio",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-24",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [
+    "Sous la responsabilité du coordinateur de la cellule de Ziguinchor et en lien avec les équipes et partenaires concernés, le/la Chargé-e de projet assure la coordinatio"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 68,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Ziguinchor, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "0ecad44289ba",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-23752-assistant-administratif-principal",
@@ -11918,19 +12015,19 @@
    "exclu": "Prospection sur le terrain"
   },
   {
-   "id": "fd2ac4879cf8",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/cabinet-daudit-dexpertise-comptable-et-de-formation-ecg-segenal-cite-keur-gorgui-dakar-cdd-offre-demploi-business-developer-h-f/",
+   "id": "1dc084e1abd8",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/business-developer-nkua",
    "titre": "Business Developer",
    "entreprise": "Cabinet d'audit, d'expertise comptable et de formation ECG Ségenal",
-   "lieu": "Cité Keur Gorgui, Dakar",
+   "lieu": "Dakar, Sénégal",
    "date": "2026-12-16",
    "contrat": "CDD",
    "description": "ECG Sénégal recrute ! \n Dans le cadre du développement de ses activités, le cabinet ECG Sénégal, spécialisé dans les domaines de l’expertise comptable, de l’audit, du conseil, de la fiscalité et de la formation, recherche un(e) Business Developer pour renforcer ses équipes à Dakar. \n Principales responsabilités \n Rattaché(e) à la Direction Générale, le/la Business Developer aura pour principales missions : \n Développement et prospection \n identifier et prospecter de nouveaux clients (entreprises, institutions, ONG, projets et organismes publics); \n développer et fidéliser un portefeuille de clients et de partenaires; \n présenter les offres et services du cabinet auprès des prospects et clients; \n organiser et conduire des rendez-vous clients et prospects; \n identifier les besoins des prospects et proposer des solutions adaptées \n participer aux négociations et contribuer à la conclusion de nouveaux contrats. \n Veille concurrentielle et réponses aux appels d’offres \n analyse du marché et veille active des opportunités (appels d’offres et avis de manifestation d’intérêt); \n identifier et analyser les opportunités de marchés correspondant aux domaines d’intervention du cabinet; \n participer à la préparation des offres techniques et financières ainsi qu’à la constitution des dossiers de candidature; \n assurer le suivi des soumissions et des opportunités en cours; \n gerer l’image et la communication du Cabinet; \n développer des partenariats stratégiques pour favoriser l’accès à de nouveaux marchés. \n Suivi et reporting \n assurer le suivi régulier des prospects et des clients; \n mettre à jour la base de données prospects et les outils de suivi; \n roduire des rapports périodiques sur les activités de développement; \n suivre les objectifs et indicateurs de performance. \n Profil",
-   "postuler": "",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
    "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-16",
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-24",
    "domaines": [
     "commercial"
    ],
@@ -12700,6 +12797,69 @@
    "attention": [
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "9111fe557e9f",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-commercial/",
+   "titre": "Responsable commercial",
+   "entreprise": "GBG",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "CDD",
+   "description": "Description du poste \n Missions \n Gestion du portefeuille existant \n Accueillir, conseiller et accompagner les clients. \n Assurer un suivi régulier du portefeuille et entretenir la relation commerciale. \n Développement commercial \n Prospecter et acquérir de nouveaux clients. \n Mettre en œuvre des actions visant à développer le chiffre d’affaires. \n Promotion et vente \n Promouvoir et commercialiser les produits pharmaceutiques vétérinaires. \n Cibler les vétérinaires, pharmacies, cabinets, exploitations agricoles et autres professionnels du secteur. \n Suivi de l’activité \n Suivre les ventes et les commandes. \n Assurer le suivi des relations commerciales et rendre compte des résultats à la hiérarchie. \n Profil recherché \n Expérience \n Expérience dans le domaine commercial, de préférence dans les secteurs pharmaceutique, vétérinaire, agroalimentaire ou agricole. \n Compétences \n Techniques de prospection, de négociation et de vente. \n Gestion et développement d’un portefeuille clients. \n Suivi des ventes et des indicateurs commerciaux. \n Qualités personnelles \n Bonnes capacités relationnelles. \n Sens de l’organisation. \n Réelle orientation résultats. \n Voir aussi : Modèle de CV Commercial gratuit à télécharger.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.globalbusiness-gbg.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.globalbusiness-gbg.com/candidat/offre-emploi-detail/1521",
+   "vu_le": "2026-12-24",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gestion du portefeuille existant",
+    "Accueillir, conseiller et accompagner les clients.",
+    "Assurer un suivi régulier du portefeuille et entretenir la relation commerciale.",
+    "Développement commercial",
+    "Prospecter et acquérir de nouveaux clients.",
+    "Mettre en œuvre des actions visant à développer le chiffre d’affaires."
+   ],
+   "competences": [
+    "Expérience",
+    "Expérience dans le domaine commercial, de préférence dans les secteurs pharmaceutique, vétérinaire, agroalimentaire ou agricole.",
+    "Techniques de prospection, de négociation et de vente.",
+    "Gestion et développement d’un portefeuille clients.",
+    "Suivi des ventes et des indicateurs commerciaux.",
+    "Bonnes capacités relationnelles."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 67,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -22209,7 +22369,7 @@
    "titre": "Assistante Comptable (H/F)",
    "entreprise": "Confidentiel",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-23",
+   "date": "2026-11-24",
    "contrat": "CDI",
    "description": "Présentation du poste \n Lateef Entreprise ouvre un appel à candidatures afin de pourvoir un poste d’Assistante Comptable. La structure recherche une professionnelle qualifiée et déjà expérimentée, capable de travailler avec rigueur et méthode, et maîtrisant impérativement le logiciel SAGE. La mission consiste à garantir la fiabilité des opérations comptables et financières de l’entreprise. \n Contexte et place dans l’organisation \n Au sein de Lateef Entreprise, l’Assistante Comptable occupe une position clé dans la gestion financière au quotidien. Elle veille à la bonne tenue de la comptabilité, au respect de la réglementation fiscale applicable et à la validité des pièces justificatives. \n Placée sous l’autorité du responsable comptable, elle participe activement à l’élaboration des états financiers, au suivi des mouvements de trésorerie et au respect des échéances légales de la structure. \n Missions et responsabilités \n Sous la supervision du Responsable Comptable, les attributions s’organisent autour des axes suivants \n Saisie et tenue comptable : enregistrer les factures fournisseurs et clients, les opérations bancaires et l’ensemble des écritures comptables courantes. \n Gestion et archivage des factures : vérifier la conformité des pièces comptables, en assurer le classement méthodique ainsi que l’archivage papier et numérique. \n Suivi bancaire et rapprochements : réaliser les rapprochements bancaires à intervalles réguliers et suivre quotidiennement les encaissements et les décaissements. \n Déclarations fiscales et sociales : préparer, contrôler et transmettre les déclarations de TVA, tout en assurant le respect des autres obligations fiscales courantes. \n Appui aux clôtures et au bilan : apporter un soutien technique lors des travaux de clôture mensuelle et annuel",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -22254,7 +22414,7 @@
    ],
    "attention": [
     "Demande aussi des compétences en comptable",
-    "Publiée il y a 31 jours",
+    "Publiée il y a 30 jours",
     "Recruteur non précisé"
    ],
    "exclu": null
@@ -23164,6 +23324,54 @@
    ],
    "attention": [
     "Publiée il y a 23 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "14a86ccc6336",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/animateurtrice-socio-educatifve-prestataire-de-services/",
+   "titre": "Animateur(trice) socio-éducatif(ve) – prestataire de services",
+   "entreprise": "COMI",
+   "lieu": "Kaffrine, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "CDD",
+   "description": "COMI – Projet SAFE (AICS, AID 013244/11/1). \n Termes de référence \n Recrutement de trois prestataires animateurs(trices) socio-éducatifs(ves) auprès des daaras \n Organisation \n COMI – Coopération pour le Monde en voie de Développement \n Projet \n SAFE – Sécurité Alimentaire, Filière et Éco-résilience (AID 013244/11/1), financé par l’Agence italienne pour la coopération au développement (AICS) \n Poste \n Animateur(trice) socio-éducatif(ve) – prestataire de services \n Nombre de prestataires \n 3 \n Lieu d’affectation \n Région de Kaffrine : Ndiobène Diaglé, Ndiobène Taiba, Keur Lanhine, Santhie Galngoné, Ngodiba, Médina Baye \n Durée prévisionnelle: 12 mois \n Date de début souhaitée: Dès que possible après la sélection \n Date de publication: 22 décembre 2026 \n Date limite de candidature : 6 janvier 2027 \n Contexte \n L’ONG COMI met en œuvre le projet SAFE dans la région de Kaffrine, avec le financement de l’AICS. Le Résultat 3 vise à améliorer les pratiques alimentaires des enfants talibés, des enfants de moins de 5 ans et des femmes enceintes et allaitantes, par l’information et la sensibilisation sur une alimentation nutritive et sûre, et par l’amélioration des conditions d’hygiène, d’assainissement et d’éducation dans les daaras. \n Sept daaras sont concernées. Le projet les accompagne vers des normes minimales d’hygiène et d’éducation, en vue de leur transition vers des daaras modernes ou des classes passerelles. La dimension éducative suppose des enseignements réguliers, d’au moins deux séances de deux heures par semaine et par daara, assurés par des animateurs socio-éducatifs. Chaque séance regroupe les cours d’hygiène, de français et de mathématiques. \n Objet de la mission \n Chaque prestataire est responsable de deux daaras et y assure, sous la supervision de COMI, les act",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-06",
+   "vu_le": "2026-12-24",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Kaffrine, Sénégal)"
    ],
    "exclu": null
   },
@@ -27901,12 +28109,64 @@
    "exclu": "Métier technique hors de ton profil (chauffeur)"
   },
   {
+   "id": "f163bd958221",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/stagiaire-comptable-c7yc",
+   "titre": "Stagiaire comptable",
+   "entreprise": "Everllence Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-19",
+   "contrat": "Stage",
+   "description": "À propos de nous \n Everllence, anciennement connue sous le nom de MAN Energy Solutions, est un fournisseur de premier plan de solutions de propulsion, de décarbonation et d’efficacité énergétique destinées au transport maritime, au secteur de l’énergie et à l’industrie. \n Fidèle à sa devise « Moving big things to zero » (Faire avancer les grandes industries vers zéro émission), l’entreprise accompagne les secteurs clés de l’économie mondiale dans la réduction des émissions difficiles à éliminer. \n Ses technologies contribuent de manière mesurable à la réussite de la transition énergétique mondiale. \n Basée en Allemagne, Everllence emploie environ 15 000 personnes réparties sur plus de 140 sites à travers le monde. \n Votre nouveau rôle \n Le/la stagiaire participera à la préparation des rapprochements de comptes, à la tenue des grands livres comptables, au suivi des clôtures périodiques et à l’élaboration des rapports financiers mensuels. Il/elle apportera également son soutien aux activités d’audit. \n Nous recherchons un(e) étudiant(e) ou jeune diplômé(e) très motivé(e), organisé(e) et soucieux(se) de l’amélioration continue, capable de dépasser les attentes. \n Vos principales responsabilités \n Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frais, grand livre, etc.). \n Participer à la préparation des dossiers de paiements internationaux. \n Enregistrer les opérations comptables sous supervision. \n Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie). \n Participer au calcul des impôts et à la préparation des déclarations fiscales. \n Veiller au ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-18",
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": true,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Stage",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frai…",
+    "Participer à la préparation des dossiers de paiements internationaux.",
+    "Enregistrer les opérations comptables sous supervision.",
+    "Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie).",
+    "Participer au calcul des impôts et à la préparation des déclarations fiscales.",
+    "Veiller au"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "Ouvert aux débutants",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Stage : rémunération non précisée"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
    "id": "239928d0ff71",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/travailleur-se--social-e---activitÉs-de-dÉbarquements_e_165452.html",
    "titre": "Travailleur(se) social(e) /activités de débarquements",
    "entreprise": "medecin",
-   "lieu": "Dakar Et R..., Sénégal",
+   "lieu": "Dakar Et Ros..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar \nType de contrat : Contrat de Prestation \nNiveau : Selon la grille salariale de MSF\nDate de début prévue : selon les besoins des activités de débarquement.\nResponsable Direct : Protection Manager \nResponsabilités\n• Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services juridiques, la protection, le logement, les besoins socioéconomiques, la sécurité alimentaire et l'accès à d'autres services essentiels au-delà de la portée du projet.\n• Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médicale et SM)\n• Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés pour répondre aux besoins sociaux critiques identifiés lors de l'évaluation (assistance et protection), et assurer un suivi personnalisé.\n• Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressources communautaires existantes). Contribuer à l'évaluation de la qualité et de la sécurité des services de soutien existants, ainsi qu'à l'identification des services non disponibles. \n• Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes des services soutenant les efforts de plaidoyer potentiels. \n• Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail\n• Collecter",
@@ -28261,58 +28521,6 @@
     "Stage : rémunération non précisée"
    ],
    "exclu": "Métier technique hors de ton profil (fiscaliste)"
-  },
-  {
-   "id": "6a5b762c2e5c",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/stagiaire-comptable-3/",
-   "titre": "Stagiaire comptable",
-   "entreprise": "Everllence Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "Stage",
-   "description": "À propos de nous \n Everllence, anciennement connue sous le nom de MAN Energy Solutions, est un fournisseur de premier plan de solutions de propulsion, de décarbonation et d’efficacité énergétique destinées au transport maritime, au secteur de l’énergie et à l’industrie. \n Fidèle à sa devise « Moving big things to zero » (Faire avancer les grandes industries vers zéro émission), l’entreprise accompagne les secteurs clés de l’économie mondiale dans la réduction des émissions difficiles à éliminer. \n Ses technologies contribuent de manière mesurable à la réussite de la transition énergétique mondiale. \n Basée en Allemagne, Everllence emploie environ 15 000 personnes réparties sur plus de 140 sites à travers le monde. \n Votre nouveau rôle \n Le/la stagiaire participera à la préparation des rapprochements de comptes, à la tenue des grands livres comptables, au suivi des clôtures périodiques et à l’élaboration des rapports financiers mensuels. Il/elle apportera également son soutien aux activités d’audit. \n Nous recherchons un(e) étudiant(e) ou jeune diplômé(e) très motivé(e), organisé(e) et soucieux(se) de l’amélioration continue, capable de dépasser les attentes. \n Vos principales responsabilités \n Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frais, grand livre, etc.). \n Participer à la préparation des dossiers de paiements internationaux. \n Enregistrer les opérations comptables sous supervision. \n Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie). \n Participer au calcul des impôts et à la préparation des déclarations fiscales. \n Veiller au ",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": true,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Stage",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Collecter, préparer et examiner les documents et informations nécessaires aux écritures comptables (paiements, créances, dettes fournisseurs, opérations bancaires, notes de frai…",
-    "Participer à la préparation des dossiers de paiements internationaux.",
-    "Enregistrer les opérations comptables sous supervision.",
-    "Contribuer au suivi comptable de l’entreprise en préparant des analyses spécifiques (rapprochements bancaires, examen du bilan, planification de la trésorerie).",
-    "Participer au calcul des impôts et à la préparation des déclarations fiscales.",
-    "Veiller au"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 44,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "Ouvert aux débutants",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Stage : rémunération non précisée"
-   ],
-   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "6593e0ce9237",
@@ -34355,6 +34563,65 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
+  },
+  {
+   "id": "dc386f4cab33",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/chauffeur-van-15-tonnes-semi-automatique-zng8",
+   "titre": "Chauffeur VAN 1,5 Tonnes Semi automatique",
+   "entreprise": "GRAZEINA GROUP",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-16",
+   "contrat": "Freelance",
+   "description": "Dans le cadre du développement de ses activités, nous recrutons un chauffeur sérieux, ponctuel et consciencieux pour la conduite d’un VAN semi-automatique de 1,5 tonne. \n Missions principales \n Transport de personnes et de matériel à Dakar. \n Livraison de matériel auprès de nos clients. \n Récupération de matériel auprès de nos fournisseurs et partenaires. \n Nettoyage et entretien courant des véhicules. \n Vérification quotidienne de l’état du véhicule. \n Sécurisation des personnes et du matériel transporté. \n Profil recherché \n Permis de conduire valide et adapté au véhicule. \n Expérience en conduite professionnelle. \n Bonne connaissance des itinéraires de Dakar. \n Ponctualité, rigueur et conscience professionnelle. \n Bonne présentation, hygiène irréprochable et langage respectueux. \n Conditions proposées \n Rémunération : 100 000 FCFA par mois. \n Horaires : du lundi au samedi, de 8h30 à 18 h. \n Zone principale : Dakar. \n Bonus pour les déplacements hors de Dakar. \n Nous recherchons une personne responsable, dynamique et respectueuse des biens et des valeurs de l’entreprise. \n Candidature : transmettre votre CV et une copie de votre permis de conduire au service RH. \n Objet : Candidature – Chauffeur VAN \n Type de contrat : Freelance \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans \n Niveau d'études : Aucun prérequis \n Compétences requises \n Conduite de véhicule utilitaire \n Entretien de véhicule \n Livraison et logistique \n Ponctualité \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "100 000 FCFA",
+   "salaire_min": 100000,
+   "missions": [
+    "Transport de personnes et de matériel à Dakar.",
+    "Livraison de matériel auprès de nos clients.",
+    "Récupération de matériel auprès de nos fournisseurs et partenaires.",
+    "Nettoyage et entretien courant des véhicules.",
+    "Vérification quotidienne de l’état du véhicule.",
+    "Sécurisation des personnes et du matériel transporté."
+   ],
+   "competences": [
+    "Permis de conduire valide et adapté au véhicule.",
+    "Expérience en conduite professionnelle.",
+    "Bonne connaissance des itinéraires de Dakar.",
+    "Ponctualité, rigueur et conscience professionnelle.",
+    "Bonne présentation, hygiène irréprochable et langage respectueux.",
+    "Conduite de véhicule utilitaire"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [
+    "Ouvert aux débutants",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Salaire sous 150 000 FCFA (100 000 FCFA)"
+   ],
+   "exclu": "Métier technique hors de ton profil (chauffeur)"
   },
   {
    "id": "704685750214",
@@ -42566,71 +42833,6 @@
    ],
    "attention": [
     "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "271f224fe975",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/grazeina-group-point-e-dakar-prestation-de-services-stage-chauffeur-van-15-tonnes-semi-automatique/",
-   "titre": "Chauffeur VAN 1,5 Tonnes Semi automatique",
-   "entreprise": "GRAZEINA GROUP",
-   "lieu": "Point E, Dakar",
-   "date": "2026-12-16",
-   "contrat": "Prestation de Services",
-   "description": "Dans le cadre du développement de ses activités, nous recrutons un chauffeur sérieux, ponctuel et consciencieux pour la conduite d’un VAN semi-automatique de 1,5 tonne. \n Missions principales \n Transport de personnes et de matériel à Dakar. \n Livraison de matériel auprès de nos clients. \n Récupération de matériel auprès de nos fournisseurs et partenaires. \n Nettoyage et entretien courant des véhicules. \n Vérification quotidienne de l’état du véhicule. \n Sécurisation des personnes et du matériel transporté. \n Profil recherché \n Permis de conduire valide et adapté au véhicule. \n Expérience en conduite professionnelle. \n Bonne connaissance des itinéraires de Dakar. \n Ponctualité, rigueur et conscience professionnelle. \n Bonne présentation, hygiène irréprochable et langage respectueux. \n Conditions proposées \n Rémunération : 100 000 FCFA par mois. \nHoraires : du lundi au samedi, de 8h30 à 18 h. \nZone principale : Dakar. \nBonus pour les déplacements hors de Dakar. \n Nous recherchons une personne responsable, dynamique et respectueuse des biens et des valeurs de l’entreprise. \n Candidature : transmettre votre CV et une copie de votre permis de conduire au service RH : rhlogistique@grazeina.com \n Objet : Candidature – Chauffeur VAN",
-   "postuler": "Formulaire de candidature directement sur la page de l'offre.",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-16",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "100 000 FCFA",
-   "salaire_min": 100000,
-   "missions": [
-    "Transport de personnes et de matériel à Dakar.",
-    "Livraison de matériel auprès de nos clients.",
-    "Récupération de matériel auprès de nos fournisseurs et partenaires.",
-    "Nettoyage et entretien courant des véhicules.",
-    "Vérification quotidienne de l’état du véhicule.",
-    "Sécurisation des personnes et du matériel transporté."
-   ],
-   "competences": [
-    "Permis de conduire valide et adapté au véhicule.",
-    "Expérience en conduite professionnelle.",
-    "Bonne connaissance des itinéraires de Dakar.",
-    "Ponctualité, rigueur et conscience professionnelle.",
-    "Bonne présentation, hygiène irréprochable et langage respectueux."
-   ],
-   "emails": [
-    "rhlogistique@grazeina.com"
-   ],
-   "telephones": [],
-   "score": 32,
-   "niveau": "faible",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Prestation / mission",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Demande aussi des compétences en chauffeur",
-    "Salaire sous 150 000 FCFA (100 000 FCFA)"
    ],
    "exclu": null
   },
