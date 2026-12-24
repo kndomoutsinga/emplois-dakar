@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T20:56:16Z",
+ "mis_a_jour": "2026-12-24T23:03:09Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 111
+   "nombre": 110
   },
   {
    "nom": "Africarrières",
@@ -27084,6 +27084,62 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (ingenieur)"
+  },
+  {
+   "id": "3ab1fa0694f4",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/technicien-specialise-en-froid-et-climatisation-froid-industriel-acfm",
+   "titre": "Technicien spécialisé en froid et climatisation / froid industriel",
+   "entreprise": "Société industrielle",
+   "lieu": "Rufisque, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "CDD",
+   "description": "Présentation du poste \n Dans le cadre du renforcement de ses équipes techniques, PROFILS INDUSTRIELS recrute un technicien spécialisé en froid et climatisation, disposant de solides compétences en froid industriel. \n Le candidat retenu interviendra sur des installations frigorifiques, des équipements de climatisation et des systèmes de production de froid. \n Missions principales \n Assurer l’installation, la maintenance préventive et curative des équipements frigorifiques et de climatisation. \n Diagnostiquer les pannes et effectuer les réparations nécessaires. \n Assurer l’entretien et le dépannage des chambres froides positives et négatives. \n Intervenir sur les groupes frigorifiques, centrales de froid et systèmes de climatisation. \n Effectuer les contrôles des circuits frigorifiques, compresseurs, évaporateurs et condenseurs. \n Réaliser les opérations de détection de fuites, tirage au vide et recharge en fluide frigorigène. \n Effectuer les relevés de paramètres et les contrôles de fonctionnement. \n Rédiger les fiches d’intervention et rapports techniques. \n Respecter les consignes de sécurité et les procédures techniques. \n Profil recherché \n Être titulaire d’un diplôme ou d’une formation professionnelle en froid et climatisation, génie frigorifique ou domaine équivalent. \n Justifier d’une expérience professionnelle dans le domaine du froid et de la climatisation, idéalement en froid industriel. \n Avoir de bonnes connaissances des installations frigorifiques et des circuits électriques associés. \n Maîtriser les techniques de diagnostic et de dépannage. \n Être capable de travailler en autonomie et en équipe. \n Faire preuve de rigueur, de disponibilité et d’un bon sens de l’organisation. \n Compétences techniques souhaitées \n Maintenance des chambres froides positives et ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-23",
+   "vu_le": "2026-12-24",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer l’installation, la maintenance préventive et curative des équipements frigorifiques et de climatisation.",
+    "Diagnostiquer les pannes et effectuer les réparations nécessaires.",
+    "Assurer l’entretien et le dépannage des chambres froides positives et négatives.",
+    "Intervenir sur les groupes frigorifiques, centrales de froid et systèmes de climatisation.",
+    "Effectuer les contrôles des circuits frigorifiques, compresseurs, évaporateurs et condenseurs.",
+    "Réaliser les opérations de détection de fuites, tirage au vide et recharge en fluide frigorigène."
+   ],
+   "competences": [
+    "Être titulaire d’un diplôme ou d’une formation professionnelle en froid et climatisation, génie frigorifique ou domaine équivalent.",
+    "Justifier d’une expérience professionnelle dans le domaine du froid et de la climatisation, idéalement en froid industriel.",
+    "Avoir de bonnes connaissances des installations frigorifiques et des circuits électriques associés.",
+    "Maîtriser les techniques de diagnostic et de dépannage.",
+    "Être capable de travailler en autonomie et en équipe.",
+    "Faire preuve de rigueur, de disponibilité et d’un bon sens de l’organisation."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
    "id": "a07ee8e206f0",
