@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T19:57:18Z",
+ "mis_a_jour": "2026-12-25T21:01:43Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -35,8 +35,9 @@
   {
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
-   "ok": true,
-   "nombre": 96
+   "ok": false,
+   "nombre": 0,
+   "erreur": "500 Server Error: Internal Server Error for url: https://concoursn.com/wp-json/wp/v2/posts?categories=48,62,205108,11460&per_page=100&_fields=id,date_gmt,link,t"
   },
   {
    "nom": "Ma Carrière Pro",
