@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T13:54:42Z",
+ "mis_a_jour": "2026-12-25T19:57:18Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 111
+   "nombre": 114
   },
   {
    "nom": "Africarrières",
@@ -43,7 +43,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
@@ -3725,59 +3725,6 @@
    "exclu": null
   },
   {
-   "id": "706e236e157c",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/insight-sales-customer-service",
-   "titre": "Insight Sales-Customer Service",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDI",
-   "description": "Fonction : COMMERCIAL & MARKETING/CSS (Customer Sales Support) \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Commercial Insight Sales & Back Office a pour missions de contribue au développement et à la fidélisation du portefeuille clients. Il pilote les actions de prospection et de vente par téléphone et promeut les nouvelles offres (nouveaux produits et services). Il recommande des offres de transports et de prestations locales appropriée aux clients-prospects en fonction de leurs besoins-attentes et propose des solutions alternatives si cela est nécessaire. \nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les procédures opérationnelles spécifiques ; \n Echanger les informations commerciales avec le réseau AGL ; \n Suivre les demandes de cotations et d'informations formulées par les clients et prospects jusqu'à extinction des actions ; \n Participer aux relances des clients et prospects dans le cadre des demandes de cotations. \n Assurer le suivi et pilotage du produit groupage en interface avec l'agence expéditrice ; \n Communiquer périodiquement sur la liste clients et prospects groupage, l'actualité les concernant ; \n Communiquer les statistiques périodiques, reporting mensuel demandés par la hiérarchie ; \n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les pro",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-10",
-   "vu_le": "2026-12-14",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "1. MISSIONS:",
-    "Le Commercial Insight Sales & Back Office a pour missions de contribue au développement et à la fidélisation du portefeuille clients. Il pilote les actions de prospection et de…",
-    "Il a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures e…",
-    "2. RESPONSABILITES:",
-    "Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les procédures opérationnelles spécifiques ;",
-    "Echanger les informations commerciales avec le réseau AGL ;"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 79,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande prospection, relation client",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "b83e759b11d6",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/enabel-recrute-01-assistant-administratif/",
@@ -4561,6 +4508,59 @@
    ],
    "attention": [],
    "exclu": "Prospection sur le terrain"
+  },
+  {
+   "id": "706e236e157c",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/insight-sales-customer-service",
+   "titre": "Insight Sales-Customer Service",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-11",
+   "contrat": "CDI",
+   "description": "Fonction : COMMERCIAL & MARKETING/CSS (Customer Sales Support) \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Commercial Insight Sales & Back Office a pour missions de contribue au développement et à la fidélisation du portefeuille clients. Il pilote les actions de prospection et de vente par téléphone et promeut les nouvelles offres (nouveaux produits et services). Il recommande des offres de transports et de prestations locales appropriée aux clients-prospects en fonction de leurs besoins-attentes et propose des solutions alternatives si cela est nécessaire. \nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les procédures opérationnelles spécifiques ; \n Echanger les informations commerciales avec le réseau AGL ; \n Suivre les demandes de cotations et d'informations formulées par les clients et prospects jusqu'à extinction des actions ; \n Participer aux relances des clients et prospects dans le cadre des demandes de cotations. \n Assurer le suivi et pilotage du produit groupage en interface avec l'agence expéditrice ; \n Communiquer périodiquement sur la liste clients et prospects groupage, l'actualité les concernant ; \n Communiquer les statistiques périodiques, reporting mensuel demandés par la hiérarchie ; \n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les pro",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-10",
+   "vu_le": "2026-12-14",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "1. MISSIONS:",
+    "Le Commercial Insight Sales & Back Office a pour missions de contribue au développement et à la fidélisation du portefeuille clients. Il pilote les actions de prospection et de…",
+    "Il a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures e…",
+    "2. RESPONSABILITES:",
+    "Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les procédures opérationnelles spécifiques ;",
+    "Echanger les informations commerciales avec le réseau AGL ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 77,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection, relation client",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "083249b7d33d",
@@ -12995,7 +12995,7 @@
    "titre": "Chef de Projet Streamline",
    "entreprise": "AGL — Africa Global Logistics",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-11-27",
+   "date": "2026-11-25",
    "contrat": "CDI",
    "description": "Fonction : FINANCE & AUDIT/SI FINANCIER \n Type de contrat : CDI \n Description du poste : \n1. Gouvernance et périmètre\nNommer le sponsor local, le chef de projet, les référents métier et les Key Users par processus.\nConfirmer les entités, activités, sites, utilisateurs et processus inclus dans le\ndéploiement.\nDésigner une équipe dédiée au nettoyage des données et réserver la capacité des\néquipes Finance.\nÉtablir les décisions, dépendances, risques, responsables et mécanismes d'escalade.\nConfirmer le calendrier du projet avec les périodes de clôture comptable et les\ncontraintes opérationnelles locales. \n 2. Données et migration\nInventorier le plan de comptes, centres de coûts et de profit, immobilisations,\nfournisseurs, clients/Business Partners et données bancaires.\n( Identifier les doublons, comptes inactifs, données manquantes et incohérences ;\nattribuer les corrections à des responsables métier.\nDémarrer le nettoyage le plus tôt possible (le retour d'expérience recommande de\nl'anticiper d'au moins un an).\nConfirmer les règles de correspondance entre les systèmes sources et SAP, y compris\nles dimensions analytiques et données locales.\nMettre à jour les Business Inputs avant le chargement des objets dans SAP.\nPréparer les rapprochements des soldes, comptes bancaires, caisses et postes\nouverts clients/fournisseurs.\nExécuter et documenter les chargements de test, les contrôles quantitatifs et\nqualitatifs, puis la validation métier.\nPrévoir un dry run avec des données représentatives et une marge de 3 à 5 jours au- delà de l'estimation de migration. \n 3. Processus, exigences locales et interfaces\nOrganiser les ateliers Fit/Gap avec les équipes Finance, opérations, IT et référents\nlocaux.\nConfirmer les exigences réglementaires, fiscales. documentaires et de facturation\nappl",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -13038,7 +13038,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 28 jours"
+    "Publiée il y a 30 jours"
    ],
    "exclu": null
   },
@@ -19392,7 +19392,7 @@
    "titre": "Coordinateur QHSE",
    "entreprise": "AGL — Africa Global Logistics",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-11",
+   "date": "2026-12-04",
    "contrat": "CDI",
    "description": "Fonction : SURETE, SECURITE, QUALITE & HSE/HSE \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Coordonnateur Q-HSE a pour mission de mettre en œuvre le système de management Qualité, Hygiène, Sécurité et Environnement au sein du périmètre dédié.\nIl a l'obligation de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Relayer, au sein des métiers, la politique et les objectifs Q-HSE définis par la Direction Générale \n Assurer que les processus du système de management Q-HSE définis par Africa Global Logistics sont mis en œuvre de façon efficace \n Sensibiliser et former les personnels aux méthodes et outils Q-HSE, \n Analyser les non-conformités, définir et préconiser les actions correctives / préventives et s'assurer de leur efficacité, \n Assurer le reporting mensuel des indicateurs de performances et identifier les pistes d'amélioration, \n Conseiller et apporter un appui technique aux services, prestataires et clients \n Gérer la documentation externe et assurer une veille règlementaire de concert avec la Direction juridique \n Assurer la communication interne en organisant des réunions qualité (revue processus, comité de pilotage, revue de direction, réunion interservices, Toolbox meeting, Prejob meeting, …) et au travers des tableaux d'affichage \n Mener des audits internes Q-HSE \n Rendre compte à la hiérarchie, du fonctionnement du système de Management Q-HSE des sites et de tout besoin d'amélioration \n Réaliser toute autre tâche à la demande du supérieur hiérarchique \n PROFIL:\n Être titulaire d'un Bac +3 en qualité/sécurité/environnement\n Avoir une bonne connaissance du management de la",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -28705,7 +28705,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
@@ -46472,50 +46472,6 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
-   "id": "481974a49586",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
-   "titre": "Merchant Opening Territory Supervisor",
-   "entreprise": "Wave",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-19",
-   "contrat": "CDI",
-   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-16",
-   "vu_le": "2026-12-18",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "68469e25a11d",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/hi-recruits-01-emergency-humanitarian-access-and-security-manager-lyon/",
@@ -46556,6 +46512,50 @@
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "481974a49586",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/superviseur-de-territoire-pour-louverture-de-marchands",
+   "titre": "Merchant Opening Territory Supervisor",
+   "entreprise": "Wave",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-18",
+   "contrat": "CDI",
+   "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We're looking for a hands-on, results-driven Merchant Opening Territory Supervisor to lead the daily field execution of our merchant onboarding strategy in your assigned zone. You will supervise a Merchant Field Openers (MFOs) team, ensure quality, timely onboarding, and play a critical role in meeting our merchant acquisition and activation targets. \n You'll be responsible for organising, coaching, and supporting your team while maintaining close alignment with the Regional Lead. You will be the go-to person for field execution challenges and performance improvement within your territory. \n In this role, you'll; \n Manage the Merchant Opening Team in an allocated zone:\n Supervise Merchant Field Openers, monitor performance daily, and ensure they're hitting key K",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-16",
+   "vu_le": "2026-12-18",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
    ],
    "exclu": null
   },
