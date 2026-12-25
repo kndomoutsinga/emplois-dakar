@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-25T06:07:19Z",
+ "mis_a_jour": "2026-12-25T12:40:50Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 224
+   "nombre": 203
   },
   {
    "nom": "GoAfrica",
@@ -26766,6 +26766,48 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "2a3351417bed",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/consultant-risk-advisory-experimente-qdg8",
+   "titre": "Consultant Risk Advisory Expérimenté",
+   "entreprise": "Deloitte",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-24",
+   "contrat": "CDD",
+   "description": "Quel sera votre rôle dans la #TeamDeloitte ? \n En Afrique francophone Deloitte est présent en Afrique du Nord, en Afrique de l’Ouest et en Afrique Centrale et dispose de 8 bureaux avec une capacité d’intervention sur 19 pays Deloitte mobilise plus de 1 400 collaborateurs dans les activités de Consulting, d’Audit Assurance, de conseil Juridique et Fiscal, de Risk Advisory, de Financial Advisory et de Business Outsourcing. \n Au sein de Deloitte Sénégal, Vous interviendrez auprès des grands clients de Deloitte afin de comprendre leurs métiers, leurs risques et les accompagner dans la gestion de « bout en bout » de leurs projets. Vous participerez à accroître leur performance et à déployer des stratégies d’entreprises performantes. \n En qualité de Senior consultant Risk Advisory, vous serez chargé(e) de : \n Elaborer et formaliser des procédures opérationnelles et de contrôle (narratifs et logigrammes) ; \n Élaborer et/ou mettre à jour les cartographies des risques ; \n Accompagner les organisations dans la conception, la structuration et l’amélioration de leur dispositif de contrôle interne ; \n Elaborer des plans d’audit interne fondés sur les risques et piloter des missions d’audit interne ou d’inspection générale en mode outsourcing ou co-sourcing ; \n Concevoir, animer et dispenser des actions de formation et de renforcement des capacités sur les thématiques de la gestion des risques, du contrôle interne et de l’audit interne ; \n Mettre en place, tester, évaluer et améliorer les dispositifs de continuité d’activité (PCA/PRA). \n Et si c’était vous ? \n Vous êtes diplômé(e) d’un Bac+5 d’une école d’ingénieurs ou d’université, vous justifiez d’une expérience professionnelle d’au moins 3 ans acquise en cabinet de conseil ou en entreprise sur des fonctions en lien avec la gestion",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-23",
+   "vu_le": "2026-12-25",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": true,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "81410a77432d",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/controleur-permanent/",
@@ -26842,49 +26884,6 @@
    "mode": "",
    "type_contrat": "CDD",
    "salaire": "À négocier",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 45,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "3db669a439f4",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/consultant-risk-advisory-experimente/",
-   "titre": "Consultant Risk Advisory Expérimenté",
-   "entreprise": "Deloitte",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-24",
-   "contrat": "CDD",
-   "description": "Quel sera votre rôle dans la #TeamDeloitte ? \n En Afrique francophone Deloitte est présent en Afrique du Nord, en Afrique de l’Ouest et en Afrique Centrale et dispose de 8 bureaux avec une capacité d’intervention sur 19 pays Deloitte mobilise plus de 1 400 collaborateurs dans les activités de Consulting, d’Audit Assurance, de conseil Juridique et Fiscal, de Risk Advisory, de Financial Advisory et de Business Outsourcing. \nAu sein de Deloitte Sénégal, Vous interviendrez auprès des grands clients de Deloitte afin de comprendre leurs métiers, leurs risques et les accompagner dans la gestion de « bout en bout » de leurs projets. Vous participerez à accroître leur performance et à déployer des stratégies d’entreprises performantes. \n En qualité de Senior consultant Risk Advisory, vous serez chargé(e) de : \n Elaborer et formaliser des procédures opérationnelles et de contrôle (narratifs et logigrammes) ; \n Élaborer et/ou mettre à jour les cartographies des risques ; \n Accompagner les organisations dans la conception, la structuration et l’amélioration de leur dispositif de contrôle interne ; \n Elaborer des plans d’audit interne fondés sur les risques et piloter des missions d’audit interne ou d’inspection générale en mode outsourcing ou co-sourcing ; \n Concevoir, animer et dispenser des actions de formation et de renforcement des capacités sur les thématiques de la gestion des risques, du contrôle interne et de l’audit interne ; \n Mettre en place, tester, évaluer et améliorer les dispositifs de continuité d’activité (PCA/PRA). \n Et si c’était vous ? \n Vous êtes diplômé(e) d’un Bac+5 d’une école d’ingénieurs ou d’université, vous justifiez d’une expérience professionnelle d’au moins 3 ans acquise en cabinet de conseil ou en entreprise sur des fonctions en lien avec la gestion ",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.deloitte.com .",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-24",
-   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-8952&icid=top_results",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": true,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
    "salaire_min": null,
    "missions": [],
    "competences": [],
@@ -28609,7 +28608,7 @@
    "url": "https://senjob.com/sn/jobseekers/travailleur-se--social-e---activitÉs-de-dÉbarquements_e_165452.html",
    "titre": "Travailleur(se) social(e) /activités de débarquements",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar \nType de contrat : Contrat de Prestation \nNiveau : Selon la grille salariale de MSF\nDate de début prévue : selon les besoins des activités de débarquement.\nResponsable Direct : Protection Manager \nResponsabilités\n• Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services juridiques, la protection, le logement, les besoins socioéconomiques, la sécurité alimentaire et l'accès à d'autres services essentiels au-delà de la portée du projet.\n• Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médicale et SM)\n• Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés pour répondre aux besoins sociaux critiques identifiés lors de l'évaluation (assistance et protection), et assurer un suivi personnalisé.\n• Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressources communautaires existantes). Contribuer à l'évaluation de la qualité et de la sécurité des services de soutien existants, ainsi qu'à l'identification des services non disponibles. \n• Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes des services soutenant les efforts de plaidoyer potentiels. \n• Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail\n• Collecter",
@@ -28658,7 +28657,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
@@ -36695,20 +36694,19 @@
    "exclu": null
   },
   {
-   "id": "26a03763160e",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/deloitte-dakar-senegal-cdi-manager-tax-legal-f-h/",
+   "id": "89aed65c1ebe",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/manager-tax-legal-jwnh",
    "titre": "Manager Tax & Legal",
    "entreprise": "Deloitte",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-24",
    "contrat": "CDI",
-   "description": "Quel sera votre rôle dans la #TeamDeloitte ? \n En Afrique francophone Deloitte est présent en Afrique du Nord, en Afrique de l’Ouest et en Afrique Centrale et dispose de 10 bureaux avec une capacité d’intervention sur 19 pays Deloitte mobilise plus de 1 400 collaborateurs dans les activités de Consulting, d’Audit Assurance, de conseil Juridique et Fiscal, de Risk Advisory, de Financial Advisory et de Business Outsourcing. \n Au sein de Deloitte Sénégal, Vous interviendrez auprès des grands clients de Deloitte afin de comprendre leurs métiers, leurs risques et les accompagner dans la gestion de « bout en bout » de leurs projets. Vous participerez à accroître leur performance et à déployer des stratégies d’entreprises performantes.En qualité de Manager Tax & Legal, vous serez chargé(e) de: \n Superviser des équipes de conseil en comptabilité fiscale et en gestion fiscale en tant que Manager \n Rédiger des consultations et rapports \n Effectuer des examens fiscaux pour les impôts courants et différés selon les normes en vigueur pour nos clients internationaux et nationaux \n Conseiller nos clients dans l’amélioration de leur stratégie opérationnelle et de l’organisation des fonctions fiscales, des processus fiscaux et de la gestion des risques fiscaux \n Elaborer avec votre équipe les “best practice solutions” et aider nos clients à développer, analyser et valider des stratégies fiscales dans un contexte d’implantions ou d’évolution \n Assurer la gestion et le développement de la relation avec les clients, en collaboration avec l’associé \n Et si c’était vous ? \n Vous avez idéalement une double formation d’école de commerce, Master CCA et êtes titulaire d’un 3ème cycle en Fiscalité ou du CAPA. \n Vous justifiez d’une expérience professionnelle minimum de 5 années sur un poste simil",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.deloitte.com .",
+   "description": "Quel sera votre rôle dans la #TeamDeloitte ? \n En Afrique francophone Deloitte est présent en Afrique du Nord, en Afrique de l’Ouest et en Afrique Centrale et dispose de 10 bureaux avec une capacité d’intervention sur 19 pays Deloitte mobilise plus de 1 400 collaborateurs dans les activités de Consulting, d’Audit Assurance, de conseil Juridique et Fiscal, de Risk Advisory, de Financial Advisory et de Business Outsourcing. \n Au sein de Deloitte Sénégal, Vous interviendrez auprès des grands clients de Deloitte afin de comprendre leurs métiers, leurs risques et les accompagner dans la gestion de « bout en bout » de leurs projets. Vous participerez à accroître leur performance et à déployer des stratégies d’entreprises performantes. \n En qualité de Manager Tax & Legal, vous serez chargé(e) de : \n Superviser des équipes de conseil en comptabilité fiscale et en gestion fiscale en tant que Manager \n Rédiger des consultations et rapports \n Effectuer des examens fiscaux pour les impôts courants et différés selon les normes en vigueur pour nos clients internationaux et nationaux \n Conseiller nos clients dans l’amélioration de leur stratégie opérationnelle et de l’organisation des fonctions fiscales, des processus fiscaux et de la gestion des risques fiscaux \n Elaborer avec votre équipe les “best practice solutions” et aider nos clients à développer, analyser et valider des stratégies fiscales dans un contexte d’implantions ou d’évolution \n Assurer la gestion et le développement de la relation avec les clients, en collaboration avec l’associé \n Et si c’était vous ? \n Vous avez idéalement une double formation d’école de commerce, Master CCA et êtes titulaire d’un 3ème cycle en Fiscalité ou du CAPA. \n Vous justifiez d’une expérience professionnelle minimum de 5 années sur un poste s",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
    "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-24",
-   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-8860&icid=top_results",
+   "date_limite": "2027-01-23",
+   "vu_le": "2026-12-25",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -40076,6 +40074,50 @@
    "exclu": "Métier technique hors de ton profil (comptabilite)"
   },
   {
+   "id": "1780a8aaad08",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/consultant-national-sbc-social-behavior-change-yfzf",
+   "titre": "Consultant national SBC (Social Behavior Change)",
+   "entreprise": "UNICEF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-20",
+   "contrat": "CDD",
+   "description": "L’UNICEF travaille dans plus de 190 pays et territoires pour sauver la vie des enfants, défendre leurs droits et les aider à réaliser leur plein potentiel, de la petite enfance à l’adolescence. \n À l’UNICEF, nous sommes engagés, passionnés et fiers de ce que nous faisons, aussi longtemps que notre présence est nécessaire. Promouvoir les droits de chaque enfant n’est pas simplement un métier – c’est une vocation. \n L’UNICEF est un lieu où les carrières se construisent : nous offrons à notre personnel des opportunités variées de développement professionnel et personnel, leur permettant de renforcer leur sentiment d’utilité tout en servant les enfants et les communautés à travers le monde, avec en prime un ensemble attractif de rémunérations et d’avantages. \n Nous vous invitons à consulter notre site web (website) pour en savoir plus sur les activités et le mandat de l’UNICEF. \n Termes de référence \n La section SBC de l’UNICEF Sénégal recherche un(e) consultant(e) national(e) pour appuyer la conception, la gestion, le suivi, l’évaluation et la documentation des stratégies SBC en matière de vaccination (y compris la riposte contre la diphtérie), de santé de la mère et de l’enfant, de genre, d’inclusion des enfants et adolescents vivant avec un handicap, d’abandon des MGF et de riposte aux urgences, ainsi que la mise en oeuvre des programmes financés par GAVI, le Pandemic Fund et ATSCALE. \n Si vous souhaitez obtenir de plus d’amples informations sur cette consultance, notamment concernant les livrables détaillés et les résultats attendus, veuillez consulter les Termes de Référence complets ici : TdR Consultant SBC.pdf \n Qualifications minimales requises: (Expérience / connaissances / expertise / compétences requises) \n Education \n Master en sciences sociales (sociologie, ant",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-19",
+   "vu_le": "2026-12-25",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "Consultant national SBC (Social Behavior Change)   L’UNICEF travaille dans plus de 190 pays et territoires pou"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": null
+  },
+  {
    "id": "b0faecaa2c2c",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-19999-small-and-medium-business-account-manager",
@@ -40115,53 +40157,6 @@
    ],
    "attention": [
     "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "fcd112c3a1bc",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/consultant-national-sbc-social-behavior-change/",
-   "titre": "Consultant national SBC (Social Behavior Change)",
-   "entreprise": "UNICEF",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDD",
-   "description": "L’UNICEF travaille dans plus de 190 pays et territoires pour sauver la vie des enfants, défendre leurs droits et les aider à réaliser leur plein potentiel, de la petite enfance à l’adolescence. \n À l’UNICEF, nous sommes engagés, passionnés et fiers de ce que nous faisons, aussi longtemps que notre présence est nécessaire. Promouvoir les droits de chaque enfant n’est pas simplement un métier – c’est une vocation. \n L’UNICEF est un lieu où les carrières se construisent : nous offrons à notre personnel des opportunités variées de développement professionnel et personnel, leur permettant de renforcer leur sentiment d’utilité tout en servant les enfants et les communautés à travers le monde, avec en prime un ensemble attractif de rémunérations et d’avantages. \n Nous vous invitons à consulter notre site web (website) pour en savoir plus sur les activités et le mandat de l’UNICEF. \n Termes de référence \n La section SBC de l’UNICEF Sénégal recherche un(e) consultant(e) national(e) pour appuyer la conception, la gestion, le suivi, l’évaluation et la documentation des stratégies SBC en matière de vaccination (y compris la riposte contre la diphtérie), de santé de la mère et de l’enfant, de genre, d’inclusion des enfants et adolescents vivant avec un handicap, d’abandon des MGF et de riposte aux urgences, ainsi que la mise en oeuvre des programmes financés par GAVI, le Pandemic Fund et ATSCALE. \n Si vous souhaitez obtenir de plus d’amples informations sur cette consultance, notamment concernant les livrables détaillés et les résultats attendus, veuillez consulter les Termes de Référence complets ici : Download File TdR Consultant SBC.pdf \n Qualifications minimales requises: (Expérience / connaissances / expertise / compétences requises) \n Education \n Master en sciences sociales (s",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter jobs.unicef.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-19",
-   "lien_postuler": "https://jobs.unicef.org/jobs/consultant-national-sbc-social-behavior-change-sbc-dakar-senegal-12-mois-bureau-teletravail-mission-597662-senegal-dakar",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": true,
-    "ouvert": false,
-    "extrait": "Consultant national SBC (Social Behavior Change)   L’UNICEF travaille dans plus de 190 pays et territoires pou"
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "À négocier",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 35,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Condition de nationalité à vérifier"
    ],
    "exclu": null
   },
