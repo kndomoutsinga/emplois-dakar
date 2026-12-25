@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T12:40:50Z",
+ "mis_a_jour": "2026-12-25T13:54:42Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -43,7 +43,7 @@
    "site": "https://macarrierepro.net",
    "ok": false,
    "nombre": 0,
-   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
+   "erreur": "HTTPSConnectionPool(host='macarrierepro.net', port=443): Max retries exceeded with url: /?feed=job_feed&search_location=Senegal (Caused by NewConnectionError(\"H"
   },
   {
    "nom": "Opportunités du Monde",
@@ -23674,6 +23674,54 @@
    "exclu": null
   },
   {
+   "id": "fff6c74c0093",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/adjointe-representante-multi-pays-3urk",
+   "titre": "Adjoint.e Représentant.e Multi Pays",
+   "entreprise": "IMPACT Initiatives",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-25",
+   "contrat": "CDD",
+   "description": "Profil paie \n IMPACT Initiatives a établi sa présence au Sénégal en 2024 afin de renforcer l’appui aux missions pays en Afrique de l’Ouest et du Centre (AOC) et de positionner progressivement Dakar comme un hub régional de services. La mission au Sénégal poursuit son expansion, avec la décentralisation progressive de certaines fonctions depuis le siège et un engagement accumulé auprès des partenaires régionaux et des bailleurs basés à Dakar, afin de répondre à l’évolution des besoins en information. \n Depuis Dakar, la mission fournit un appui opérationnel et technique aux missions pays, comprenant notamment le développement de projets et de partenariats, le soutien financier, la communication, le plaidoyer et la recherche. En 2026, le Hub a conduit à distance les évaluations multisectorielles des besoins (MSNA) du Niger et du Cameroun, tout en appliquant celles du Mali et du Burkina Faso. Il réalise également des analyses des besoins aigus (Acute Needs Analyses – ANA) à distance dans ces quatre pays, renforçant ainsi son rôle de plateforme régionale d’appui à la recherche. \n La mission au Sénégal contribue également au Groupe Régional d’Analyse Intersectorielle (GRANIT), produisant des analyses intersectorielles harmonisées pour éclairer la planification stratégique à l’échelle de l’AOC. Par ailleurs, les missions du Mali, du Burkina Faso et de la Mauritanie sont gérées directement depuis Dakar, tandis qu’IMPACT poursuit le développement de son appui aux réponses humanitaires au Niger et au Cameroun. \n Profil du poste \n Sous la supervision du Représentant Multi-Pays (MCR) d’IMPACT, le/la Adjoint.e Représentant.e Multi Pays (DMCR) appuie le développement stratégique, opérationnel et programmatique de la mission au Sénégal, ainsi que l’engagement d’IMPACT dans les pays d’",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-01",
+   "vu_le": "2026-12-25",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "IMPACT Initiatives a établi sa présence au Sénégal en 2024 afin de renforcer l’appui aux missions pays en Afrique de l’Ouest et du Centre (AOC) et de positionner progressivement…",
+    "Depuis Dakar, la mission fournit un appui opérationnel et technique aux missions pays, comprenant notamment le développement de projets et de partenariats, le soutien financier,…",
+    "La mission au Sénégal contribue également au Groupe Régional d’Analyse Intersectorielle (GRANIT), produisant des analyses intersectorielles harmonisées pour éclairer la planific…",
+    "Sous la supervision du Représentant Multi-Pays (MCR) d’IMPACT, le/la Adjoint.e Représentant.e Multi Pays (DMCR) appuie le développement stratégique, opérationnel et programmatiq…"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "14a86ccc6336",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/animateurtrice-socio-educatifve-prestataire-de-services/",
@@ -28608,7 +28656,7 @@
    "url": "https://senjob.com/sn/jobseekers/travailleur-se--social-e---activitÉs-de-dÉbarquements_e_165452.html",
    "titre": "Travailleur(se) social(e) /activités de débarquements",
    "entreprise": "medecin",
-   "lieu": "Dakar Et R..., Sénégal",
+   "lieu": "Dakar Et Ros..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar \nType de contrat : Contrat de Prestation \nNiveau : Selon la grille salariale de MSF\nDate de début prévue : selon les besoins des activités de débarquement.\nResponsable Direct : Protection Manager \nResponsabilités\n• Effectuer des évaluations sociales de la situation des utilisateurs de services afin d'identifier les vulnérabilités et les besoins sociaux critiques, notamment les services juridiques, la protection, le logement, les besoins socioéconomiques, la sécurité alimentaire et l'accès à d'autres services essentiels au-delà de la portée du projet.\n• Soutenir la fourniture de soins holistiques aux usagers des services, en se coordonnant activement avec les autres membres de l'équipe multidisciplinaire de MSF (notamment médicale et SM)\n• Mettre en œuvre des interventions de soutien social direct aux utilisateurs de services, faciliter l'orientation en toute sécurité vers des services/acteurs externes approuvés pour répondre aux besoins sociaux critiques identifiés lors de l'évaluation (assistance et protection), et assurer un suivi personnalisé.\n• Sous la supervision du responsable hiérarchique, contribuer à la cartographie et à la mise à jour régulière des services de soutien formels et informels (y compris les ressources communautaires existantes). Contribuer à l'évaluation de la qualité et de la sécurité des services de soutien existants, ainsi qu'à l'identification des services non disponibles. \n• Signalez au CT tout changement des vulnérabilités ou des tendances identifiés lors des évaluations sociales, ainsi que toute préoccupation concernant la qualité ou les lacunes des services soutenant les efforts de plaidoyer potentiels. \n• Participer au développement et à l'adaptation des outils et autres matériels nécessaires au travail\n• Collecter",
@@ -28657,7 +28705,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et R..., Sénégal",
+   "lieu": "Dakar Et Ros..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
@@ -39615,59 +39663,6 @@
    "exclu": null
   },
   {
-   "id": "61edad0cd5dd",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/regional-vertical-manager-rvm-aid-relief-healthcare-afrique-de-louest-centrale",
-   "titre": "Regional Vertical Manager (Rvm) Aid & & Relief Healthcare - West & Central Africa",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-11-27",
-   "contrat": "CDI",
-   "description": "Fonction : COMMERCIAL & MARKETING/MANAGEMENT COMMERCIAL & MARKETING \n Type de contrat : CDI \n Description du poste : \nMISSIONS\nWe are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ Head of Vertical Healthcare / Aid&Relief. You will lead the commercial development and the regional coordination of both verticals, building on AGL's historical footprint and on the strong synergies between pharmaceutical, institutional and humanitarian flows that characterise the region.\nYour day-to-day missions will include:\nStrategy & Commercial Development\n Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated approach. \n Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors). \n Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing. \n Coordinate local multi-vertical commercial teams across the region and drive Aid & Relief and Healthcare skill development. \nRegional Coordination & Process Harmonisation\n Harmonise commercial and operational processes across the region: quotation standards, tender governance, pricing discipline and pipeline reporting. \n Coordinate multi-country teams and act as the regional focal point for the key global accounts of both verticals. \n Lead medium-term field missions (2 weeks minimum) in key countries of the scope, notably Nigeria, DRC and Chad, to structure local Aid & Relief / Healthcare capabilities. \nAid & Relief Development & Public Health Syne",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-25",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "We are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ…",
-    "Your day-to-day missions will include:",
-    "Strategy & Commercial Development",
-    "Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated…",
-    "Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors).",
-    "Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 36,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue",
-    "Publiée il y a 28 jours"
-   ],
-   "exclu": null
-  },
-  {
    "id": "faa437103f82",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/specialiste-en-agro-industrie/",
@@ -39720,6 +39715,59 @@
    "attention": [
     "Hors de Dakar (Kaffrine, Fatick et Diourbel, Sénégal)",
     "Publiée il y a 29 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "61edad0cd5dd",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/regional-vertical-manager-rvm-aid-relief-healthcare-afrique-de-louest-centrale",
+   "titre": "Regional Vertical Manager (Rvm) Aid & & Relief Healthcare - West & Central Africa",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-11-25",
+   "contrat": "CDI",
+   "description": "Fonction : COMMERCIAL & MARKETING/MANAGEMENT COMMERCIAL & MARKETING \n Type de contrat : CDI \n Description du poste : \nMISSIONS\nWe are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ Head of Vertical Healthcare / Aid&Relief. You will lead the commercial development and the regional coordination of both verticals, building on AGL's historical footprint and on the strong synergies between pharmaceutical, institutional and humanitarian flows that characterise the region.\nYour day-to-day missions will include:\nStrategy & Commercial Development\n Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated approach. \n Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors). \n Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing. \n Coordinate local multi-vertical commercial teams across the region and drive Aid & Relief and Healthcare skill development. \nRegional Coordination & Process Harmonisation\n Harmonise commercial and operational processes across the region: quotation standards, tender governance, pricing discipline and pipeline reporting. \n Coordinate multi-country teams and act as the regional focal point for the key global accounts of both verticals. \n Lead medium-term field missions (2 weeks minimum) in key countries of the scope, notably Nigeria, DRC and Chad, to structure local Aid & Relief / Healthcare capabilities. \nAid & Relief Development & Public Health Syne",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "We are now looking for a Regional Vertical Manager (RVM) Aid & Relief / Healthcare for the West & Central Africa region, based in the region and reporting functionally to the HQ…",
+    "Your day-to-day missions will include:",
+    "Strategy & Commercial Development",
+    "Structure the Aid & Relief / Healthcare commercial strategy for the West & Central Africa cluster and shift current coverage from multi-vertical focal points towards a dedicated…",
+    "Develop a portfolio of Aid & Relief and pharmaceutical clients across the region (UN agencies, international NGOs, laboratories, wholesalers, distributors).",
+    "Manage commercial opportunities end-to-end across both verticals: prospecting, qualification, RFQ, negotiation and closing."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Publiée il y a 30 jours"
    ],
    "exclu": null
   },
