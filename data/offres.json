@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T05:59:01Z",
+ "mis_a_jour": "2026-12-26T12:00:39Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,13 +18,13 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 114
+   "nombre": 113
   },
   {
    "nom": "Africarrières",
    "site": "https://africarrieres.com/senegal/fr/emplois",
    "ok": true,
-   "nombre": 57
+   "nombre": 56
   },
   {
    "nom": "Emploi.Africa",
@@ -41,8 +41,9 @@
   {
    "nom": "Ma Carrière Pro",
    "site": "https://macarrierepro.net",
-   "ok": true,
-   "nombre": 10
+   "ok": false,
+   "nombre": 0,
+   "erreur": "429 Client Error: Too Many Requests for url: https://macarrierepro.net/?feed=job_feed&search_location=Senegal"
   },
   {
    "nom": "Opportunités du Monde",
@@ -23370,6 +23371,62 @@
    "exclu": null
   },
   {
+   "id": "a18cc1f9b188",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/referent-cmdb-et-apm-servicenow-yrz8",
+   "titre": "Référent CMDB et APM ServiceNow",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-26",
+   "contrat": "CDD",
+   "description": "Vous êtes le référent fonctionnel et méthodologique de la CMDB et de l’Application Portfolio Management du groupe. \n Activités principales \n Contribuer aux roadmaps CMDB et APM et faire évoluer le modèle de gouvernance des données \n Définir les objectifs de qualité et de complétude des données \n Représenter les besoins des parties prenantes : backlog, exigences, tests, habilitations, documentation \n Animer les groupes de travail sur les modèles de données et définir les processus de support et de contrôle \n Produire les analyses et recommandations d’optimisation pour les instances de pilotage \n Compétences exigées \n ServiceNow CMDB, APM et ITSM \n IT Asset Management : Configuration Management, Asset Lifecycle Management \n Data Governance : Data Quality Management, frameworks, data lineage, data controls, Master Data Management \n IT Governance, ITIL, Process Governance, Risk Management, amélioration continue \n Power BI (Power Query, DAX), Excel avancé, Power Automate \n Conception de KPI, reporting exécutif, support aux comités de pilotage \n Animation de communautés internationales, obtenir des engagements sans lien hiérarchique \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Compétences requises \n CMDB \n ITIL \n Power BI \n ServiceNow \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-26",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Contribuer aux roadmaps CMDB et APM et faire évoluer le modèle de gouvernance des données",
+    "Définir les objectifs de qualité et de complétude des données",
+    "Représenter les besoins des parties prenantes : backlog, exigences, tests, habilitations, documentation",
+    "Animer les groupes de travail sur les modèles de données et définir les processus de support et de contrôle",
+    "Produire les analyses et recommandations d’optimisation pour les instances de pilotage"
+   ],
+   "competences": [
+    "ServiceNow CMDB, APM et ITSM",
+    "IT Asset Management : Configuration Management, Asset Lifecycle Management",
+    "Data Governance : Data Quality Management, frameworks, data lineage, data controls, Master Data Management",
+    "IT Governance, ITIL, Process Governance, Risk Management, amélioration continue",
+    "Power BI (Power Query, DAX), Excel avancé, Power Automate",
+    "Conception de KPI, reporting exécutif, support aux comités de pilotage"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "fff6c74c0093",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/adjointe-representante-multi-pays-3urk",
@@ -25358,59 +25415,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (comptable)"
-  },
-  {
-   "id": "0f469ea558c3",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-senoptic-referent-cmdb-et-apm-servicenow-dakar-session-2026-2027/",
-   "titre": "Référent CMDB et APM ServiceNow",
-   "entreprise": "Senoptic",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-22",
-   "contrat": "",
-   "description": "La société Senoptic recrute un(e) Référent(e) CMDB et APM ServiceNow (H/F) en contrat CDD / CDI à Dakar. \n En tant que référent(e) fonctionnel(le) et méthodologique de la CMDB ( Configuration Management Database ) et de l’ APM ( Application Portfolio Management ) pour l’ensemble du groupe, vous serez le chef d’orchestre de la gouvernance des données de la cartographie applicative et des actifs informatiques. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Référent(e) CMDB et APM ServiceNow (H/F) \n Type de contrat : CDD / CDI \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Gouvernance SI / ServiceNow / ITSM \n Missions principales : \n Contribuer aux roadmaps stratégiques CMDB et APM et faire évoluer le modèle de gouvernance des données. \n Définir les objectifs de qualité, de complétude et de fiabilité des données du système d’information. \n Porter et représenter les exigences des parties prenantes (gestion du backlog, recettes/tests, habilitations, documentation). \n Animer les groupes de travail sur les modèles de données et définir les processus de support et de contrôle. \n Élaborer les analyses, tableaux de bord et recommandations d’optimisation pour les comités de pilotage. \n Profil recherché : \n Expertise ServiceNow : Maîtrise éprouvée des modules ServiceNow CMDB, APM et ITSM . \n Gestion des actifs & Gouvernance : Solides compétences en IT Asset Management (Configuration Management, Asset Lifecycle) et Data Governance (Data Quality, Data Lineage, Master Data Management). \n Frameworks & Processus : Maîtrise des bonnes pratiques ITIL, de la gouvernance des processus et du Risk Management. \n Outils décisionnels : Expertise s",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-22",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Contribuer aux roadmaps stratégiques CMDB et APM et faire évoluer le modèle de gouvernance des données.",
-    "Définir les objectifs de qualité, de complétude et de fiabilité des données du système d’information.",
-    "Porter et représenter les exigences des parties prenantes (gestion du backlog, recettes/tests, habilitations, documentation).",
-    "Animer les groupes de travail sur les modèles de données et définir les processus de support et de contrôle.",
-    "Élaborer les analyses, tableaux de bord et recommandations d’optimisation pour les comités de pilotage."
-   ],
-   "competences": [
-    "Expertise ServiceNow : Maîtrise éprouvée des modules ServiceNow CMDB, APM et ITSM .",
-    "Gestion des actifs & Gouvernance : Solides compétences en IT Asset Management (Configuration Management, Asset Lifecycle) et Data Governance (Data Quality, Data Lineage, Master…",
-    "Frameworks & Processus : Maîtrise des bonnes pratiques ITIL, de la gouvernance des processus et du Risk Management.",
-    "Outils décisionnels : Expertise s"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 46,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
   },
   {
    "id": "3195bd55eeb9",
@@ -31954,7 +31958,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
