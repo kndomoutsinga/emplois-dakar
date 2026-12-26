@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T19:45:27Z",
+ "mis_a_jour": "2026-12-26T23:46:43Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 113
+   "nombre": 114
   },
   {
    "nom": "Africarrières",
@@ -22620,6 +22620,62 @@
    "exclu": null
   },
   {
+   "id": "efcd49a4ad75",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/analyste-gouvernance-de-la-facturation-it-6924",
+   "titre": "Analyste gouvernance de la facturation IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-26",
+   "contrat": "CDI",
+   "description": "Vous fiabilisez les données de facturation et traitez les réclamations des filiales jusqu’à leur résolution. \n Activités principales \n Contrôler la cohérence entre catalogue, référentiels et facturation \n Qualifier et suivre les réclamations de facturation et leurs plans d’actions \n Consolider les hypothèses de volumes et d’unités d’œuvre \n Concevoir et maintenir les tableaux de bord Power BI \n Administrer des workflows ServiceNow liés aux processus commerciaux \n Compétences exigées \n Billing & chargeback, cost allocation, contrôle de gestion IT \n Contrôles de qualité et de cohérence des données \n Power BI, Excel avancé, ServiceNow \n Compétences appréciées \n Anaplan ou outil équivalent, Master Data Management, processus ITIL, reporting exécutif \n Type de contrat : CDI \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Niveau d'études : Aucun prérequis \n Compétences requises \n Contrôle de gestion \n Excel \n Power BI \n ServiceNow \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-26",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Contrôler la cohérence entre catalogue, référentiels et facturation",
+    "Qualifier et suivre les réclamations de facturation et leurs plans d’actions",
+    "Consolider les hypothèses de volumes et d’unités d’œuvre",
+    "Concevoir et maintenir les tableaux de bord Power BI",
+    "Administrer des workflows ServiceNow liés aux processus commerciaux"
+   ],
+   "competences": [
+    "Billing & chargeback, cost allocation, contrôle de gestion IT",
+    "Contrôles de qualité et de cohérence des données",
+    "Power BI, Excel avancé, ServiceNow",
+    "Anaplan ou outil équivalent, Master Data Management, processus ITIL, reporting exécutif",
+    "Contrôle de gestion",
+    "Power BI"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "0b65fbb3c637",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-22483-teleconseiller-dakar",
@@ -23152,59 +23208,6 @@
    "pourquoi": [
     "Petit job sans expérience particulière",
     "CDD"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "d5cc663aafae",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-senoptic-analyste-gouvernance-de-la-facturation-it-dakar-session-2026-2027/",
-   "titre": "Analyste Gouvernance de la Facturation IT",
-   "entreprise": "Senoptic",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-22",
-   "contrat": "",
-   "description": "La société Senoptic recrute un(e) Analyste Gouvernance de la Facturation IT (H/F) en Contrat à Durée Indéterminée ( CDI ) à Dakar. \n Rattaché(e) au pôle de gouvernance et de gestion des services informatiques, ce poste a pour objectif principal de fiabiliser l’ensemble des données de facturation IT du groupe et d’assurer le traitement, le suivi et la résolution complète des réclamations émanant des différentes filiales. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Analyste Gouvernance de la Facturation IT (H/F) \n Type de contrat : Contrat à Durée Indéterminée (CDI) \n Lieu d’affectation : Dakar (Sénégal) \n Date de publication : 22 Décembre 2026 \n Secteur d’activité : Télécommunications / Technologies de l’Information / Finance IT / Contrôle de Gestion / Data Governance \n Missions principales : \n Contrôler la cohérence entre le catalogue de services IT, les référentiels de données et la facturation. \n Qualifier, traiter et suivre les réclamations de facturation émanant des filiales jusqu’à leur résolution complète. \n Consolider les hypothèses de volumes et d’unités d’œuvre pour les besoins budgétaires. \n Concevoir, faire évoluer et maintenir les tableaux de bord décisionnels sous Power BI . \n Administrer les workflows ServiceNow liés aux processus commerciaux et financiers IT. \n Profil recherché : \n Compétences exigées : Solides connaissances en Billing & chargeback , cost allocation , contrôle de gestion IT, contrôle de qualité des données, Power BI , Excel avancé et ServiceNow . \n Compétences appréciées : Maîtrise d’ Anaplan (ou outil EPM/ERP équivalent), du Master Data Management (MDM), des processus ITIL et du reporting exécutif. \n Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com \n",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-22",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Contrôler la cohérence entre le catalogue de services IT, les référentiels de données et la facturation.",
-    "Qualifier, traiter et suivre les réclamations de facturation émanant des filiales jusqu’à leur résolution complète.",
-    "Consolider les hypothèses de volumes et d’unités d’œuvre pour les besoins budgétaires.",
-    "Concevoir, faire évoluer et maintenir les tableaux de bord décisionnels sous Power BI .",
-    "Administrer les workflows ServiceNow liés aux processus commerciaux et financiers IT."
-   ],
-   "competences": [
-    "Compétences exigées : Solides connaissances en Billing & chargeback , cost allocation , contrôle de gestion IT, contrôle de qualité des données, Power BI , Excel avancé et Servi…",
-    "Compétences appréciées : Maîtrise d’ Anaplan (ou outil EPM/ERP équivalent), du Master Data Management (MDM), des processus ITIL et du reporting exécutif.",
-    "Modalités de candidature : Postulation directe en ligne sur le site officiel : sencoptic.com"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 49,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande Pack Office",
-    "CDI",
-    "À Dakar ou à côté"
    ],
    "attention": [],
    "exclu": null
@@ -23825,6 +23828,64 @@
    ],
    "attention": [
     "Stage : rémunération non précisée"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "fcf14b4b84f9",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/responsable-gouvernance-de-la-facturation-it-msja",
+   "titre": "Responsable gouvernance de la facturation IT",
+   "entreprise": "Senoptic",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-26",
+   "contrat": "CDI",
+   "description": "Responsable gouvernance de la facturation IT \n Vous êtes le référent du processus qui refacture les services IT du groupe à ses filiales, et l’interlocuteur des filiales et des équipes centrales. \n Activités principales \n Piloter le catalogue de services, les clés de répartition et les règles de tarification, et préparer les instances de gouvernance \n Superviser les contrôles de cohérence entre catalogue, référentiels et facturation \n Analyser les écarts et les risques, et consolider les hypothèses des exercices budgétaires \n Préparer le reporting exécutif et les comités de suivi \n Porter l’amélioration continue, l’automatisation et l’usage de l’IA \n Compétences exigées \n Billing & chargeback, cost allocation, contrôle de gestion IT, processus budgétaires, analyse financière \n Data Quality Management, Master Data Management, référentiels organisationnels \n KPI management, reporting exécutif, gestion des risques et des plans d’actions \n Processus ITSM et ITIL, administration de workflows ServiceNow \n Power BI, Excel avancé, Anaplan ou outil équivalent, Microsoft 365 \n Coordination de multiples parties prenantes à l’international, excellentes qualités rédactionnelles \n Type de contrat : CDI \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Compétences requises \n Contrôle de gestion IT \n ITIL \n Power BI \n ServiceNow \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-25",
+   "vu_le": "2026-12-26",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter le catalogue de services, les clés de répartition et les règles de tarification, et préparer les instances de gouvernance",
+    "Superviser les contrôles de cohérence entre catalogue, référentiels et facturation",
+    "Analyser les écarts et les risques, et consolider les hypothèses des exercices budgétaires",
+    "Préparer le reporting exécutif et les comités de suivi",
+    "Porter l’amélioration continue, l’automatisation et l’usage de l’IA"
+   ],
+   "competences": [
+    "Billing & chargeback, cost allocation, contrôle de gestion IT, processus budgétaires, analyse financière",
+    "Data Quality Management, Master Data Management, référentiels organisationnels",
+    "KPI management, reporting exécutif, gestion des risques et des plans d’actions",
+    "Processus ITSM et ITIL, administration de workflows ServiceNow",
+    "Power BI, Excel avancé, Anaplan ou outil équivalent, Microsoft 365",
+    "Coordination de multiples parties prenantes à l’international, excellentes qualités rédactionnelles"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, création de contenus, gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -31958,7 +32019,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et R..., Sénégal",
+   "lieu": "Dakar Et Ros..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
@@ -36550,60 +36611,6 @@
    "pourquoi": [
     "CDI",
     "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "c9e80698543b",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-senoptic-responsable-gouvernance-de-la-facturation-it-session-2026-2027/",
-   "titre": "Responsable Gouvernance de la Facturation IT",
-   "entreprise": "Senoptic",
-   "lieu": "Sénégal",
-   "date": "2026-12-22",
-   "contrat": "",
-   "description": "Dans le cadre de l’optimisation et de la structuration de ses services informatiques et financiers, la société Senoptic recrute un(e) Responsable Gouvernance de la Facturation IT (H/F) . \n En tant que référent(e) central(e) du processus de refacturation des services IT du groupe auprès de l’ensemble de ses filiales, vous serez l’interlocuteur(trice) privilégié(e) des directions financières des filiales, des équipes centrales et des responsables informatiques internationaux. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : Senoptic \n Intitulé du poste : Responsable Gouvernance de la Facturation IT (H/F) \n Secteur d’activité : Télécommunications / Technologies de l’Information / Finance IT / Gouvernance & Data Management \n Missions principales : \n Piloter le catalogue de services IT, les clés de répartition budgétaire et les règles de tarification ( chargeback ). \n Superviser la cohérence entre le catalogue de services, les référentiels de données et la facturation effective. \n Analyser les écarts, évaluer les risques financiers et consolider les hypothèses d’exercices budgétaires. \n Élaborer le reporting exécutif et animer les comités de suivi de gouvernance. \n Porter les démarches d’amélioration continue, d’automatisation des workflows et d’intégration des outils d’IA. \n Profil recherché : \n Expertise métier : Solides compétences en Billing & chargeback , allocation des coûts, contrôle de gestion IT et analyse financière. \n Data & Processus : Maîtrise du Data Quality Management, du Master Data Management (MDM) et des processus ITSM / ITIL. \n Outils informatiques : Maîtrise de ServiceNow , Power BI , Excel avancé , Anaplan (ou équivalent ERP/EPM) et Microsoft 365. \n Savoir-être : Capacités éprouvées de coordination internationale de multiples parties prenantes e",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-22",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Piloter le catalogue de services IT, les clés de répartition budgétaire et les règles de tarification ( chargeback ).",
-    "Superviser la cohérence entre le catalogue de services, les référentiels de données et la facturation effective.",
-    "Analyser les écarts, évaluer les risques financiers et consolider les hypothèses d’exercices budgétaires.",
-    "Élaborer le reporting exécutif et animer les comités de suivi de gouvernance.",
-    "Porter les démarches d’amélioration continue, d’automatisation des workflows et d’intégration des outils d’IA."
-   ],
-   "competences": [
-    "Expertise métier : Solides compétences en Billing & chargeback , allocation des coûts, contrôle de gestion IT et analyse financière.",
-    "Data & Processus : Maîtrise du Data Quality Management, du Master Data Management (MDM) et des processus ITSM / ITIL.",
-    "Outils informatiques : Maîtrise de ServiceNow , Power BI , Excel avancé , Anaplan (ou équivalent ERP/EPM) et Microsoft 365.",
-    "Savoir-être : Capacités éprouvées de coordination internationale de multiples parties prenantes e"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 38,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande Pack Office, gestion de projet"
    ],
    "attention": [
     "Poste de responsable : expérience souvent attendue"
