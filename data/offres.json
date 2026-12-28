@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:04:03Z",
+ "mis_a_jour": "2026-12-28T00:01:06Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 110
+   "nombre": 109
   },
   {
    "nom": "Africarrières",
@@ -15497,6 +15497,69 @@
    ],
    "attention": [
     "Demande aussi des compétences en comptable"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "ca68b701de3a",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/chauffeur-commercial-7jsk",
+   "titre": "Chauffeur commercial",
+   "entreprise": "Symbiose internationale / SAIC",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-27",
+   "contrat": "CDD",
+   "description": "OFFRE D’EMPLOI : CHAUFFEUR COMMERCIAL (H/F) \n Une société de la place recrute un Chauffeur Commercial (H/F) pour renforcer son équipe et assurer les déplacements ainsi que le développement de ses activités commerciales. \n Missions principales \n Assurer le transport du personnel, des clients et des marchandises selon les besoins de l’entreprise. \n Effectuer les déplacements professionnels et les livraisons. \n Participer aux activités commerciales et à la prospection de nouveaux clients. \n Assurer le suivi des commandes et des relations avec les clients. \n Veiller au bon état, à la propreté et à l’entretien du véhicule. \n Respecter les règles de circulation et les consignes de sécurité. \n Profil recherché \n Niveau d’études minimum : BFEM. \n Permis de conduire valide. \n Bonne connaissance de Dakar et de ses environs. \n Expérience dans la conduite et/ou dans une fonction commerciale souhaitée. \n Bonne présentation, sérieux, ponctualité et sens des responsabilités. \n Bon relationnel, dynamisme et capacité à travailler en équipe. \n Disponibilité et flexibilité dans les déplacements. \n Candidature \n Les candidats intéressés sont invités à envoyer leur CV accompagné d’une copie de leur permis de conduire. \n Objet du mail : Candidature – Chauffeur Commercial \n Seuls les candidats présélectionnés seront contactés. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans \n Niveau d'études : CAP / BEP / BFEM \n Compétences requises \n Conduite automobile \n Prospection commerciale \n Relation client \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-26",
+   "vu_le": "2026-12-27",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le transport du personnel, des clients et des marchandises selon les besoins de l’entreprise.",
+    "Effectuer les déplacements professionnels et les livraisons.",
+    "Participer aux activités commerciales et à la prospection de nouveaux clients.",
+    "Assurer le suivi des commandes et des relations avec les clients.",
+    "Veiller au bon état, à la propreté et à l’entretien du véhicule.",
+    "Respecter les règles de circulation et les consignes de sécurité."
+   ],
+   "competences": [
+    "Niveau d’études minimum : BFEM.",
+    "Permis de conduire valide.",
+    "Bonne connaissance de Dakar et de ses environs.",
+    "Expérience dans la conduite et/ou dans une fonction commerciale souhaitée.",
+    "Bonne présentation, sérieux, ponctualité et sens des responsabilités.",
+    "Bon relationnel, dynamisme et capacité à travailler en équipe."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 63,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection, relation client",
+    "Ouvert aux débutants",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Demande aussi des compétences en chauffeur"
    ],
    "exclu": null
   },
@@ -31908,7 +31971,7 @@
    "url": "https://senjob.com/sn/jobseekers/psychologue_e_165450.html",
    "titre": "Psychologue",
    "entreprise": "medecin",
-   "lieu": "Dakar Et Ros..., Sénégal",
+   "lieu": "Dakar Et R..., Sénégal",
    "date": "2026-12-18",
    "contrat": "Consultance, Prestation",
    "description": "Lieu de travail : Dakar, Sénégal \nType de contrat : Contrat de prestation\nNiveau : Selon la grille salariale de MSF\nDate de début prévue : En fonction des besoins qui pourraient se présenter.\nResponsable Direct : Médecin Référent du Projet \nResponsabilités\n• Effectuer l’évaluation des besoins en santé mentale, établir un diagnostic et un plan de prise en charge, informer la famille des conséquences possibles de la maladie et adresser les patients à d’autres professionnels quand c’est nécessaire.\n• Mettre en œuvre le protocole de prise en charge des victimes de violences sexuelles (VVS), identifier les victimes de VVS et les adresser à l’équipe médicale en vue de leur dispenser le traitement nécessaire. \n• Dispenser un soutien psychologique et des séances de psychothérapie (individuelle, familiale, en groupe), conformément aux protocoles MSF, sans jugement ni discrimination, et de manière à améliorer l’état de santé mentale des patients.\n• Aider et former les membres du personnel et si nécessaire d’autres acteurs afin d’élargir le champ des activités en santé mentale. Travailler en étroite collaboration avec les traducteurs afin de déterminer le vocabulaire et l’attitude à adopter pendant les sessions.\n• Collecter des statistiques et contrôler les données relatives aux activités en santé mentale \n• Informer son supérieur et l’équipe médicale de toute question ou problème susceptibles de survenir en lien avec le traitement, de manière à offrir la meilleure solution d’un point de vue médical.\n• Garantir la confidentialité de toute information relative au patient.\nResponsabilités Spécifiques à MSF WACA Mission Sénégal / Contexte Migration\n• Proposer des conseils en matière de santé mentale : prévention et information sur l’identification des signes d’anxiété, du syndrome de",
