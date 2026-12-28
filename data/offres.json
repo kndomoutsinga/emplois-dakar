@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-28T14:54:30Z",
+ "mis_a_jour": "2026-12-28T19:07:29Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 191
+   "nombre": 190
   },
   {
    "nom": "GoAfrica",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 108
+   "nombre": 107
   },
   {
    "nom": "Africarrières",
@@ -3191,8 +3191,8 @@
     "marketing"
    ],
    "date_limite": null,
-   "lien_postuler": "https://masteroilsenegal.com/recrutement/une-chargee-marketing-et-communication-poste-base-a-touba",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://masteroilsenegal.com/recrutement/une-chargee-marketing-et-communication-poste-base-a-touba",
    "domaines": [
     "marketing"
    ],
@@ -5130,6 +5130,58 @@
    "exclu": null
   },
   {
+   "id": "afc1748df3b4",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/assistant-e--chef-de-projet-systèmes-alimentaires-et-inclusion-économique_e_165585.html",
+   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et Inclusion économique",
+   "entreprise": "acfrecrute",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-28",
+   "contrat": "",
+   "description": "Objectif général du poste\nSous la responsabilité du/de la Chef(fe) de projet Systèmes alimentaires et Inclusion économique, l'Assistant(e) chef de projet appuie la mise en œuvre, sur le terrain, des projets du secteur, en particulier du projet AECID « Bamtaare Matam ». \nIl/elle assure l'accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation et des micro-entreprises appuyées par ACF et ses partenaires. \nIl/elle organise la logistique des activités, collecte des données de suivi fiables et tient à jour les pièces justificatives. \nIl/elle veille à la participation effective des femmes et des jeunes et au respect des procédures d'ACF et des exigences des bailleurs. Selon les besoins de la mission, il/elle peut apporter un appui ponctuel à d'autres projets et activités en lien avec ses compétences.\nPrincipales responsabilités\nAppuyer le/la chef(fe) de projet dans la planification, la mise en œuvre quotidienne et le suivi des activités sur le terrain des projets du secteur Systèmes alimentaires et Inclusion économique, en particulier des résultats R1 et R2 du projet « Bamtaare Matam » \nAssurer l'accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation laitière et des micro-entreprises appuyées \nGarantir la qualité et la fiabilité des données de suivi et des pièces justificatives (listes de présence, procès-verbaux, fiches de suivi) \nFaciliter le lien quotidien entre ACF, Sahel 3000, les communautés et les acteurs locaux ; -Contribuer à la rédaction des rapports d’activités du projet \nApporter, à la demande de sa hiérarchie, un appui aux autres projets et activités de la mission en lien avec son domaine de compétence.\nCorrespondez-vous au profil que nous recherchons ?\nNiveau d’études/diplôm",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-28",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appuyer le/la chef(fe) de projet dans la planification, la mise en œuvre quotidienne et le suivi des activités sur le terrain des projets du secteur Systèmes alimentaires et Inc…",
+    "Assurer l'accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation laitière et des micro-entreprises appuyées",
+    "Garantir la qualité et la fiabilité des données de suivi et des pièces justificatives (listes de présence, procès-verbaux, fiches de suivi)",
+    "Faciliter le lien quotidien entre ACF, Sahel 3000, les communautés et les acteurs locaux ; -Contribuer à la rédaction des rapports d’activités du projet",
+    "Apporter, à la demande de sa hiérarchie, un appui aux autres projets et activités de la mission en lien avec son domaine de compétence.",
+    "Correspondez-vous au profil que nous recherchons ?"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 76,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande création de contenus, gestion de projet",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "3b8633bf62db",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-23821-country-sales-lead",
@@ -6994,6 +7046,58 @@
    "exclu": null
   },
   {
+   "id": "3ff57c311de0",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/chef-fe--de-projet-systèmes-alimentaires-et-inclusion-économique_e_165584.html",
+   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion économique",
+   "entreprise": "acfrecrute",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-28",
+   "contrat": "",
+   "description": "Objectif général du poste\nDans le cadre de l’élargissement de ses interventions en systèmes alimentaires et inclusion économique dans la région de Matam, Action contre la Faim recrute un(e) \nChef(fe) de projet Systèmes alimentaires et Inclusion économique\n – Systèmes agroalimentaires, entrepreneuriat et diaspora pour assurer la coordination et le suivi des activités du projet financé par l'AECID « Bamtaare Matam ». Avec l’appui de l’Assistant(e) Chef de projet sur le terrain, il/elle veillera à la qualité des interventions, à l’atteinte des résultats et au respect des engagements envers les communautés et les bailleurs.\nPrincipales responsabilités\nAssurer la planification, la coordination, la mise en œuvre, le suivi et la clôture du projet « Bamtaare Matam », dans le respect des délais, du budget, des procédures ACF et des exigences du bailleur.\nGarantir l'atteinte des résultats du projet en matière de production agroalimentaire durable, d'inclusion économique, de migration-développement et de gouvernance territoriale.\nCoordonner les partenariats avec Sahel 3000 et l'IFAN-UCAD et assurer la représentation d'ACF auprès des autorités, des services techniques, des BAOS, du BRSA et de l'AECID.\nVeiller à l'intégration des approches transversales : genre, droits humains, environnement, justice climatique et redevabilité envers les communautés.\nContribuer aux autres projets et priorités de la Mission, selon les besoins et les orientations de la hiérarchie.\nCorrespondez-vous au profil que nous recherchons ?\n1. Niveau d'études / Diplôme\nBac+5 minimum en agronomie, développement rural, économie du développement, socio-économie, gestion de projets ou diplôme équivalent.\n2. Connaissances spécifiques / Compétences techniques\nMaîtrise de la gestion du cycle de projet, de la gestion a",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-28",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la planification, la coordination, la mise en œuvre, le suivi et la clôture du projet « Bamtaare Matam », dans le respect des délais, du budget, des procédures ACF et de…",
+    "Garantir l'atteinte des résultats du projet en matière de production agroalimentaire durable, d'inclusion économique, de migration-développement et de gouvernance territoriale.",
+    "Coordonner les partenariats avec Sahel 3000 et l'IFAN-UCAD et assurer la représentation d'ACF auprès des autorités, des services techniques, des BAOS, du BRSA et de l'AECID.",
+    "Veiller à l'intégration des approches transversales : genre, droits humains, environnement, justice climatique et redevabilité envers les communautés.",
+    "Contribuer aux autres projets et priorités de la Mission, selon les besoins et les orientations de la hiérarchie.",
+    "Correspondez-vous au profil que nous recherchons ?"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion de projet",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "f5b1c493b10f",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-20003-coordinateurtrice-regionale-gates-thies",
@@ -8554,8 +8658,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.intelcia.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://careers.intelcia.com/fr-sn/job?data=46066",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://careers.intelcia.com/fr-sn/job?data=46066",
    "domaines": [
     "commercial"
    ],
@@ -10746,60 +10850,6 @@
    "exclu": null
   },
   {
-   "id": "afc1748df3b4",
-   "source": "Senjob",
-   "url": "https://senjob.com/sn/jobseekers/assistant-e--chef-de-projet-systèmes-alimentaires-et-inclusion-économique_e_165585.html",
-   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et I...",
-   "entreprise": "",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-28",
-   "contrat": "",
-   "description": "Objectif général du poste\nSous la responsabilité du/de la Chef(fe) de projet Systèmes alimentaires et Inclusion économique, l'Assistant(e) chef de projet appuie la mise en œuvre, sur le terrain, des projets du secteur, en particulier du projet AECID « Bamtaare Matam ». \nIl/elle assure l'accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation et des micro-entreprises appuyées par ACF et ses partenaires. \nIl/elle organise la logistique des activités, collecte des données de suivi fiables et tient à jour les pièces justificatives. \nIl/elle veille à la participation effective des femmes et des jeunes et au respect des procédures d'ACF et des exigences des bailleurs. Selon les besoins de la mission, il/elle peut apporter un appui ponctuel à d'autres projets et activités en lien avec ses compétences.\nPrincipales responsabilités\nAppuyer le/la chef(fe) de projet dans la planification, la mise en œuvre quotidienne et le suivi des activités sur le terrain des projets du secteur Systèmes alimentaires et Inclusion économique, en particulier des résultats R1 et R2 du projet « Bamtaare Matam » \nAssurer l'accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation laitière et des micro-entreprises appuyées \nGarantir la qualité et la fiabilité des données de suivi et des pièces justificatives (listes de présence, procès-verbaux, fiches de suivi) \nFaciliter le lien quotidien entre ACF, Sahel 3000, les communautés et les acteurs locaux ; -Contribuer à la rédaction des rapports d’activités du projet \nApporter, à la demande de sa hiérarchie, un appui aux autres projets et activités de la mission en lien avec son domaine de compétence.\nCorrespondez-vous au profil que nous recherchons ?\nNiveau d’études/diplôm",
-   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-15",
-   "vu_le": "2026-12-28",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Appuyer le/la chef(fe) de projet dans la planification, la mise en œuvre quotidienne et le suivi des activités sur le terrain des projets du secteur Systèmes alimentaires et Inc…",
-    "Assurer l'accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation laitière et des micro-entreprises appuyées",
-    "Garantir la qualité et la fiabilité des données de suivi et des pièces justificatives (listes de présence, procès-verbaux, fiches de suivi)",
-    "Faciliter le lien quotidien entre ACF, Sahel 3000, les communautés et les acteurs locaux ; -Contribuer à la rédaction des rapports d’activités du projet",
-    "Apporter, à la demande de sa hiérarchie, un appui aux autres projets et activités de la mission en lien avec son domaine de compétence.",
-    "Correspondez-vous au profil que nous recherchons ?"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 70,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande création de contenus, gestion de projet",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Recruteur non précisé"
-   ],
-   "exclu": null
-  },
-  {
    "id": "1bb857ec14ca",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-23872-assistante-chimiste",
@@ -12402,8 +12452,8 @@
     "admin"
    ],
    "date_limite": "2027-01-08",
-   "lien_postuler": "https://wd3.myworkdaysite.com/en-GB/recruiting/wfp/job_openings/job/Kaolack-Senegal-The-Republic-Of/Programme-Assistant_JR129622",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://wd3.myworkdaysite.com/en-GB/recruiting/wfp/job_openings/job/Kaolack-Senegal-The-Republic-Of/Programme-Assistant_JR129622",
    "domaines": [
     "admin"
    ],
@@ -13644,60 +13694,6 @@
    "exclu": null
   },
   {
-   "id": "3ff57c311de0",
-   "source": "Senjob",
-   "url": "https://senjob.com/sn/jobseekers/chef-fe--de-projet-systèmes-alimentaires-et-inclusion-économique_e_165584.html",
-   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion ...",
-   "entreprise": "",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-28",
-   "contrat": "",
-   "description": "Objectif général du poste\nDans le cadre de l’élargissement de ses interventions en systèmes alimentaires et inclusion économique dans la région de Matam, Action contre la Faim recrute un(e) \nChef(fe) de projet Systèmes alimentaires et Inclusion économique\n – Systèmes agroalimentaires, entrepreneuriat et diaspora pour assurer la coordination et le suivi des activités du projet financé par l'AECID « Bamtaare Matam ». Avec l’appui de l’Assistant(e) Chef de projet sur le terrain, il/elle veillera à la qualité des interventions, à l’atteinte des résultats et au respect des engagements envers les communautés et les bailleurs.\nPrincipales responsabilités\nAssurer la planification, la coordination, la mise en œuvre, le suivi et la clôture du projet « Bamtaare Matam », dans le respect des délais, du budget, des procédures ACF et des exigences du bailleur.\nGarantir l'atteinte des résultats du projet en matière de production agroalimentaire durable, d'inclusion économique, de migration-développement et de gouvernance territoriale.\nCoordonner les partenariats avec Sahel 3000 et l'IFAN-UCAD et assurer la représentation d'ACF auprès des autorités, des services techniques, des BAOS, du BRSA et de l'AECID.\nVeiller à l'intégration des approches transversales : genre, droits humains, environnement, justice climatique et redevabilité envers les communautés.\nContribuer aux autres projets et priorités de la Mission, selon les besoins et les orientations de la hiérarchie.\nCorrespondez-vous au profil que nous recherchons ?\n1. Niveau d'études / Diplôme\nBac+5 minimum en agronomie, développement rural, économie du développement, socio-économie, gestion de projets ou diplôme équivalent.\n2. Connaissances spécifiques / Compétences techniques\nMaîtrise de la gestion du cycle de projet, de la gestion a",
-   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-15",
-   "vu_le": "2026-12-28",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Assurer la planification, la coordination, la mise en œuvre, le suivi et la clôture du projet « Bamtaare Matam », dans le respect des délais, du budget, des procédures ACF et de…",
-    "Garantir l'atteinte des résultats du projet en matière de production agroalimentaire durable, d'inclusion économique, de migration-développement et de gouvernance territoriale.",
-    "Coordonner les partenariats avec Sahel 3000 et l'IFAN-UCAD et assurer la représentation d'ACF auprès des autorités, des services techniques, des BAOS, du BRSA et de l'AECID.",
-    "Veiller à l'intégration des approches transversales : genre, droits humains, environnement, justice climatique et redevabilité envers les communautés.",
-    "Contribuer aux autres projets et priorités de la Mission, selon les besoins et les orientations de la hiérarchie.",
-    "Correspondez-vous au profil que nous recherchons ?"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 67,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande gestion de projet",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Recruteur non précisé"
-   ],
-   "exclu": null
-  },
-  {
    "id": "9111fe557e9f",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-commercial/",
@@ -14751,8 +14747,8 @@
     "autres"
    ],
    "date_limite": "2027-01-07",
-   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24786",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24786",
    "domaines": [
     "admin"
    ],
@@ -17047,6 +17043,64 @@
    "exclu": null
   },
   {
+   "id": "2796cb5e0ecd",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/receptionniste-spa-hf-6324",
+   "titre": "Réceptionniste SPA (H/F)",
+   "entreprise": "Oshun spa",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-23",
+   "contrat": "CDI",
+   "description": "Lieu : Dakar, Sénégal \n Contrat : CDI \n Disponibilité : Immédiate ou à convenir \n L’excellence de l’accueil au cœur du bien-être. \n Dans le cadre du développement de notre établissement, nous recherchons une Réceptionniste, élégante, professionnelle et passionnée par l’univers du luxe, de la beauté et du bien-être. \n Véritable ambassadrice de notre établissement, vous serez le premier visage et le premier contact de notre clientèle. Votre mission sera d’offrir une expérience d’accueil exceptionnelle, personnalisée et raffinée, répondant aux exigences de notre clientèle. \n Vos missions \n Accueillir chaque client avec élégance, courtoisie et discrétion. \n Offrir un accueil personnalisé et anticiper les attentes d’une clientèle exigeante. \n Présenter avec expertise la carte des soins, les rituels de bien-être et les prestations du Spa. \n Gérer les réservations, les rendez-vous et l’optimisation des plannings. \n Assurer la coordination entre les clients, les esthéticiennes et le Spa Manager. \n Conseiller et orienter les clients selon leurs besoins et leurs envies. \n Assurer les encaissements, la facturation et le suivi des transactions. \n Participer activement à la commercialisation des soins, forfaits et produits de beauté. \n Développer la fidélisation et contribuer à l’excellence de l’expérience client. \n Veiller à la présentation irréprochable de la réception et des espaces d’accueil. \n Garantir la confidentialité des informations relatives à la clientèle. \n Le profil que nous recherchons \n Formation en hôtellerie, tourisme, accueil ou relation client. \n Expérience de 2 à 3 ans minimum dans un établissement haut de gamme : hôtel, spa de luxe ou palace. \n Excellente maîtrise du français et très bon niveau d’anglais. \n Excellente présentation et parfaite expression orale. ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-22",
+   "vu_le": "2026-12-28",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Accueillir chaque client avec élégance, courtoisie et discrétion.",
+    "Offrir un accueil personnalisé et anticiper les attentes d’une clientèle exigeante.",
+    "Présenter avec expertise la carte des soins, les rituels de bien-être et les prestations du Spa.",
+    "Gérer les réservations, les rendez-vous et l’optimisation des plannings.",
+    "Assurer la coordination entre les clients, les esthéticiennes et le Spa Manager.",
+    "Conseiller et orienter les clients selon leurs besoins et leurs envies."
+   ],
+   "competences": [
+    "Formation en hôtellerie, tourisme, accueil ou relation client.",
+    "Expérience de 2 à 3 ans minimum dans un établissement haut de gamme : hôtel, spa de luxe ou palace.",
+    "Excellente maîtrise du français et très bon niveau d’anglais.",
+    "Excellente présentation et parfaite expression orale."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 62,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande Pack Office, relation client, gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "26b66e1ef307",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-senegal-cdd-superviseure-call-center/",
@@ -17305,66 +17359,6 @@
    "attention": [
     "Recruteur non précisé"
    ],
-   "exclu": null
-  },
-  {
-   "id": "2d36997ca96a",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/oshun-spa-sacre-coeur-3-dakar-cdd-prestation-de-services-receptionniste-spa-h-f/",
-   "titre": "Réceptionniste SPA (H/F)",
-   "entreprise": "Oshun spa",
-   "lieu": "Sacré Coeur 3, Dakar, Sénégal",
-   "date": "2026-12-23",
-   "contrat": "CDD",
-   "description": "Lieu : Dakar, Sénégal \nContrat : CDI \nDisponibilité : Immédiate ou à convenir \n L’excellence de l’accueil au cœur du bien-être. \n Dans le cadre du développement de notre établissement, nous recherchons une Réceptionniste , élégante, professionnelle et passionnée par l’univers du luxe, de la beauté et du bien-être. \n Véritable ambassadrice de notre établissement, vous serez le premier visage et le premier contact de notre clientèle. Votre mission sera d’offrir une expérience d’accueil exceptionnelle, personnalisée et raffinée, répondant aux exigences de notre clientèle. \n Vos missions \n Accueillir chaque client avec élégance, courtoisie et discrétion. \n Offrir un accueil personnalisé et anticiper les attentes d’une clientèle exigeante. \n Présenter avec expertise la carte des soins, les rituels de bien-être et les prestations du Spa. \n Gérer les réservations, les rendez-vous et l’optimisation des plannings. \n Assurer la coordination entre les clients, les esthéticiennes et le Spa Manager. \n Conseiller et orienter les clients selon leurs besoins et leurs envies. \n Assurer les encaissements, la facturation et le suivi des transactions. \n Participer activement à la commercialisation des soins, forfaits et produits de beauté. \n Développer la fidélisation et contribuer à l’excellence de l’expérience client. \n Veiller à la présentation irréprochable de la réception et des espaces d’accueil. \n Garantir la confidentialité des informations relatives à la clientèle. \n Le profil que nous recherchons \n Formation en hôtellerie, tourisme, accueil ou relation client. \n Expérience de 2 à 3 ans minimum dans un établissement haut de gamme : hôtel , spa de luxe ou palace. \n Excellente maîtrise du français et très bon niveau d’anglais. \n Excellente présentation et parfaite expression orale. ",
-   "postuler": "",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-23",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Accueillir chaque client avec élégance, courtoisie et discrétion.",
-    "Offrir un accueil personnalisé et anticiper les attentes d’une clientèle exigeante.",
-    "Présenter avec expertise la carte des soins, les rituels de bien-être et les prestations du Spa.",
-    "Gérer les réservations, les rendez-vous et l’optimisation des plannings.",
-    "Assurer la coordination entre les clients, les esthéticiennes et le Spa Manager.",
-    "Conseiller et orienter les clients selon leurs besoins et leurs envies."
-   ],
-   "competences": [
-    "Formation en hôtellerie, tourisme, accueil ou relation client.",
-    "Expérience de 2 à 3 ans minimum dans un établissement haut de gamme : hôtel , spa de luxe ou palace.",
-    "Excellente maîtrise du français et très bon niveau d’anglais.",
-    "Excellente présentation et parfaite expression orale."
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 61,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Demande Pack Office, relation client, gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
    "exclu": null
   },
   {
@@ -22189,8 +22183,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://employ.acf-e.org/index.php/positions/view/12755/Cheffe-Comptable/",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://employ.acf-e.org/index.php/positions/view/12755/Cheffe-Comptable/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -23615,6 +23609,62 @@
    "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
+   "id": "f6b928a8ed75",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/caissierere-hrxk",
+   "titre": "Caissier(ère)",
+   "entreprise": "Master Oil",
+   "lieu": "Touba, Sénégal",
+   "date": "2026-12-28",
+   "contrat": "CDI",
+   "description": "Missions \n Gérer la caisse de la station et de la boutique, assurer les clôtures journalières. \n Profil recherché \n Rigueur et honnêteté \n Aisance avec le rendu de monnaie \n Notions d’informatique \n Voir aussi : Exemple de CV Caissier(ère) gratuit à télécharger. \n Type de contrat : CDI \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans \n Compétences requises \n Gestion de caisse \n Informatique \n Rendu de monnaie \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-27",
+   "vu_le": "2026-12-28",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gérer la caisse de la station et de la boutique, assurer les clôtures journalières."
+   ],
+   "competences": [
+    "Rigueur et honnêteté",
+    "Aisance avec le rendu de monnaie",
+    "Notions d’informatique",
+    "Voir aussi : Exemple de CV Caissier(ère) gratuit à télécharger.",
+    "Gestion de caisse",
+    "Informatique"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Ouvert aux débutants",
+    "CDI"
+   ],
+   "attention": [
+    "Hors de Dakar (Touba, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "efcd49a4ad75",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/analyste-gouvernance-de-la-facturation-it-6924",
@@ -24333,8 +24383,8 @@
     "autres"
    ],
    "date_limite": "2027-01-04",
-   "lien_postuler": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38809",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38809",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -24422,8 +24472,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter masteroilsenegal.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://masteroilsenegal.com/recrutement/pompiste",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://masteroilsenegal.com/recrutement/pompiste",
    "domaines": [
     "petits"
    ],
@@ -27571,8 +27621,8 @@
     "autres"
    ],
    "date_limite": "2027-01-17",
-   "lien_postuler": "https://careers.unops.org/careersmarketplace/JobDetail/Monitoring-Evaluation-Accountability-and-Learning-Officer-Santiago-Network/5649",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://careers.unops.org/careersmarketplace/JobDetail/Monitoring-Evaluation-Accountability-and-Learning-Officer-Santiago-Network/5649",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -39393,8 +39443,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.icrc.org .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://careers.icrc.org/job/Dakar-%28DAK%29-Regional-Staff-Health-Manager-%28800232%29-34662/1469354533/",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://careers.icrc.org/job/Dakar-%28DAK%29-Regional-Staff-Health-Manager-%28800232%29-34662/1469354533/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -40687,8 +40737,8 @@
     "autres"
    ],
    "date_limite": "2027-01-07",
-   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24785",
    "vu_le": "2026-12-28",
+   "lien_postuler": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24785",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
