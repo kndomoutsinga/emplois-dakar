@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-29T14:02:01Z",
+ "mis_a_jour": "2026-12-29T21:19:31Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 190
+   "nombre": 189
   },
   {
    "nom": "GoAfrica",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 105
+   "nombre": 106
   },
   {
    "nom": "Africarrières",
@@ -796,6 +796,69 @@
     "Intitulé dans tes recherches (assistante administrative et commerciale)",
     "Demande Pack Office, création de contenus, gestion administrative",
     "Ouvert aux débutants",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "acb434dea091",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/assistant-marketing/",
+   "titre": "Assistant marketing",
+   "entreprise": "CFAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "Avec un marché du médicament qui représente plus de 20 milliards de dollars, l’accès à des produits abordables et de qualité reste un défi majeur pour l’Afrique. \nCFAO Healthcare renforce l’offre de santé sur le Continent en produisant et distribuant des produits et services pharmaceutiques et médicaux. \n Nous sommes à la recherche d’un(e) Achats Ventes Marketing – Assistant marketing H/F basé(e) : Sénégal \n Description du poste \n concevoir et déployer la stratégie de communication de l’entreprise \n produire et diffuser des contenus engageants \n animer les canaux digitaux \n coordonner les événements institutionnels \n assurer le suivi des performances des actions menées \n veiller à la cohérence de l’image de marque sur l’ensemble des supports de communication \n Profil recherché \n Formation supérieure, marketing ou relation publique \n Au moins 2 ans d’expérience souhaités en communication ou en marketing \n Bonne maîtrise du marketing digital ; des notions en infographie sont un plus \n Créativité, sens du détail et esprit d’équipe",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter cfaocareers.talent-soft.com .",
+   "cat_site": [
+    "marketing",
+    "admin"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-achats-ventes-marketing-assistant-marketing-h-f_4473.aspx",
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "concevoir et déployer la stratégie de communication de l’entreprise",
+    "produire et diffuser des contenus engageants",
+    "animer les canaux digitaux",
+    "coordonner les événements institutionnels",
+    "assurer le suivi des performances des actions menées",
+    "veiller à la cohérence de l’image de marque sur l’ensemble des supports de communication"
+   ],
+   "competences": [
+    "Formation supérieure, marketing ou relation publique",
+    "Au moins 2 ans d’expérience souhaités en communication ou en marketing",
+    "Bonne maîtrise du marketing digital ; des notions en infographie sont un plus",
+    "Créativité, sens du détail et esprit d’équipe"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 88,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant marketing)",
+    "Demande création de contenus, stratégie digitale",
+    "2 ans d'expérience demandés",
     "CDD",
     "À Dakar ou à côté"
    ],
@@ -4114,6 +4177,109 @@
    "exclu": null
   },
   {
+   "id": "cc162f9fcb7e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/representant%c2%b7e-commercial%c2%b7e-independant%c2%b7e/",
+   "titre": "Représentant·e commercial·e indépendant·e",
+   "entreprise": "AgroBridge Africa",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "Description de l’entreprise \n AgroBridge Africa favorise le développement agricole durable en créant des ponts entre l’innovation agricole en Turquie et les besoins des exploitations en Afrique. L’entreprise propose des solutions en fertilisation, un accompagnement en analyses de sol et du conseil agricole pour optimiser les rendements et la qualité des cultures. \n AgroBridge Africa développe également des partenariats d’import-export afin de faciliter l’accès à des intrants fiables et adaptés aux contextes locaux. Rejoindre AgroBridge Africa, c’est contribuer à une agriculture plus performante et durable en Afrique de l’Ouest. \n Description du poste \n En tant que Représentant·e commercial·e indépendant·e – Sénégal, vous assurez la prospection et le développement d’un portefeuille de clients agricoles (coopératives, distributeurs, producteurs). Vous présentez les solutions de fertilisants, coordonnez les services d’analyse de sol et relayez les offres de conseil agricole auprès des clients. Vous négociez les contrats, assurez le suivi des commandes et veillez à la satisfaction des partenaires locaux. Vous travaillez en étroite collaboration avec les équipes AgroBridge Africa pour remonter les besoins du marché sénégalais et participer à la mise en place de partenariats d’import-export. Il s’agit d’un poste indépendant sous contrat, exercé en présentiel à Dakar, avec déplacements fréquents sur le terrain. \n Qualifications \n Solide connaissance du secteur agricole au Sénégal : cultures locales, pratiques de fertilisation, enjeux de durabilité. \n Compétences commerciales : prospection, négociation, développement de portefeuille, gestion de la relation client. \n Capacité à comprendre et à expliquer des services techniques (analyses de sol, conseil agronomique, solutions de ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "En tant que Représentant·e commercial·e indépendant·e – Sénégal, vous assurez la prospection et le développement d’un portefeuille de clients agricoles (coopératives, distribute…"
+   ],
+   "competences": [
+    "Solide connaissance du secteur agricole au Sénégal : cultures locales, pratiques de fertilisation, enjeux de durabilité.",
+    "Compétences commerciales : prospection, négociation, développement de portefeuille, gestion de la relation client.",
+    "Capacité à comprendre et à expliquer des services techniques (analyses de sol, conseil agronomique, solutions de"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 78,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection, relation client",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "fddb1ddf4381",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/consultante-project-associate/",
+   "titre": "Consultant(e) – Assistant(e) de projet",
+   "entreprise": "ActionAid",
+   "lieu": "Kédougou, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "APPEL À CANDIDATURES | ACTIONAID SÉNÉGAL \n Nous recrutons un(e) Consultant(e) Project Associate – Justice climatique et minière, basé(e) à Kédougou ! \n Dans le cadre de son projet de justice climatique, ActionAid Sénégal recherche un(e) consultant(e) pour accompagner les communautés affectées par l’exploitation aurifère, notamment les femmes, les jeunes, les agricultrices et les groupes marginalisés. \n Votre mission : contribuer au renforcement de la résilience climatique des communautés, à la restauration des terres et à la promotion de leur participation aux décisions qui concernent leur environnement et leurs moyens de subsistance. \n Lieu : Kédougou \n Durée : 1 an renouvelable \n Date limite de candidature : 06 janvier 2027 à 17h00 (heure de Dakar). \n Pour postuler : Envoyez votre CV actualisé, une lettre de motivation et les copies de vos diplômes à : recruitment.senegal@actionaid.org \n Objet du mail : Candidature – Consultant Project Associate – Kédougou. \n Les candidatures féminines sont vivement encouragées. Les personnes résidant dans la région de Kédougou sont particulièrement invitées à postuler. \n Consultez les termes de référence (TDR) pour découvrir les détails de la mission et les critères de sélection sur notre site web: \n https://senegal.actionaid.org/jobs/2027/appel-candidatures-consultante-project-associate-justice-climatique-et-miniere-kedougou \n Aucun frais n’est demandé aux candidat(e)s à aucune étape du recrutement.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter senegal.actionaid.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-06",
+   "vu_le": "2026-12-24",
+   "lien_postuler": "https://senegal.actionaid.org/jobs/2027/appel-candidatures-consultante-project-associate-justice-climatique-et-miniere-kedougou",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "recruitment.senegal@actionaid.org"
+   ],
+   "telephones": [],
+   "score": 78,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant(e) de projet)",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Kédougou, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "2db4bb142f8a",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-23870-assistante-de-gestion",
@@ -5603,6 +5769,70 @@
     "À Dakar ou à côté"
    ],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "61555ae6637f",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/agent-administratif-de-chantier-officer/",
+   "titre": "Agent administratif de chantier (Officer)",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "Agent administratif de chantier (H/F) \n Assure le soutien administratif et opérationnel des activités du chantier, en veillant à la bonne coordination, à la tenue des dossiers, à la communication et au respect des procédures de l’entreprise et du projet. \n Missions \n Préparer, organiser et tenir à jour les documents et dossiers administratifs du chantier. \n Participer à la gestion des opérations administratives quotidiennes et aux activités de reporting. \n Assurer la coordination et la circulation des informations entre le personnel du chantier, la direction et les autres départements. \n Tenir à jour les feuilles de présence, les listes du personnel et les différents registres administratifs. \n Contribuer à la préparation des rapports, des comptes rendus de réunion et de la correspondance interne. \n Assurer le suivi des demandes administratives et veiller à leur traitement dans les délais. \n Garantir le classement approprié et la confidentialité des documents du chantier. \n Profil recherché \n Minimum 3 ans d’expérience dans le domaine administratif, idéalement dans un environnement EPC (ingénierie, approvisionnement et construction), BTP ou industriel. \n Bonnes capacités d’organisation, de communication et de coordination. \n Bonne maîtrise de la suite Microsoft Office (Word, Excel , Outlook). \n Capacité à gérer plusieurs tâches administratives simultanément et à respecter les délais. \n Bonne maîtrise de l’anglais, à l’écrit comme à l’oral. \n Type de contrat : Mission d’intérim.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter topwork-international.com .",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/44-officer-hf",
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Préparer, organiser et tenir à jour les documents et dossiers administratifs du chantier.",
+    "Participer à la gestion des opérations administratives quotidiennes et aux activités de reporting.",
+    "Assurer la coordination et la circulation des informations entre le personnel du chantier, la direction et les autres départements.",
+    "Tenir à jour les feuilles de présence, les listes du personnel et les différents registres administratifs.",
+    "Contribuer à la préparation des rapports, des comptes rendus de réunion et de la correspondance interne.",
+    "Assurer le suivi des demandes administratives et veiller à leur traitement dans les délais."
+   ],
+   "competences": [
+    "Minimum 3 ans d’expérience dans le domaine administratif, idéalement dans un environnement EPC (ingénierie, approvisionnement et construction), BTP ou industriel.",
+    "Bonnes capacités d’organisation, de communication et de coordination.",
+    "Bonne maîtrise de la suite Microsoft Office (Word, Excel , Outlook).",
+    "Capacité à gérer plusieurs tâches administratives simultanément et à respecter les délais.",
+    "Bonne maîtrise de l’anglais, à l’écrit comme à l’oral."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 75,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, gestion administrative, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
    "exclu": null
   },
   {
@@ -7097,7 +7327,7 @@
    "id": "3ff57c311de0",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/chef-fe--de-projet-systèmes-alimentaires-et-inclusion-économique_e_165584.html",
-   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion ...",
+   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion économique",
    "entreprise": "acfrecrute",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-28",
@@ -10550,7 +10780,7 @@
    "titre": "Coordinateur(trice) Logistique – Casamance",
    "entreprise": "MAG International",
    "lieu": "Ziguinchor, Sénégal",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "contrat": "CDD",
    "description": "Département : Logistique Sous la supervision de : Responsable Logistique et Approvisionnement Supervise le / la / les : Chargé de Logistique, Chauffeurs, Agents de Sécurité Lieu : Ziguinchor (avec déplacements dans les zones d’intervention de MAG en Casamance) Type de contrat : Contrat à Durée Déterminée (CDD) de droit Sénégalais,06 mois avec possibilité de renouvellement Salaire : 846 818 Francs CFA (XOF) brut mensuel La vision de Mines Advisory Group (MAG) est un avenir sûr pour les femmes, les hommes et les enfants touchés par la violence, les conflits et l’insécurité. Les gens vivront dans des communautés où leurs droits sont respectés, dans la dignité et le choix, sans craindre les mines, les restes explosifs de guerre et l’impact des armes légères et de petit calibre et des munitions. \n La mission de MAG est de sauver des vies et de construire un avenir plus sûr. Pour cela, nous utiliserons nos compétences essentielles et notre savoir-faire distinctif pour retirer les mines et les restes explosifs de guerre des zones affectées, ainsi que pour réduire l’impact des armes légères et de petit calibre et des munitions sur les personnes et les communautés, pour et avec qui nous travaillons. \n Objectif du poste : \n Le/La Coordinateur(trice) Logistique est chargé(e) de piloter et de coordonner, au niveau de la base de Ziguinchor, l’ensemble des activités de logistique et d’approvisionnement afin de répondre aux besoins opérationnels et techniques de MAG en Casamance, dans le respect des politiques et procédures de MAG, des exigences des bailleurs et des meilleures pratiques des ONGI. \n Il/Elle assure le relais entre le Responsable Logistique et Approvisionnement Pays, qui définit les orientations et les procédures au niveau du programme, et les équipes logistiques de terr",
    "postuler": "",
@@ -23299,56 +23529,6 @@
    "exclu": null
   },
   {
-   "id": "0c46b75dfff0",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/magasinier-61",
-   "titre": "Magasinier",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-08",
-   "contrat": "CDI",
-   "description": "Fonction : FREIGHT FORWARDING/OPERATIONS FREIGHT FORWARDING \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.\nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ; \n Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ; \n Il inspecte la marchandise afin de s'assurer qu'elle est intègre et établit des réserves au besoin ; \n Le magasinier signe les bordereaux et les dossiers administratifs correspondants ; \n Il veille à ce que toute la marchandise soit bien stockée dans le respect des règles et procédures applicables, coordonne les réceptions ainsi que les enlèvements ; \n Le magasinier doit là encore s'assurer que la marchandise soit conforme avec la documentation présentée ; \n Il signe les b/l de réception et de livraison ; \n Il effectue toute tâche connexe à la demande de la hiérarchie. \n3. PROFIL:\n Bac + 2 ou validation des acquis en Transport Logistique ou équivalent ; \n Bonne maîtrise de Microsoft Office ; \n Bon usage des moyens de communication ; \n Organisé ; \n Leader naturel ; \n Capacité de prise d'initiative ; \n Orienté solution ; \n Capacité de piloter une équipe vers la réalisation d'un objectif commun ; \n Procédures Opérationnelles Standa",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-01-31",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "1. MISSIONS:",
-    "Le magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.",
-    "Il a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures e…",
-    "2. RESPONSABILITES:",
-    "Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ;",
-    "Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ;"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 50,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Demande Pack Office, gestion administrative",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (magasinier)"
-  },
-  {
    "id": "20f9ba87f9e9",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-international-staffing-company-techniciens-de-surface-secteur-oil-gas-keur-massar-dakar-session-2026/",
@@ -23618,6 +23798,71 @@
     "Demande aussi des compétences en comptable",
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "d604fd4d8a23",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/agent-dentretien/",
+   "titre": "Agent d’entretien",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "Assure la propreté, l’hygiène et le bon entretien des bureaux du chantier, des logements, des espaces communs et des autres locaux qui lui sont confiés, conformément aux normes de propreté et de sécurité de l’entreprise. \n Missions \n Assurer la propreté et l’hygiène des bureaux, des espaces d’hébergement, des cuisines, des toilettes et des installations communes. \n Effectuer régulièrement le nettoyage des sols, du mobilier, des fenêtres et des installations sanitaires. \n Veiller au bon rangement et à l’organisation des bureaux et des espaces communs. \n Surveiller les stocks de produits d’entretien et signaler tout besoin de réapprovisionnement au responsable. \n Collecter et évacuer les déchets conformément aux procédures d’entretien et de propreté du chantier. \n Signaler au personnel compétent tout problème de maintenance, toute détérioration ou toute situation présentant un risque pour la sécurité. \n Veiller au bon rangement et à l’entretien du matériel et des équipements de nettoyage. \n Respecter les consignes du chantier en matière de santé, de sécurité et d’hygiène. \n Profil recherché \n Minimum 3 ans d’expérience dans le domaine de l’entretien ou du nettoyage. \n Une expérience sur des sites industriels, des bases-vie de chantier, dans des hôtels ou des locaux administratifs serait un atout. \n Connaissance des techniques de nettoyage de base et des normes d’hygiène. \n Capacité à suivre des instructions et à travailler de manière autonome. \n Rigueur et attention particulière à la propreté, à l’organisation et à la sécurité. \n Voir aussi : Lettre de motivation Agent de nettoyage.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter topwork-international.com .",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://topwork-international.com/offres-emploi/senegal/47-house-keeper-hf",
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la propreté et l’hygiène des bureaux, des espaces d’hébergement, des cuisines, des toilettes et des installations communes.",
+    "Effectuer régulièrement le nettoyage des sols, du mobilier, des fenêtres et des installations sanitaires.",
+    "Veiller au bon rangement et à l’organisation des bureaux et des espaces communs.",
+    "Surveiller les stocks de produits d’entretien et signaler tout besoin de réapprovisionnement au responsable.",
+    "Collecter et évacuer les déchets conformément aux procédures d’entretien et de propreté du chantier.",
+    "Signaler au personnel compétent tout problème de maintenance, toute détérioration ou toute situation présentant un risque pour la sécurité."
+   ],
+   "competences": [
+    "Minimum 3 ans d’expérience dans le domaine de l’entretien ou du nettoyage.",
+    "Une expérience sur des sites industriels, des bases-vie de chantier, dans des hôtels ou des locaux administratifs serait un atout.",
+    "Connaissance des techniques de nettoyage de base et des normes d’hygiène.",
+    "Capacité à suivre des instructions et à travailler de manière autonome.",
+    "Rigueur et attention particulière à la propreté, à l’organisation et à la sécurité.",
+    "Voir aussi : Lettre de motivation Agent de nettoyage."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 49,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
    ],
    "exclu": null
   },
@@ -25964,6 +26209,58 @@
    "exclu": null
   },
   {
+   "id": "0c46b75dfff0",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/magasinier-61",
+   "titre": "Magasinier",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-01",
+   "contrat": "CDI",
+   "description": "Fonction : FREIGHT FORWARDING/OPERATIONS FREIGHT FORWARDING \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.\nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ; \n Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ; \n Il inspecte la marchandise afin de s'assurer qu'elle est intègre et établit des réserves au besoin ; \n Le magasinier signe les bordereaux et les dossiers administratifs correspondants ; \n Il veille à ce que toute la marchandise soit bien stockée dans le respect des règles et procédures applicables, coordonne les réceptions ainsi que les enlèvements ; \n Le magasinier doit là encore s'assurer que la marchandise soit conforme avec la documentation présentée ; \n Il signe les b/l de réception et de livraison ; \n Il effectue toute tâche connexe à la demande de la hiérarchie. \n3. PROFIL:\n Bac + 2 ou validation des acquis en Transport Logistique ou équivalent ; \n Bonne maîtrise de Microsoft Office ; \n Bon usage des moyens de communication ; \n Organisé ; \n Leader naturel ; \n Capacité de prise d'initiative ; \n Orienté solution ; \n Capacité de piloter une équipe vers la réalisation d'un objectif commun ; \n Procédures Opérationnelles Standa",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-31",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "1. MISSIONS:",
+    "Le magasinier s'occupe de la gestion des hangars et à ce titre organise la réception, le stockage et la livraison de la cargaison.",
+    "Il a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures e…",
+    "2. RESPONSABILITES:",
+    "Le magasinier s'occupe de la marchandise qui entre et sort du magasin et assure une gestion optimisée du magasin ;",
+    "Il reçoit des camions et vérifie que les biens qui entrent correspondent à la documentation de transport qui les accompagne ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, gestion administrative",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Publiée il y a 28 jours"
+   ],
+   "exclu": "Métier technique hors de ton profil (magasinier)"
+  },
+  {
    "id": "14e35380ac8d",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-administratif-financier-et-comptable/",
@@ -26131,6 +26428,50 @@
    "attention": [
     "Publiée il y a 30 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "703e9cd95450",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/consultant-junior-risk-operationnel/",
+   "titre": "Consultant Junior Risk Opérationnel",
+   "entreprise": "Deloitte",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDI",
+   "description": "Quel sera votre rôle dans la #TeamDeloitte ? \n En Afrique francophone, Deloitte est présent en Afrique du Nord, en Afrique de l’Ouest et en Afrique Centrale et dispose de 10 bureaux avec une capacité d’intervention sur 19 pays. Deloitte mobilise plus de 1 600 collaborateurs dans les activités de Consulting, d’Audit Assurance, de conseil Juridique et Fiscal, de Risk Advisory, de Financial Advisory et de Business Outsourcing. \n Au sein de Deloitte Sénégal, Vous interviendrez auprès des grands clients de Deloitte afin de comprendre leurs métiers, leurs risques et les accompagner dans la gestion de « bout en bout » de leurs projets. Vous participerez à accroître leur performance et à déployer des stratégies d’entreprises performantes.Au sein de Deloitte Sénégal, vous rejoindrez l’équipe Technology & Data Risks qui rassemble les expertises en audit informatique et qui aide nos clients à appréhender les risques liés à leurs systèmes d’information (applications, données, systèmes et réseaux). \n A ce titre : \n Vous participez à l’élaboration des matrices de risques et contrôles et de cartographie de risques (identification et évaluation) ; \n Vous formulez des recommandations de mitigation de risque ; \n Vous rédigez des manuels de procédures ; \n Vous élaborez des plans d’audit interne ; \n Vous réalisez des audits opérationnels en co-sourcing ou outsourcing. \n En rejoignant Deloitte, vous aurez l’opportunité de développer un set de compétences, partagées avec notre réseau international, et structurées autour des dimensions suivantes : leadership, métier et spécialité. Grâce aux missions variées auxquelles vous participerez et au programme de formations proposé, vous pourrez renforcer progressivement ces compétences, en acquérir de nouvelles et progresser ainsi au sein de notre fi",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.deloitte.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-9883&icid=top_results",
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": true,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Ouvert aux débutants",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -27888,6 +28229,63 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "27b42648b777",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/lateef-entreprise-dakar-senegal-stage-machiniste-specialise-en-machines-automatisees-ensacheuses-2/",
+   "titre": "Machiniste spécialisé en machines automatisées / Ensacheuses",
+   "entreprise": "Lateef Entreprise",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "Missions principales \n Assurer la conduite et le réglage des machines automatisées et des ensacheuses. \n Veiller au bon fonctionnement des équipements de production. \n Effectuer les contrôles de qualité des produits ensachés. \n Réaliser les opérations de maintenance de premier niveau. \n Identifier et signaler toute anomalie ou dysfonctionnement. \n Respecter les procédures de sécurité, d’hygiène et de qualité. \n Participer aux opérations d’amélioration continue de la production. \n Profil recherché \n Titulaire d’un diplôme technique en mécanique, électromécanique, maintenance industrielle ou équivalent. \n Expérience souhaitée dans la conduite de machines automatisées, lignes de conditionnement ou ensacheuses. \n Bonne connaissance des systèmes automatisés et des équipements industriels. \n Sens de l’organisation, rigueur et esprit d’équipe. \n Capacité à travailler sous pression et en horaires postés si nécessaire. \n Nous offrons \n Un environnement de travail dynamique et stimulant. \n Des opportunités de développement professionnel. \n Candidature \n Les candidats intéressés sont invités à envoyer leur CV à l`adresse e-mail recrutementlateef@gmail.com en précisant en objet : « Candidature au poste de Machiniste spécialisé ».",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la conduite et le réglage des machines automatisées et des ensacheuses.",
+    "Veiller au bon fonctionnement des équipements de production.",
+    "Effectuer les contrôles de qualité des produits ensachés.",
+    "Réaliser les opérations de maintenance de premier niveau.",
+    "Identifier et signaler toute anomalie ou dysfonctionnement.",
+    "Respecter les procédures de sécurité, d’hygiène et de qualité."
+   ],
+   "competences": [
+    "Titulaire d’un diplôme technique en mécanique, électromécanique, maintenance industrielle ou équivalent.",
+    "Expérience souhaitée dans la conduite de machines automatisées, lignes de conditionnement ou ensacheuses.",
+    "Bonne connaissance des systèmes automatisés et des équipements industriels.",
+    "Sens de l’organisation, rigueur et esprit d’équipe.",
+    "Capacité à travailler sous pression et en horaires postés si nécessaire."
+   ],
+   "emails": [
+    "recrutementlateef@gmail.com"
+   ],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "c6c0c6f399bc",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/chargee-du-suivi-de-levaluation-de-la-redevabilite-et-de-lapprentissage-meal-reseau-de-santiago/",
@@ -28084,6 +28482,54 @@
    "attention": [
     "Demande aussi des compétences en juriste"
    ],
+   "exclu": null
+  },
+  {
+   "id": "119d1d7118f6",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/consultante-project-associate-3njd",
+   "titre": "Consultant(e) Project Associate",
+   "entreprise": "ActionAid",
+   "lieu": "Sénégal",
+   "date": "2026-12-24",
+   "contrat": "CDD",
+   "description": "APPEL À CANDIDATURES | ACTIONAID SÉNÉGAL \n Nous recrutons un(e) Consultant(e) Project Associate – Justice climatique et minière , basé(e) à Kédougou ! \n Dans le cadre de son projet de justice climatique, ActionAid Sénégal recherche un(e) consultant(e) pour accompagner les communautés affectées par l’exploitation aurifère, notamment les femmes, les jeunes, les agricultrices et les groupes marginalisés. \n Votre mission : contribuer au renforcement de la résilience climatique des communautés, à la restauration des terres et à la promotion de leur participation aux décisions qui concernent leur environnement et leurs moyens de subsistance. \n Lieu : Kédougou \n Durée : 1 an renouvelable \n Date limite de candidature : 06 janvier 2027 à 17h00 (heure de Dakar). \n Pour postuler : Envoyez votre CV actualisé, une lettre de motivation et les copies de vos diplômes. \n Objet du mail : Candidature – Consultant Project Associate – Kédougou. \n Les candidatures féminines sont vivement encouragées. Les personnes résidant dans la région de Kédougou sont particulièrement invitées à postuler. \n Consultez les termes de référence (TDR) pour découvrir les détails de la mission et les critères de sélection sur notre site web : https://senegal.actionaid.org/jobs/2027/appel-candidatures-consultante-project-associate-justice-climatique-et-miniere-kedougou \n Aucun frais n’est demandé aux candidat(e)s à aucune étape du recrutement. \n Type de contrat : CDD · 12 mois \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Compétences requises \n Gestion de projet \n Mobilisation communautaire \n Résilience climatique \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-06",
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Gestion de projet",
+    "Mobilisation communautaire",
+    "Résilience climatique",
+    "Langues demandées",
+    "Français · Professionnel"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -31580,63 +32026,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (technicien)"
-  },
-  {
-   "id": "27b42648b777",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/lateef-entreprise-dakar-senegal-stage-machiniste-specialise-en-machines-automatisees-ensacheuses-2/",
-   "titre": "Machiniste spécialisé en machines automatisées / Ensacheuses",
-   "entreprise": "Lateef Entreprise",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "CDD",
-   "description": "Missions principales \n Assurer la conduite et le réglage des machines automatisées et des ensacheuses. \n Veiller au bon fonctionnement des équipements de production. \n Effectuer les contrôles de qualité des produits ensachés. \n Réaliser les opérations de maintenance de premier niveau. \n Identifier et signaler toute anomalie ou dysfonctionnement. \n Respecter les procédures de sécurité, d’hygiène et de qualité. \n Participer aux opérations d’amélioration continue de la production. \n Profil recherché \n Titulaire d’un diplôme technique en mécanique, électromécanique, maintenance industrielle ou équivalent. \n Expérience souhaitée dans la conduite de machines automatisées, lignes de conditionnement ou ensacheuses. \n Bonne connaissance des systèmes automatisés et des équipements industriels. \n Sens de l’organisation, rigueur et esprit d’équipe. \n Capacité à travailler sous pression et en horaires postés si nécessaire. \n Nous offrons \n Un environnement de travail dynamique et stimulant. \n Des opportunités de développement professionnel. \n Candidature \n Les candidats intéressés sont invités à envoyer leur CV à l`adresse e-mail recrutementlateef@gmail.com en précisant en objet : « Candidature au poste de Machiniste spécialisé ».",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-17",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Assurer la conduite et le réglage des machines automatisées et des ensacheuses.",
-    "Veiller au bon fonctionnement des équipements de production.",
-    "Effectuer les contrôles de qualité des produits ensachés.",
-    "Réaliser les opérations de maintenance de premier niveau.",
-    "Identifier et signaler toute anomalie ou dysfonctionnement.",
-    "Respecter les procédures de sécurité, d’hygiène et de qualité."
-   ],
-   "competences": [
-    "Titulaire d’un diplôme technique en mécanique, électromécanique, maintenance industrielle ou équivalent.",
-    "Expérience souhaitée dans la conduite de machines automatisées, lignes de conditionnement ou ensacheuses.",
-    "Bonne connaissance des systèmes automatisés et des équipements industriels.",
-    "Sens de l’organisation, rigueur et esprit d’équipe.",
-    "Capacité à travailler sous pression et en horaires postés si nécessaire."
-   ],
-   "emails": [
-    "recrutementlateef@gmail.com"
-   ],
-   "telephones": [],
-   "score": 43,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
   },
   {
    "id": "f841e34fb213",
@@ -35249,54 +35638,6 @@
    "exclu": null
   },
   {
-   "id": "fddb1ddf4381",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/consultante-project-associate/",
-   "titre": "Consultant(e) Project Associate",
-   "entreprise": "ActionAid",
-   "lieu": "Kédougou, Sénégal",
-   "date": "2026-12-24",
-   "contrat": "CDD",
-   "description": "APPEL À CANDIDATURES | ACTIONAID SÉNÉGAL \n Nous recrutons un(e) Consultant(e) Project Associate – Justice climatique et minière, basé(e) à Kédougou ! \n Dans le cadre de son projet de justice climatique, ActionAid Sénégal recherche un(e) consultant(e) pour accompagner les communautés affectées par l’exploitation aurifère, notamment les femmes, les jeunes, les agricultrices et les groupes marginalisés. \n Votre mission : contribuer au renforcement de la résilience climatique des communautés, à la restauration des terres et à la promotion de leur participation aux décisions qui concernent leur environnement et leurs moyens de subsistance. \n Lieu : Kédougou \n Durée : 1 an renouvelable \n Date limite de candidature : 06 janvier 2027 à 17h00 (heure de Dakar). \n Pour postuler : Envoyez votre CV actualisé, une lettre de motivation et les copies de vos diplômes à : recruitment.senegal@actionaid.org \n Objet du mail : Candidature – Consultant Project Associate – Kédougou. \n Les candidatures féminines sont vivement encouragées. Les personnes résidant dans la région de Kédougou sont particulièrement invitées à postuler. \n Consultez les termes de référence (TDR) pour découvrir les détails de la mission et les critères de sélection sur notre site web: \n https://senegal.actionaid.org/jobs/2027/appel-candidatures-consultante-project-associate-justice-climatique-et-miniere-kedougou \n Aucun frais n’est demandé aux candidat(e)s à aucune étape du recrutement.",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter senegal.actionaid.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2027-01-06",
-   "vu_le": "2026-12-24",
-   "lien_postuler": "https://senegal.actionaid.org/jobs/2027/appel-candidatures-consultante-project-associate-justice-climatique-et-miniere-kedougou",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [
-    "recruitment.senegal@actionaid.org"
-   ],
-   "telephones": [],
-   "score": 41,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD"
-   ],
-   "attention": [
-    "Hors de Dakar (Kédougou, Sénégal)"
-   ],
-   "exclu": null
-  },
-  {
    "id": "2c7d7543a1d3",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/un-1-cadre-superieur-en-comptabilite-analytique-ztbp",
@@ -38297,6 +38638,67 @@
    "attention": [
     "Stage : rémunération non précisée",
     "Publiée il y a 35 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "856de87e87f0",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/02-archivistes/",
+   "titre": "02 Archivistes",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "Mission \n Gérer et organiser les archives du Siège. \n Nature de l’engagement : Contrat de travail à durée déterminée (CDD) de trois (3) ans \n Localisation : Siège de la BCEAO à Dakar (Sénégal) : 02 postes \n Responsabilités du poste \n Prépare les documents d’archives avant leur numérisation (dépoussiérage, dégraffage, mise à plat et petite restauration physique) ; \n Réalise la numérisation des fonds d’archives ; \n Effectue le contrôle qualité des images numérisées (lisibilité, exhaustivité et conformité) ; \n Procède à l’indexation, au bulletinage et au cotage des documents numérisés dans le système d’archivage ; \n Organise la conservation des archives dans les dépôts centraux d’archives et les salles de préarchivage des Structures ; \n Organise la destruction des archives dont la durée d’utilité est écoulée ; \n Communique à la demande les dossiers d’archives pour répondre aux besoins de recherche des structures et usagers ; \n Assiste et conseille les usagers et services dans leurs recherches documentaires et de dossiers ; \n Effectue le récolement annuel des fonds et documents d’archives. \n Critères d’éligibilité \n Être ressortissant d’un Etat membre de l’UMOA ; \n Jouir de ses droits civiques et être de bonne moralité ; \n Être âgé de 18 ans au moins et de 40 ans au plus. \n Profil requis \n Être titulaire d’un diplôme de niveau BAC+2 à BAC+4 en Archivistique ou Sciences de l’Information Documentaire ; \nAvoir au minimum 2 ans d’expérience professionnelle pertinente en banque, entreprise, administration ou cabinet, à des postes d’Archiviste ou de Documentaliste. \n Pour postuler, les candidats doivent produire un curriculum vitae ( CV ) indiquant notamment : \n la date de naissance ; \n la nationalité ; \n le lieu de résidence (pays et ville) ; \n les périodes exactes des expérienc",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter bceao2.tzportal.io .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://bceao2.tzportal.io//fr/jobs/1986-77",
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "ds et documents d’archives.   Critères d’éligibilité   Être ressortissant d’un Etat membre de l’UMOA ;   Jouir de ses droits civiques et être de bonne moralité ;   Être â"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gérer et organiser les archives du Siège.",
+    "Nature de l’engagement : Contrat de travail à durée déterminée (CDD) de trois (3) ans",
+    "Localisation : Siège de la BCEAO à Dakar (Sénégal) : 02 postes",
+    "Prépare les documents d’archives avant leur numérisation (dépoussiérage, dégraffage, mise à plat et petite restauration physique) ;",
+    "Réalise la numérisation des fonds d’archives ;",
+    "Effectue le contrôle qualité des images numérisées (lisibilité, exhaustivité et conformité) ;"
+   ],
+   "competences": [
+    "Être ressortissant d’un Etat membre de l’UMOA ;",
+    "Jouir de ses droits civiques et être de bonne moralité ;",
+    "Être âgé de 18 ans au moins et de 40 ans au plus.",
+    "Être titulaire d’un diplôme de niveau BAC+2 à BAC+4 en Archivistique ou Sciences de l’Information Documentaire ;",
+    "Avoir au minimum 2 ans d’expérience professionnelle pertinente en banque, entreprise, administration ou cabinet, à des postes d’Archiviste ou de Documentaliste.",
+    "Pour postuler, les candidats doivent produire un curriculum vitae ( CV ) indiquant notamment :"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 38,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
    ],
    "exclu": null
   },
@@ -45602,6 +46004,49 @@
     "Publiée il y a 27 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "6bcc048c60c0",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/senior-consultant-risque-operationnel/",
+   "titre": "Senior Consultant Risque Opérationnel",
+   "entreprise": "Deloitte",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDI",
+   "description": "Quel sera votre rôle dans la TeamDeloitte ? \n En Afrique francophone, Deloitte est présent en Afrique du Nord, en Afrique de l’Ouest et en Afrique Centrale et dispose de 10 bureaux avec une capacité d’intervention sur 19 pays. Deloitte mobilise plus de 1 600 collaborateurs dans les activités de Consulting, d’Audit Assurance, de conseil Juridique et Fiscal, de Risk Advisory, de Financial Advisory et de Business Outsourcing. \n Au sein de Deloitte Sénégal, Vous interviendrez auprès des grands clients de Deloitte afin de comprendre leurs métiers, leurs risques et les accompagner dans la gestion de « bout en bout » de leurs projets. Vous participerez à accroître leur performance et à déployer des stratégies d’entreprises performantes.En tant que senior consultant(e), vous aurez la responsabilité de l’encadrement de consultants et/ou consultants juniors et vous participerez, en lien avec le Management de l’activité Risk Advisory, au développement commercial de l’activité. \n Vous serez formé(e) à nos méthodologies et aurez l’opportunité de travailler au sein d’équipes pluridisciplinaires et internationales. \n Vous serez ainsi amené(e) à intervenir auprès de nos clients sur de nombreuses problématiques en lien avec la gestion des risques. \n En qualité de Senior consultant Risk Advisory, vous serez chargé(e) de : \n Elaborer et formaliser des procédures opérationnelles et de contrôle (narratifs et logigrammes) ; \n Élaborer et/ou mettre à jour les cartographies des risques ; \n Accompagner les organisations dans la conception, la structuration et l’amélioration de leur dispositif de contrôle interne ; \n Elaborer des plans d’audit interne fondés sur les risques et piloter des missions d’audit interne ou d’inspection générale en mode outsourcing ou co-sourcing ; \n Concevoir, animer e",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.deloitte.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-9882&icid=top_results",
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": true,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 31,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "6778b53c0e0a",
