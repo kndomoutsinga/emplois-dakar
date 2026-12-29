@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29T03:03:41Z",
+ "mis_a_jour": "2026-12-29T12:39:23Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 106
+   "nombre": 105
   },
   {
    "nom": "Africarrières",
@@ -36,7 +36,7 @@
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
    "ok": true,
-   "nombre": 96
+   "nombre": 95
   },
   {
    "nom": "Ma Carrière Pro",
@@ -165,6 +165,61 @@
     "Demande WordPress, Photoshop / Illustrator, réseaux sociaux, création de contenus",
     "Intérim",
     "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "8b46cc050df3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-cfao-healthcare-assistante-marketing-communication-senegal-session-2026-2027/",
+   "titre": "Assistant(e) Marketing & Communication",
+   "entreprise": "CFAO Healthcare",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "CFAO Healthcare , acteur majeur du secteur pharmaceutique et médical en Afrique intervenant sur un marché continental estimé à plus de 20 milliards de dollars, recrute un(e) Assistant(e) Marketing & Communication (H/F) basé(e) au Sénégal . \n Ce poste s’adresse à un(e) professionnel(le) diplômé(e) de l’enseignement supérieur en marketing ou relations publiques, justifiant d’au moins 2 ans d’expérience, désireux(se) d’élaborer et de déployer la stratégie de communication, d’animer la présence digitale et de promouvoir l’image de marque du groupe. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : CFAO Healthcare (Groupe CFAO) \n Intitulé du poste : Achats Ventes Marketing – Assistant(e) Marketing & Communication (H/F) \n Lieu d’affectation : Sénégal (Dakar) \n Secteur d’activité : Santé & Pharmacie / Distribution Médicale / Marketing Digital & Communication \n Niveau d’études requis : Formation supérieure ( Bac+3 à Bac+5 ) en Marketing , Relations Publiques ou Communication . \n Expérience requise : Au moins 2 ans d’expérience souhaités en communication ou en marketing. \n Missions principales : \n Concevoir et déployer la stratégie de communication globale de l’entreprise. \n Produire et diffuser des contenus engageants pour l’ensemble des réseaux et supports. \n Animer au quotidien les canaux digitaux de CFAO Healthcare. \n Coordonner l’organisation des événements institutionnels et salons professionnels. \n Assurer le suivi et l’analyse des performances des actions de communication menées. \n Veiller à la cohérence rigoureuse de l’image de marque sur tous les supports. \n Profil recherché : \n Bonne maîtrise du marketing digital (gestion des réseaux sociaux, e-réputation, campagnes). \n Notions en infographie et création visuelle (Canva, Photoshop/Illustrator) constituant un r",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Concevoir et déployer la stratégie de communication globale de l’entreprise.",
+    "Produire et diffuser des contenus engageants pour l’ensemble des réseaux et supports.",
+    "Animer au quotidien les canaux digitaux de CFAO Healthcare.",
+    "Coordonner l’organisation des événements institutionnels et salons professionnels.",
+    "Assurer le suivi et l’analyse des performances des actions de communication menées.",
+    "Veiller à la cohérence rigoureuse de l’image de marque sur tous les supports."
+   ],
+   "competences": [
+    "Bonne maîtrise du marketing digital (gestion des réseaux sociaux, e-réputation, campagnes).",
+    "Notions en infographie et création visuelle (Canva, Photoshop/Illustrator) constituant un r"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 92,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant(e) marketing)",
+    "Demande Canva, Photoshop / Illustrator, réseaux sociaux, création de contenus",
+    "2 ans d'expérience demandés"
    ],
    "attention": [],
    "exclu": null
@@ -4393,6 +4448,55 @@
    "exclu": null
   },
   {
+   "id": "dfe3227e6e17",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/secours-islamique-recrute-01-assistant-communication-plaidoyer/",
+   "titre": "Assistant communication & plaidoyer",
+   "entreprise": "Secours Islamique",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Mission / role \n Depuis 2008, le Secours Islamique France (SIF) est présent au Sénégal où il met œuvre plusieurs projets sur les thématiques de la protection et de l’éducation, de l’accès à l’eau, hygiène et assainissement et de la sécurité alimentaire. \n Certaines missions du SIF déploient des activités de plaidoyer, pour porter les messages du SIF à l’international de manière adaptée aux contextes locaux et aux autorités de chaque pays. La mission Sénégal fait partie de ces missions, et fait même figure de mission modèle en la matière de par le très fort ancrage institutionnel et politique dont elle peut témoigner et la richesse de ses relations avec les autorités nationales. Ces activités de plaidoyer sont réalisées en lien étroit avec le siège du SIF, pour la cohérence globale des messages portés.Le SIF Mission Sénégal déploie également des activités de communication pour améliorer la visibilité du SIF au Sénégal, pour mettre en lumière ses projets et les bénéficiaires/parties prenantes de ces derniers. Ces activités de communication sont réalisées en lien étroit avec le siège du SIF, qui gère les canaux de communication externe du SIF, et en pleine conformité avec l’identité du SIF (charte graphique, codes couleur, etc). \n Afin d’appuyer le SIF Mission Sénégal dans ces activités de plaidoyer et de communication, en particulier pour venir en soutien à la Responsable Plaidoyer et Communication de la Mission, le SIF Mission Sénégal recherche un(e) Assistant(e) Communication et Plaidoyer. \n Sauvegarde de l’enfant \n Dans le cadre de la mise en œuvre de la Politique de Sauvegarde de l’enfant (PSE), l’assistant ( e ) Plaidoyer et communication aura accès à des enfants et/ou à des données personnelles concernant des enfants du projet, ce qui correspond au niveau 1 de notre",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Depuis 2008, le Secours Islamique France (SIF) est présent au Sénégal où il met œuvre plusieurs projets sur les thématiques de la protection et de l’éducation, de l’accès à l’ea…",
+    "Certaines missions du SIF déploient des activités de plaidoyer, pour porter les messages du SIF à l’international de manière adaptée aux contextes locaux et aux autorités de cha…",
+    "Afin d’appuyer le SIF Mission Sénégal dans ces activités de plaidoyer et de communication, en particulier pour venir en soutien à la Responsable Plaidoyer et Communication de la…",
+    "Sauvegarde de l’enfant",
+    "Dans le cadre de la mise en œuvre de la Politique de Sauvegarde de l’enfant (PSE), l’assistant ( e ) Plaidoyer et communication aura accès à des enfants et/ou à des données pers…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 77,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistant communication)"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "52e79c173db9",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-21820-agent-commercial-apporteur-d-affaires",
@@ -5075,7 +5179,7 @@
    "id": "afc1748df3b4",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/assistant-e--chef-de-projet-systèmes-alimentaires-et-inclusion-économique_e_165585.html",
-   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et I...",
+   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et Inclusion économique",
    "entreprise": "acfrecrute",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-28",
@@ -5964,6 +6068,112 @@
    "exclu": null
   },
   {
+   "id": "9238b1af0c95",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-agrobridge-africa-representante-commerciale-independante-dakar-terrain-session-2026-2027/",
+   "titre": "Représentant(e) Commercial(e) Indépendant(e)",
+   "entreprise": "AgroBridge Africa",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Spécialisée dans le développement agricole durable et la création de ponts entre l’innovation agricole en Turquie et les exploitations en Afrique, l’entreprise AgroBridge Africa recrute un(e) Représentant(e) Commercial(e) Indépendant(e) au Sénégal . \n Basé(e) à Dakar avec de fréquents déplacements sur le terrain dans les zones agricoles, le/la titulaire du poste aura pour mission de prospecter un portefeuille de clients (coopératives, distributeurs, producteurs), de promouvoir des solutions de fertilisation adaptées, de coordonner les services d’analyses de sol et de développer des partenariats d’import-export d’intrants agricoles. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : AgroBridge Africa \n Intitulé du poste : Représentant(e) Commercial(e) Indépendant(e) (H/F) \n Type de contrat : Collaboration commerciale indépendante sous contrat (non salarié, avec phase pilote de 30 jours) \n Lieu d’affectation : Dakar (Sénégal) avec déplacements fréquents sur le terrain \n Secteur d’activité : Agriculture & Agronomie / Intrants & Fertilisants / Conseil Agricole & Analyses de Sol / Import-Export Turquie-Afrique \n Forme de rémunération : \n Indemnité de prospection selon les journées de travail convenues. \n Prise en charge des frais de déplacements professionnels préalablement validés. \n Commissions sur les transactions commerciales effectivement réalisées. \n Missions principales : \n Prospecter et développer un portefeuille de coopératives, distributeurs et producteurs agricoles. \n Commercialiser les solutions de fertilisation, proposer les prestations d’analyses de sol et le conseil agronomique. \n Négocier les contrats, assurer le suivi des commandes et veiller à la satisfaction des partenaires. \n Remonter les besoins du marché sénégalais pour appuyer la mise en place d",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Prospecter et développer un portefeuille de coopératives, distributeurs et producteurs agricoles.",
+    "Commercialiser les solutions de fertilisation, proposer les prestations d’analyses de sol et le conseil agronomique.",
+    "Négocier les contrats, assurer le suivi des commandes et veiller à la satisfaction des partenaires.",
+    "Remonter les besoins du marché sénégalais pour appuyer la mise en place d"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande prospection",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "578a0828b7b3",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/posteur-de-clips-vidéo--clipping--—-télétravail_e_165588.html",
+   "titre": "Posteur de clips vidéo (clipping) — télétravail",
+   "entreprise": "nemezix",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-28",
+   "contrat": "Consultance, Prestation",
+   "description": "NEMEZIX est une agence de clipping vidéo : nous produisons et montons les formats courts (TikTok, Instagram Reels, YouTube Shorts, X).\nResponsabilités :\n• Vous recevez les clips prêts à publier.\n• Vous les publiez depuis les comptes de publication NEMEZIX, selon les règles indiquées.\nProfil :\n• 18 ans minimum.\n• Sérieux, régulier, à l'aise avec TikTok / Instagram / YouTube / X.\n• Aucune expérience de montage requise (NEMEZIX produit et monte les clips).\n• Une connexion internet et un téléphone ou un ordinateur suffisent.\nRémunération :\n• Rémunération au RPM, selon les performances de vos publications. Aucun revenu garanti.\n• Candidatures reçues uniquement en remplissant notre formulaire sur le site : https://www.nemezixagency.com/inscription",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-27",
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Vous recevez les clips prêts à publier.",
+    "Vous les publiez depuis les comptes de publication NEMEZIX, selon les règles indiquées."
+   ],
+   "competences": [
+    "18 ans minimum.",
+    "Sérieux, régulier, à l'aise avec TikTok / Instagram / YouTube / X.",
+    "Aucune expérience de montage requise (NEMEZIX produit et monte les clips).",
+    "Une connexion internet et un téléphone ou un ordinateur suffisent."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande montage vidéo",
+    "Ouvert aux débutants",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "18e0e1001ac1",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-22082-commercial-stagiaire-dakar",
@@ -6827,6 +7037,59 @@
     "Stage : rémunération non précisée",
     "Hors de Dakar (Thiès, Sénégal)",
     "Publiée il y a 32 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "fc0f2580e5b1",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-agent-administratif-de-chantier-senegal-session-2026-2027/",
+   "titre": "Agent Administratif de Chantier",
+   "entreprise": "Topwork",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Agent(e) Administratif(ve) de Chantier (H/F) en contrat d’intérim pour soutenir les opérations administratives d’un projet industriel et de construction majeur au Sénégal. \n Placé(e) au cœur du fonctionnement opérationnel du site, le/la titulaire du poste aura pour mission principale de veiller à la tenue rigoureuse des dossiers, à la bonne coordination entre les équipes et la direction, au respect des procédures et à la gestion de la documentation du chantier. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Agent(e) Administratif(ve) de Chantier (H/F) \n Type de contrat : Mission d’intérim \n Lieu d’affectation : Chantiers & Sites Industriels / BTP (Sénégal) \n Secteur d’activité : Administration / BTP & Construction / EPC (Engineering, Procurement & Construction) / Secrétariat de Chantier \n Expérience requise : Minimum 3 ans d’expérience dans le domaine administratif (idéalement en environnement EPC, BTP ou industriel). \n Compétences linguistiques & bureautiques : Bonne maîtrise de la suite Microsoft Office (Word, Excel, Outlook) et bonne maîtrise de l’anglais à l’oral comme à l’écrit. \n Missions principales : \n Préparer, organiser, classer et maintenir à jour les documents et dossiers administratifs du chantier. \n Gérer les opérations administratives quotidiennes, la correspondance interne et participer aux activités de reporting. \n Assurer la coordination et la circulation fluide des informations entre le personnel du chantier, la direction et les départements. \n Tenir à jour les feuilles de présence, les listes du personnel et les différents registres administratifs. \n Contribuer à la rédaction des comptes-rendus ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Préparer, organiser, classer et maintenir à jour les documents et dossiers administratifs du chantier.",
+    "Gérer les opérations administratives quotidiennes, la correspondance interne et participer aux activités de reporting.",
+    "Assurer la coordination et la circulation fluide des informations entre le personnel du chantier, la direction et les départements.",
+    "Tenir à jour les feuilles de présence, les listes du personnel et les différents registres administratifs.",
+    "Contribuer à la rédaction des comptes-rendus"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 73,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, création de contenus, gestion administrative, gestion de projet",
+    "Intérim"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
    ],
    "exclu": null
   },
@@ -8489,6 +8752,51 @@
    "attention": [
     "Publiée il y a 43 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "5cafb069e19c",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/gestionnaire-de-subventions--deux-_e_165609.html",
+   "titre": "Gestionnaire de Subventions (Deux)",
+   "entreprise": "edcsenegal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "CDD",
+   "description": "DESCRIPTION DE POSTE\nFICHE DE POSTE\nGESTIONNAIRE DES SUBVENTIONS \n1. IDENTIFICATION DU POSTE\nRubrique Description\nIntitulé du poste Gestionnaire des Subventions\nDirection Direction des Finances et de l'Administration\nSupérieur hiérarchique direct Directrice des Finances et de l'Administration (DAF)\nRelations fonctionnelles RAF, Comptable principal, équipes techniques et partenaires d'exécution\nNombre de postes 2\nLieu d'affectation Dakar\n1. Contexte et finalité du poste\nLe Sénégal a enregistré des progrès importants en matière d’accès à l’éducation, mais de nombreux enfants et jeunes demeurent exclus du système éducatif, particulièrement au niveau de l’enseignement secondaire. En 2023, 40,2 % des enfants âgés de 6 à 16 ans n’étaient pas scolarisés au niveau national, avec une situation plus préoccupante en milieu rural (48,1 %) qu’en milieu urbain (32 %). Cette exclusion s’explique notamment par les difficultés rencontrées par les jeunes à franchir les étapes décisives du parcours scolaire, en particulier à la suite d’un échec aux examens nationaux (CFEE, BFEM et baccalauréat), ainsi que par les obstacles limitant l’accès et le maintien dans l’enseignement moyen et secondaire. Les filles et jeunes femmes, les personnes en situation de handicap et les jeunes vivant dans des zones rurales ou défavorisées sont particulièrement exposés à ces difficultés.\nC’est dans ce contexte que s’inscrit le programme RISE Sénégal, une initiative quinquennale portée par EDC-Sénégal, en collaboration avec des organisations partenaires sénégalaises et les acteurs institutionnels du secteur de l’éducation. Le programme ambitionne d’accompagner 450 000 enfants et jeunes déscolarisés ou non scolarisés vers des parcours éducatifs flexibles, inclusifs et adaptés à leurs besoins, en accordant une ",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-18",
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -10184,6 +10492,55 @@
    "attention": [
     "Publiée il y a 30 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "e4399eea8e60",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/acf-international-recrute-01-assistant-e-chef-fe-de-projet-systemes-alimentaires-et-inclusion-economique-12756/",
+   "titre": "Assistant.e chef.fe de projet Systèmes alimentaires et Inclusion économique/12756",
+   "entreprise": "ACF International",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Assistant.e chef.fe de projet Systèmes alimentaires et Inclusion économique/12756 \n Assistant.e chef.fe de projet Systèmes alimentaires et Inclusion économique/12756 \n Assistant.e chef.fe de projet Systèmes alimentaires et Inclusion économique/12756 \n Durée : 24 \n Date de prise de poste : 20-Jan-2027 \n Objectif général du poste \n Sous la responsabilité du/de la Chef(fe) de projet Systèmes alimentaires et Inclusion économique, l’Assistant(e) chef de projet appuie la mise en œuvre, sur le terrain, des projets du secteur, en particulier du projet AECID « Bamtaare Matam ». Il/elle assure l’accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation et des micro-entreprises appuyées par ACF et ses partenaires. Il/elle organise la logistique des activités, collecte des données de suivi fiables et tient à jour les pièces justificatives. Il/elle veille à la participation effective des femmes et des jeunes et au respect des procédures d’ACF et des exigences des bailleurs. Selon les besoins de la mission, il/elle peut apporter un appui ponctuel à d’autres projets et activités en lien avec ses compétences. \n Principales responsabilités \n Appuyer le/la chef(fe) de projet dans la planification, la mise en œuvre quotidienne et le suivi des activités sur le terrain des projets du secteur Systèmes alimentaires et Inclusion économique, en particulier des résultats R1 et R2 du projet « Bamtaare Matam » \n Assurer l’accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation laitière et des micro-entreprises appuyées \n Garantir la qualité et la fiabilité des données de suivi et des pièces justificatives (listes de présence, procès-verbaux, fiches de suivi) \n Faciliter le lien quotidien entre ACF, Sahel 3000, le",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Appuyer le/la chef(fe) de projet dans la planification, la mise en œuvre quotidienne et le suivi des activités sur le terrain des projets du secteur Systèmes alimentaires et Inc…",
+    "Assurer l’accompagnement de proximité des groupements de productrices, des AVEC, des unités de transformation laitière et des micro-entreprises appuyées",
+    "Garantir la qualité et la fiabilité des données de suivi et des pièces justificatives (listes de présence, procès-verbaux, fiches de suivi)",
+    "Faciliter le lien quotidien entre ACF, Sahel 3000, le"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 70,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion de projet"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -24734,6 +25091,54 @@
    "exclu": null
   },
   {
+   "id": "3a40655115e6",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-deloitte-senegal-consultante-technology-data-risks-dakar-session-2026-2027/",
+   "titre": "Consultant(e) Technology & Data Risks",
+   "entreprise": "Deloitte Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Présent dans 19 pays d’Afrique francophone avec plus de 1 600 collaborateurs, le cabinet d’audit et de conseil Deloitte recrute pour son bureau de Dakar un(e) Consultant(e) Technology & Data Risks (H/F) au sein de l’équipe Risk Advisory . \n Ce poste s’adresse à un(e) jeune diplômé(e) ou professionnel(le) ayant une première expérience en audit/conseil ou en entreprise, désireux(se) d’intégrer l’équipe Technology & Data Risks pour aider les grands clients de Deloitte à appréhender et maîtriser les risques liés à leurs systèmes d’information (applications, données, infrastructures et réseaux). \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : Deloitte Sénégal (TeamDeloitte / Deloitte Afrique Francophone) \n Intitulé du poste : Consultant(e) Technology & Data Risks (Audit Informatique & Risques SI – H/F) \n Équipe / Pôle : Technology & Data Risks / Risk Advisory \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Conseil en Systèmes d’Information / Audit Informatique / Gestion des Risques IT & Data / Risk Advisory \n Niveau d’études requis : Bac+5 ( Grande École de Commerce, Grande École d’Ingénieurs ou Master 2 Universitaire ). \n Expérience requise : Une première expérience professionnelle au sein d’un cabinet de conseil/audit ou d’une grande entreprise. \n Référentiels & Normes : Notions appréciées sur les normes ISO 31000, COSO 2013, COSO ERM, Normes IIA . \n Compétences linguistiques & bureautiques : Maîtrise de l’ anglais (oral et écrit), des outils bureautiques et de l’élaboration de supports PowerPoint . \n Missions principales : \n Participer à l’élaboration des matrices de risques et contrôles et à la cartographie des risques SI (identification et évaluation). \n Formuler des recommandations pertinentes de mitigation des risques informatiques. \n Rédiger des ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Participer à l’élaboration des matrices de risques et contrôles et à la cartographie des risques SI (identification et évaluation).",
+    "Formuler des recommandations pertinentes de mitigation des risques informatiques.",
+    "Rédiger des"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Ouvert aux débutants",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "5f9ea79f035e",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/infirmierere-dentreprise-d6pu",
@@ -28591,6 +28996,106 @@
    "attention": [
     "3 ans d'expérience demandés",
     "Publiée il y a 30 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "4d5344e15acf",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-agent-dentretien-nettoyage-de-chantier-senegal-session-2026-2027/",
+   "titre": "Agent d’Entretien & Nettoyage de Chantier",
+   "entreprise": "Topwork",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Agent(e) d’Entretien et de Nettoyage de Chantier (H/F) pour assurer la propreté, l’hygiène et le maintien en état des bureaux, logements et locaux communs d’un important chantier / base-vie au Sénégal. \n Placé(e) au cœur de la gestion de l’hygiène du site, le/la titulaire du poste aura pour mission d’assurer la propreté irréprochable des locaux, la gestion des stocks de produits d’entretien et le respect des normes strictes de santé, d’hygiène et de sécurité (HSE) de l’entreprise. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Agent(e) d’Entretien et de Nettoyage de Chantier (H/F) \n Lieu d’affectation : Chantiers, Bases-vie & Locaux Administratifs (Sénégal) \n Secteur d’activité : Entretien & Propreté / Services Généraux / Hygiène & Sécurité (HSE) / BTP & Industrie \n Expérience requise : Minimum 3 ans d’expérience dans le domaine de l’entretien ou du nettoyage (Une expérience sur des sites industriels, bases-vie de chantier, hôtels ou locaux administratifs constitue un atout) . \n Missions principales : \n Assurer la propreté et l’hygiène des bureaux, espaces d’hébergement, cuisines, sanitaires et zones communes. \n Effectuer régulièrement le nettoyage des sols, du mobilier, des vitres et des équipements sanitaires. \n Veiller au rangement des espaces, à la collecte et à l’évacuation conforme des déchets. \n Surveiller l’état des stocks de produits d’entretien et signaler les besoins de réapprovisionnement. \n Signaler les anomalies de maintenance, détériorations ou risques pour la sécurité. \n Profil recherché : \n Maîtrise des techniques de nettoyage de base et des règles fondamentales d’hygiène. \n Capacité à travailler e",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la propreté et l’hygiène des bureaux, espaces d’hébergement, cuisines, sanitaires et zones communes.",
+    "Effectuer régulièrement le nettoyage des sols, du mobilier, des vitres et des équipements sanitaires.",
+    "Veiller au rangement des espaces, à la collecte et à l’évacuation conforme des déchets.",
+    "Surveiller l’état des stocks de produits d’entretien et signaler les besoins de réapprovisionnement.",
+    "Signaler les anomalies de maintenance, détériorations ou risques pour la sécurité."
+   ],
+   "competences": [
+    "Maîtrise des techniques de nettoyage de base et des règles fondamentales d’hygiène.",
+    "Capacité à travailler e"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Demande gestion administrative",
+    "Intérim"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "1855e2870218",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/grdr-recrute-03-charges-de-mission-frontalier-programme-transfrontalier-sahlam/",
+   "titre": "Chargés de mission frontalier/Programme Transfrontalier SAH’LAM",
+   "entreprise": "grdr",
+   "lieu": "Matam, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Titre du poste : Chargé-e de mission frontalier/Programme Transfrontalier SAH’LAM \n Type de contrat : CDD d’un (01) an, de droit local, avec possibilité de renouvellement \n Lieux d’affectation : 1 à Matam ; 1 à Bokiladji et 1 à Bakel. Déplacements réguliers dans les communes d’intervention du programme SAH’LAM (région de Matam au Sénégal et de Gorgol en Mauritanie) \n Prise de poste souhaitée : 1er février 2027 \n Salaire: Selon la grille salariale du Grdr \n Le Grdr Migration – Citoyenneté – Solidarités est une association internationale de solidarité créée en 1969. Présent en Afrique de l’Ouest et en France, il accompagne les collectivités territoriales et la société civile dans le développement de territoires inclusifs, durables et solidaires. Son approche associe développement local, citoyenneté, mobilités et coopération entre territoires. \n Son Cadre d’Intervention Stratégique 2025–2030 vise à réduire les inégalités, renforcer la cohésion sociale et soutenir une économie collaborative. Dans le bassin du fleuve Sénégal, le Grdr appuie les diagnostics territoriaux,laplanification locale, la concertation etla maîtrise d’ouvrage des collectivités. Financé par l’Union européenne pour une durée de mise en œuvre de 60 mois (2026-2031), SAH’LAM intervient dans les espaces transfrontaliers entre la Mauritanie, le Mali et le Sénégal. Il soutient la cohésion sociale, la gestion concertée des ressources naturelles, le développement économique local, l’accès aux services de base et la coopération transfrontalière. Pour la mise en œuvre de ce programme au Sénégal, le Grdr recrute trois (03) chargé-es de mission pour Matam, Bakel et Bokiladji. \n Le poste \n Sous la responsabilité hiérarchique du coordinateur du Grdr Bakel/Matam et la supervision technique de la Chargée de programme r",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD"
+   ],
+   "attention": [
+    "Hors de Dakar (Matam, Sénégal)"
    ],
    "exclu": null
   },
@@ -32756,6 +33261,97 @@
     "Publiée il y a 35 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "bae756d72be6",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/acf-international-recrute-01-chef-fe-de-projet-systemes-alimentaires-et-inclusion-economique/",
+   "titre": "Chef.fe de projet Systèmes alimentaires et Inclusion économique",
+   "entreprise": "ACF International",
+   "lieu": "Matam, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Chef.fe de projet Systèmes alimentaires et Inclusion économique /12757. \n Durée : 24 \n Date de prise de poste : 20-Jan-2027 \n Objectif général du poste \n Dans le cadre de l’élargissement de ses interventions en systèmes alimentaires et inclusion économique dans la région de Matam, Action contre la Faim recrute un(e) Chef(fe) de projet Systèmes alimentaires et Inclusion économique – Systèmes agroalimentaires, entrepreneuriat et diaspora pour assurer la coordination et le suivi des activités du projet financé par l’AECID « Bamtaare Matam ». Avec l’appui de l’Assistant(e) Chef de projet sur le terrain, il/elle veillera à la qualité des interventions, à l’atteinte des résultats et au respect des engagements envers les communautés et les bailleurs. \n Principales responsabilités \n Assurer la planification, la coordination, la mise en œuvre, le suivi et la clôture du projet « Bamtaare Matam », dans le respect des délais, du budget, des procédures ACF et des exigences du bailleur. \n Garantir l’atteinte des résultats du projet en matière de production agroalimentaire durable, d’inclusion économique, de migration-développement et de gouvernance territoriale. \n Coordonner les partenariats avec Sahel 3000 et l’IFAN-UCAD et assurer la représentation d’ACF auprès des autorités, des services techniques, des BAOS, du BRSA et de l’AECID. \n Veiller à l’intégration des approches transversales : genre, droits humains, environnement, justice climatique et redevabilité envers les communautés. \n Contribuer aux autres projets et priorités de la Mission, selon les besoins et les orientations de la hiérarchie. \n Correspondez-vous au profil que nous recherchons ? \n Niveau d’études / Diplôme \n Bac+5 minimum en agronomie, développement rural, économie du développement, socio-économie, gestion de pr",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la planification, la coordination, la mise en œuvre, le suivi et la clôture du projet « Bamtaare Matam », dans le respect des délais, du budget, des procédures ACF et de…",
+    "Garantir l’atteinte des résultats du projet en matière de production agroalimentaire durable, d’inclusion économique, de migration-développement et de gouvernance territoriale.",
+    "Coordonner les partenariats avec Sahel 3000 et l’IFAN-UCAD et assurer la représentation d’ACF auprès des autorités, des services techniques, des BAOS, du BRSA et de l’AECID.",
+    "Veiller à l’intégration des approches transversales : genre, droits humains, environnement, justice climatique et redevabilité envers les communautés.",
+    "Contribuer aux autres projets et priorités de la Mission, selon les besoins et les orientations de la hiérarchie.",
+    "Correspondez-vous au profil que nous recherchons ?"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet"
+   ],
+   "attention": [
+    "Hors de Dakar (Matam, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "b83196f3e678",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/grdr-recrute-01-charge-e-de-programme-cooperation-transfrontaliere/",
+   "titre": "Chargé.e de programme coopération transfrontalière",
+   "entreprise": "grdr",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Titre du poste: Chargé.e de programme coopération transfrontalière site Bakel/Sélibaby \n Type de contrat: CDD de 12 mois de droit local, avec une possibilité de renouvellement \n Prise de poste souhaitée: Février 2027 \n Lieu d’affectation: Poste basé à Bakel, avec des déplacements fréquents dans les zones du programme au Sénégal, en Mauritanie et Mali ainsi que des missions ponctuelles dans les autres pays d’intervention du Grdr (Afrique de l’ouest et du Nord, Europe ). \n Salaire: Selon la Grille salariale du Grdr \n Le Grdr Migration – Citoyenneté – Solidarités (www.grdr.org ) est une association internationale de solidarité de droit français, active depuis sa création en 1969. Elle intervient principalement dans les pays du Bassin du fleuve Sénégal (Mali, Mauritanie, Sénégal), en France, ainsi que plus récemment en Guinée-Bissau et au Maghreb (Tunisie et Algérie). L’association s’organise autour d’une politique d’ancrage local en Afrique de l’Ouest et en France, ce qui lui permet de faire office de passerelle entre « ici et là-bas ». Le Grdr a développé une approche territoriale de la dialectique migration-développement, pilotée par les autorités locales et en mobilisant l’ensemble des forces vives des territoires (société civile, avec une attention particulière portée aux représentants des associations issues des migrations, services techniques, secteur marchand, partenaires de la coopération, etc.). Cette organisation décentralisée garantit une présence permanente auprès des populations de ces régions. Cette proximité a permis à l’association de devenir un interlocuteur privilégié des collectivités locales et de défendre ses valeurs, portées par sa charte ( https://grdr.org/ Notre – charte ) . \n Récemment, le Grdr a adopté son Cadre d’Intervention Stratégique (CIS) 20",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "À négocier",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "e78cf6b68eae",
@@ -39259,6 +39855,158 @@
    "exclu": null
   },
   {
+   "id": "625a7a1f48d6",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-magasinier-de-chantier-senegal-session-2026-2027/",
+   "titre": "Magasinier de Chantier",
+   "entreprise": "Topwork",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Magasinier(ère) de Chantier (H/F) pour assurer la gestion globale du magasin et des opérations de stockage sur un projet industriel et de construction majeur au Sénégal. \n Placé(e) au cœur de la chaîne logistique du site, le/la titulaire du poste aura pour mission principale de veiller à la réception, à l’inspection, au rangement méthodique, au suivi des mouvements de stocks et à la distribution des matériaux et équipements, conformément aux exigences et procédures du projet. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Magasinier / Magasinière de Chantier (H/F) \n Lieu d’affectation : Chantiers & Sites Industriels / BTP (Sénégal) \n Secteur d’activité : Logistique de Chantier / Gestion de Stocks & Entrepôt / BTP & Construction / Projets EPC \n Expérience requise : Minimum 3 ans d’expérience en gestion d’entrepôt ou en magasinage (idéalement dans le cadre de projets EPC, BTP ou industriels). \n Compétences informatiques & techniques : Bonne maîtrise de Microsoft Excel , des logiciels de gestion de stocks et des procédures de contrôle d’inventaires. \n Missions principales : \n Réceptionner, inspecter et vérifier la conformité des matériaux, outils et équipements livrés (par rapport aux bons de commande et de livraison). \n Enregistrer l’ensemble des flux d’entrées et de sorties dans les registres de stock et logiciels de gestion. \n Structurer et maintenir un stockage adéquat garantissant la préservation et l’identification aisée des produits. \n Surveiller les seuils de stock, effectuer les inventaires physiques réguliers et signaler toute anomalie ou rupture. \n Distribuer les équipements et fournitures au personnel auto",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réceptionner, inspecter et vérifier la conformité des matériaux, outils et équipements livrés (par rapport aux bons de commande et de livraison).",
+    "Enregistrer l’ensemble des flux d’entrées et de sorties dans les registres de stock et logiciels de gestion.",
+    "Structurer et maintenir un stockage adéquat garantissant la préservation et l’identification aisée des produits.",
+    "Surveiller les seuils de stock, effectuer les inventaires physiques réguliers et signaler toute anomalie ou rupture.",
+    "Distribuer les équipements et fournitures au personnel auto"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Intérim"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": "Métier technique hors de ton profil (magasinier)"
+  },
+  {
+   "id": "c8ee864f0007",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-administrateurtrice-comptable-de-chantier-senegal-session-2026-2027/",
+   "titre": "Administrateur(trice) Comptable de Chantier",
+   "entreprise": "Topwork",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Administrateur(trice) Comptable de Chantier (H/F) pour assurer le suivi comptable et la gestion financière d’un projet industriel et de construction au Sénégal. \n Placé(e) au cœur des opérations financières du site, le/la titulaire du poste aura pour mission principale de veiller à la fiabilité des pièces comptables, au contrôle rigoureux de la petite caisse, au traitement des factures fournisseurs et à l’harmonisation du reporting financier avec l’équipe comptable du siège. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Administrateur / Administratrice Comptable de Chantier (H/F) \n Lieu d’affectation : Chantiers & Sites Industriels / BTP (Sénégal) \n Secteur d’activité : Comptabilité & Finance / BTP & Construction / Projets EPC (Ingénierie, Approvisionnement & Construction) / Industrie \n Expérience requise : Minimum 3 ans d’expérience en comptabilité ou en administration financière (Une expérience sur des projets EPC, BTP ou en milieu industriel constitue un réel atout) . \n Compétences informatiques : Bonne maîtrise de Microsoft Excel et des logiciels de comptabilité . \n Missions principales : \n Traiter et enregistrer les factures, reçus, paiements et opérations financières quotidiennes du chantier. \n Tenir à jour la comptabilité, les registres financiers et effectuer les rapprochements bancaires et de caisse. \n Assurer la gestion de la petite caisse, le suivi des dépenses, des avances et des remboursements. \n Vérifier la conformité des pièces justificatives et des factures fournisseurs avant paiement. \n Élaborer les rapports périodiques de dépenses et coordonner les arrêtés comptables avec l’équipe du siège. \n Ass",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Traiter et enregistrer les factures, reçus, paiements et opérations financières quotidiennes du chantier.",
+    "Tenir à jour la comptabilité, les registres financiers et effectuer les rapprochements bancaires et de caisse.",
+    "Assurer la gestion de la petite caisse, le suivi des dépenses, des avances et des remboursements.",
+    "Vérifier la conformité des pièces justificatives et des factures fournisseurs avant paiement.",
+    "Élaborer les rapports périodiques de dépenses et coordonner les arrêtés comptables avec l’équipe du siège."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Intérim"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
+   "id": "eaba743b41a8",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mangalis-hotel-group-directeurtrice-commerciale-et-marketing-cluster-dakar-session-2026-2027/",
+   "titre": "Directeur(trice) Commercial(e) et Marketing Cluster",
+   "entreprise": "Mangalis Hotel Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le groupe hôtelier Mangalis Hotel Group , acteur de premier plan de l’hôtellerie moderne en Afrique, recrute un(e) Directeur(trice) Commercial(e) et Marketing Cluster (H/F) pour piloter la stratégie commerciale et marketing globale de ses quatre (04) établissements de prestige au Sénégal : Noom Hotel Dakar Sea Plaza , Yaas Hotel Dakar Almadies , Yaas Hotel Dakar République et Casa del Toro . \n Ce poste à haute responsabilité s’adresse à un(e) leader commercial(e) expérimenté(e), orienté(e) résultats, justifiant d’au moins 10 ans d’expérience dans une fonction similaire en hôtellerie et disposant d’un bilinguisme parfait (français et anglais). \n Fiche Synthétique de l’Offre \n Groupe / Employeur : Mangalis Hotel Group \n Intitulé du poste : Directeur / Directrice Commercial(e) et Marketing Cluster (DCM Cluster – H/F) \n Établissements sous responsabilité (04) : \n Noom Hotel Dakar Sea Plaza \n Yaas Hotel Dakar Almadies \n Yaas Hotel Dakar République \n Casa del Toro \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Hôtellerie de Luxe & Restauration / Hospitality / Marketing, Vente & Yield Management \n Expérience requise : Au moins 10 ans d’expérience confirmée dans un poste similaire en hôtellerie (4*/5* ou gestion multi-sites / cluster). \n Compétence linguistique exigée : Bilingue Français – Anglais (impératif) . \n Date limite de candidature : Vendredi 15 Janvier 2027 \n Missions principales : \n Définir, coordonner et déployer la stratégie commerciale, tarifaire et marketing du cluster des 4 établissements. \n Optimiser le chiffre d’affaires et le Revenue Management (Hébergement, MICE, Restauration). \n Développer les partenariats corporate, agences de voyages, TO et grands comptes nationaux/internationaux. \n Valoriser l’image de marque des enseignes Noom, Yaas et Cas",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-29",
+   "domaines": [
+    "commercial",
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir, coordonner et déployer la stratégie commerciale, tarifaire et marketing du cluster des 4 établissements.",
+    "Optimiser le chiffre d’affaires et le Revenue Management (Hébergement, MICE, Restauration).",
+    "Développer les partenariats corporate, agences de voyages, TO et grands comptes nationaux/internationaux.",
+    "Valoriser l’image de marque des enseignes Noom, Yaas et Cas"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Anglais avancé demandé"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
+  },
+  {
    "id": "4df64ee71377",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-regionale-de-la-sante-du-personnel/",
@@ -40548,6 +41296,51 @@
     "Publiée il y a 33 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "b36c5ff1c1ac",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-bceao-02-archivistes-documentalistes-dakar-session-2026-2027/",
+   "titre": "02 Archivistes / Documentalistes",
+   "entreprise": "BCEAO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) recrute deux (02) Archivistes / Documentalistes (H/F) en Contrat à Durée Déterminée ( CDD de 3 ans ) pour le compte de son Siège situé à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 en Archivistique ou Sciences de l’Information Documentaire, justifiant d’au moins 2 ans d’expérience professionnelle dans la gestion, la numérisation et la conservation des fonds d’archives. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Archiviste / Documentaliste (H/F) \n Nombre de postes disponibles : 02 postes \n Nature du contrat : Contrat à Durée Déterminée ( CDD de 3 ans ) \n Lieu d’affectation : Siège de la BCEAO à Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / Archivistique & Gestion Documentaire / Numérisation & Conservation \n Conditions d’éligibilité : \n Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Jouir de ses droits civiques et être de bonne moralité. \n Être âgé de 18 ans au moins et de 40 ans au plus . \n Niveau d’études requis : Diplôme de niveau BAC+2 à BAC+4 en Archivistique ou Sciences de l’Information Documentaire (EBAD ou équivalent). \n Expérience requise : Au moins 2 ans d’expérience professionnelle pertinente en banque, entreprise, administration ou cabinet, à des postes d’Archiviste ou de Documentaliste. \n Date limite de candidature : Lundi 11 Janvier 2027 \n Frais de dossier : Gratuit (aucun frais ni contrepartie financière ne sont exigés) . \n Modalités de candidature : Postulation exclusivement sur la plateforme bceao2.tzportal.io . \n M",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-11",
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": true,
+    "ouvert": false,
+    "extrait": "ge situé à Dakar (Sénégal) .   Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 en Archivistique ou"
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 35,
+   "niveau": "faible",
+   "pourquoi": [
+    "2 ans d'expérience demandés",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Condition de nationalité à vérifier"
+   ],
+   "exclu": "Demande de payer des frais : prudence, arnaque possible"
   },
   {
    "id": "fc0abf9d3560",
@@ -46114,6 +46907,149 @@
    "exclu": null
   },
   {
+   "id": "70f1bad05e74",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-teltech-sarl-responsable-it-dakar-session-2026-2027/",
+   "titre": "Responsable IT",
+   "entreprise": "TELTECH SARL",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "La société TELTECH SARL recrute un(e) Responsable Informatique / Responsable IT (H/F) pour piloter l’ensemble de ses infrastructures technologiques, de ses réseaux, de ses serveurs et de ses projets de digitalisation à Dakar . \n Rattaché(e) directement à la Direction Générale, le/la titulaire du poste aura pour mission principale la gestion globale du parc informatique, la sécurité des systèmes d’information, le support aux utilisateurs, la transition digitale ainsi que la préparation et le suivi du budget IT. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : TELTECH SARL \n Intitulé du poste : Responsable Informatique / Responsable IT (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Informatique & Technologies / Télécoms / Systèmes d’Information & Sécurité \n Niveau d’études requis : Bac+3 minimum ( Licence, Master ou Diplôme d’Ingénieur en Informatique, Réseaux ou Systèmes d’Information ). \n Expérience requise : Au moins 3 ans d’expérience professionnelle dans une fonction similaire de gestion de parc et d’infrastructures informatiques. \n Environnements & Compétences clés : Windows, Linux, Cloud & Cybersécurité. \n Dossier de candidature à fournir : CV, Lettre de motivation, copies des Diplômes & Attestations de travail. \n Missions principales : \n Piloter l’ensemble du parc informatique, des réseaux et des serveurs de la société. \n Garantir la cybersécurité, la sauvegarde des données et le maintien en condition opérationnelle. \n Superviser le support technique utilisateur et animer la digitalisation interne. \n Élaborer et exécuter le budget IT sous la supervision de la Direction Générale. \n Modalités de candidature : Soumission du dossier complet auprès du service RH de TELTECH SARL. \n Missions Principales & Responsabilités \n Sous l’autorité di",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter l’ensemble du parc informatique, des réseaux et des serveurs de la société.",
+    "Garantir la cybersécurité, la sauvegarde des données et le maintien en condition opérationnelle.",
+    "Superviser le support technique utilisateur et animer la digitalisation interne.",
+    "Élaborer et exécuter le budget IT sous la supervision de la Direction Générale.",
+    "Modalités de candidature : Soumission du dossier complet auprès du service RH de TELTECH SARL.",
+    "Sous l’autorité di"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés",
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "560233645e1d",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-deloitte-senegal-senior-consultant-risk-advisory-dakar-session-2026-2027-2/",
+   "titre": "Senior Consultant Risk Advisory",
+   "entreprise": "Deloitte Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Présent dans 19 pays d’Afrique francophone et fort de plus de 1 600 collaborateurs, le cabinet Deloitte recrute pour sa filiale Deloitte Sénégal un(e) Senior Consultant Risk Advisory (H/F) basé(e) à Dakar . \n Ce poste stratégique s’adresse à un(e) professionnel(le) diplômé(e) d’un Bac+5 en École d’Ingénieurs, École de Commerce ou Université, justifiant d’au moins 3 à 4 ans d’expérience en cabinet de conseil/audit ou en direction des risques, désireux(se) de piloter la cartographie des risques, les dispositifs de contrôle interne, les audits et les plans de continuité d’activité (PCA/PRA) pour de grands comptes internationaux. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : Deloitte Sénégal (Réseau Deloitte Afrique Francophone) \n Intitulé du poste : Senior Consultant Risk Advisory (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Conseil en Management des Risques / Audit Interne & Inspection / Contrôle Interne / Risk Advisory \n Niveau d’études requis : Bac+5 ( École d’Ingénieurs, Grande École de Commerce ou Master Universitaire ) avec spécialisation en Gestion des risques , Audit ou Comptabilité/Finance . \n Expérience requise : Au moins 3 à 4 ans d’expérience professionnelle en cabinet de conseil/audit et/ou au sein de départements Management des risques, Contrôle interne ou Audit interne. \n Certifications appréciées : CIA, CCSA, CRMA, ISO 31000, COSO, COSO ERM (ou équivalent). \n Compétence linguistique : Maîtrise de l’anglais à l’oral et à l’écrit (impératif) . \n Missions principales : \n Élaborer et formaliser les procédures opérationnelles et de contrôle (narratifs, logigrammes). \n Concevoir et mettre à jour les cartographies des risques des entreprises clients. \n Structurer et améliorer les dispositifs de contrôle interne et élaborer les plans",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Élaborer et formaliser les procédures opérationnelles et de contrôle (narratifs, logigrammes).",
+    "Concevoir et mettre à jour les cartographies des risques des entreprises clients.",
+    "Structurer et améliorer les dispositifs de contrôle interne et élaborer les plans"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (3 ans demandés)"
+  },
+  {
+   "id": "4f5e598fef11",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-arma-academy-directeur-technique-directeur-pedagogique-dakar-session-2026-2027/",
+   "titre": "Directeur Technique / Directeur Pédagogique",
+   "entreprise": "ARMA Academy",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "L’établissement privé de formation professionnelle ARMA Academy (filiale de ARMA GROUP ), spécialisé dans la formation aux métiers de la santé, de la sécurité et de l’environnement ( QHSE ), de la sécurité routière et de la prévention des risques au volant, recrute son/sa Directeur(trice) Technique (H/F) à Dakar. \n Placé(e) sous l’autorité de la Directrice Générale, le/la Directeur(trice) Technique assurera la direction pédagogique globale de l’établissement, le contrôle de conformité des programmes avec les exigences administratives (DFPT), l’encadrement des formateurs ainsi que la représentation institutionnelle lors des inspections. \n Fiche Synthétique de l’Offre \n Établissement / Employeur : ARMA Academy (ARMA GROUP) \n Intitulé du poste : Directeur / Directrice Technique (Directeur Pédagogique – H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Formation Professionnelle / QHSE / Sécurité Routière / Enseignement & Pédagogie \n Condition administrative majeure : Ne pas être en activité dans la fonction publique (statut secteur privé / retraité / indépendant). \n Diplômes & Autorisations requis : \n Diplômes exigés pour diriger un établissement de formation professionnelle. \n Titulaire d’une autorisation d’enseigner (ou être en mesure de l’obtenir rapidement). \n Expérience requise : Minimum 2 ans d’ancienneté dans l’enseignement et expérience confirmée en formation professionnelle. \n Langues exigées : Maîtrise du Français et de l’ Anglais . \n Rémunération : À discuter selon le profil et l’expérience. \n Missions principales : \n Valider les programmes de formation et veiller à leur conformité avec l’administration. \n Organiser les sessions de formation et assurer le suivi pédagogique des apprenants. \n Encadrer, évaluer et animer l’équipe de formateurs. \n Su",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Valider les programmes de formation et veiller à leur conformité avec l’administration.",
+    "Organiser les sessions de formation et assurer le suivi pédagogique des apprenants.",
+    "Encadrer, évaluer et animer l’équipe de formateurs."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "b6779ee629d2",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-23864-directeur-de-la-logistique",
@@ -46154,55 +47090,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
-   "id": "8416a53a003a",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-deloitte-senegal-senior-consultant-risk-advisory-dakar-session-2026-2027/",
-   "titre": "Senior Consultant Risk Advisory",
-   "entreprise": "Deloitte Sénégal",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-24",
-   "contrat": "",
-   "description": "Présent dans 19 pays d’Afrique francophone avec plus de 1 400 collaborateurs, le cabinet international Deloitte recrute pour sa filiale Deloitte Sénégal un(e) Senior Consultant Risk Advisory (H/F) basé(e) à Dakar. \n Au sein du pôle Risk Advisory, vous interviendrez auprès de grands comptes nationaux et internationaux pour comprendre leurs métiers, cartographier leurs risques et les accompagner dans la conception, la structuration et le renforcement de leurs dispositifs de contrôle interne, d’audit et de continuité d’activité. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Deloitte Sénégal (#TeamDeloitte) \n Intitulé du poste : Senior Consultant Risk Advisory (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Risk Advisory / Audit Interne / Contrôle Interne / Management des Risques / Conseil en Gestion \n Expérience minimale : 3 ans d’expérience professionnelle au minimum en cabinet de conseil ou en entreprise sur des fonctions de gestion des risques, contrôle interne ou audit interne. \n Formation requise : Bac+5 d’une école d’ingénieurs ou d’université. \n Certifications (atouts) : CIA, CRMA, COSO IC, COSO ERM, ISO 31000, etc. \n Missions principales : \n Élaborer et formaliser les procédures opérationnelles et de contrôle (narratifs et logigrammes). \n Concevoir et mettre à jour les cartographies des risques de l’entreprise. \n Accompagner les organisations dans la structuration et l’amélioration de leur système de contrôle interne. \n Rédiger des plans d’audit interne fondés sur les risques et piloter des missions d’audit ou d’inspection (outsourcing / co-sourcing). \n Concevoir et animer des sessions de formation et de renforcement de capacités sur le contrôle et l’audit interne. \n Mettre en place, tester et évaluer les plans de continuité d’activité",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-24",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": 3,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Élaborer et formaliser les procédures opérationnelles et de contrôle (narratifs et logigrammes).",
-    "Concevoir et mettre à jour les cartographies des risques de l’entreprise.",
-    "Accompagner les organisations dans la structuration et l’amélioration de leur système de contrôle interne.",
-    "Rédiger des plans d’audit interne fondés sur les risques et piloter des missions d’audit ou d’inspection (outsourcing / co-sourcing).",
-    "Concevoir et animer des sessions de formation et de renforcement de capacités sur le contrôle et l’audit interne.",
-    "Mettre en place, tester et évaluer les plans de continuité d’activité"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 29,
-   "niveau": "faible",
-   "pourquoi": [
-    "Prestation / mission",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Poste de direction ou très expérimenté (3 ans demandés)"
   },
   {
    "id": "e2ac70e1c526",
@@ -46771,6 +47658,110 @@
     "Publiée il y a 32 jours"
    ],
    "exclu": "Métier technique hors de ton profil (developpeur)"
+  },
+  {
+   "id": "cd57f5516405",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-controleur-des-materiaux-de-chantier-senegal-session-2026-2027/",
+   "titre": "Contrôleur des Matériaux de Chantier",
+   "entreprise": "Topwork",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Contrôleur(se) des Matériaux de Chantier (H/F) pour appuyer la gestion logistique d’un important chantier de construction au Sénégal. \n Placé(e) au cœur du suivi des approvisionnements, le/la titulaire du poste aura pour mission principale de contrôler la réception, d’assurer le suivi des stocks et de coordonner la distribution des matériaux auprès des équipes afin de soutenir le rythme d’avancement des travaux et de minimiser les pertes. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Contrôleur(se) des Matériaux de Chantier (H/F) \n Lieu d’affectation : Chantiers & Sites de Construction (Sénégal) \n Secteur d’activité : BTP & Construction / Logistique de Chantier / Gestion de Stocks & Entrepôt / Industrie \n Expérience requise : Minimum 5 ans d’expérience en gestion des matériaux ou en gestion d’entrepôt. \n Compétences informatiques : Maîtrise des fonctions de base du logiciel Excel . \n Date limite de candidature : Lundi 04 Janvier 2027 \n Missions principales : \n Réceptionner les matériaux, vérifier les quantités et les bordereaux de livraison, et signaler tout manquant ou détérioration. \n Tenir à jour le registre de suivi des matériaux et coordonner les priorités d’approvisionnement et de livraison. \n Mettre les matériaux à la disposition des équipes sur les différentes zones de travaux, en veillant à la conformité des documents justificatifs. \n Participer à l’étiquetage, au rangement méthodique par catégorie et à la bonne préservation des matériaux. \n Profil recherché : \n Rigueur, précision et fort sens de l’organisation. \n Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-internatio",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réceptionner les matériaux, vérifier les quantités et les bordereaux de livraison, et signaler tout manquant ou détérioration.",
+    "Tenir à jour le registre de suivi des matériaux et coordonner les priorités d’approvisionnement et de livraison.",
+    "Mettre les matériaux à la disposition des équipes sur les différentes zones de travaux, en veillant à la conformité des documents justificatifs.",
+    "Participer à l’étiquetage, au rangement méthodique par catégorie et à la bonne préservation des matériaux."
+   ],
+   "competences": [
+    "Maîtrise des fonctions de base du logiciel Excel .",
+    "Rigueur, précision et fort sens de l’organisation.",
+    "Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-internatio"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "Intérim"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "b61e4a4f78d3",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-superviseur-instrumentation-senegal-session-2026-2027/",
+   "titre": "Superviseur Instrumentation",
+   "entreprise": "Topwork",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Superviseur(se) Instrumentation (H/F) pour le compte d’un projet industriel et pétrolier majeur au Sénégal. \n Placé(e) au cœur des opérations techniques de chantier, le/la titulaire du poste aura pour mission principale de superviser l’installation des équipements d’instrumentation, d’assurer le contrôle qualité des travaux de raccordement et de préparer les activités de pré-mise en service ( pre-commissioning ). \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Superviseur(se) Instrumentation (H/F) \n Lieu d’affectation : Chantiers & Sites Industriels (Sénégal) \n Secteur d’activité : Industrie / Oil & Gas / Énergie & Mines / Instrumentation & Automatisme / BTP & Construction \n Expérience requise : Minimum 5 ans d’expérience en supervision des travaux d’instrumentation. \n Missions principales : \n Superviser les travaux de raccordement ( hook-up ), de pose des tubes et contrôler la conformité et la qualité d’exécution. \n Coordonner les inspections de contrôle qualité ( QC – Quality Control ) et s’assurer que les installations sont prêtes pour les phases d’essais. \n Participer à la préparation des vérifications de boucles ( loop checks ) et assurer le suivi de la levée des réserves ( punch list ). \n Assurer la coordination des équipes techniques et le reporting quotidien des activités de chantier. \n Profil recherché : \n Solide expertise technique en procédures et pratiques d’installation d’instruments industriels. \n Rigueur, sens aigu de la sécurité sur chantier, autonomie et réactivité. \n Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-international.com \n Missions Principales & Responsa",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Superviser les travaux de raccordement ( hook-up ), de pose des tubes et contrôler la conformité et la qualité d’exécution.",
+    "Coordonner les inspections de contrôle qualité ( QC – Quality Control ) et s’assurer que les installations sont prêtes pour les phases d’essais.",
+    "Participer à la préparation des vérifications de boucles ( loop checks ) et assurer le suivi de la levée des réserves ( punch list ).",
+    "Assurer la coordination des équipes techniques et le reporting quotidien des activités de chantier."
+   ],
+   "competences": [
+    "Solide expertise technique en procédures et pratiques d’installation d’instruments industriels.",
+    "Rigueur, sens aigu de la sécurité sur chantier, autonomie et réactivité.",
+    "Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-international.com"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "Intérim"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
    "id": "26a239b64b4a",
@@ -48001,6 +48992,47 @@
    "exclu": null
   },
   {
+   "id": "64d172b48f08",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/deloitte-recrute-01-senior-consultant-risques-financiers-et-reglementaires/",
+   "titre": "Senior Consultant Risques Financiers et Réglementaires",
+   "entreprise": "Deloitte",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Quel sera votre rôle dans la TeamDeloitte ? \n Deloitte est présent sur l’ensemble du continent africain notamment en Afrique francophone, anglophone et lusophone et met son expertise au service de ses clients en Afrique. \n En Afrique francophone, Deloitte est présent en Afrique du Nord, en Afrique de l’Ouest et en Afrique Centrale et dispose de 12 bureaux avec une capacité d’intervention sur 19 pays. Deloitte mobilise plus de 1 500 collaborateurs dans les activités de Consulting, d’Audit & Assurance, de conseil Juridique et Fiscal, de Risk Advisory, de Financial Advisory et de Business Outsourcing. \n En tant que firme multidisciplinaire, Deloitte offre à ses clients un accompagnement de proximité et sur mesure grâce à la maîtrise des enjeux locaux afin de répondre aux attentes et aux besoins des acteurs publics et privés (Banques, Assurances, Technologies Médias Télécoms, Santé, Consumer Business, Energie …).Le département Risk Advisory regroupe l’expertise de Deloitte en matière de risk management à destination d’entreprises industrielles et commerciales, de banques et de compagnies d’assurance. \n Ce département intervient pour conseiller ces entreprises dans la gestion de leurs risques de tout type (stratégique, financier, opérationnel, informatique…) tant pour des clients Audit que pour des clients Conseil. \n En tant que Senior Risques Financiers et Règlementaires, vous rejoindrez l’équipe Regulatory & Financial Risk (Risques Règlementaires et Financiers) qui rassemble les expertises en Gestion de Risques financiers (crédit, marché, liquidité, actuariat, etc.) et mise en conformité règlementaire (Bâle 2/3 , IFRS 9/17, FATCA, LCB-FT, etc.) de nos clients majoritairement issus du secteur financier (Banques, Microfinances, Assurances, Capital Market, EME, etc.). \n Vous ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": true,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 26,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "c34d45a62dd5",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/sama-mbey-myagro-dakar-senegal-prestation-de-services-it-consultant/",
@@ -48748,6 +49780,58 @@
     "Publiée il y a 30 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "8ac00eff4f1b",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-topwork-superviseur-electricite-senegal-session-2026-2027/",
+   "titre": "Superviseur Électricité",
+   "entreprise": "Topwork",
+   "lieu": "Sénégal",
+   "date": "2026-12-29",
+   "contrat": "",
+   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Superviseur(se) Électricité (H/F) pour le compte d’un important projet industriel et d’infrastructure au Sénégal. \n Placé(e) sur le terrain sous la responsabilité du Chef de Chantier / Responsable Électrique, le/la titulaire du poste aura pour mission principale de superviser les travaux d’installation électrique, de coordonner les équipes de montage et de préparer les phases d’essais et de mise en service. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Superviseur(se) Électricité (H/F) \n Lieu d’affectation : Chantiers & Sites Industriels (Sénégal) \n Secteur d’activité : Industrie / Énergie & Mines / Oil & Gas / Électricité Industrielle / BTP & Construction \n Expérience requise : Minimum 5 ans d’expérience en supervision de travaux électriques. \n Missions principales : \n Superviser l’installation des chemins de câbles, des conduits, le tirage des câbles, leur raccordement ainsi que les travaux de mise à la terre. \n Coordonner les équipes de chantier et définir les priorités d’exécution en fonction du planning des travaux. \n Coordonner les activités de contrôle qualité (QC) afin d’organiser les inspections et de s’assurer que les installations sont prêtes pour les essais. \n Assurer le reporting quotidien de l’avancement des travaux et veiller au suivi de la levée des réserves. \n Profil recherché : \n Solide connaissance des installations électriques industrielles et des réglementations/normes de sécurité applicables aux travaux sous tension et sur chantier. \n Autonomie, réactivité, leadership et rigueur dans le suivi de la sécurité (HSE). \n Modalités de candidature : Candidature en ligne sur le portail officiel : top",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-29",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Intérim",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Superviser l’installation des chemins de câbles, des conduits, le tirage des câbles, leur raccordement ainsi que les travaux de mise à la terre.",
+    "Coordonner les équipes de chantier et définir les priorités d’exécution en fonction du planning des travaux.",
+    "Coordonner les activités de contrôle qualité (QC) afin d’organiser les inspections et de s’assurer que les installations sont prêtes pour les essais.",
+    "Assurer le reporting quotidien de l’avancement des travaux et veiller au suivi de la levée des réserves."
+   ],
+   "competences": [
+    "Solide connaissance des installations électriques industrielles et des réglementations/normes de sécurité applicables aux travaux sous tension et sur chantier.",
+    "Autonomie, réactivité, leadership et rigueur dans le suivi de la sécurité (HSE).",
+    "Modalités de candidature : Candidature en ligne sur le portail officiel : top"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 25,
+   "niveau": "faible",
+   "pourquoi": [
+    "Intérim"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
    "id": "e34b3028dd64",
