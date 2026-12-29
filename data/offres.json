@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29T12:39:23Z",
+ "mis_a_jour": "2026-12-29T14:02:01Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -7097,7 +7097,7 @@
    "id": "3ff57c311de0",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/chef-fe--de-projet-systèmes-alimentaires-et-inclusion-économique_e_165584.html",
-   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion économique",
+   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion ...",
    "entreprise": "acfrecrute",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-28",
@@ -47142,48 +47142,6 @@
    "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
-   "id": "2acdac1da57b",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-senior-24",
-   "titre": "Senior Accountant",
-   "entreprise": "Louis Dreyfus Company",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-15",
-   "contrat": "CDI",
-   "description": "Main responsibilities : \n Accounting: Reconcile accounts, maintain the general ledger, conduct monthly balance-sheet review analysis, and collaborate with the SBS team on reconciliations and journal entries. \n Treasury: Provide daily information on cash inflows and outflows, liaise with banks on transactions and administrative documents, and assist with cashflow and working-capital management. \n Reporting: Prepare and review financial statements and reports, manage month-end and year-end close processes, analyze budget variances, contribute to budgeting and forecasting, and provide financial insights to the WAF Accounting Supervisor. \n Statutory / Internal Control: Review financial statements and reports for compliance with GAAP and internal policies, participate in audits, liaise with external auditors, follow up on internal-control recommendations, and support process improvement. \n Development Program: Participate in the Africa Finance Development Program to help strengthen financial practices and professional development across the region. \n Problem solving: \n Investigates and resolves account, balance-sheet, journal-entry, cashflow and reporting discrepancies; analyzes budget variances and financial data; applies accounting principles and internal policies; follows up audit and control recommendations; and provides practical insights to the WAF Accounting Supervisor. \n Dimension and context: \n Financial : Supports general-ledger accuracy, financial reporting, cashflow and working-capital monitoring, budgeting and forecasting for the Senegal accounting function. Specific annual monetary values and salary range are to be confirmed by HR and the latest approved budget. \n Staff : No direct reports specified. The role reports to the WAF Accounting Supervisor and collabo",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-06",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 29,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
    "id": "f83838cf5d80",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-contourglobal-senegal-chauffeur-du-directeur-general-dakar-session-2026/",
@@ -47336,6 +47294,48 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (architecte)"
+  },
+  {
+   "id": "2acdac1da57b",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-senior-24",
+   "titre": "Senior Accountant",
+   "entreprise": "Louis Dreyfus Company",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-08",
+   "contrat": "CDI",
+   "description": "Main responsibilities : \n Accounting: Reconcile accounts, maintain the general ledger, conduct monthly balance-sheet review analysis, and collaborate with the SBS team on reconciliations and journal entries. \n Treasury: Provide daily information on cash inflows and outflows, liaise with banks on transactions and administrative documents, and assist with cashflow and working-capital management. \n Reporting: Prepare and review financial statements and reports, manage month-end and year-end close processes, analyze budget variances, contribute to budgeting and forecasting, and provide financial insights to the WAF Accounting Supervisor. \n Statutory / Internal Control: Review financial statements and reports for compliance with GAAP and internal policies, participate in audits, liaise with external auditors, follow up on internal-control recommendations, and support process improvement. \n Development Program: Participate in the Africa Finance Development Program to help strengthen financial practices and professional development across the region. \n Problem solving: \n Investigates and resolves account, balance-sheet, journal-entry, cashflow and reporting discrepancies; analyzes budget variances and financial data; applies accounting principles and internal policies; follows up audit and control recommendations; and provides practical insights to the WAF Accounting Supervisor. \n Dimension and context: \n Financial : Supports general-ledger accuracy, financial reporting, cashflow and working-capital monitoring, budgeting and forecasting for the Senegal accounting function. Specific annual monetary values and salary range are to be confirmed by HR and the latest approved budget. \n Staff : No direct reports specified. The role reports to the WAF Accounting Supervisor and collabo",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-06",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 29,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "a4f7bee49b49",
