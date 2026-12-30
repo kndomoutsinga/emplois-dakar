@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-30T11:59:33Z",
+ "mis_a_jour": "2026-12-30T13:12:52Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 172
+   "nombre": 174
   },
   {
    "nom": "GoAfrica",
@@ -36,7 +36,7 @@
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
    "ok": true,
-   "nombre": 96
+   "nombre": 95
   },
   {
    "nom": "Ma Carrière Pro",
@@ -681,6 +681,62 @@
    "attention": [
     "3 ans d'expérience demandés"
    ],
+   "exclu": null
+  },
+  {
+   "id": "3ca8b04cb6e4",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/assistante-de-direction/",
+   "titre": "Assistante de direction",
+   "entreprise": "Profil SN",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Description du poste \n Dans le cadre du renforcement de ses effectifs, une institution financière internationale lance un appel à candidatures en vue du recrutement d’une Assistante de direction. \n Mission \n L’Assistante de Direction assiste le Directeur Général dans l’organisation et la gestion quotidienne de son activité. Elle assure l’interface entre la Direction, les collaborateurs de la banque et les interlocuteurs externes. \nElle garantit la bonne circulation de l’information, le suivi rigoureux des dossiers et le strict respect de la confidentialité et du secret bancaire. \n Responsabilités et taches \n Gestion de l’agenda et accueil \n Gérer l’agenda du Directeur (rendez-vous, réunions, priorités) et en assurer la mise à jour permanente ; \n Filtrer et traiter les appels téléphoniques, les e-mails et les visites selon leur degré d’importance et d’urgence ; \n Accueillir les visiteurs et organiser la réception des personnalités reçues par la banque dans le respect du protocole ; \n Organiser les déplacements professionnels (billets, hôtels, visas, ordres de mission) et établir les notes de frais. \n Gestion du courrier et rédaction \n Réceptionner, enregistrer, trier et transmettre le courrier entrant et sortant (papier et électronique) ; \n Rédiger et mettre en forme les courriers, notes, présentations et rapports de la Direction ; \n Assurer de petites traductions et la relecture de documents en français et en anglais. \n Organisation des réunions et événements \n Préparer les réunions du Comité de Direction et autres instances : convocations, dossiers, réservation des salles et du matériel ; \n Organiser les séminaires, ateliers et événements internes ou externes de la Direction. \n Gestion administrative et confidentialité \n Assurer le classement et l’archivage physique et",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job.profil-sn.com .",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://job.profil-sn.com/job-offer/view?id=59",
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Dans le cadre du renforcement de ses effectifs, une institution financière internationale lance un appel à candidatures en vue du recrutement d’une Assistante de direction.",
+    "L’Assistante de Direction assiste le Directeur Général dans l’organisation et la gestion quotidienne de son activité. Elle assure l’interface entre la Direction, les collaborate…",
+    "Elle garantit la bonne circulation de l’information, le suivi rigoureux des dossiers et le strict respect de la confidentialité et du secret bancaire.",
+    "Gestion de l’agenda et accueil",
+    "Gérer l’agenda du Directeur (rendez-vous, réunions, priorités) et en assurer la mise à jour permanente ;",
+    "Filtrer et traiter les appels téléphoniques, les e-mails et les visites selon leur degré d’importance et d’urgence ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 88,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistante de direction)",
+    "Demande création de contenus, gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -5236,6 +5292,64 @@
    "exclu": null
   },
   {
+   "id": "d0b0527a2574",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-cosedi-commerciale-gms-grandes-et-moyennes-surfaces-dakar-session-2027/",
+   "titre": "Commerciale GMS – Grandes et Moyennes Surfaces",
+   "entreprise": "COSEDI",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "La société COSEDI , acteur majeur dans la distribution et la commercialisation de produits au Sénégal, recrute une Commerciale GMS (Grandes et Moyennes Surfaces) (F) basée à Dakar . \n Ce poste s’adresse à une professionnelle du commerce et de la négociation terrain, dynamique et expérimentée, capable de développer le portefeuille clients de l’entreprise auprès des enseignes de la grande distribution (supermarchés, hypermarchés et réseaux de distribution modernes). \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : COSEDI \n Intitulé du poste : Commerciale GMS – Grandes et Moyennes Surfaces (F) \n Lieu d’affectation : Dakar (Sénégal) avec déplacements auprès des enseignes GMS \n Secteur d’activité : Grande Distribution / FMCG (Produits de grande consommation) / Commerce & Négociation B2B \n Missions principales : \n Assurer le prospection, le référencement et la commercialisation des gammes de produits auprès des enseignes GMS (Auchan, Carrefour, Casino, EDK, Exclusive, etc.). \n Négocier les conditions commerciales, les emplacements en rayon (têtes de gondole, linaires) et les opérations d’animation commerciale. \n Assurer le suivi rigoureux des commandes, des livraisons, du réassort et le recouvrement des créances clients. \n Veiller à la bonne visibilité de la marque et appliquer les stratégies de merchandising en magasin. \n Profil recherché : \n Formation supérieure en commerce, vente, négociation ou marketing. \n Expérience avérée dans la vente en Grande Distribution (GMS) ou le secteur des produits de grande consommation (FMCG) au Sénégal. \n Excellent relationnel, force de persuasion, rigueur et réactivité. \n Modalités de candidature : Transmission du dossier par e-mail à recrutements@cosedi.sn \n Missions Principales & Responsabilités \n Rattachée à la Direction Commer",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer le prospection, le référencement et la commercialisation des gammes de produits auprès des enseignes GMS (Auchan, Carrefour, Casino, EDK, Exclusive, etc.).",
+    "Négocier les conditions commerciales, les emplacements en rayon (têtes de gondole, linaires) et les opérations d’animation commerciale.",
+    "Assurer le suivi rigoureux des commandes, des livraisons, du réassort et le recouvrement des créances clients.",
+    "Veiller à la bonne visibilité de la marque et appliquer les stratégies de merchandising en magasin.",
+    "Rattachée à la Direction Commer"
+   ],
+   "competences": [
+    "Formation supérieure en commerce, vente, négociation ou marketing.",
+    "Expérience avérée dans la vente en Grande Distribution (GMS) ou le secteur des produits de grande consommation (FMCG) au Sénégal.",
+    "Excellent relationnel, force de persuasion, rigueur et réactivité.",
+    "Modalités de candidature : Transmission du dossier par e-mail à recrutements@cosedi.sn"
+   ],
+   "emails": [
+    "recrutements@cosedi.sn"
+   ],
+   "telephones": [],
+   "score": 76,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande Pack Office, prospection",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Prospection sur le terrain"
+  },
+  {
    "id": "dcabdb6a7b51",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-alten-senegal-chef-de-projet-coordinateur-deploiement-fttx-reseaux-voix-dakar-session-2026-2027/",
@@ -5345,7 +5459,7 @@
    "id": "afc1748df3b4",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/assistant-e--chef-de-projet-systèmes-alimentaires-et-inclusion-économique_e_165585.html",
-   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et Inclusion économique",
+   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et I...",
    "entreprise": "acfrecrute",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-28",
@@ -10577,6 +10691,59 @@
    ],
    "attention": [
     "Publiée il y a 30 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "e16d1692b0fb",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-edc-senegal-02-gestionnaires-des-subventions-programme-rise-senegal-dakar-session-2027/",
+   "titre": "02 Gestionnaires des Subventions – Programme RISE Sénégal",
+   "entreprise": "EDC-Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "L’organisation internationale Education Development Center (EDC-Sénégal) recrute deux (02) Gestionnaires des Subventions (H/F) basés à Dakar dans le cadre de la mise en œuvre du programme RISE Sénégal . \n Ce poste s’adresse à des professionnels qualifiés en gestion financière, administration de projets et audit, justifiant d’un diplôme Bac+3 à Bac+5 et d’au moins 3 à 5 ans d’expérience dans le suivi administratif et financier de subventions accordées à des organisations partenaires, idéalement au sein de projets financés par des bailleurs de fonds internationaux. \n Fiche Synthétique de l’Offre \n Organisation / Employeur : EDC-Sénégal (Education Development Center) \n Projet / Programme : RISE Sénégal \n Intitulé des postes : 02 Gestionnaires des Subventions (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Finance & Comptabilité / Gestion de Projets / Subventions & Contracting / ONG & Développement International \n Niveau d’études requis : Bac+3 à Bac+5 ( Finance, Comptabilité, Gestion, Audit ou domaine équivalent ). \n Expérience requise : 3 à 5 ans d’expérience minimum en gestion financière ou administrative de projets (avec expérience avérée sur des projets financés par des bailleurs internationaux). \n Date limite de candidature : Dimanche 17 Janvier 2027 \n Missions principales : \n Assurer la gestion administrative et financière globale des subventions allouées aux organisations partenaires. \n Assurer le suivi rigoureux de l’utilisation des fonds et contrôler la conformité des dépenses. \n Vérifier les rapports financiers, les pièces justificatives et veiller au respect des procédures contractualisées. \n Apporter un soutien technique et renforcer les capacités financières des partenaires récipiendaires. \n Modalités de candidature : Inscription et dépôt d",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-17",
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la gestion administrative et financière globale des subventions allouées aux organisations partenaires.",
+    "Assurer le suivi rigoureux de l’utilisation des fonds et contrôler la conformité des dépenses.",
+    "Vérifier les rapports financiers, les pièces justificatives et veiller au respect des procédures contractualisées.",
+    "Apporter un soutien technique et renforcer les capacités financières des partenaires récipiendaires.",
+    "Modalités de candidature : Inscription et dépôt d"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 70,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative, gestion de projet",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
    ],
    "exclu": null
   },
@@ -22161,6 +22328,55 @@
    "exclu": null
   },
   {
+   "id": "c93310d8057c",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-seneasy-partenaire-culinaire-animateurtrice-dateliers-culinaires-dakar-session-2027/",
+   "titre": "Partenaire Culinaire & Animateur(trice) d’Ateliers Culinaires",
+   "entreprise": "Seneasy",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "Seneasy , agence spécialisée dans les expériences touristiques authentiques et l’immersion culturelle au Sénégal, recrute un(e) Partenaire Culinaire / Animateur(trice) d’Ateliers Culinaires (H/F) basé(e) à Dakar . \n Ce poste s’adresse à toute personne passionnée par la gastronomie sénégalaise, dotée d’un fort sens de l’accueil et désireuse de faire découvrir les traditions culinaires locales à une clientèle nationale et internationale à travers des ateliers interactifs, partagés et conviviaux (idéalement chez l’habitant). \n Fiche Synthétique de l’Offre \n Entreprise / Agence : Seneasy (Expériences & Voyages Touristiques) \n Intitulé du poste : Partenaire Culinaire / Animateur(trice) d’Ateliers Culinaires Sénégalais (H/F) \n Lieu d’affectation : Dakar (Sénégal) (De préférence disposant d’un espace de cuisine adapté à l’accueil chez l’habitant) \n Type de contrat : Prestation / Missions ponctuelles (selon le calendrier des réservations touristiques, avec perspective de partenariat régulier à long terme) \n Rémunération : 15 000 à 20 000 FCFA par atelier (selon l’expérience, les compétences culinaires et la maîtrise des langues étrangères) \n Prise en charge additionnelle : Les frais d’achat des ingrédients et produits alimentaires sont remboursés séparément . \n Secteur d’activité : Tourisme & Gastronomie / Animation Culinaire / Hôtellerie & Restauration / Expériences Immortelles \n Missions principales : \n Accueillir chaleureusement les voyageurs dans un environnement propre, sûr et convivial. \n Accompagner les touristes au marché local pour effectuer l’achat des ingrédients et leur présenter les produits du terroir sénégalais. \n Animer des ateliers de cuisine traditionnelle (préparation du Thiéboudienne, Yassa, Mafé, etc.) en faisant participer activement les voyageurs. \n Trans",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Accueillir chaleureusement les voyageurs dans un environnement propre, sûr et convivial.",
+    "Accompagner les touristes au marché local pour effectuer l’achat des ingrédients et leur présenter les produits du terroir sénégalais.",
+    "Animer des ateliers de cuisine traditionnelle (préparation du Thiéboudienne, Yassa, Mafé, etc.) en faisant participer activement les voyageurs."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 51,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "44992d1e5b5e",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/seneasy-dakar-prestation-de-services-cuisiniere-animation-dateliers-de-cuisine-senegalaise-pour-voyageurs-h-f/",
@@ -30501,19 +30717,19 @@
    "exclu": "Métier technique hors de ton profil (comptabilite)"
   },
   {
-   "id": "9efe5bb7497c",
+   "id": "0d496ecadf20",
    "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-cosedi-controleur-qualite-industriel-dakar-session-2026-2027/",
+   "url": "https://concoursn.com/recrutement-cosedi-controleur-qualite-industriel-senegal-session-2026-2027/",
    "titre": "Contrôleur Qualité Industriel",
    "entreprise": "COSEDI",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-28",
+   "lieu": "Sénégal",
+   "date": "2026-12-30",
    "contrat": "",
-   "description": "La société COSEDI , acteur majeur dans le secteur industriel au Sénégal, recrute un(e) Contrôleur(se) Qualité Industriel(le) (H/F) pour renforcer ses équipes de production et de gestion de la qualité. \n Ce poste s’adresse à un(e) professionnel(le) passionné(e) par le secteur industriel, la démarche qualité et le respect des normes de fabrication, désireux(se) d’assurer la conformité des produits et des processus de l’entreprise. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : COSEDI \n Intitulé du poste : Contrôleur(se) Qualité Industriel(le) (H/F) \n Lieu d’affectation : Dakar & Zone Industrielle (Sénégal) \n Secteur d’activité : Industrie / Production & Plasturgie / Contrôle & Assurance Qualité / Hygiène, Sécurité & Environnement (HSE) \n Missions principales : \n Veiller à la conformité des matières premières, des composants et des produits finis par rapport aux normes et spécifications techniques. \n Réaliser les contrôles, tests, mesures et prélèvements de qualité tout au long de la chaîne de production. \n Détecter les non-conformités, isoler les lots défectueux et analyser les causes de dysfonctionnement. \n Proposer des actions correctives et préventives en collaboration avec les équipes de production et de maintenance. \n Rédiger les fiches d’inspection, registres de suivi qualité et rapports de contrôle. \n Profil recherché : \n Formation professionnelle ou diplôme technique ( BT, BTS, Licence ) en Qualité Industrielle , Génie Chimique/Procédés , Gestion de la Qualité , Génie Industriel ou domaine équivalent. \n Expérience pratique souhaitée en contrôle qualité au sein d’un environnement industriel. \n Maîtrise des outils de mesure, des protocoles d’échantillonnage et des normes qualité. \n Rigoureux(se), méthodique, autonome et doté(e) d’un bon sens de l’observat",
+   "description": "La société COSEDI , entreprise majeure engagée dans l’industrie et la distribution au Sénégal, recrute un(e) Contrôleur(se) Qualité Industriel (H/F) pour renforcer ses équipes techniques et garantir l’excellence opérationnelle de ses activités de production. \n Ce poste s’adresse à un(e) professionnel(le) passionné(e) par l’industrie, le contrôle qualité et les démarches de conformité, désireux(se) d’assurer le suivi rigoureux des procédés de fabrication et de veiller au respect des standards de qualité de l’entreprise. \n Fiche Synthétique de l’Offre \n Entreprise / Employeur : COSEDI \n Intitulé du poste : Contrôleur / Contrôleuse Qualité Industriel (H/F) \n Lieu d’affectation : Sénégal (Dakar / Sites Industriels) \n Secteur d’activité : Industrie / Production & Fabrication / Assurance & Contrôle Qualité (QA/QC) / Hygiène & Sécurité (HSE) \n Missions principales : \n Assurer le contrôle qualité des matières premières, des produits en cours de fabrication et des produits finis. \n Réaliser les inspections sur les lignes de production et veiller au respect des protocoles industriels. \n Identifier les non-conformités, rédiger les rapports d’anomalies et proposer des actions correctives. \n Veiller à l’application stricte des normes d’hygiène, de sécurité et des procédures qualité. \n Profil recherché : \n Formation technique (Bac+2 à Bac+5) en Gestion de la Qualité , Génie Industriel , Agroalimentaire , Chimie ou domaine équivalent. \n Expérience préalable en contrôle qualité au sein d’un site industriel ou d’une unité de production. \n Rigueur, précision, esprit d’analyse et sens aigu de l’observation. \n Modalités de candidature : Transmission du dossier par e-mail à recrutements@cosedi.sn \n Missions Principales & Responsabilités \n Rattaché(e) au Responsable Qualité / Chef d’Usine, l",
    "postuler": "",
    "cat_site": [],
    "date_limite": null,
-   "vu_le": "2026-12-28",
+   "vu_le": "2026-12-30",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -30524,30 +30740,32 @@
     "extrait": ""
    },
    "grande_orga": false,
-   "dakar": true,
+   "dakar": false,
    "mode": "",
    "type_contrat": "",
    "salaire": "",
    "salaire_min": null,
    "missions": [
-    "Veiller à la conformité des matières premières, des composants et des produits finis par rapport aux normes et spécifications techniques.",
-    "Réaliser les contrôles, tests, mesures et prélèvements de qualité tout au long de la chaîne de production.",
-    "Détecter les non-conformités, isoler les lots défectueux et analyser les causes de dysfonctionnement.",
-    "Proposer des actions correctives et préventives en collaboration avec les équipes de production et de maintenance.",
-    "Rédiger les fiches d’inspection, registres de suivi qualité et rapports de contrôle."
+    "Assurer le contrôle qualité des matières premières, des produits en cours de fabrication et des produits finis.",
+    "Réaliser les inspections sur les lignes de production et veiller au respect des protocoles industriels.",
+    "Identifier les non-conformités, rédiger les rapports d’anomalies et proposer des actions correctives.",
+    "Veiller à l’application stricte des normes d’hygiène, de sécurité et des procédures qualité.",
+    "Rattaché(e) au Responsable Qualité / Chef d’Usine, l"
    ],
    "competences": [
-    "Formation professionnelle ou diplôme technique ( BT, BTS, Licence ) en Qualité Industrielle , Génie Chimique/Procédés , Gestion de la Qualité , Génie Industriel ou domaine équiv…",
-    "Expérience pratique souhaitée en contrôle qualité au sein d’un environnement industriel.",
-    "Maîtrise des outils de mesure, des protocoles d’échantillonnage et des normes qualité.",
-    "Rigoureux(se), méthodique, autonome et doté(e) d’un bon sens de l’observat"
+    "Formation technique (Bac+2 à Bac+5) en Gestion de la Qualité , Génie Industriel , Agroalimentaire , Chimie ou domaine équivalent.",
+    "Expérience préalable en contrôle qualité au sein d’un site industriel ou d’une unité de production.",
+    "Rigueur, précision, esprit d’analyse et sens aigu de l’observation.",
+    "Modalités de candidature : Transmission du dossier par e-mail à recrutements@cosedi.sn"
    ],
-   "emails": [],
+   "emails": [
+    "recrutements@cosedi.sn"
+   ],
    "telephones": [],
    "score": 43,
    "niveau": "faible",
    "pourquoi": [
-    "À Dakar ou à côté"
+    "Demande Pack Office"
    ],
    "attention": [],
    "exclu": null
@@ -33389,6 +33607,67 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "9343405a59a1",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/directeur-executif-une-directrice-executive/",
+   "titre": "Directeur Exécutif / une Directrice Exécutive",
+   "entreprise": "Profil SN",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "La Fédération Sénégalaise des Sociétés d’Assurances (FSSA) recrute Un Directeur Exécutif / Une Directrice Exécutive \n Finalité du poste \n Le Directeur Exécutif assure la direction opérationnelle de la FSSA et la mise en œuvre des décisions du Bureau et de l’Assemblée Générale. Il dirige l’équipe de la Fédération, coordonne ses activités et gère ses ressources, dans le cadre des délégations qui lui sont accordées. Il contribue à la réflexion stratégique de la Fédération. Poste basé à Dakar, avec déplacements au Sénégal et à l’étranger. \n Missions principales \n Management : diriger, organiser et évaluer l’équipe ; piloter les recrutements et le développement des compétences, dans le cadre des procédures applicables. \n Pilotage des activités : traduire les décisions des instances en plans d’action et en programme annuel, coordonner les commissions et les chantiers transversaux, rendre compte et alerter. \n Gestion administrative et financière : préparer le budget et en assurer l’exécution, superviser la comptabilité, la trésorerie, le recouvrement des cotisations et les moyens généraux, maîtriser les risques. \n Gouvernance et membres : assurer le secrétariat des instances et le suivi de leurs décisions, entretenir le dialogue avec les compagnies membres, veiller à l’articulation avec les organismes auxiliaires. \n Représentation et relations institutionnelles : représenter la FSSA sur mandat, préparer avec les commissions les positions de la profession sur les réformes du secteur, entretenir les relations avec les partenaires, dont la FANAF, et coordonner les grands événements, dont le Salon de l’Assurance. \n Profil recherché \n Formation, expérience et langues \n Bac+5 au minimum (management, gestion, finance, économie, droit, actuariat ou équivalent) ; \n Environ dix ans d’ex",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter job.profil-sn.com .",
+   "cat_site": [
+    "admin"
+   ],
+   "date_limite": null,
+   "lien_postuler": "https://job.profil-sn.com/job-offer/view?id=60",
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Management : diriger, organiser et évaluer l’équipe ; piloter les recrutements et le développement des compétences, dans le cadre des procédures applicables.",
+    "Pilotage des activités : traduire les décisions des instances en plans d’action et en programme annuel, coordonner les commissions et les chantiers transversaux, rendre compte e…",
+    "Gestion administrative et financière : préparer le budget et en assurer l’exécution, superviser la comptabilité, la trésorerie, le recouvrement des cotisations et les moyens gén…",
+    "Gouvernance et membres : assurer le secrétariat des instances et le suivi de leurs décisions, entretenir le dialogue avec les compagnies membres, veiller à l’articulation avec l…",
+    "Représentation et relations institutionnelles : représenter la FSSA sur mandat, préparer avec les commissions les positions de la profession sur les réformes du secteur, entrete…"
+   ],
+   "competences": [
+    "Formation, expérience et langues",
+    "Bac+5 au minimum (management, gestion, finance, économie, droit, actuariat ou équivalent) ;",
+    "Environ dix ans d’ex"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Comporte un peu de terrain (recouvrement)"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "e78cf6b68eae",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/auditeur-interne-senior-referent-reseau-commercial-et-operations-2/",
@@ -36068,6 +36347,56 @@
    "attention": [
     "Publiée il y a 30 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "c4808b40bca0",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mandarine-ecolodge-metiers-de-lhotellerie-toubab-dialaw-yenne-session-2027/",
+   "titre": "Métiers de l’Hôtellerie",
+   "entreprise": "Mandarine Ecolodge",
+   "lieu": "Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "Mandarine Ecolodge , établissement hôtelier engagé dans le tourisme éco-responsable et situé dans le cadre privilégié de Toubab Dialaw , recrute des professionnels motivés et qualifiés pour le renforcement de ses équipes opérationnelles. \n Cette campagne de recrutement s’adresse aux professionnels diplômés et/ou expérimentés dans le secteur de l’hôtellerie et de la restauration. Une priorité particulière sera accordée aux personnes résidant à Toubab Dialaw, Yenne et dans les localités environnantes. \n Fiche Synthétique de l’Offre \n Entreprise / Établissement : Mandarine Ecolodge \n Secteur d’activité : Hôtellerie & Restauration / Écotourisme / Hébergement & Services \n Postes à pourvoir : Métiers de l’Hôtellerie (Restauration, Accueil, Service, Hébergement, Entretien – à préciser lors de la postulation) \n Lieu d’affectation : Toubab Dialaw (Sénégal) \n Priorité géographique : Candidats résidant à Toubab Dialaw, Yenne et localités environnantes. \n Profil recherché : \n Formation et/ou expérience professionnelle exigée dans le secteur de l’hôtellerie. \n Sens aigu de l’accueil, de l’hospitalité et du service client. \n Dynamisme, rigueur, ponctualité et esprit d’équipe. \n Modalités de candidature : Transmission du CV par e-mail à emploi@mandarine-sn.com (Indiquer impérativement le poste recherché et votre lieu de résidence) . \n Missions & Profil Recherché \n En intégrant l’équipe de Mandarine Ecolodge à Toubab Dialaw, les futurs collaborateurs participeront au maintien des standards de qualité et de l’expérience client au sein de l’établissement : \n Compétences & Expériences Exigées : \n Justifier d’une formation diplômante et/ou d’une expérience professionnelle réussie dans l’hôtellerie , la restauration ou les services touristiques. \n Maîtriser les règles du service client, de ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "En intégrant l’équipe de Mandarine Ecolodge à Toubab Dialaw, les futurs collaborateurs participeront au maintien des standards de qualité et de l’expérience client au sein de l’…"
+   ],
+   "competences": [
+    "Formation et/ou expérience professionnelle exigée dans le secteur de l’hôtellerie.",
+    "Sens aigu de l’accueil, de l’hospitalité et du service client.",
+    "Dynamisme, rigueur, ponctualité et esprit d’équipe.",
+    "Modalités de candidature : Transmission du CV par e-mail à emploi@mandarine-sn.com (Indiquer impérativement le poste recherché et votre lieu de résidence) .",
+    "Justifier d’une formation diplômante et/ou d’une expérience professionnelle réussie dans l’hôtellerie , la restauration ou les services touristiques.",
+    "Maîtriser les règles du service client, de"
+   ],
+   "emails": [
+    "emploi@mandarine-sn.com"
+   ],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [],
+   "attention": [],
    "exclu": null
   },
   {
@@ -46131,6 +46460,51 @@
    "exclu": null
   },
   {
+   "id": "451ae88a79bd",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-mangalis-hotel-group-directeurtrice-du-capital-humain-cluster-senegal-dakar-session-2027/",
+   "titre": "Directeur(trice) du Capital Humain – Cluster Sénégal",
+   "entreprise": "Mangalis Hotel Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "Le groupe hôtelier international Mangalis Hotel Group recrute un(e) Directeur / Directrice du Capital Humain (H/F) pour piloter la stratégie Ressources Humaines de l’ensemble de ses établissements haut de gamme au Sénégal : Noom Hotel Dakar Sea Plaza , Yaas Hotel Dakar Almadies , Yaas Hotel Dakar République et Casa del Toro . \n Placé(e) à la tête de la Direction RH du cluster, le/la titulaire du poste aura pour mission stratégique d’accompagner le développement des talents, la performance organisationnelle, la culture d’entreprise et l’excellence du service au sein des différents hôtels du groupe à Dakar. \n Fiche Synthétique de l’Offre \n Entreprise / Groupe : Mangalis Hotel Group \n Intitulé du poste : Directeur / Directrice du Capital Humain – Cluster Sénégal (H/F) \n Lieu d’affectation : Dakar (Sénégal) (Supervision multi-sites du Cluster Sénégal) \n Établissements concernés : Noom Hotel Dakar Sea Plaza, Yaas Hotel Dakar Almadies, Yaas Hotel Dakar République, Casa del Toro \n Secteur d’activité : Hôtellerie & Restauration de Luxe / Direction des Ressources Humaines (DRH) / Management du Capital Humain \n Expérience requise : Minimum 10 ans d’expérience en Ressources Humaines, avec une expérience significative en direction RH et management d’équipes (Une expérience dans le secteur hôtelier est idéalement souhaitée) . \n Compétences linguistiques : Parfaite maîtrise du français et de l’ anglais à l’oral comme à l’écrit (profil bilingue). \n Date limite de candidature : Vendredi 15 Janvier 2027 \n Missions principales : \n Définir et déployer la stratégie RH globale du cluster conformément aux objectifs stratégiques de Mangalis Hotel Group. \n Piloter l’acquisition des talents, la gestion des carrières, la formation et le développement des compétences des équipes hôtelières. \n Vei",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Définir et déployer la stratégie RH globale du cluster conformément aux objectifs stratégiques de Mangalis Hotel Group.",
+    "Piloter l’acquisition des talents, la gestion des carrières, la formation et le développement des compétences des équipes hôtelières."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 31,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
+  },
+  {
    "id": "45ffbbd0676d",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-it-2/",
@@ -48310,6 +48684,55 @@
     "Publiée il y a 33 jours"
    ],
    "exclu": "Métier technique hors de ton profil (developpeur)"
+  },
+  {
+   "id": "1105224a3dc8",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-sablux-construction-directeur-des-travaux-senegal-session-2027/",
+   "titre": "Directeur des Travaux",
+   "entreprise": "Sablux Construction",
+   "lieu": "Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "La société Sablux Construction (Sablux Group), référence majeure du secteur de la construction et de l’immobilier au Sénégal, recrute un(e) Directeur / Directrice des Travaux (H/F) en Contrat à Durée Indéterminée (CDI) . \n Placé(e) au cœur du pilotage stratégique et opérationnel des projets de l’entreprise, le/la titulaire du poste aura pour mission principale de piloter l’exécution globale des chantiers, d’encadrer les équipes techniques de terrain et de garantir le respect strict des objectifs de coûts, de délais, de qualité et des normes QSE (Qualité, Sécurité, Environnement). \n Fiche Synthétique de l’Offre \n Entreprise / Groupe : Sablux Construction (Sablux Group) \n Intitulé du poste : Directeur / Directrice des Travaux (H/F) \n Type de contrat : Contrat à Durée Indéterminée (CDI) \n Lieu d’affectation : Sénégal (Chantiers & Siège) \n Secteur d’activité : BTP & Construction / Génie Civil / Immobilier / Direction de Chantier & Ingénierie \n Niveau d’études requis : Bac+5 ( Diplôme d’Ingénieur en Génie Civil, Travaux Publics, Master spécialisé BTP ou équivalent ). \n Expérience requise : 8 à 10 ans d’expérience minimum (ou plus) en direction de travaux de construction au Sénégal ou en Afrique de l’Ouest. \n Missions principales : \n Piloter la réalisation opérationnelle et technique de l’ensemble des chantiers du groupe. \n Encadrer, coordonner et animer les équipes de conducteurs de travaux, ingénieurs et sous-traitants. \n Veiller au respect rigoureux des enveloppes budgétaires, des délais de livraison et de la qualité des ouvrages. \n Garantir l’application des standards et procédures QSE (Qualité, Sécurité, Environnement) sur tous les sites. \n Modalités de candidature : Transmission du dossier par e-mail à rh@sabluxgroup.com \n Missions Principales & Responsabilités \n Rattac",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 8,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter la réalisation opérationnelle et technique de l’ensemble des chantiers du groupe.",
+    "Encadrer, coordonner et animer les équipes de conducteurs de travaux, ingénieurs et sous-traitants.",
+    "Veiller au respect rigoureux des enveloppes budgétaires, des délais de livraison et de la qualité des ouvrages.",
+    "Garantir l’application des standards et procédures QSE (Qualité, Sécurité, Environnement) sur tous les sites.",
+    "Modalités de candidature : Transmission du dossier par e-mail à rh@sabluxgroup.com"
+   ],
+   "competences": [],
+   "emails": [
+    "rh@sabluxgroup.com"
+   ],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (8 ans demandés)"
   },
   {
    "id": "cd57f5516405",
