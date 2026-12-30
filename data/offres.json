@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-30T03:02:22Z",
+ "mis_a_jour": "2026-12-30T11:59:33Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 169
+   "nombre": 172
   },
   {
    "nom": "GoAfrica",
@@ -29,15 +29,14 @@
   {
    "nom": "Emploi.Africa",
    "site": "https://emploi.africa/sn/fr/jobs",
-   "ok": false,
-   "nombre": 0,
-   "erreur": "530 Server Error: <none> for url: https://emploi.africa/sn/fr/jobs"
+   "ok": true,
+   "nombre": 100
   },
   {
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
    "ok": true,
-   "nombre": 95
+   "nombre": 96
   },
   {
    "nom": "Ma Carrière Pro",
@@ -4188,8 +4187,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://employ.acf-e.org/index.php/positions/view/12756/Assistante-chef-de-projet-Systmes-alimentaires-et-Inclusion-conomique/",
    "vu_le": "2026-12-30",
+   "lien_postuler": "https://employ.acf-e.org/index.php/positions/view/12756/Assistante-chef-de-projet-Systmes-alimentaires-et-Inclusion-conomique/",
    "domaines": [
     "admin"
    ],
@@ -8663,6 +8662,101 @@
    "exclu": null
   },
   {
+   "id": "d1b164d2ab3c",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/commerciale-gms/",
+   "titre": "Commerciale GMS",
+   "entreprise": "COSEDI",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "COSEDI recrute une Commerciale GMS. \n Vous pouvez envoyer votre candidature à l’adresse : recrutements@cosedi.sn . \n Voir aussi : Modèle de CV Commercial gratuit.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "recrutements@cosedi.sn"
+   ],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "1a944ed9d1af",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/cheffe-de-projet-arts/",
+   "titre": "Chef(fe) de projet – Arts",
+   "entreprise": "British Council",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Chef(fe) de projet – Arts \n Organisation : British Council \n Bande salariale : 6 \n Durée du contrat : 2 ans \n Lieu d’affectation : Sénégal \n Modalités de travail : Hybride, avec une présence au bureau au Sénégal d’au moins 3 jours par semaine. \n Date limite de candidature : Lundi 4 janvier 2027. \n Présentation du British Council \n Nous contribuons à la paix et à la prospérité en développant les liens, la compréhension mutuelle et la confiance entre les populations du Royaume-Uni et celles des pays du monde entier. Depuis plus de 90 ans, nous contribuons à bâtir un avenir meilleur grâce à l’éducation, aux arts, à la culture, aux langues et à la créativité. \n Nous travaillons avec des personnes dans plus de 150 pays et touchons plus de 700 millions de personnes. \n Nous créons des liens. Nous inspirons. \n Objectif du poste \n Ce poste est rattaché à l’Unité stratégique des activités (SBU) chargée de l’engagement culturel (Cultural Engagement – CE). \n Cette unité regroupe l’ensemble de nos activités dans les domaines des arts, de l’éducation, de l’anglais et de la recherche. Notre portefeuille d’activités est mis en œuvre à travers plusieurs programmes pilotés à l’échelle mondiale, qui inscrivent nos actions et leur impact dans notre cadre stratégique. Ces programmes contribuent à la réalisation de nos principaux indicateurs de performance et de nos objectifs en matière d’impact. \n Tous les postes de gestion de programmes ont pour mission de mettre en œuvre des activités et des projets dans le cadre de ces programmes mondiaux et de cette orientation stratégique. \n Nos programmes sont financés par les subventions publiques accordées au British Council, par des partenariats et par des clients externes. \n Le British Council dispose d’un cadre de gestion des programmes et des pr",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.britishcouncil.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-21",
+   "lien_postuler": "https://careers.britishcouncil.org/careers/job/563705893193107?domain=britishcouncil.org&hl=fr",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "Hybride",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 72,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "5cafb069e19c",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/gestionnaire-de-subventions--deux-_e_165609.html",
@@ -11077,54 +11171,6 @@
     "Notre client propose une rémunération attractive en fonction de l’expérience ainsi que l’opportunité de participer à des projets industriels innovants au sein d’un environnement…",
     "Voir aussi : 11 Modèles de CV professionnels gratuits."
    ],
-   "emails": [],
-   "telephones": [],
-   "score": 70,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "1a944ed9d1af",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/cheffe-de-projet-arts/",
-   "titre": "Chef(fe) de projet – Arts",
-   "entreprise": "British Council",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-21",
-   "contrat": "CDD",
-   "description": "Chef(fe) de projet – Arts \n Organisation : British Council \n Bande salariale : 6 \n Durée du contrat : 2 ans \n Lieu d’affectation : Sénégal \n Modalités de travail : Hybride, avec une présence au bureau au Sénégal d’au moins 3 jours par semaine. \n Date limite de candidature : Lundi 4 janvier 2027. \n Présentation du British Council \n Nous contribuons à la paix et à la prospérité en développant les liens, la compréhension mutuelle et la confiance entre les populations du Royaume-Uni et celles des pays du monde entier. Depuis plus de 90 ans, nous contribuons à bâtir un avenir meilleur grâce à l’éducation, aux arts, à la culture, aux langues et à la créativité. \n Nous travaillons avec des personnes dans plus de 150 pays et touchons plus de 700 millions de personnes. \n Nous créons des liens. Nous inspirons. \n Objectif du poste \n Ce poste est rattaché à l’Unité stratégique des activités (SBU) chargée de l’engagement culturel (Cultural Engagement – CE). \n Cette unité regroupe l’ensemble de nos activités dans les domaines des arts, de l’éducation, de l’anglais et de la recherche. Notre portefeuille d’activités est mis en œuvre à travers plusieurs programmes pilotés à l’échelle mondiale, qui inscrivent nos actions et leur impact dans notre cadre stratégique. Ces programmes contribuent à la réalisation de nos principaux indicateurs de performance et de nos objectifs en matière d’impact. \n Tous les postes de gestion de programmes ont pour mission de mettre en œuvre des activités et des projets dans le cadre de ces programmes mondiaux et de cette orientation stratégique. \n Nos programmes sont financés par les subventions publiques accordées au British Council, par des partenariats et par des clients externes. \n Le British Council dispose d’un cadre de gestion des programmes et des pr",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.britishcouncil.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2027-01-04",
-   "vu_le": "2026-12-21",
-   "lien_postuler": "https://careers.britishcouncil.org/careers/job/563705893193107?domain=britishcouncil.org&hl=fr",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "Hybride",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
    "emails": [],
    "telephones": [],
    "score": 70,
@@ -14032,6 +14078,116 @@
    "exclu": null
   },
   {
+   "id": "424017c0dd08",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-regionale-de-la-communication-transversale/",
+   "titre": "Responsable régional(e) de la communication transversale",
+   "entreprise": "MSF",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Lieu : Dakar \nType de contrat : Temps plein \nDate de publication : Aujourd’hui \nDate limite de candidature : 5 janvier 2027 (18 jours restants) \nRéférence du poste : JR117678 \n Médecins Sans Frontières (MSF) est une association médicale humanitaire internationale fondée en 1971. Elle apporte une assistance médicale aux populations dont la vie est menacée, principalement en situation de conflit armé, mais également lors d’épidémies, de pandémies, de catastrophes naturelles ou d’exclusion des soins de santé. La section française est présente dans une trentaine de pays. \n Mission principale du poste \n Le ou la Responsable régional(e) de la communication (RCM) apporte un appui stratégique en matière de communication aux centres opérationnels de Médecins Sans Frontières (MSF) dans la région. \n En tant que point focal régional de MSF pour les relations avec les médias et les réseaux sociaux, il ou elle contribue à améliorer la compréhension des opérations de MSF auprès du public et à sensibiliser les audiences aux crises humanitaires dans la région. \n Le ou la titulaire fournit des orientations stratégiques et techniques aux équipes de communication de MSF, coordonne les relations avec les médias régionaux et internationaux et assure des remplacements temporaires lorsque cela est nécessaire. \n Il ou elle dirige les initiatives et campagnes numériques régionales, en collaboration avec le réseau de communication du mouvement MSF, et organise des événements publics en ligne ainsi qu’à Dakar. \n En situation d’urgence et/ou de crise, le ou la Responsable régional(e) de la communication peut intervenir en première ligne et être disponible à tout moment, y compris les nuits et les week-ends, afin d’apporter un soutien immédiat en matière de communication aux équipes de terrain et au",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter msf.wd3.myworkdayjobs.com .",
+   "cat_site": [
+    "marketing",
+    "autres"
+   ],
+   "date_limite": "2027-01-05",
+   "vu_le": "2026-12-17",
+   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/msf_france_siege_EN/job/DAKAR/Intersectional-Regional-Communication-Manager--W-M----Based-in-Dakar_JR117678",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le ou la Responsable régional(e) de la communication (RCM) apporte un appui stratégique en matière de communication aux centres opérationnels de Médecins Sans Frontières (MSF) d…",
+    "En tant que point focal régional de MSF pour les relations avec les médias et les réseaux sociaux, il ou elle contribue à améliorer la compréhension des opérations de MSF auprès…",
+    "Le ou la titulaire fournit des orientations stratégiques et techniques aux équipes de communication de MSF, coordonne les relations avec les médias régionaux et internationaux e…",
+    "Il ou elle dirige les initiatives et campagnes numériques régionales, en collaboration avec le réseau de communication du mouvement MSF, et organise des événements publics en li…",
+    "En situation d’urgence et/ou de crise, le ou la Responsable régional(e) de la communication peut intervenir en première ligne et être disponible à tout moment, y compris les nui…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 67,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande réseaux sociaux",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "116906385e27",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-du-numerique-educatif/",
+   "titre": "Responsable du Numérique Éducatif",
+   "entreprise": "Bibliothèques Sans Frontières",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "On recrute à Dakar : Responsable du Numérique Éducatif ! \n Imaginez une école rurale sans internet, et parfois sans électricité, où les élèves apprennent avec des contenus numériques et où l’enseignant prépare sa leçon avec un assistant IA… le tout fonctionnant parfaitement hors ligne. \n C’est ce que nous construisons chez Bibliothèques Sans Frontières avec deux solutions : \n les Digital Learning Hubs, des kits numériques 100 % hors ligne pour équiper les écoles \n kPROF, une application qui aide les enseignants à préparer leurs cours grâce à une IA embarquée offline \n Ces solutions changent d’échelle au Sénégal et commencent à essaimer dans la sous-région. Pour les faire grandir, nous cherchons la personne qui saura les améliorer, les standardiser et accompagner leur déploiement, au plus près des enseignants et des élèves. \n Vous avez une solide culture technique, une vraie sensibilité pédagogique et l’envie d’avoir un impact concret sur l’éducation en Afrique ? Ce poste est peut-être pour vous ! \n Dakar, avec déplacements au Sénégal et dans la sous-région \n CDD de 11 mois, démarrage le 1er février 2027 \n Candidatures à admin.aof@bibliosansfrontieres.org avant le 10/01/2026 \n Les candidatures féminines sont fortement encouragées. \n Voir également : 11 Modèles de CV Professionnels gratuits.",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "admin.aof@bibliosansfrontieres.org"
+   ],
+   "telephones": [],
+   "score": 67,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande création de contenus",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "9111fe557e9f",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/responsable-commercial/",
@@ -15476,116 +15632,6 @@
     "Poste dans tes domaines"
    ],
    "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "424017c0dd08",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-regionale-de-la-communication-transversale/",
-   "titre": "Responsable régional(e) de la communication transversale",
-   "entreprise": "MSF",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "CDD",
-   "description": "Lieu : Dakar \nType de contrat : Temps plein \nDate de publication : Aujourd’hui \nDate limite de candidature : 5 janvier 2027 (18 jours restants) \nRéférence du poste : JR117678 \n Médecins Sans Frontières (MSF) est une association médicale humanitaire internationale fondée en 1971. Elle apporte une assistance médicale aux populations dont la vie est menacée, principalement en situation de conflit armé, mais également lors d’épidémies, de pandémies, de catastrophes naturelles ou d’exclusion des soins de santé. La section française est présente dans une trentaine de pays. \n Mission principale du poste \n Le ou la Responsable régional(e) de la communication (RCM) apporte un appui stratégique en matière de communication aux centres opérationnels de Médecins Sans Frontières (MSF) dans la région. \n En tant que point focal régional de MSF pour les relations avec les médias et les réseaux sociaux, il ou elle contribue à améliorer la compréhension des opérations de MSF auprès du public et à sensibiliser les audiences aux crises humanitaires dans la région. \n Le ou la titulaire fournit des orientations stratégiques et techniques aux équipes de communication de MSF, coordonne les relations avec les médias régionaux et internationaux et assure des remplacements temporaires lorsque cela est nécessaire. \n Il ou elle dirige les initiatives et campagnes numériques régionales, en collaboration avec le réseau de communication du mouvement MSF, et organise des événements publics en ligne ainsi qu’à Dakar. \n En situation d’urgence et/ou de crise, le ou la Responsable régional(e) de la communication peut intervenir en première ligne et être disponible à tout moment, y compris les nuits et les week-ends, afin d’apporter un soutien immédiat en matière de communication aux équipes de terrain et au",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter msf.wd3.myworkdayjobs.com .",
-   "cat_site": [
-    "marketing",
-    "autres"
-   ],
-   "date_limite": "2027-01-05",
-   "vu_le": "2026-12-17",
-   "lien_postuler": "https://msf.wd3.myworkdayjobs.com/msf_france_siege_EN/job/DAKAR/Intersectional-Regional-Communication-Manager--W-M----Based-in-Dakar_JR117678",
-   "domaines": [
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Le ou la Responsable régional(e) de la communication (RCM) apporte un appui stratégique en matière de communication aux centres opérationnels de Médecins Sans Frontières (MSF) d…",
-    "En tant que point focal régional de MSF pour les relations avec les médias et les réseaux sociaux, il ou elle contribue à améliorer la compréhension des opérations de MSF auprès…",
-    "Le ou la titulaire fournit des orientations stratégiques et techniques aux équipes de communication de MSF, coordonne les relations avec les médias régionaux et internationaux e…",
-    "Il ou elle dirige les initiatives et campagnes numériques régionales, en collaboration avec le réseau de communication du mouvement MSF, et organise des événements publics en li…",
-    "En situation d’urgence et/ou de crise, le ou la Responsable régional(e) de la communication peut intervenir en première ligne et être disponible à tout moment, y compris les nui…"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 65,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande réseaux sociaux",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
-   "id": "116906385e27",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-du-numerique-educatif/",
-   "titre": "Responsable du Numérique Éducatif",
-   "entreprise": "Bibliothèques Sans Frontières",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "CDD",
-   "description": "On recrute à Dakar : Responsable du Numérique Éducatif ! \n Imaginez une école rurale sans internet, et parfois sans électricité, où les élèves apprennent avec des contenus numériques et où l’enseignant prépare sa leçon avec un assistant IA… le tout fonctionnant parfaitement hors ligne. \n C’est ce que nous construisons chez Bibliothèques Sans Frontières avec deux solutions : \n les Digital Learning Hubs, des kits numériques 100 % hors ligne pour équiper les écoles \n kPROF, une application qui aide les enseignants à préparer leurs cours grâce à une IA embarquée offline \n Ces solutions changent d’échelle au Sénégal et commencent à essaimer dans la sous-région. Pour les faire grandir, nous cherchons la personne qui saura les améliorer, les standardiser et accompagner leur déploiement, au plus près des enseignants et des élèves. \n Vous avez une solide culture technique, une vraie sensibilité pédagogique et l’envie d’avoir un impact concret sur l’éducation en Afrique ? Ce poste est peut-être pour vous ! \n Dakar, avec déplacements au Sénégal et dans la sous-région \n CDD de 11 mois, démarrage le 1er février 2027 \n Candidatures à admin.aof@bibliosansfrontieres.org avant le 10/01/2026 \n Les candidatures féminines sont fortement encouragées. \n Voir également : 11 Modèles de CV Professionnels gratuits.",
-   "postuler": "",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-17",
-   "domaines": [
-    "marketing"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [
-    "admin.aof@bibliosansfrontieres.org"
-   ],
-   "telephones": [],
-   "score": 65,
-   "niveau": "interessante",
-   "pourquoi": [
-    "Poste dans tes domaines",
-    "Demande création de contenus",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
    "exclu": null
   },
   {
@@ -18484,6 +18530,114 @@
    "exclu": null
   },
   {
+   "id": "5392cf638f3f",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/consultant-odoo-technique/",
+   "titre": "Consultant Odoo technique",
+   "entreprise": "ADN Corp",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Recrutement 🚀 ADN Corp recrute pour l’un de ses clients ! \nun Consultant Odoo technique. \n Détails du poste \n Sur site, temps plein \n Démarrage ASAP \n 3 mois renouvelables \n Rémunération attractive \n Missions \n Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation. \n 3 ans min. en intégration Odoo \n Expertise finance, achats/logistique, ventes/CRM ou RH \n Odoo Studio et animation d’ateliers \n SYSCOHADA ou certification Odoo : un vrai plus \n CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com \n ADN – AI & Data Nexus",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-19",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation.",
+    "3 ans min. en intégration Odoo",
+    "Expertise finance, achats/logistique, ventes/CRM ou RH",
+    "Odoo Studio et animation d’ateliers",
+    "SYSCOHADA ou certification Odoo : un vrai plus",
+    "CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com"
+   ],
+   "competences": [],
+   "emails": [
+    "contact@adncorp.com"
+   ],
+   "telephones": [],
+   "score": 59,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "e78798ee192a",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/consultant-odoo-fonctionnel/",
+   "titre": "Consultant Odoo fonctionnel",
+   "entreprise": "ADN Corp",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Recrutement 🚀 ADN Corp recrute pour l’un de ses clients ! \nConsultant Odoo fonctionnel. \n Détails du poste \n Sur site, temps plein \n Démarrage ASAP \n 3 mois renouvelables \n Rémunération attractive \n Missions \n Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation. \n 3 ans min. en intégration Odoo \n Expertise finance, achats/logistique, ventes/CRM ou RH \n Odoo Studio et animation d’ateliers \n SYSCOHADA ou certification Odoo : un vrai plus \n CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com \n ADN – AI & Data Nexus",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-19",
+   "domaines": [
+    "commercial"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation.",
+    "3 ans min. en intégration Odoo",
+    "Expertise finance, achats/logistique, ventes/CRM ou RH",
+    "Odoo Studio et animation d’ateliers",
+    "SYSCOHADA ou certification Odoo : un vrai plus",
+    "CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com"
+   ],
+   "competences": [],
+   "emails": [
+    "contact@adncorp.com"
+   ],
+   "telephones": [],
+   "score": 59,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "cbdaa6dde82c",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-6819-stagiaire-technico-commercial-informatique-et-services-it",
@@ -19242,114 +19396,6 @@
    "attention": [
     "Demande aussi des compétences en btp"
    ],
-   "exclu": null
-  },
-  {
-   "id": "5392cf638f3f",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/consultant-odoo-technique/",
-   "titre": "Consultant Odoo technique",
-   "entreprise": "ADN Corp",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDD",
-   "description": "Recrutement 🚀 ADN Corp recrute pour l’un de ses clients ! \nun Consultant Odoo technique. \n Détails du poste \n Sur site, temps plein \n Démarrage ASAP \n 3 mois renouvelables \n Rémunération attractive \n Missions \n Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation. \n 3 ans min. en intégration Odoo \n Expertise finance, achats/logistique, ventes/CRM ou RH \n Odoo Studio et animation d’ateliers \n SYSCOHADA ou certification Odoo : un vrai plus \n CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com \n ADN – AI & Data Nexus",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-19",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation.",
-    "3 ans min. en intégration Odoo",
-    "Expertise finance, achats/logistique, ventes/CRM ou RH",
-    "Odoo Studio et animation d’ateliers",
-    "SYSCOHADA ou certification Odoo : un vrai plus",
-    "CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com"
-   ],
-   "competences": [],
-   "emails": [
-    "contact@adncorp.com"
-   ],
-   "telephones": [],
-   "score": 57,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Missions proches de tes domaines",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "e78798ee192a",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/consultant-odoo-fonctionnel/",
-   "titre": "Consultant Odoo fonctionnel",
-   "entreprise": "ADN Corp",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDD",
-   "description": "Recrutement 🚀 ADN Corp recrute pour l’un de ses clients ! \nConsultant Odoo fonctionnel. \n Détails du poste \n Sur site, temps plein \n Démarrage ASAP \n 3 mois renouvelables \n Rémunération attractive \n Missions \n Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation. \n 3 ans min. en intégration Odoo \n Expertise finance, achats/logistique, ventes/CRM ou RH \n Odoo Studio et animation d’ateliers \n SYSCOHADA ou certification Odoo : un vrai plus \n CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com \n ADN – AI & Data Nexus",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-19",
-   "domaines": [
-    "commercial"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Du cadrage au démarrage : ateliers, paramétrage, reprise de données, recette, formation.",
-    "3 ans min. en intégration Odoo",
-    "Expertise finance, achats/logistique, ventes/CRM ou RH",
-    "Odoo Studio et animation d’ateliers",
-    "SYSCOHADA ou certification Odoo : un vrai plus",
-    "CV + disponibilité + prétention mensuelle ou en MP à envoyer au mail suivant : contact@adncorp.com"
-   ],
-   "competences": [],
-   "emails": [
-    "contact@adncorp.com"
-   ],
-   "telephones": [],
-   "score": 57,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Missions proches de tes domaines",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
    "exclu": null
   },
   {
@@ -21740,6 +21786,61 @@
    "exclu": null
   },
   {
+   "id": "bcea9d2b838e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/femmes-et-valets-de-chambre/",
+   "titre": "Femmes et valets de chambre",
+   "entreprise": "Mandarine",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Recrutement | écolodge à Toubab dialaw. \n Rejoignez notre équipe ! \n Dans le cadre du renforcement de nos équipes, notre écolodge situé à Toubab Dialaw recherche des professionnels motivés et qualifiés pour pourvoir les postes suivants : \n Profil recherché \n Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée. \n Sens de l’accueil et du service. \n Dynamisme, rigueur et esprit d’équipe. \n Localisation \n Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Comment postuler ? \n Les candidats intéressés sont invités à transmettre leur CV par e-mail à l’adresse suivante : emploi@mandarine-sn.com \n Merci de préciser impérativement dans votre candidature : \n Le poste recherché ; Votre lieu de résidence. \n Vous souhaitez rejoindre une équipe dynamique dans un cadre hôtelier privilégié ? Nous attendons votre candidature !",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-22",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée.",
+    "Sens de l’accueil et du service.",
+    "Dynamisme, rigueur et esprit d’équipe.",
+    "Localisation",
+    "Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes."
+   ],
+   "emails": [
+    "emploi@mandarine-sn.com"
+   ],
+   "telephones": [],
+   "score": 52,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "c52433e11272",
    "source": "GoAfrica",
    "url": "https://www.goafricaonline.com/sn/emploi/job-20054-responsable-e-commerce",
@@ -22057,6 +22158,67 @@
     "Publiée il y a 36 jours",
     "Recruteur non précisé"
    ],
+   "exclu": null
+  },
+  {
+   "id": "44992d1e5b5e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/seneasy-dakar-prestation-de-services-cuisiniere-animation-dateliers-de-cuisine-senegalaise-pour-voyageurs-h-f/",
+   "titre": "Cuisinier(e) – Animation d’ateliers de cuisine sénégalaise pour voyageurs",
+   "entreprise": "Seneasy",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "Prestation de Services",
+   "description": "Seneasy recrute un(e) partenaire culinaire à Dakar. \n Seneasy, agence spécialisée dans les expériences touristiques au Sénégal, recherche une personne passionnée par la cuisine sénégalaise pour animer des ateliers culinaires auprès d’une clientèle locale et internationale. \n L’objectif est de faire découvrir la gastronomie sénégalaise à travers une expérience authentique, participative et conviviale, idéalement dans le cadre d’un atelier chez l’habitant. \n Missions \n Accueillir les voyageurs dans un environnement propre et chaleureux. \n Assurer l’achat des ingrédients nécessaires à la préparation des repas au marché avec les voyageurs et leur présenter les ingrédients. \n Animer les ateliers de cuisine traditionnelle sénégalaise. \n Faire participer les voyageurs aux différentes étapes de préparation. \n Partager ses connaissances sur les ingrédients, les techniques culinaires et les traditions sénégalaises. \n Respecter les horaires convenus ainsi que les règles d’hygiène alimentaire. \n Profil recherché \n Très bonne maîtrise de la cuisine traditionnelle sénégalaise. \n Bonne expression orale en français. \n La maîtrise de l’anglais constitue un atout important. \n Sens de l’accueil, aisance relationnelle et pédagogie. \n Sérieux, ponctualité, fiabilité et sens de l’organisation. \n Disposer d’un espace de cuisine propre et adapté à l’accueil de voyageurs serait un réel avantage. \n Une expérience dans l’animation d’ateliers culinaires, la restauration ou l’accueil touristique serait appréciée. \n Conditions de collaboration \n Missions ponctuelles en fonction des réservations. \n Rémunération comprise entre 15 000 et 20 000 FCFA par atelier, selon l’expérience, les compétences et la maîtrise des langues. \n Frais d’achat des ingrédients pris en charge séparément. \n Possibilité de co",
+   "postuler": "",
+   "cat_site": [
+    "petits"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-21",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Accueillir les voyageurs dans un environnement propre et chaleureux.",
+    "Assurer l’achat des ingrédients nécessaires à la préparation des repas au marché avec les voyageurs et leur présenter les ingrédients.",
+    "Animer les ateliers de cuisine traditionnelle sénégalaise.",
+    "Faire participer les voyageurs aux différentes étapes de préparation.",
+    "Partager ses connaissances sur les ingrédients, les techniques culinaires et les traditions sénégalaises.",
+    "Respecter les horaires convenus ainsi que les règles d’hygiène alimentaire."
+   ],
+   "competences": [
+    "Très bonne maîtrise de la cuisine traditionnelle sénégalaise.",
+    "Bonne expression orale en français.",
+    "La maîtrise de l’anglais constitue un atout important.",
+    "Sens de l’accueil, aisance relationnelle et pédagogie.",
+    "Sérieux, ponctualité, fiabilité et sens de l’organisation.",
+    "Disposer d’un espace de cuisine propre et adapté à l’accueil de voyageurs serait un réel avantage."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 51,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Petit job sans expérience particulière",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -22688,6 +22850,56 @@
    "exclu": null
   },
   {
+   "id": "e4ad52c91af2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/directeurtrice-de-bureau-multi-pays/",
+   "titre": "Directeur(trice) de bureau multi-pays",
+   "entreprise": "UNOPS",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Directeur(trice) du Bureau multi-pays pour l’Afrique de l’Ouest – UNOPS. \n Date limite de candidature : 7 janvier 2027 \nDurée du contrat : 1 an, renouvelable sous réserve de performances satisfaisantes et de la disponibilité des fonds. \n Enjeu du poste : Piloter les opérations dans plusieurs pays, développer des partenariats et représenter l’UNOPS au plus haut niveau afin de renforcer l’impact de l’organisation. \n À propos de la région \n Le Bureau régional de l’UNOPS pour l’Afrique, basé à Nairobi, au Kenya, supervise la mise en œuvre de plus de 250 projets dans 40 pays, avec une attention particulière aux contextes fragiles et touchés par des conflits. \n S’appuyant sur plus de 1 000 collaborateurs répartis dans cinq bureaux multipays couvrant l’Afrique du Nord, de l’Ouest, centrale, de l’Est et australe, ainsi que la Corne de l’Afrique, le Bureau régional contribue à la réalisation des priorités nationales à travers des initiatives stratégiques dans les domaines suivants : action climatique, santé, infrastructures, paix et sécurité, soutien aux pays à revenu intermédiaire et petits États insulaires en développement. \n Il assure un leadership stratégique, un appui opérationnel et une supervision dans des domaines clés tels que les partenariats, la communication, la gestion et le contrôle, les infrastructures et la gestion de projets, la santé et la sécurité, ainsi que la sûreté. \n En favorisant l’excellence dans l’exécution des projets, le partage des connaissances et l’amélioration continue, le Bureau contribue au développement d’infrastructures durables, à la gestion transparente des ressources et à l’amélioration de la qualité de vie des populations sur le continent. \n À propos du bureau pays / bureau multipays \n Basé à Dakar, au Sénégal, le Bureau multipays pour l’A",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.unops.org .",
+   "cat_site": [
+    "admin",
+    "autres"
+   ],
+   "date_limite": "2027-01-07",
+   "vu_le": "2026-12-08",
+   "lien_postuler": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Multi-Country-Office/5430",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 50,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Missions proches de tes domaines",
+    "Demande Pack Office, gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
    "id": "a086eeb54af4",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-master-oil-caissierere-de-station-service-boutique-senegal-session-2026-2027/",
@@ -22948,56 +23160,6 @@
    "exclu": null
   },
   {
-   "id": "e4ad52c91af2",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/directeurtrice-de-bureau-multi-pays/",
-   "titre": "Directeur(trice) de bureau multi-pays",
-   "entreprise": "UNOPS",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-24",
-   "contrat": "CDD",
-   "description": "Directeur(trice) du Bureau multi-pays pour l’Afrique de l’Ouest – UNOPS. \n Date limite de candidature : 7 janvier 2027 \nDurée du contrat : 1 an, renouvelable sous réserve de performances satisfaisantes et de la disponibilité des fonds. \n Enjeu du poste : Piloter les opérations dans plusieurs pays, développer des partenariats et représenter l’UNOPS au plus haut niveau afin de renforcer l’impact de l’organisation. \n À propos de la région \n Le Bureau régional de l’UNOPS pour l’Afrique, basé à Nairobi, au Kenya, supervise la mise en œuvre de plus de 250 projets dans 40 pays, avec une attention particulière aux contextes fragiles et touchés par des conflits. \n S’appuyant sur plus de 1 000 collaborateurs répartis dans cinq bureaux multipays couvrant l’Afrique du Nord, de l’Ouest, centrale, de l’Est et australe, ainsi que la Corne de l’Afrique, le Bureau régional contribue à la réalisation des priorités nationales à travers des initiatives stratégiques dans les domaines suivants : action climatique, santé, infrastructures, paix et sécurité, soutien aux pays à revenu intermédiaire et petits États insulaires en développement. \n Il assure un leadership stratégique, un appui opérationnel et une supervision dans des domaines clés tels que les partenariats, la communication, la gestion et le contrôle, les infrastructures et la gestion de projets, la santé et la sécurité, ainsi que la sûreté. \n En favorisant l’excellence dans l’exécution des projets, le partage des connaissances et l’amélioration continue, le Bureau contribue au développement d’infrastructures durables, à la gestion transparente des ressources et à l’amélioration de la qualité de vie des populations sur le continent. \n À propos du bureau pays / bureau multipays \n Basé à Dakar, au Sénégal, le Bureau multipays pour l’A",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter careers.unops.org .",
-   "cat_site": [
-    "admin",
-    "autres"
-   ],
-   "date_limite": "2027-01-07",
-   "vu_le": "2026-12-08",
-   "lien_postuler": "https://careers.unops.org/careersmarketplace/JobDetail/Director-Multi-Country-Office/5430",
-   "domaines": [
-    "admin"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 50,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Missions proches de tes domaines",
-    "Demande Pack Office, gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Poste de direction ou très expérimenté"
-  },
-  {
    "id": "0bd6aeae4c01",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/personnel-de-restauration/",
@@ -23057,61 +23219,6 @@
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/aides-de-cuisine/",
    "titre": "Aides de cuisine",
-   "entreprise": "Mandarine",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-22",
-   "contrat": "CDD",
-   "description": "Recrutement | écolodge à Toubab dialaw. \n Rejoignez notre équipe ! \n Dans le cadre du renforcement de nos équipes, notre écolodge situé à Toubab Dialaw recherche des professionnels motivés et qualifiés pour pourvoir les postes suivants : \n Profil recherché \n Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée. \n Sens de l’accueil et du service. \n Dynamisme, rigueur et esprit d’équipe. \n Localisation \n Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes. \n Comment postuler ? \n Les candidats intéressés sont invités à transmettre leur CV par e-mail à l’adresse suivante : emploi@mandarine-sn.com \n Merci de préciser impérativement dans votre candidature : \n Le poste recherché ; Votre lieu de résidence. \n Vous souhaitez rejoindre une équipe dynamique dans un cadre hôtelier privilégié ? Nous attendons votre candidature !",
-   "postuler": "",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-22",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [
-    "Formation et/ou expérience professionnelle dans le secteur de l’hôtellerie exigée.",
-    "Sens de l’accueil et du service.",
-    "Dynamisme, rigueur et esprit d’équipe.",
-    "Localisation",
-    "Une priorité sera accordée aux candidatures de personnes résidant à Yenne, Toubab Dialaw et dans les localités environnantes."
-   ],
-   "emails": [
-    "emploi@mandarine-sn.com"
-   ],
-   "telephones": [],
-   "score": 50,
-   "niveau": "a-examiner",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
-   "id": "bcea9d2b838e",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/femmes-et-valets-de-chambre/",
-   "titre": "Femmes et valets de chambre",
    "entreprise": "Mandarine",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-22",
@@ -24287,67 +24394,6 @@
    "exclu": null
   },
   {
-   "id": "44992d1e5b5e",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/seneasy-dakar-prestation-de-services-cuisiniere-animation-dateliers-de-cuisine-senegalaise-pour-voyageurs-h-f/",
-   "titre": "Cuisinier(e) – Animation d’ateliers de cuisine sénégalaise pour voyageurs (H/F)",
-   "entreprise": "Seneasy",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-21",
-   "contrat": "Prestation de Services",
-   "description": "Seneasy recrute un(e) partenaire culinaire à Dakar. \n Seneasy, agence spécialisée dans les expériences touristiques au Sénégal, recherche une personne passionnée par la cuisine sénégalaise pour animer des ateliers culinaires auprès d’une clientèle locale et internationale. \n L’objectif est de faire découvrir la gastronomie sénégalaise à travers une expérience authentique, participative et conviviale, idéalement dans le cadre d’un atelier chez l’habitant. \n Missions \n Accueillir les voyageurs dans un environnement propre et chaleureux. \n Assurer l’achat des ingrédients nécessaires à la préparation des repas au marché avec les voyageurs et leur présenter les ingrédients. \n Animer les ateliers de cuisine traditionnelle sénégalaise. \n Faire participer les voyageurs aux différentes étapes de préparation. \n Partager ses connaissances sur les ingrédients, les techniques culinaires et les traditions sénégalaises. \n Respecter les horaires convenus ainsi que les règles d’hygiène alimentaire. \n Profil recherché \n Très bonne maîtrise de la cuisine traditionnelle sénégalaise. \n Bonne expression orale en français. \n La maîtrise de l’anglais constitue un atout important. \n Sens de l’accueil, aisance relationnelle et pédagogie. \n Sérieux, ponctualité, fiabilité et sens de l’organisation. \n Disposer d’un espace de cuisine propre et adapté à l’accueil de voyageurs serait un réel avantage. \n Une expérience dans l’animation d’ateliers culinaires, la restauration ou l’accueil touristique serait appréciée. \n Conditions de collaboration \n Missions ponctuelles en fonction des réservations. \n Rémunération comprise entre 15 000 et 20 000 FCFA par atelier, selon l’expérience, les compétences et la maîtrise des langues. \n Frais d’achat des ingrédients pris en charge séparément. \n Possibilité de co",
-   "postuler": "",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-21",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "Prestation / mission",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Accueillir les voyageurs dans un environnement propre et chaleureux.",
-    "Assurer l’achat des ingrédients nécessaires à la préparation des repas au marché avec les voyageurs et leur présenter les ingrédients.",
-    "Animer les ateliers de cuisine traditionnelle sénégalaise.",
-    "Faire participer les voyageurs aux différentes étapes de préparation.",
-    "Partager ses connaissances sur les ingrédients, les techniques culinaires et les traditions sénégalaises.",
-    "Respecter les horaires convenus ainsi que les règles d’hygiène alimentaire."
-   ],
-   "competences": [
-    "Très bonne maîtrise de la cuisine traditionnelle sénégalaise.",
-    "Bonne expression orale en français.",
-    "La maîtrise de l’anglais constitue un atout important.",
-    "Sens de l’accueil, aisance relationnelle et pédagogie.",
-    "Sérieux, ponctualité, fiabilité et sens de l’organisation.",
-    "Disposer d’un espace de cuisine propre et adapté à l’accueil de voyageurs serait un réel avantage."
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 49,
-   "niveau": "faible",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "Prestation / mission",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "b8b1d50c3c82",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/dynava-senegal-suarl-point-e-cdd-cdi-customer-service-operator/",
@@ -24453,6 +24499,107 @@
    "exclu": null
   },
   {
+   "id": "d193255f52b5",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/chargee-de-mission-sante-des-cultures/",
+   "titre": "Chargé(e) de Mission Santé des Cultures",
+   "entreprise": "Tropicasem",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Rattaché (e) aux Responsables de la gestion culturale et à la Directrice des stations de Tropicasem/Tropic Genetic. De manière transversale, ce poste est également rattaché au Directeur des opérations Agricoles Groupe.Dans le cadre du renforcement de ses équipes techniques et de l’amélioration de ses performances opérationnelles, le (la) Chargé(e) de Mission Santé des Cultures, aura à piloter l’activité Gestion Sanitaire, en combinant expertise phytosanitaire, coordination opérationnelle, management d’équipe et responsabilité en matière de qualité et de sécurité. \n Mission \n Réaliser des observations et des diagnostics \n Analyser les conditions externes pour déterminer les bons stades d’application \n Examiner les alternatives au traitement phytosanitaire \n Mettre en œuvre et de suivre les traitements \n Assurer la traçabilité et la qualité \n Être un relais proactif dans la gestion des stocks \n Manager l’équipe en charge des traitements \n Déployer les procédures, garantir les bonnes pratiques et la sécurité des interventions et assurer le suivi des indicateurs de l’activité \n Accompagner les responsables de programme dans la gestion des risques \n Qualité, sécurité, communication et traçabilité dans l’activité \n Cette liste est non exhaustive et des missions pourront être modifiées et ajoutées en fonction des objectifs fixés annuellement \n Compétences requises \n Bonne connaissance des principales maladies, ravageurs et anomalies affectant les cultures \n Maîtrise des méthodes de lutte intégrée et des stratégies de prévention phytosanitaire \n Bonne connaissance des produits phytosanitaires, des matières actives, de leurs modes d’action et de leurs conditions d’utilisation \n Bonnes connaissances agronomiques : cultures, stades de développement et exigences sanitaires \n Capaci",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réaliser des observations et des diagnostics",
+    "Analyser les conditions externes pour déterminer les bons stades d’application",
+    "Examiner les alternatives au traitement phytosanitaire",
+    "Mettre en œuvre et de suivre les traitements",
+    "Assurer la traçabilité et la qualité",
+    "Être un relais proactif dans la gestion des stocks"
+   ],
+   "competences": [
+    "Bonne connaissance des principales maladies, ravageurs et anomalies affectant les cultures",
+    "Maîtrise des méthodes de lutte intégrée et des stratégies de prévention phytosanitaire",
+    "Bonne connaissance des produits phytosanitaires, des matières actives, de leurs modes d’action et de leurs conditions d’utilisation",
+    "Bonnes connaissances agronomiques : cultures, stades de développement et exigences sanitaires"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "240c043653b2",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/consultant-pour-la-realisation-dune-etude-comparative/",
+   "titre": "Consultant pour la réalisation d’une étude comparative",
+   "entreprise": "Gret",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Dans le cadre du projet VERT-GIT, en collaboration avec l’Organisation pour la Mise en Valeur du Fleuve Sénégal (OMVS), le Gret recherche un·e consultant·e pour une durée de 3 mois à partir du 1er février 2027. \n Le projet VERT-GIT, Valorisation Ecologique et Responsable du Typha – Gestion Intégrée des Territoires, est financé par l’Union européenne et mis en œuvre via une délégation de fonds à l’AFD – Agence Française de Développement. \n Dans l’objectif d’améliorer le contrôle du typha dans le bassin du fleuve Sénégal (région de Dagana et sud de la Mauritanie), le/la consultant·e sera chargé·e de : \n Réaliser une étude comparative de 4 filières de valorisation du typha (alimentation du bétail, biocombustible/biogaz, construction, biochar agricole) \n Évaluer la viabilité économique, la faisabilité technique et les impacts socio-environnementaux \n 3 mois (1er février au 30 avril 2027) \n Date limite: 17 janvier 2027 à 12h00 GMT | Budget max : 25 000 € TTC (16 398 925 FCFA TTC) \n Voir aussi : Service de rédaction de CV Professionnel.",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter gret.org .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-17",
+   "vu_le": "2026-12-18",
+   "lien_postuler": "https://gret.org/appel-doffres/une-consultance-pour-la-realisation-dune-etude-comparative-et-de-selection-de-filieres-porteuses-de-valorisation-du-typha-dans-le-bassin-du-fleuve-senegal/?_gl=1*122xill*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiArY7ZBhDqARIsAOXx0o1b75KCRJ1NYcVZk8cGDb7A_QqoscowfOeuMDL0ZNvf201hstzMpfcaAnCcEALw_wcB&gbraid=0AAAAA_T2tp0iH9yKCTkleIZz2DD1Vvm2r",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 48,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande création de contenus",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "b4c7005dec26",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/chef-fe-de-projet-systemes-alimentaires-et-inclusion-economique/",
@@ -24467,8 +24614,8 @@
     "autres"
    ],
    "date_limite": null,
-   "lien_postuler": "https://employ.acf-e.org/index.php/positions/view/12757/Cheffe-de-projet-Systmes-alimentaires-et-Inclusion-conomique/",
    "vu_le": "2026-12-30",
+   "lien_postuler": "https://employ.acf-e.org/index.php/positions/view/12757/Cheffe-de-projet-Systmes-alimentaires-et-Inclusion-conomique/",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -26477,6 +26624,57 @@
    "exclu": null
   },
   {
+   "id": "d75030cd21b9",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-clinton-health-access-initiative-chai-36-enquetrices-chefs-dequipe-et-cartographes-mbour-thies-ziguinchor-bignona-session-2027/",
+   "titre": "36 Enquêtrices, Chefs d’Équipe et Cartographes",
+   "entreprise": "Clinton Health Access Initiative (CHAI)",
+   "lieu": "Mbour, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "L’organisation internationale Clinton Health Access Initiative (CHAI) recrute au Sénégal le personnel de terrain pour l’exécution de l’enquête finale ( Endline ) du projet Women’s Voice and Local Ownership (WVLO) . \n Au total, 36 postes sont à pourvoir dans les districts de Mbour, Thiès, Ziguinchor et Bignona : 24 enquêtrices (postes exclusivement réservés aux femmes), 8 chefs d’équipe et 4 cartographes . La collecte de données sur le terrain se déroulera du 25 janvier au 18 février 2027 , précédée d’une formation obligatoire du 18 au 22 janvier 2027 . \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Clinton Health Access Initiative (CHAI) \n Projet : Women’s Voice and Local Ownership (WVLO) – Enquête finale ( Endline ) \n Postes à pourvoir (36 agents de terrain) : \n 24 Enquêtrices (Postes exclusivement réservés aux femmes, les entretiens portant sur la santé et l’expérience des femmes avec les services de santé) \n 08 Chefs d’équipe (H/F) \n 04 Cartographes (H/F) \n Lieux d’affectation & Zones d’enquête : Districts de Mbour, Thiès, Ziguinchor et Bignona (Sénégal) \n Calendrier des activités : \n Formation obligatoire : Du 18 au 22 janvier 2027 \n Collecte de données sur le terrain : Du 25 janvier au 18 février 2027 \n Date et heure limites de candidature : Lundi 04 Janvier 2027 à 17 h 00 (Heure de Dakar) \n Dossier à fournir : CV réactualisé, Lettre de motivation et Pièces justificatives \n Modalités de candidature : Par e-mail à mdsow.ic@clintonhealthaccess.org (En précisant l’intitulé exact du poste en objet du mail) . \n Missions Principales & Organisation de la Collecte \n Sous la supervision technique et opérationnelle de l’équipe de recherche de CHAI Sénégal : \n Enquêtrices (24 postes – Réservés aux Femmes) : \n Réaliser les entretiens individuels et questionnaires ",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "petits"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la supervision technique et opérationnelle de l’équipe de recherche de CHAI Sénégal :",
+    "Enquêtrices (24 postes – Réservés aux Femmes) :",
+    "Réaliser les entretiens individuels et questionnaires"
+   ],
+   "competences": [],
+   "emails": [
+    "mdsow.ic@clintonhealthaccess.org"
+   ],
+   "telephones": [],
+   "score": 46,
+   "niveau": "faible",
+   "pourquoi": [
+    "Petit job sans expérience particulière"
+   ],
+   "attention": [
+    "Hors de Dakar (Mbour, Sénégal)"
+   ],
+   "exclu": null
+  },
+  {
    "id": "703e9cd95450",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/consultant-junior-risk-operationnel/",
@@ -27285,52 +27483,6 @@
    "exclu": null
   },
   {
-   "id": "240c043653b2",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/consultant-pour-la-realisation-dune-etude-comparative/",
-   "titre": "Consultant pour la réalisation d’une étude comparative",
-   "entreprise": "Gret",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDD",
-   "description": "Dans le cadre du projet VERT-GIT, en collaboration avec l’Organisation pour la Mise en Valeur du Fleuve Sénégal (OMVS), le Gret recherche un·e consultant·e pour une durée de 3 mois à partir du 1er février 2027. \n Le projet VERT-GIT, Valorisation Ecologique et Responsable du Typha – Gestion Intégrée des Territoires, est financé par l’Union européenne et mis en œuvre via une délégation de fonds à l’AFD – Agence Française de Développement. \n Dans l’objectif d’améliorer le contrôle du typha dans le bassin du fleuve Sénégal (région de Dagana et sud de la Mauritanie), le/la consultant·e sera chargé·e de : \n Réaliser une étude comparative de 4 filières de valorisation du typha (alimentation du bétail, biocombustible/biogaz, construction, biochar agricole) \n Évaluer la viabilité économique, la faisabilité technique et les impacts socio-environnementaux \n 3 mois (1er février au 30 avril 2027) \n Date limite: 17 janvier 2027 à 12h00 GMT | Budget max : 25 000 € TTC (16 398 925 FCFA TTC) \n Voir aussi : Service de rédaction de CV Professionnel.",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter gret.org .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2027-01-17",
-   "vu_le": "2026-12-18",
-   "lien_postuler": "https://gret.org/appel-doffres/une-consultance-pour-la-realisation-dune-etude-comparative-et-de-selection-de-filieres-porteuses-de-valorisation-du-typha-dans-le-bassin-du-fleuve-senegal/?_gl=1*122xill*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiArY7ZBhDqARIsAOXx0o1b75KCRJ1NYcVZk8cGDb7A_QqoscowfOeuMDL0ZNvf201hstzMpfcaAnCcEALw_wcB&gbraid=0AAAAA_T2tp0iH9yKCTkleIZz2DD1Vvm2r",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 46,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande création de contenus",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "f87675e769fb",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/24-enquetrices/",
@@ -28129,6 +28281,48 @@
     "Publiée il y a 29 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "f841e34fb213",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/administrateur-base-de-donnees/",
+   "titre": "Administrateur Base de données",
+   "entreprise": "Energie rurale africaine - SA",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de ses équipes et de la poursuite de sa transformation digitale, Energie rurale africaine – SA recrute un Administrateur Base de données. \n Vous souhaitez mettre votre expertise au service d’une entreprise engagée dans le développement durable des territoires ruraux ? \n Rejoignez une équipe dynamique et contribuez à une aventure humaine et technologique porteuse d’impact. \n Lien de candidature (compte google requis) : https://forms.gle/3ufFWRdNF8xnAM8LA \n Voir également : 11 Modèles de CV Professionnels gratuits.",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-17",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
   },
   {
    "id": "27b42648b777",
@@ -31336,6 +31530,55 @@
    "exclu": null
   },
   {
+   "id": "0c5fc67d6213",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/jardinier-confirme-technicien-horticole-eype",
+   "titre": "Jardinier confirmé (Technicien horticole)",
+   "entreprise": "Un établissement de restauration et sportif de la place",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-22",
+   "contrat": "CDD",
+   "description": "Dans le cadre du renforcement de notre équipe technique et de l’entretien de nos espaces extérieurs, notre complexe de restauration et sportif recherche un Jardinier confirmé , passionné par les végétaux et disposant d’une solide expérience dans l’entretien et l’aménagement de grands espaces paysagers. \n Le candidat retenu sera responsable de la gestion, de l’entretien et de la valorisation d’un domaine paysager d’environ 2000m2. \n Missions principales \n Sous la responsabilité de la Direction Technique, vos principales missions seront : \n Gestion et entretien des espaces verts \n Assurer l’entretien général et régulier de l’ensemble du jardin. \n Maîtriser les techniques de taille, de tonte, de désherbage et de fertilisation. \n Assurer les soins adaptés aux différentes espèces végétales : arbres, arbustes, fleurs, plantes ornementales et gazons. \n Identifier et traiter les maladies, parasites et autres problèmes phytosanitaires. \n Veiller à la bonne santé et à l’esthétique générale des espaces verts. \n Gestion du système d’arrosage \n Assurer l’exploitation, le contrôle et la maintenance des installations d’arrosage automatique, notamment les systèmes de goutte-à-goutte. \n Diagnostiquer et résoudre les dysfonctionnements : fuites, bouchages, pertes de pression et problèmes de programmation. \n Optimiser la consommation d’eau et adapter les fréquences d’arrosage aux besoins des végétaux et aux conditions climatiques. \n Aménagement et valorisation paysagère \n Proposer des idées d’aménagement et d’embellissement des espaces verts. \n Concevoir et réaliser de nouveaux massifs, plantations et compositions végétales. \n Proposer des espèces végétales adaptées au climat local et à l’environnement de l’établissement. \n Participer à l’amélioration continue de l’esthétique et de l’attr",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-21",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Sous la responsabilité de la Direction Technique, vos principales missions seront :",
+    "Gestion et entretien des espaces verts",
+    "Assurer l’entretien général et régulier de l’ensemble du jardin.",
+    "Maîtriser les techniques de taille, de tonte, de désherbage et de fertilisation.",
+    "Assurer les soins adaptés aux différentes espèces végétales : arbres, arbustes, fleurs, plantes ornementales et gazons.",
+    "Identifier et traiter les maladies, parasites et autres problèmes phytosanitaires."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 43,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Métier technique hors de ton profil (technicien)"
+  },
+  {
    "id": "0d214b1ea6b2",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/consultant-individuel-q8ef",
@@ -31599,48 +31842,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (technicien)"
-  },
-  {
-   "id": "f841e34fb213",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/administrateur-base-de-donnees/",
-   "titre": "Administrateur Base de données",
-   "entreprise": "Energie rurale africaine - SA",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "CDD",
-   "description": "Dans le cadre du renforcement de ses équipes et de la poursuite de sa transformation digitale, Energie rurale africaine – SA recrute un Administrateur Base de données. \n Vous souhaitez mettre votre expertise au service d’une entreprise engagée dans le développement durable des territoires ruraux ? \n Rejoignez une équipe dynamique et contribuez à une aventure humaine et technologique porteuse d’impact. \n Lien de candidature (compte google requis) : https://forms.gle/3ufFWRdNF8xnAM8LA \n Voir également : 11 Modèles de CV Professionnels gratuits.",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-17",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 43,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
   },
   {
    "id": "5fcfe264d120",
@@ -34665,6 +34866,50 @@
    "exclu": null
   },
   {
+   "id": "55c32fee96ec",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-gret-consultante-etude-faisabilite-valorisation-typha-projet-vert-git-senegal-mauritanie-session-2027/",
+   "titre": "Consultant(e) Étude Faisabilité & Valorisation Typha – Projet VERT-GIT",
+   "entreprise": "GRET",
+   "lieu": "Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "L’ONG internationale Gret , en collaboration avec l’ Organisation pour la Mise en Valeur du Fleuve Sénégal (OMVS) , recrute un(e) Consultant(e) Indépendant(e) pour une mission d’étude de trois (03) mois dans le cadre du projet VERT-GIT ( Valorisation Écologique et Responsable du Typha – Gestion Intégrée des Territoires ). \n Financé par l’ Union européenne et mis en œuvre via une délégation de fonds à l’ Agence Française de Développement (AFD) , le projet VERT-GIT vise à améliorer le contrôle et la gestion du typha dans le bassin du fleuve Sénégal (région de Dagana et sud de la Mauritanie). Le/la consultant(e) aura pour mission de réaliser une étude comparative approfondie sur la viabilité économique, technique et socio-environnementale de quatre filières de valorisation de cette plante invasive. \n Fiche Synthétique de l’Offre \n Organisme / Employeur : Gret (en collaboration avec l’OMVS) \n Projet : VERT-GIT ( Valorisation Écologique et Responsable du Typha – Gestion Intégrée des Territoires ) \n Bailleurs & Partenaires : Union européenne / Agence Française de Développement (AFD) \n Intitulé du poste : Consultant(e) / Cabinet d’Étude – Valorisation du Typha (H/F) \n Lieu de la mission : Bassin du fleuve Sénégal (Région de Dagana et Sud de la Mauritanie) \n Nature du contrat : Prestation de conseil / Consultance internationale ou nationale \n Durée de la mission : 3 mois ( du 1er février au 30 avril 2027 ) \n Budget maximum alloué : 25 000 € TTC (soit 16 398 925 FCFA TTC ) \n Date limite de dépôt : Dimanche 17 Janvier 2027 à 12h00 GMT \n Missions principales : \n Réaliser une étude comparative de 4 filières de valorisation du typha (alimentation du bétail, biocombustible/biogaz, matériaux de construction, biochar agricole). \n Évaluer la viabilité économique, la faisabilité techniqu",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-17",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réaliser une étude comparative de 4 filières de valorisation du typha (alimentation du bétail, biocombustible/biogaz, matériaux de construction, biochar agricole).",
+    "Évaluer la viabilité économique, la faisabilité techniqu"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "47c53ce3e52f",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/charge-e-de-programme-cooperation-transfrontaliere/",
@@ -35822,6 +36067,61 @@
    ],
    "attention": [
     "Publiée il y a 30 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "3d993d6ee148",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/project-manager-it-governance/",
+   "titre": "Project Manager-IT Governance",
+   "entreprise": "Open Society",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Chef(fe) de projet – Gouvernance informatique (Project Manager – IT Governance). \n Date limite de candidature : 4 janvier 2027. \n Intitulé du poste : Chef(fe) de projet – Gouvernance informatique \n Type de contrat : Contrat permanent \n Modalité de travail : Hybride \n Rattachement hiérarchique : Directeur(trice) associé(e) – Gouvernance informatique \n Programme / Département / Unité : Technologies de l’information \n Lieu d’affectation : Bogotá, Mexico, Rio de Janeiro, Dakar ou Johannesburg, Nairobi. \n Équipe : Gouvernance informatique \n Mission du poste \n L’équipe chargée de la gouvernance informatique au sein des Open Society Foundations (OSF) définit les méthodes de travail permettant de gérer les projets faisant appel aux technologies de l’information, les données, les budgets et les dépenses, les contrats, les prestataires ainsi que la continuité des activités. \n Elle met en place des processus visant à améliorer la gestion de la demande et la priorisation des projets, à rationaliser leur mise en œuvre, à assurer le suivi des bénéfices, à renforcer la rigueur dans les pratiques de gestion de projets et de conduite du changement, ainsi qu’à garantir le respect des bonnes pratiques en matière d’architecture d’entreprise et de sécurité informatique. \n Principales responsabilités \n Être à l’écoute des clients internes et des sponsors, contribuer aux réflexions stratégiques, élaborer des présentations de vision stratégique et concevoir des plans de projets complexes. \n Comprendre les enjeux globaux et la création de valeur, tout en recherchant des gains d’efficacité et des possibilités d’optimisation. \n Élaborer et gérer des budgets de projets compris entre 100 000 et 5 millions de dollars américains. \n Mettre en place un cadre de travail structuré et stable en utilisant ",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter osfglobal.wd5.myworkdayjobs.com .",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-15",
+   "lien_postuler": "https://osfglobal.wd5.myworkdayjobs.com/en-US/OSF/job/Project-Manager_JR-0003834",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "Hybride",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "L’équipe chargée de la gouvernance informatique au sein des Open Society Foundations (OSF) définit les méthodes de travail permettant de gérer les projets faisant appel aux tech…",
+    "Elle met en place des processus visant à améliorer la gestion de la demande et la priorisation des projets, à rationaliser leur mise en œuvre, à assurer le suivi des bénéfices,…",
+    "Être à l’écoute des clients internes et des sponsors, contribuer aux réflexions stratégiques, élaborer des présentations de vision stratégique et concevoir des plans de projets…",
+    "Comprendre les enjeux globaux et la création de valeur, tout en recherchant des gains d’efficacité et des possibilités d’optimisation.",
+    "Élaborer et gérer des budgets de projets compris entre 100 000 et 5 millions de dollars américains.",
+    "Mettre en place un cadre de travail structuré et stable en utilisant"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -38903,61 +39203,6 @@
    "exclu": "Métier technique hors de ton profil (btp)"
   },
   {
-   "id": "3d993d6ee148",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/project-manager-it-governance/",
-   "titre": "Project Manager-IT Governance",
-   "entreprise": "Open Society",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-15",
-   "contrat": "CDD",
-   "description": "Chef(fe) de projet – Gouvernance informatique (Project Manager – IT Governance). \n Date limite de candidature : 4 janvier 2027. \n Intitulé du poste : Chef(fe) de projet – Gouvernance informatique \n Type de contrat : Contrat permanent \n Modalité de travail : Hybride \n Rattachement hiérarchique : Directeur(trice) associé(e) – Gouvernance informatique \n Programme / Département / Unité : Technologies de l’information \n Lieu d’affectation : Bogotá, Mexico, Rio de Janeiro, Dakar ou Johannesburg, Nairobi. \n Équipe : Gouvernance informatique \n Mission du poste \n L’équipe chargée de la gouvernance informatique au sein des Open Society Foundations (OSF) définit les méthodes de travail permettant de gérer les projets faisant appel aux technologies de l’information, les données, les budgets et les dépenses, les contrats, les prestataires ainsi que la continuité des activités. \n Elle met en place des processus visant à améliorer la gestion de la demande et la priorisation des projets, à rationaliser leur mise en œuvre, à assurer le suivi des bénéfices, à renforcer la rigueur dans les pratiques de gestion de projets et de conduite du changement, ainsi qu’à garantir le respect des bonnes pratiques en matière d’architecture d’entreprise et de sécurité informatique. \n Principales responsabilités \n Être à l’écoute des clients internes et des sponsors, contribuer aux réflexions stratégiques, élaborer des présentations de vision stratégique et concevoir des plans de projets complexes. \n Comprendre les enjeux globaux et la création de valeur, tout en recherchant des gains d’efficacité et des possibilités d’optimisation. \n Élaborer et gérer des budgets de projets compris entre 100 000 et 5 millions de dollars américains. \n Mettre en place un cadre de travail structuré et stable en utilisant ",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter osfglobal.wd5.myworkdayjobs.com .",
-   "cat_site": [
-    "autres"
-   ],
-   "date_limite": "2027-01-04",
-   "vu_le": "2026-12-15",
-   "lien_postuler": "https://osfglobal.wd5.myworkdayjobs.com/en-US/OSF/job/Project-Manager_JR-0003834",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "Hybride",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "L’équipe chargée de la gouvernance informatique au sein des Open Society Foundations (OSF) définit les méthodes de travail permettant de gérer les projets faisant appel aux tech…",
-    "Elle met en place des processus visant à améliorer la gestion de la demande et la priorisation des projets, à rationaliser leur mise en œuvre, à assurer le suivi des bénéfices,…",
-    "Être à l’écoute des clients internes et des sponsors, contribuer aux réflexions stratégiques, élaborer des présentations de vision stratégique et concevoir des plans de projets…",
-    "Comprendre les enjeux globaux et la création de valeur, tout en recherchant des gains d’efficacité et des possibilités d’optimisation.",
-    "Élaborer et gérer des budgets de projets compris entre 100 000 et 5 millions de dollars américains.",
-    "Mettre en place un cadre de travail structuré et stable en utilisant"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 38,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": null
-  },
-  {
    "id": "8ee004ccb977",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-css-compagnie-sucriere-senegalaise-electromecanicien-technicien-maintenance-moteurs-session-2026/",
@@ -40636,6 +40881,52 @@
    "exclu": null
   },
   {
+   "id": "395c8df9b1b2",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/ftth-project-manager-muv7",
+   "titre": "FTTH PROJECT MANAGER",
+   "entreprise": "Magengineering works Sénégal ✓",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "Freelance",
+   "description": "JOB TITLE: FTTH PROJECT MANAGER \n Location: Dakar, Senegal \n Company: MAG Engineering Works \n Job Description \n MAG Engineering Works is looking for an experienced and results-driven FTTH Project Manager to lead and manage fiber-optic deployment projects in Senegal. \n Key Responsibilities: \n Lead and manage end-to-end FTTH deployment projects. \n Oversee OSP and ISP activities, including civil works, duct installation, fiber deployment, splicing, testing and commissioning. \n Manage project planning, execution, resources, budgets and schedules. \n Coordinate with telecom operators, customers, subcontractors and technical teams. \n Monitor project progress, quality, HSE compliance and performance KPIs. \n Ensure timely project delivery in accordance with contractual requirements. \n Identify operational challenges and implement effective solutions. \n Prepare and present regular project progress reports. \n Required Qualifications and Experience: \n Bachelor’s degree in Telecommunications, Electrical Engineering, Civil Engineering or a related field. \n Minimum 3 years of experience in FTTH project management or fiber-optic deployment. \n Proven experience managing large-scale FTTH rollout projects. \n Strong knowledge of fiber-optic networks, OSP/ISP infrastructure, FTTx architecture, splicing and testing. \n Experience managing project teams, subcontractors and budgets. \n Strong leadership, communication and problem-solving skills. \n Fluency in French and English is mandatory \n Interested candidates should send their CV to: \n Mariatou.dieng@mag-engineering-works.com \n Contract type: Freelance \n Work mode: On-site \n Experience: Junior · less than 3 years \n Education level: Bachelor's degree \n Required skills \n FTTH Deployment \n Required languages \n English · Fluent",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "mariatou.dieng@mag-engineering-works.com"
+   ],
+   "telephones": [],
+   "score": 36,
+   "niveau": "faible",
+   "pourquoi": [
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": null
+  },
+  {
    "id": "10a027021cd8",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/direction-de-lemploi-appel-aux-entreprises-pour-le-recrutement-de-1-172-jeunes-via-le-paijef-session-2026-2027/",
@@ -41369,7 +41660,7 @@
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-29",
    "contrat": "",
-   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) recrute deux (02) Archivistes / Documentalistes (H/F) en Contrat à Durée Déterminée ( CDD de 3 ans ) pour le compte de son Siège situé à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 en Archivistique ou Sciences de l’Information Documentaire, justifiant d’au moins 2 ans d’expérience professionnelle dans la gestion, la numérisation et la conservation des fonds d’archives. \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Archiviste / Documentaliste (H/F) \n Nombre de postes disponibles : 02 postes \n Nature du contrat : Contrat à Durée Déterminée ( CDD de 3 ans ) \n Lieu d’affectation : Siège de la BCEAO à Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / Archivistique & Gestion Documentaire / Numérisation & Conservation \n Conditions d’éligibilité : \n Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Jouir de ses droits civiques et être de bonne moralité. \n Être âgé de 18 ans au moins et de 40 ans au plus . \n Niveau d’études requis : Diplôme de niveau BAC+2 à BAC+4 en Archivistique ou Sciences de l’Information Documentaire (EBAD ou équivalent). \n Expérience requise : Au moins 2 ans d’expérience professionnelle pertinente en banque, entreprise, administration ou cabinet, à des postes d’Archiviste ou de Documentaliste. \n Date limite de candidature : Lundi 11 Janvier 2027 \n Frais de dossier : Gratuit (aucun frais ni contrepartie financière ne sont exigés) . \n Modalités de candidature : Postulation exclusivement sur la plateforme bceao2.tzportal.io . \n C",
+   "description": "La Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) recrute deux (02) Archivistes / Documentalistes (H/F) en Contrat à Durée Déterminée ( CDD de 3 ans ) pour le compte de son Siège situé à Dakar (Sénégal) . \n Ce recrutement s’adresse aux ressortissants des États membres de l’UMOA titulaires d’un diplôme de niveau Bac+2 à Bac+4 en Archivistique ou Sciences de l’Information Documentaire, justifiant d’au moins 2 ans d’expérience professionnelle dans la gestion, la numérisation et la conservation des fonds d’archives. \n Préparer sa candidature, étape par étape \n Rédiger un CV, même sans expérience \n Copier un modèle de demande d’emploi \n Écrire une lettre de motivation \n Préparer l’entretien d’embauche \n Fiche Synthétique de l’Offre \n Institution / Employeur : Banque Centrale des États de l’Afrique de l’Ouest (BCEAO) \n Intitulé du poste : Archiviste / Documentaliste (H/F) \n Nombre de postes disponibles : 02 postes \n Nature du contrat : Contrat à Durée Déterminée ( CDD de 3 ans ) \n Lieu d’affectation : Siège de la BCEAO à Dakar (Sénégal) \n Secteur d’activité : Banque Centrale / Archivistique & Gestion Documentaire / Numérisation & Conservation \n Conditions d’éligibilité : \n Être ressortissant d’un État membre de l’UMOA (Bénin, Burkina Faso, Côte d’Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo). \n Jouir de ses droits civiques et être de bonne moralité. \n Être âgé de 18 ans au moins et de 40 ans au plus . \n Niveau d’études requis : Diplôme de niveau BAC+2 à BAC+4 en Archivistique ou Sciences de l’Information Documentaire (EBAD ou équivalent). \n Expérience requise : Au moins 2 ans d’expérience professionnelle pertinente en banque, entreprise, administration ou cabinet, à des postes d’Archiviste ou de Documentaliste. \n Date limite de candidature : Lundi 11 Janvier 2",
    "postuler": "",
    "cat_site": [],
    "date_limite": "2027-01-11",
@@ -41403,7 +41694,7 @@
    "attention": [
     "Condition de nationalité à vérifier"
    ],
-   "exclu": "Demande de payer des frais : prudence, arnaque possible"
+   "exclu": null
   },
   {
    "id": "fc0abf9d3560",
@@ -41843,62 +42134,6 @@
     "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": "Métier technique hors de ton profil (comptabilite)"
-  },
-  {
-   "id": "589bbff2b68d",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/un-etablissement-de-restauration-et-sportif-de-la-place-plateau-dakar-cdd-jardinier-confirme-technicien-horticole/",
-   "titre": "Jardinier confirmé (Technicien horticole)",
-   "entreprise": "Un établissement de restauration et sportif de la place",
-   "lieu": "Plateau, Dakar, Sénégal",
-   "date": "2026-12-22",
-   "contrat": "CDD",
-   "description": "Dans le cadre du renforcement de notre équipe technique et de l’entretien de nos espaces extérieurs, notre complexe de restauration et sportif recherche un Jardinier confirmé, passionné par les végétaux et disposant d’une solide expérience dans l’entretien et l’aménagement de grands espaces paysagers. \n Le candidat retenu sera responsable de la gestion, de l’entretien et de la valorisation d’un domaine paysager d’environ 2000m2. \n Missions principales \n Sous la responsabilité de la Direction Technique, vos principales missions seront : \n Gestion et entretien des espaces verts \n Assurer l’entretien général et régulier de l’ensemble du jardin. \n Maîtriser les techniques de taille, de tonte, de désherbage et de fertilisation. \n Assurer les soins adaptés aux différentes espèces végétales : arbres, arbustes, fleurs, plantes ornementales et gazons. \n Identifier et traiter les maladies, parasites et autres problèmes phytosanitaires. \n Veiller à la bonne santé et à l’esthétique générale des espaces verts. \n Gestion du système d’arrosage \n Assurer l’exploitation, le contrôle et la maintenance des installations d’arrosage automatique, notamment les systèmes de goutte-à-goutte. \n Diagnostiquer et résoudre les dysfonctionnements : fuites, bouchages, pertes de pression et problèmes de programmation. \n Optimiser la consommation d’eau et adapter les fréquences d’arrosage aux besoins des végétaux et aux conditions climatiques. \n Aménagement et valorisation paysagère \n Proposer des idées d’aménagement et d’embellissement des espaces verts. \n Concevoir et réaliser de nouveaux massifs, plantations et compositions végétales. \n Proposer des espèces végétales adaptées au climat local et à l’environnement de l’établissement. \n Participer à l’amélioration continue de l’esthétique et de l’attra",
-   "postuler": "",
-   "cat_site": [
-    "petits"
-   ],
-   "date_limite": null,
-   "vu_le": "2026-12-22",
-   "domaines": [
-    "petits"
-   ],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Sous la responsabilité de la Direction Technique, vos principales missions seront :",
-    "Gestion et entretien des espaces verts",
-    "Assurer l’entretien général et régulier de l’ensemble du jardin.",
-    "Maîtriser les techniques de taille, de tonte, de désherbage et de fertilisation.",
-    "Assurer les soins adaptés aux différentes espèces végétales : arbres, arbustes, fleurs, plantes ornementales et gazons.",
-    "Identifier et traiter les maladies, parasites et autres problèmes phytosanitaires."
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 35,
-   "niveau": "faible",
-   "pourquoi": [
-    "Petit job sans expérience particulière",
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Demande aussi des compétences en technicien"
-   ],
-   "exclu": null
   },
   {
    "id": "0fe1daa0de99",
@@ -43879,6 +44114,53 @@
     "Anglais avancé demandé"
    ],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "97f71f5c9d82",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/directeurtrice-du-capital-humain/",
+   "titre": "Directeur(trice) du Capital Humain",
+   "entreprise": "Mangalis Hotel Group",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Recrutement | Directeur du Capital Humain, Cluster Sénégal (H/F). \n Mangalis Hotel Group recrute un(e) Directeur(trice) du Capital Humain pour piloter la stratégie RH de ses établissements au Sénégal : Noom Hotel Dakar Sea Plaza, Yaas Hotel Dakar Almadies, Yaas Hotel Dakar République et Casa del Toro. \n Vous justifiez d’au moins 10 ans d’expérience en ressources humaines, idéalement dans l’hôtellerie, d’une expérience significative en direction RH et management d’équipes, et maîtrisez le français et l’anglais ? Rejoignez-nous pour accompagner le développement des talents, la performance et l’excellence de nos établissements. \n Dakar, Sénégal \n CV et lettre de motivation : careers@mangalis.com \n Objet : DCH CLUSTER SÉNÉGAL \n Date limite : vendredi 15 janvier 2027.",
+   "postuler": "",
+   "cat_site": [
+    "autres"
+   ],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [
+    "careers@mangalis.com"
+   ],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
   },
   {
    "id": "65c61567e735",
@@ -46952,8 +47234,8 @@
    "postuler": "Pour postuler à cette offre d’emploi veuillez visiter www.deloitte.com .",
    "cat_site": [],
    "date_limite": null,
-   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-9884&icid=top_results",
    "vu_le": "2026-12-30",
+   "lien_postuler": "https://www.deloitte.com/fr/fr/careers/content/job/results/offer.html?ref=R-9884&icid=top_results",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -49156,6 +49438,58 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "e34b3028dd64",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/supply-chain-advisor/",
+   "titre": "Supply Chain Advisor",
+   "entreprise": "Help Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Your mission \n Role Overview \n Job Title: Supply Chain Advisor Location Dakar, Senegal \n Job Family and Level Professional: Family, P3 Office West Africa \n Reports To Regional Director: – West Africa Direct Reports None \n Regional Coverage: West Africa \n Language: English & French \n Role purpose \n As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing comprehensive consulting projects that deliver analytical solutions to complex supply chain problems in the humanitarian and development space. In close collaboration with HELP’s partner organizations, you will lead the identification of critical supply chain problems and frame and implement projects using robust analytical methods. West and Central Africa is HELP’s most francophone and most corridor-dependent region. A substantial part of your work will advance the localization of humanitarian supply chains, strengthening the systems and capabilities of national and local organizations so that improvements are owned and sustained locally. To strengthen HELP Logistics’ footprint and impact in the region, you will support the Regional Director in maintaining existing partnerships and identifying potential new partnership opportunities across sectors, within the scope and direction set by the Regional Director. \n What you’ll do \n Functional Accountability \n Lead technical workstreams within projects \n Convert analysis into practical recommendations and tools \n Ensure workstream outputs are fit for partner decision-making \n Maintain technical quality and usability of deliverables \n Assure the integrity, accuracy, and confidentiality of partner and project data used in analysis and deliverables \n Document methods,",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter help-logistics.jobs.personio.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-14",
+   "lien_postuler": "https://help-logistics.jobs.personio.com/job/2811577",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Job Title: Supply Chain Advisor Location Dakar, Senegal",
+    "Job Family and Level Professional: Family, P3 Office West Africa",
+    "Reports To Regional Director: – West Africa Direct Reports None",
+    "Regional Coverage: West Africa",
+    "Language: English & French",
+    "As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing compreh…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 27,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais"
+   ],
+   "exclu": null
+  },
+  {
    "id": "7a991752dea4",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-groupe-locasen-chauffeurs-et-chauffeuses-bilingues-francais-anglais-senegal-session-2026/",
@@ -49359,6 +49693,57 @@
     "Publiée il y a 27 jours"
    ],
    "exclu": null
+  },
+  {
+   "id": "92edc5d4de8e",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/responsable-principale-des-finances-et-partenaire-strategique/",
+   "titre": "Responsable principal(e) des finances et partenaire stratégique",
+   "entreprise": "CIMMYT",
+   "lieu": "Thiès, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Responsable principal(e) des finances et partenaire stratégique (recrutement local). \n Lieu de travail : Sur site \n Département : Opérations \n Type de contrat : Temps plein \n Référence : S26395 \n Lieu d’affectation : Thiès, région de Thiès, Sénégal \n Description du poste \n Le CIMMYT est une organisation internationale à but non lucratif de premier plan, qui s’attache à résoudre dès aujourd’hui les problèmes de demain. Sa mission consiste à améliorer la quantité, la qualité et la fiabilité des systèmes de production agricole et des principales céréales, notamment le maïs, le blé, le triticale, le sorgho, les millets et les cultures associées, grâce à la recherche agronomique appliquée, en particulier dans les pays du Sud, et au développement de partenariats solides. \n Cette approche contribue à améliorer les moyens de subsistance et la résilience de millions de petits agriculteurs disposant de ressources limitées, tout en favorisant la mise en place de systèmes agroalimentaires plus productifs, inclusifs et résilients, dans le respect des limites planétaires. \n Pour plus d’informations, consultez le site cimmyt.org. \n Le/la Responsable principal(e) des finances et partenaire stratégique assure le rôle de principal conseiller financier stratégique auprès des programmes, portefeuilles institutionnels, bureaux et unités qui lui sont confiés. Il/elle supervise leur gestion financière et accompagne leurs responsables dans les questions financières afin de contribuer à la réalisation des objectifs institutionnels. \n Il/elle assure une gestion financière proactive, apporte un appui à la prise de décision et contribue à la gestion des risques tout au long du cycle de vie des subventions et des projets. Son rôle est de permettre aux responsables de programmes et aux scientifiques",
+   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter apply.workable.com .",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-19",
+   "lien_postuler": "https://apply.workable.com/cimmyt-1/j/9F869E95C5/",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": false,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Le CIMMYT est une organisation internationale à but non lucratif de premier plan, qui s’attache à résoudre dès aujourd’hui les problèmes de demain. Sa mission consiste à amélior…",
+    "Cette approche contribue à améliorer les moyens de subsistance et la résilience de millions de petits agriculteurs disposant de ressources limitées, tout en favorisant la mise e…",
+    "Pour plus d’informations, consultez le site cimmyt.org.",
+    "Le/la Responsable principal(e) des finances et partenaire stratégique assure le rôle de principal conseiller financier stratégique auprès des programmes, portefeuilles instituti…",
+    "Il/elle assure une gestion financière proactive, apporte un appui à la prise de décision et contribue à la gestion des risques tout au long du cycle de vie des subventions et de…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 26,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Hors de Dakar (Thiès, Sénégal)"
+   ],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "c34d45a62dd5",
@@ -50206,58 +50591,6 @@
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
-   "id": "e34b3028dd64",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/supply-chain-advisor/",
-   "titre": "Supply Chain Advisor",
-   "entreprise": "Help Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "CDD",
-   "description": "Your mission \n Role Overview \n Job Title: Supply Chain Advisor Location Dakar, Senegal \n Job Family and Level Professional: Family, P3 Office West Africa \n Reports To Regional Director: – West Africa Direct Reports None \n Regional Coverage: West Africa \n Language: English & French \n Role purpose \n As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing comprehensive consulting projects that deliver analytical solutions to complex supply chain problems in the humanitarian and development space. In close collaboration with HELP’s partner organizations, you will lead the identification of critical supply chain problems and frame and implement projects using robust analytical methods. West and Central Africa is HELP’s most francophone and most corridor-dependent region. A substantial part of your work will advance the localization of humanitarian supply chains, strengthening the systems and capabilities of national and local organizations so that improvements are owned and sustained locally. To strengthen HELP Logistics’ footprint and impact in the region, you will support the Regional Director in maintaining existing partnerships and identifying potential new partnership opportunities across sectors, within the scope and direction set by the Regional Director. \n What you’ll do \n Functional Accountability \n Lead technical workstreams within projects \n Convert analysis into practical recommendations and tools \n Ensure workstream outputs are fit for partner decision-making \n Maintain technical quality and usability of deliverables \n Assure the integrity, accuracy, and confidentiality of partner and project data used in analysis and deliverables \n Document methods,",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter help-logistics.jobs.personio.com .",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-14",
-   "lien_postuler": "https://help-logistics.jobs.personio.com/job/2811577",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDD",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Job Title: Supply Chain Advisor Location Dakar, Senegal",
-    "Job Family and Level Professional: Family, P3 Office West Africa",
-    "Reports To Regional Director: – West Africa Direct Reports None",
-    "Regional Coverage: West Africa",
-    "Language: English & French",
-    "As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing compreh…"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 25,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDD",
-    "À Dakar ou à côté"
-   ],
-   "attention": [
-    "Offre en anglais"
-   ],
-   "exclu": null
-  },
-  {
    "id": "1173e6254faa",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/directeurtrice-technique-5gf8",
@@ -50527,20 +50860,19 @@
    "exclu": null
   },
   {
-   "id": "92edc5d4de8e",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/responsable-principale-des-finances-et-partenaire-strategique/",
-   "titre": "Responsable principal(e) des finances et partenaire stratégique",
-   "entreprise": "CIMMYT",
+   "id": "3266f53e7171",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/le-cimmyt-recrute-01-responsable-principale-des-finances-et-partenaire-strategique-recrutement-local/",
+   "titre": "Responsable principal(e) des finances et partenaire stratégique ( recrutement local)",
+   "entreprise": "Le CIMMYT",
    "lieu": "Thiès, Sénégal",
-   "date": "2026-12-18",
-   "contrat": "CDD",
-   "description": "Responsable principal(e) des finances et partenaire stratégique (recrutement local). \n Lieu de travail : Sur site \n Département : Opérations \n Type de contrat : Temps plein \n Référence : S26395 \n Lieu d’affectation : Thiès, région de Thiès, Sénégal \n Description du poste \n Le CIMMYT est une organisation internationale à but non lucratif de premier plan, qui s’attache à résoudre dès aujourd’hui les problèmes de demain. Sa mission consiste à améliorer la quantité, la qualité et la fiabilité des systèmes de production agricole et des principales céréales, notamment le maïs, le blé, le triticale, le sorgho, les millets et les cultures associées, grâce à la recherche agronomique appliquée, en particulier dans les pays du Sud, et au développement de partenariats solides. \n Cette approche contribue à améliorer les moyens de subsistance et la résilience de millions de petits agriculteurs disposant de ressources limitées, tout en favorisant la mise en place de systèmes agroalimentaires plus productifs, inclusifs et résilients, dans le respect des limites planétaires. \n Pour plus d’informations, consultez le site cimmyt.org. \n Le/la Responsable principal(e) des finances et partenaire stratégique assure le rôle de principal conseiller financier stratégique auprès des programmes, portefeuilles institutionnels, bureaux et unités qui lui sont confiés. Il/elle supervise leur gestion financière et accompagne leurs responsables dans les questions financières afin de contribuer à la réalisation des objectifs institutionnels. \n Il/elle assure une gestion financière proactive, apporte un appui à la prise de décision et contribue à la gestion des risques tout au long du cycle de vie des subventions et des projets. Son rôle est de permettre aux responsables de programmes et aux scientifiques",
-   "postuler": "Pour postuler à cette offre d’emploi veuillez visiter apply.workable.com .",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "Lieu de travail : Sur site \n Département : Opérations \n Type de contrat : Temps plein \n Référence : S26395 \n Lieu d’affectation : Thiès, région de Thiès, Sénégal \n Description du poste \n Le CIMMYT est une organisation internationale à but non lucratif de premier plan, qui s’attache à résoudre dès aujourd’hui les problèmes de demain. Sa mission consiste à améliorer la quantité, la qualité et la fiabilité des systèmes de production agricole et des principales céréales, notamment le maïs, le blé, le triticale, le sorgho, les millets et les cultures associées, grâce à la recherche agronomique appliquée, en particulier dans les pays du Sud, et au développement de partenariats solides. \n Cette approche contribue à améliorer les moyens de subsistance et la résilience de millions de petits agriculteurs disposant de ressources limitées, tout en favorisant la mise en place de systèmes agroalimentaires plus productifs, inclusifs et résilients, dans le respect des limites planétaires. \n Pour plus d’informations, consultez le site cimmyt.org. \n Le/la Responsable principal(e) des finances et partenaire stratégique assure le rôle de principal conseiller financier stratégique auprès des programmes, portefeuilles institutionnels, bureaux et unités qui lui sont confiés. Il/elle supervise leur gestion financière et accompagne leurs responsables dans les questions financières afin de contribuer à la réalisation des objectifs institutionnels. \n Il/elle assure une gestion financière proactive, apporte un appui à la prise de décision et contribue à la gestion des risques tout au long du cycle de vie des subventions et des projets. Son rôle est de permettre aux responsables de programmes et aux scientifiques de se concentrer sur la réalisation des activités de recherche, tout en veillant au re",
+   "postuler": "",
    "cat_site": [],
    "date_limite": null,
-   "vu_le": "2026-12-19",
-   "lien_postuler": "https://apply.workable.com/cimmyt-1/j/9F869E95C5/",
+   "vu_le": "2026-12-30",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -50553,7 +50885,7 @@
    "grande_orga": false,
    "dakar": false,
    "mode": "",
-   "type_contrat": "CDD",
+   "type_contrat": "",
    "salaire": "",
    "salaire_min": null,
    "missions": [
@@ -50568,9 +50900,7 @@
    "telephones": [],
    "score": 24,
    "niveau": "faible",
-   "pourquoi": [
-    "CDD"
-   ],
+   "pourquoi": [],
    "attention": [
     "Poste de responsable : expérience souvent attendue",
     "Hors de Dakar (Thiès, Sénégal)"
@@ -51031,7 +51361,7 @@
    "titre": "Legal Counsel",
    "entreprise": "Wave",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-02",
+   "date": "2026-11-30",
    "contrat": "CDI",
    "description": "Our mission \n We're making Africa the first cashless continent. \n In 2017, over half the population in Sub-Saharan Africa had no bank account. That's for good reason—the fees are too high, the closest branch can be miles away, and nobody takes cards. Without access to financial institutions, people are forced to keep their savings under the mattress. Small business owners rely on lenders who charge extortionate rates. Parents spend hours waiting in line to pay school fees in cash. \n We're solving this by building financial services that just work: no account fees, instantly available, and accepted everywhere. In places where electricity, water and roads don't always work, you can still send money with Wave. In 2017, we launched a mobile app in Senegal for cash deposit, withdrawal, and peer-to-peer and business payments. Now, we have millions of users across 9 countries and are growing fast. \n Our goal is to make Africa the first cashless continent and that's where you come in... \n How you'll help us achieve it \n We’re looking for a Legal Counsel to be a critical legal advisor to the country business units in Senegal, with a focus on procurement and commercial contracting, all while partnering with the business to achieve goals through robust contracting and legal risk management. \n In this role, you will own the Procurement workstream, support the Business Development and Payments workstreams, and be responsible for \n Contracting : \n procurement of goods and services, including Public Relations & Press (PR), Public Affairs (PA) and Public Policy (PP) services; \n all Wave core products and services (payments, business development, insurance, international remittances…) to protect the commercial and legal interests of the business and maximize value. \n Drafting and negoti",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -51064,7 +51394,7 @@
     "À Dakar ou à côté"
    ],
    "attention": [
-    "Publiée il y a 28 jours",
+    "Publiée il y a 30 jours",
     "Offre en anglais"
    ],
    "exclu": null
@@ -51546,6 +51876,57 @@
     "Recruteur non précisé"
    ],
    "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
+  },
+  {
+   "id": "a13645c0fc0b",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/help-logistics-recruits-01-supply-chain-advisor/",
+   "titre": "Help Logistics recruits 01 Supply Chain Advisor",
+   "entreprise": "",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "Your mission \n Role Overview \n Job Title: Supply Chain Advisor Location Dakar, Senegal \n Job Family and Level Professional: Family, P3 Office West Africa \n Reports To Regional Director: – West Africa Direct Reports None \n Regional Coverage: West Africa \n Language: English & French \n Role purpose \n As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing comprehensive consulting projects that deliver analytical solutions to complex supply chain problems in the humanitarian and development space. In close collaboration with HELP’s partner organizations, you will lead the identification of critical supply chain problems and frame and implement projects using robust analytical methods. West and Central Africa is HELP’s most francophone and most corridor-dependent region. A substantial part of your work will advance the localization of humanitarian supply chains, strengthening the systems and capabilities of national and local organizations so that improvements are owned and sustained locally. To strengthen HELP Logistics’ footprint and impact in the region, you will support the Regional Director in maintaining existing partnerships and identifying potential new partnership opportunities across sectors, within the scope and direction set by the Regional Director. \n What you’ll do \n Functional Accountability \n Lead technical workstreams within projects \n Convert analysis into practical recommendations and tools \n Ensure workstream outputs are fit for partner decision-making \n Maintain technical quality and usability of deliverables \n Assure the integrity, accuracy, and confidentiality of partner and project data used in analysis and deliverables \n Document methods,",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Job Title: Supply Chain Advisor Location Dakar, Senegal",
+    "Job Family and Level Professional: Family, P3 Office West Africa",
+    "Reports To Regional Director: – West Africa Direct Reports None",
+    "Regional Coverage: West Africa",
+    "Language: English & French",
+    "As Supply Chain Advisor, you will be a key member of the HELP Logistics project delivery team and report to the Regional Director. Your primary focus will be on managing compreh…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 19,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Offre en anglais",
+    "Recruteur non précisé"
+   ],
+   "exclu": null
   },
   {
    "id": "449d70026b56",
