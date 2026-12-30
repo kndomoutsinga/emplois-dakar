@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-30T19:38:50Z",
+ "mis_a_jour": "2026-12-30T21:44:44Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -47961,6 +47961,55 @@
     "Publiée il y a 33 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté (8 ans demandés)"
+  },
+  {
+   "id": "50c2b89a5ef1",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/senior-operational-risk-internal-control-officer-rwa5",
+   "titre": "Senior Operational Risk & Internal Control Officer",
+   "entreprise": "Groupe Baobab",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "Baobab Groupe a sa société Holding à Paris, où se trouve son Comité de Direction, et compte également un centre de services partagés à Dakar. Ces deux entités regroupent les fonctions stratégiques et supports pour le Groupe, composé de sept filiales à l’étranger. \n Au sein de l’équipe Risques Opérationnels & Fraude et sous la responsabilité de la Responsable Risques Opérationnels & Fraude, le/la Senior Operational Risk & Internal Control Officer a pour mission de prendre en charge au quotidien le dispositif de maîtrise des risques opérationnels du Groupe, de réaliser les contrôles de deuxième niveau et de challenger les métiers et les filiales, afin de sécuriser le cycle complet de gestion du risque opérationnel. \n Responsabilités \n Vos principales responsabilités sont les suivantes : \n Piloter le dispositif de gestion des risques opérationnels (Holding + Services et supervision des 7 filiales) : \n Piloter les cartographies des risques opérationnels et les campagnes d’auto-évaluation (RCSA) \n Évaluer les risques inhérents et résiduels opérationnels (Holding + Services) \n Définir et actualiser la méthodologie de gestion des risques opérationnels \n Assurer le suivi des plans de traitement des risques \n Définir, suivre et analyser les indicateurs de risque (KRI) et les seuils d’alerte \n Tenir le registre des incidents et des pertes opérationnelles, analyser les causes et suivre les plans d’actions \n Animer et accompagner les filiales dans la mise en œuvre et la montée en maturité de leur dispositif local \n Réaliser les contrôles de deuxième niveau et challenger les métiers et les filiales : \n Définir et actualiser le référentiel de contrôle permanent \n Élaborer et mettre en œuvre le plan de contrôles de deuxième niveau \n Réaliser les contrôles sur le périmètre (9 entités),",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-29",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Piloter le dispositif de gestion des risques opérationnels (Holding + Services et supervision des 7 filiales) :",
+    "Piloter les cartographies des risques opérationnels et les campagnes d’auto-évaluation (RCSA)",
+    "Évaluer les risques inhérents et résiduels opérationnels (Holding + Services)",
+    "Définir et actualiser la méthodologie de gestion des risques opérationnels",
+    "Assurer le suivi des plans de traitement des risques",
+    "Définir, suivre et analyser les indicateurs de risque (KRI) et les seuils d’alerte"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 30,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "699057a4a7ec",
