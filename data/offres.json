@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-30T13:12:52Z",
+ "mis_a_jour": "2026-12-30T19:38:50Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 174
+   "nombre": 175
   },
   {
    "nom": "GoAfrica",
@@ -18,7 +18,7 @@
    "nom": "Senjob",
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": true,
-   "nombre": 108
+   "nombre": 110
   },
   {
    "nom": "Africarrières",
@@ -698,8 +698,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://job.profil-sn.com/job-offer/view?id=59",
    "vu_le": "2026-12-30",
+   "lien_postuler": "https://job.profil-sn.com/job-offer/view?id=59",
    "domaines": [
     "admin"
    ],
@@ -5459,7 +5459,7 @@
    "id": "afc1748df3b4",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/assistant-e--chef-de-projet-systèmes-alimentaires-et-inclusion-économique_e_165585.html",
-   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et I...",
+   "titre": "Assistant(e) Chef de projet Systèmes alimentaires et Inclusion économique",
    "entreprise": "acfrecrute",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-28",
@@ -6370,6 +6370,59 @@
     "Stage : rémunération non précisée",
     "Publiée il y a 29 jours"
    ],
+   "exclu": null
+  },
+  {
+   "id": "a29ed7091984",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/l’assistant---e---logistique_e_165631.html",
+   "titre": "L’Assistant ( e ) Logistique",
+   "entreprise": "sifdakar",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "MISSION / ROLE\nLa mission Sénégal du SIF intervient notamment dans le soutien à l’enfance vulnérable, la sécurité alimentaire, l’eau,\nl’hygiène et l’assainissement ainsi que l’action sociale. L’Assistant(e) logistique contribue à la continuité des opérations du bureau de Dakar et à l’appui logistique des projets et des services supports.\nSous la responsabilité directe du Logisticien national, il/elle assure l’exécution et le suivi des opérations courantes : achats et approvisionnements, stocks, parc automobile, équipements, locaux, prestations, archivage et reporting. Il/elle prépare les éléments nécessaires aux décisions et validations de sa hiérarchie, veille à la conformité documentaire et alerte rapidement en cas d’écart, de retard ou de risque.\nSAUVEGARDE DE L’ENFANT\nDans le cadre de la mise en œuvre de la Politique de Sauvegarde de l’enfant (PSE), l’assistant( e ) logistique aura accès\nà des enfants et/ou à des données personnelles concernant des enfants du projet, ce qui correspond au niveau 2 de notre barème de risque lié à la sauvegarde de l’enfant.\nPour rappel :\n- Niveau 0 : pas de contact avec des enfants\n- Niveau 1 : accès à des enfants et/ou données personnelles sur des enfants\n- Niveau 2 : accès à des enfants et/ou données personnelles sur des enfants et autres facteurs de risques tels que des contacts directs fréquents avec des enfants, contacts dans des endroits isolés/ sans supervision directe, contact avec des enfants particulièrement vulnérables (handicap, enfant sans protection parentale, etc.\nRATTACHEMENT HIERARCHIQUE\nLien hiérarchique : Logisticien national.\nLien fonctionnel : Coordinatrice logistique ; collaboration avec les équipes programmes, administration, finances,\nchauffeurs, agents de sécurité et prestataires. Le poste n’exerce pas de super",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-12",
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "Prestation / mission",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "La mission Sénégal du SIF intervient notamment dans le soutien à l’enfance vulnérable, la sécurité alimentaire, l’eau,",
+    "l’hygiène et l’assainissement ainsi que l’action sociale. L’Assistant(e) logistique contribue à la continuité des opérations du bureau de Dakar et à l’appui logistique des proje…",
+    "Sous la responsabilité directe du Logisticien national, il/elle assure l’exécution et le suivi des opérations courantes : achats et approvisionnements, stocks, parc automobile,…",
+    "SAUVEGARDE DE L’ENFANT",
+    "Dans le cadre de la mise en œuvre de la Politique de Sauvegarde de l’enfant (PSE), l’assistant( e ) logistique aura accès",
+    "à des enfants et/ou à des données personnelles concernant des enfants du projet, ce qui correspond au niveau 2 de notre barème de risque lié à la sauvegarde de l’enfant."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 74,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "Prestation / mission",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
    "exclu": null
   },
   {
@@ -12228,6 +12281,60 @@
    "attention": [
     "Publiée il y a 35 jours",
     "Le wolof est mentionné : vérifier s'il est obligatoire"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "782720f39a8a",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/2-gestionnaires-des-subventions-2fxr",
+   "titre": "2 gestionnaires des subventions",
+   "entreprise": "EDC Sénégal",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "2 gestionnaires des subventions \n EDC-Sénégal recrute 2 gestionnaires des subventions pour le programme RISE Sénégal, à Dakar. \n Votre mission : assurer la gestion administrative et financière des subventions accordées aux organisations partenaires, et le suivi de leur utilisation. \n Bac+3 à Bac+5 en finance, comptabilité, gestion, audit ou domaine équivalent \n 3 à 5 ans d’expérience minimum en gestion financière ou administrative de projets \n Expérience de projets financés par des bailleurs internationaux \n Envoyez votre lettre de motivation et votre CV au plus tard le 17 janvier 2027. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Niveau d'études : Bac+3 (Licence) \n Compétences requises \n Audit \n Comptabilité \n Gestion des subventions \n Gestion financière \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-17",
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Comptabilité",
+    "Gestion des subventions",
+    "Gestion financière",
+    "Langues demandées",
+    "Français · Professionnel"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 69,
+   "niveau": "interessante",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
    ],
    "exclu": null
   },
@@ -18413,6 +18520,56 @@
     "Publiée il y a 29 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "01f985fec376",
+   "source": "Emploi Dakar",
+   "url": "https://www.emploidakar.com/offre-demploi/promasidor-dakar-cdi-national-marketing-manager-senegal/",
+   "titre": "National Marketing Manager – Senegal",
+   "entreprise": "Promasidor",
+   "lieu": "Dakar",
+   "date": "2026-12-30",
+   "contrat": "CDI",
+   "description": "Job purpose/objectives \n The National Marketing Manager oversees the design, planning, execution and evaluation of all strategic marketing and communication processes and activities in Senegal, ensuring synergy and consistency between above-the-line and below-the-line communication. \n Key responsibilities/activities \n Control and analyze Bills of Material (BOM), pricing structures, promotions, new product launches, and new distribution policies. \n Negotiate and purchase media airtime to maximize value for Promasidor through discounts and bonus placements. \n Develop and ensure annual marketing communication objectives, strategies, and budgets. \n Establish a comprehensive annual events and promotions plan and ensure adherence throughout the year. \n Prepare monthly marketing expenditure tracking reports. \n Compile detailed monthly reports on marketing communication activities in line with agreed performance parameters. \n Conduct periodic field audits to assess merchandising execution and branding compliance. \n Lead initiatives to identify innovative promotional tools and continuously review and improve existing marketing assets. \n Ensure strong media presence for Promasidor and its brands, and manage relationships with media houses. \n Provide strategic leadership to the marketing team to drive quality execution and optimal return on investment (ROI). \n Build and maintain strong relationships with internal and external stakeholders to ensure consistent and effective brand messaging.. \n Plan, execute, and promote integrated marketing campaigns. \n Develop key messages for all target audiences to communicate Promasidor’s core brand identity. \n Develop and implement the annual brand plan in alignment with Promasidor Group strategy. \n Monitor, manage, and maintain inventory of P",
+   "postuler": "",
+   "cat_site": [
+    "marketing"
+   ],
+   "date_limite": null,
+   "vu_le": "2026-12-30",
+   "domaines": [
+    "marketing"
+   ],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 60,
+   "niveau": "a-examiner",
+   "pourquoi": [
+    "Poste dans tes domaines",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue",
+    "Comporte un peu de terrain (merchandis)"
+   ],
+   "exclu": null
   },
   {
    "id": "a34cb1a93dbd",
@@ -28499,6 +28656,55 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "e0206d6bd647",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/journalistes-hf-dn7s",
+   "titre": "Journalistes (H/F)",
+   "entreprise": "2STV",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDD",
+   "description": "2STV RECRUTE ! \n Nous sommes à la recherche de journalistes, hommes et femmes, aux profils polyvalents, capables d’évoluer aussi bien dans la présentation d’émissions que dans la réalisation de reportages, interviews et couvertures terrain. \n Vous êtes intéressé(e) ? Nous vous invitons à soumettre votre candidature en remplissant le formulaire ci-dessous. \n CV obligatoire. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Junior · moins de 3 ans \n Compétences requises \n Interview \n Présentation d'émissions \n Reportage \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-29",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Interview",
+    "Présentation d'émissions",
+    "Reportage",
+    "Langues demandées",
+    "Français · Professionnel"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "Ouvert aux débutants",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
    "id": "f841e34fb213",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/administrateur-base-de-donnees/",
@@ -30339,55 +30545,6 @@
    ],
    "attention": [],
    "exclu": "Métier technique hors de ton profil (tresorier)"
-  },
-  {
-   "id": "ac098e8a6c94",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-tresorerie",
-   "titre": "Comptable Trésorerie",
-   "entreprise": "AGL — Africa Global Logistics",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-09",
-   "contrat": "CDI",
-   "description": "Fonction : FINANCE & AUDIT/TRESORERIE \n Type de contrat : CDI \n Description du poste : \nL'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.\n2. RESPONSABILITES:\n Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ; \n Apurement des suspens sur les rapprochements bancaires ; \n Suivi du fichier d'estimation des agios bancaires ; \n Remises à l'encaissement chèques ou effets ; \n Procéder à la demande de règlement suivant l'échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ; \n Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ; \n Vérification Tickets agios et tous autres frais financiers avant comptabilisation ; \n Suivi portefeuille des effets ; \n Préparation des négociations avec les banquiers : volumes de flux par banque, état des conditions en vigueur, comparatif des offres, propositions d'amélioration ; \n Tenue, pour chaque compte, de la grille des conditions négociées : taux débiteurs et créditeurs, commissions, frais de tenue de compte, dates de valeur, frais sur transferts et opérations de change ; \n Contrôle mensuel des relevés et des arrêtés de compte au regard des conditions négociées, chiffrage des écarts (agios, commissions, dates de valeur) et suivi des réclamations jusqu'à leur régularisation ; \n Suivi de l'application des nouvelles conditions après chaque négociation et alerte dès qu'une banque s'en écarte ; \n Conception et mise à jour sous Power BI du tableau de bord des conditions bancaires : écarts constatés, réclamations en cours, sommes récupérées et économies obtenues, par banque et par compte ; \n Production sous Power BI des tableaux de bord de trésorerie ",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-01",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "L'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.",
-    "2. RESPONSABILITES:",
-    "Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ;",
-    "Apurement des suspens sur les rapprochements bancaires ;",
-    "Suivi du fichier d'estimation des agios bancaires ;",
-    "Remises à l'encaissement chèques ou effets ;"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 44,
-   "niveau": "faible",
-   "pourquoi": [
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": "Métier technique hors de ton profil (comptable)"
   },
   {
    "id": "f6ef93dbe10c",
@@ -33621,8 +33778,8 @@
     "admin"
    ],
    "date_limite": null,
-   "lien_postuler": "https://job.profil-sn.com/job-offer/view?id=60",
    "vu_le": "2026-12-30",
+   "lien_postuler": "https://job.profil-sn.com/job-offer/view?id=60",
    "domaines": [
     "admin"
    ],
@@ -36198,6 +36355,57 @@
    "exclu": "Métier technique hors de ton profil (technicien)"
   },
   {
+   "id": "ac098e8a6c94",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/comptable-tresorerie",
+   "titre": "Comptable Trésorerie",
+   "entreprise": "AGL — Africa Global Logistics",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-02",
+   "contrat": "CDI",
+   "description": "Fonction : FINANCE & AUDIT/TRESORERIE \n Type de contrat : CDI \n Description du poste : \nL'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.\n2. RESPONSABILITES:\n Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ; \n Apurement des suspens sur les rapprochements bancaires ; \n Suivi du fichier d'estimation des agios bancaires ; \n Remises à l'encaissement chèques ou effets ; \n Procéder à la demande de règlement suivant l'échéancier suivant nos moyens de paiement (par chèque ; par virement ; par monnaies électroniques…) ; \n Pointages opérations de caisse et comptabilisation opérations de caisse manuelle ; \n Vérification Tickets agios et tous autres frais financiers avant comptabilisation ; \n Suivi portefeuille des effets ; \n Préparation des négociations avec les banquiers : volumes de flux par banque, état des conditions en vigueur, comparatif des offres, propositions d'amélioration ; \n Tenue, pour chaque compte, de la grille des conditions négociées : taux débiteurs et créditeurs, commissions, frais de tenue de compte, dates de valeur, frais sur transferts et opérations de change ; \n Contrôle mensuel des relevés et des arrêtés de compte au regard des conditions négociées, chiffrage des écarts (agios, commissions, dates de valeur) et suivi des réclamations jusqu'à leur régularisation ; \n Suivi de l'application des nouvelles conditions après chaque négociation et alerte dès qu'une banque s'en écarte ; \n Conception et mise à jour sous Power BI du tableau de bord des conditions bancaires : écarts constatés, réclamations en cours, sommes récupérées et économies obtenues, par banque et par compte ; \n Production sous Power BI des tableaux de bord de trésorerie ",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-01",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "L'Agent Comptable trésorerie est chargé d'exécuter les tâches liées à la section en fonction de la liste des opérations décrite par son manager.",
+    "2. RESPONSABILITES:",
+    "Comptabilisation des opérations bancaires quotidienne suivant relevé ou minitel ;",
+    "Apurement des suspens sur les rapprochements bancaires ;",
+    "Suivi du fichier d'estimation des agios bancaires ;",
+    "Remises à l'encaissement chèques ou effets ;"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 41,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Publiée il y a 28 jours"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
    "id": "2923c0aadf80",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/importante-societe-de-la-place-dakar-senegal-cdd-responsable-commercial-logistique-manutention-activites-portuaires-h-f/",
@@ -36397,6 +36605,61 @@
    "niveau": "faible",
    "pourquoi": [],
    "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "bad0fb1cd589",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/responsable-fiscal_e_165633.html",
+   "titre": "Responsable Fiscal",
+   "entreprise": "seniranaut",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "Secteur d'activité : Automobile\nLieu de travail : Zone industrielle Dakar Sénégal\nRattachement hiérarchique : Directeur Administratif et Financier (DAF)\nType de contrat : CDD\nExpérience professionnelle : 5 ans minimum\nDate limite de candidature : 31 Janvier 2027\nPRÉSENTATION DU POSTE\nDans le cadre du renforcement de son organisation et de la maîtrise de ses obligations fiscales et réglementaires, notre entreprise évoluant dans le secteur automobile recrute un(e) Responsable Fiscal.\nRattaché(e) à la Direction Administrative et Financière ou à la Direction Générale, vous serez chargé(e) de piloter l'ensemble des activités fiscales de l'entreprise, de garantir le respect des obligations déclaratives et réglementaires et de veiller à la sécurisation des opérations fiscales et douanières.\nVous interviendrez sur l'ensemble des activités de l'entreprise, notamment l'importation et la distribution de véhicules neufs et d'occasion, la commercialisation de pièces détachées, les activités après-vente et atelier, ainsi que les opérations de location et de services associés.\nVous aurez également pour responsabilité d'anticiper et de prévenir les risques fiscaux, d'assurer une veille réglementaire permanente et de proposer des solutions d'optimisation fiscale conformes à la législation en vigueur au Sénégal.\nMISSIONS ET RESPONSABILITÉS PRINCIPALES\n- Gestion de la conformité fiscale et des obligations déclaratives\n- Gestion de la fiscalité automobile et douanière\n- Gestion des risques fiscaux, contrôles et contentieux\n- Veille réglementaire, optimisation fiscale et conseil\n- Reporting et pilotage de la fonction fiscale\nPROFIL RECHERCHÉ\nFormation académique :\n- Bac +4 ou Bac +5 en fiscalité, droit fiscal, droit des affaires, finance, comptabilité ou gestion.\n- Master 2 en fiscalité ou ",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-29",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gestion de la conformité fiscale et des obligations déclaratives",
+    "Gestion de la fiscalité automobile et douanière",
+    "Gestion des risques fiscaux, contrôles et contentieux",
+    "Veille réglementaire, optimisation fiscale et conseil",
+    "Reporting et pilotage de la fonction fiscale"
+   ],
+   "competences": [
+    "Formation académique :",
+    "Bac +4 ou Bac +5 en fiscalité, droit fiscal, droit des affaires, finance, comptabilité ou gestion.",
+    "Master 2 en fiscalité ou"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 40,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
    "exclu": null
   },
   {
@@ -40374,6 +40637,62 @@
     "Demande aussi des compétences en plombier",
     "Hors de Dakar (Sindia, Thiès, Sénégal .)",
     "Publiée il y a 42 jours"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "5c4dd4a81a6c",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/responsable-de-stock--h-f-_e_165632.html",
+   "titre": "Responsable de stock (h/f)",
+   "entreprise": "seniranaut",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "",
+   "description": "Secteur d’activité : Automobile\nRattachement hiérarchique : Responsable du Service Comptable\nExpérience requise : 3 ans minimum\nLieu de travail : zone industrielle Dakar Sénégal\nType de contrat : CDD\nDate limite de candidature : 31 Janvier 2027\nPrésentation de l'entreprise et du poste\nDans le cadre du renforcement de son organisation et de l'amélioration de ses procédures de gestion, notre entreprise spécialisée dans le secteur automobile recrute un(e) Responsable de Stock (comptable matière).\nRattaché(e) au Responsable du Service Comptable, vous aurez pour mission d'assurer la gestion opérationnelle, le suivi et le contrôle des stocks de marchandises, pièces détachées, accessoires et consommables. Vous serez garant(e) de la fiabilité des mouvements de stocks, de la concordance entre les quantités physiques et les données informatiques, ainsi que de la traçabilité des opérations. Vous contribuerez également à la maîtrise des coûts, à la prévention des pertes et à l'optimisation des approvisionnements.\nMISSIONS ET RESPONSABILITES\n- Gestion et suivi des stocks\n- Contrôle et suivi comptable des stocks\n- Inventaires et contrôle interne\n- Reporting et optimisation de la gestion des stocks\nPROFIL RECHERCHE\nFormation :\n- Bac +2 ou Bac +3 en comptabilité, gestion, logistique, gestion des stocks ou Supply Chain.\n- Une formation complémentaire en comptabilité ou en contrôle de gestion serait un atout.\nExpérience professionnelle :\n- Justifier d'une expérience professionnelle de 3 à 5 ans minimum dans la gestion des stocks.\n- Une expérience dans le secteur automobile, la distribution de pièces détachées ou le commerce de marchandises est fortement souhaitée.\n- Une expérience de collaboration avec un service comptable serait appréciée.\nCOMPETENCES TECHNIQUES REQUISES\n- Bonne maîtris",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-29",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gestion et suivi des stocks",
+    "Contrôle et suivi comptable des stocks",
+    "Inventaires et contrôle interne",
+    "Reporting et optimisation de la gestion des stocks"
+   ],
+   "competences": [
+    "Formation :",
+    "Bac +2 ou Bac +3 en comptabilité, gestion, logistique, gestion des stocks ou Supply Chain.",
+    "Une formation complémentaire en comptabilité ou en contrôle de gestion serait un atout.",
+    "Expérience professionnelle :",
+    "Justifier d'une expérience professionnelle de 3 à 5 ans minimum dans la gestion des stocks.",
+    "Une expérience dans le secteur automobile, la distribution de pièces détachées ou le commerce de marchandises est fortement souhaitée."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 37,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
    ],
    "exclu": null
   },
@@ -46503,6 +46822,54 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
+  },
+  {
+   "id": "d17916bba3e1",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/directeur-des-travaux-bqgg",
+   "titre": "Directeur des travaux",
+   "entreprise": "Sablux",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-30",
+   "contrat": "CDI",
+   "description": "Sablux Construction recrute un Directeur des travaux (H/F). \n Mettez votre expérience du terrain et votre expertise technique au service de nos projets. \n Vous piloterez l’exécution des chantiers et encadrerez les équipes, en veillant au respect des coûts, des délais, de la qualité et des standards QSE. \n Profil recherché : titulaire d’un Bac +5 en génie civil , travaux publics ou équivalent, vous justifiez de 8 à 10 ans d’expérience ou plus en direction de travaux au Sénégal ou en Afrique de l’Ouest. \n Poste basé au Sénégal \n Contrat : CDI \n Type de contrat : CDI \n Mode de travail : Présentiel \n Expérience : Senior · 5 ans et plus \n Niveau d'études : Bac+5 (Master, ingénieur) \n Compétences requises \n Direction de travaux \n Génie civil \n Management d'équipe \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-29",
+   "vu_le": "2026-12-30",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 8,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [
+    "Direction de travaux",
+    "Génie civil",
+    "Management d'équipe",
+    "Langues demandées",
+    "Français · Professionnel"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 31,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (8 ans demandés)"
   },
   {
    "id": "45ffbbd0676d",
