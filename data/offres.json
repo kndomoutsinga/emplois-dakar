@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T01:06:51Z",
+ "mis_a_jour": "2026-12-31T09:30:51Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -19,7 +19,7 @@
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": false,
    "nombre": 0,
-   "erreur": "HTTPSConnectionPool(host='senjob.com', port=443): Read timed out. (read timeout=30)"
+   "erreur": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "nom": "Africarrières",
@@ -25973,54 +25973,6 @@
    "exclu": null
   },
   {
-   "id": "61873235e6c0",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/consultant-analyse-des-politiques-educatives",
-   "titre": "Consultant ( Analyse des politiques educatives)",
-   "entreprise": "UNESCO",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-17",
-   "contrat": "CDI",
-   "description": ">JOB DETAILS\r\nType of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : International Institute for Educational Planning (IIEP) \n Duty Station : Dakar \n Work location : Remote \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 27/12/2026 \n OVERVIEW\r\nA travers ses formations, il assure également une mission de renforcement des compétences des acteurs en charge de la définition, du pilotage, de la gestion, du financement et de l’évaluation des systèmes d’éducation et de formation en Afrique.Long Description\r\nContexte et justification de la consultation \n Il accompagne les gouvernements dans la conception, la mise en œuvre et le suivi de politiques et de stratégies éducatives adaptées à leurs contextes nationaux. Cet appui s’articule également avec un travail transversal de renforcement des capacités nationales, afin de consolider l’expertise locale et d’assurer la durabilité des processus engagés. \n L’équipe intervient dans un environnement complexe, impliquant une coordination étroite avec les partenaires techniques et financiers, et est mobilisée sur plusieurs projets menés simultanément. \n Le/la consultant(e) devra être capable de prendre en charge des activités de façon autonome dès le premier jour de la consultance, sans longue phase de familiarisation. \n Le/la consultant(e) pourra également contribuer à la documentation des expériences et à l’amélioration des outils et approches mobilisés par l’équipe. \n ASSIGNMENTS\r\nTâches et responsabilités du/de la consultant(e) \n e contribuera aux activités/tâches suivantes \n Conduite et appui aux diagnostics sectoriels \n Dans le cadre du développement de diagnostics du système éducatif, le/la consultante devra \n Prendre en charge",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-12",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "e contribuera aux activités/tâches suivantes",
-    "Conduite et appui aux diagnostics sectoriels",
-    "Dans le cadre du développement de diagnostics du système éducatif, le/la consultante devra",
-    "Prendre en charge"
-   ],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 47,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "d4969e8a8a7e",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/charge-de-systeme-dinformation-metier/",
@@ -26057,6 +26009,54 @@
     "Nombre de poste(s) : 01",
     "Pilotage et gouvernance des projets (Bureau de gestion de projets) : contribuer au suivi du portefeuille de projets, à la planification, au suivi des délais, charges, risques et…",
     "Reporting et tableaux de bord : élaborer les tableaux de bord, consolider les indicateurs de performance (KPI), analyser les écarts et produire les rapports de suivi destinés à…"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 47,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": null
+  },
+  {
+   "id": "61873235e6c0",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/consultant-analyse-des-politiques-educatives",
+   "titre": "Consultant ( Analyse des politiques educatives)",
+   "entreprise": "UNESCO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-10",
+   "contrat": "CDI",
+   "description": ">JOB DETAILS\r\nType of contract : Consultant Contract \n Level : Level 2 - Middle \n Hiring Unit : International Institute for Educational Planning (IIEP) \n Duty Station : Dakar \n Work location : Remote \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 27/12/2026 \n OVERVIEW\r\nA travers ses formations, il assure également une mission de renforcement des compétences des acteurs en charge de la définition, du pilotage, de la gestion, du financement et de l’évaluation des systèmes d’éducation et de formation en Afrique.Long Description\r\nContexte et justification de la consultation \n Il accompagne les gouvernements dans la conception, la mise en œuvre et le suivi de politiques et de stratégies éducatives adaptées à leurs contextes nationaux. Cet appui s’articule également avec un travail transversal de renforcement des capacités nationales, afin de consolider l’expertise locale et d’assurer la durabilité des processus engagés. \n L’équipe intervient dans un environnement complexe, impliquant une coordination étroite avec les partenaires techniques et financiers, et est mobilisée sur plusieurs projets menés simultanément. \n Le/la consultant(e) devra être capable de prendre en charge des activités de façon autonome dès le premier jour de la consultance, sans longue phase de familiarisation. \n Le/la consultant(e) pourra également contribuer à la documentation des expériences et à l’amélioration des outils et approches mobilisés par l’équipe. \n ASSIGNMENTS\r\nTâches et responsabilités du/de la consultant(e) \n e contribuera aux activités/tâches suivantes \n Conduite et appui aux diagnostics sectoriels \n Dans le cadre du développement de diagnostics du système éducatif, le/la consultante devra \n Prendre en charge",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-12",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "e contribuera aux activités/tâches suivantes",
+    "Conduite et appui aux diagnostics sectoriels",
+    "Dans le cadre du développement de diagnostics du système éducatif, le/la consultante devra",
+    "Prendre en charge"
    ],
    "competences": [],
    "emails": [],
