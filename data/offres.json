@@ -1,11 +1,11 @@
 {
- "mis_a_jour": "2026-12-31T09:30:51Z",
+ "mis_a_jour": "2026-12-31T17:58:28Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
    "site": "https://www.emploidakar.com",
    "ok": true,
-   "nombre": 165
+   "nombre": 161
   },
   {
    "nom": "GoAfrica",
@@ -19,7 +19,7 @@
    "site": "https://senjob.com/sn/offres-d-emploi.php",
    "ok": false,
    "nombre": 0,
-   "erreur": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "erreur": "HTTPSConnectionPool(host='senjob.com', port=443): Read timed out. (read timeout=30)"
   },
   {
    "nom": "Africarrières",
@@ -37,7 +37,7 @@
    "nom": "Concours Sénégal",
    "site": "https://concoursn.com",
    "ok": true,
-   "nombre": 95
+   "nombre": 96
   },
   {
    "nom": "Ma Carrière Pro",
@@ -1256,6 +1256,60 @@
    "attention": [
     "Publiée il y a 30 jours",
     "Recruteur non précisé"
+   ],
+   "exclu": null
+  },
+  {
+   "id": "0c4ae0611439",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-profil-sn-assistante-de-direction-institution-financiere-internationale-dakar-session-2027/",
+   "titre": "Assistante de Direction – Institution Financière Internationale",
+   "entreprise": "Profil SN",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-31",
+   "contrat": "",
+   "description": "Le cabinet Profil SN recrute, pour le compte d’une institution financière internationale , une Assistante de Direction (H/F) basée à Dakar . \n Placée sous la responsabilité directe du Directeur Général, la titulaire du poste aura pour mission d’assister la Direction dans l’organisation et la gestion quotidienne de ses activités, de faire l’interface avec l’ensemble des interlocuteurs internes et externes, et de veiller au strict respect de la confidentialité et du secret bancaire. \n Fiche Synthétique de l’Offre \n Cabinet / Employeur : Profil SN pour une Institution Financière Internationale \n Intitulé du poste : Assistante de Direction (H/F) \n Lieu d’affectation : Dakar (Sénégal) \n Secteur d’activité : Banque & Finance Internationale / Assistanat de Direction / Secrétariat & Administration \n Niveau d’études requis : Bac+2 à Bac+3 ( BTS, DTS, Licence en assistanat de direction, secrétariat de direction ou administration ). \n Expérience requise : 2 à 3 ans d’expérience professionnelle dans un poste similaire (Une connaissance du secteur bancaire et des règles de conformité est appréciée) . \n Compétences linguistiques : Parfaite maîtrise du français , de l’ anglais (écrit et oral) et du wolof . \n Missions principales : \n Gérer l’agenda du Directeur Général, filtrer les appels/visites et organiser les réceptions protocolaires et déplacements. \n Assurer la gestion, le tri, la rédaction du courrier (notes, rapports) et la relecture/traduction FR-EN. \n Préparer et organiser les réunions de direction, séminaires et événements. \n Superviser l’archivage, la gestion des fournitures, le suivi du budget de fonctionnement et garantir la confidentialité/secret bancaire. \n Modalités de candidature : Postuler en ligne sur le portail officiel du cabinet : job.profil-sn.com \n Missions Pri",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": null,
+   "vu_le": "2026-12-31",
+   "domaines": [
+    "admin"
+   ],
+   "stage": false,
+   "experience_ans": 2,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Gérer l’agenda du Directeur Général, filtrer les appels/visites et organiser les réceptions protocolaires et déplacements.",
+    "Assurer la gestion, le tri, la rédaction du courrier (notes, rapports) et la relecture/traduction FR-EN.",
+    "Préparer et organiser les réunions de direction, séminaires et événements.",
+    "Superviser l’archivage, la gestion des fournitures, le suivi du budget de fonctionnement et garantir la confidentialité/secret bancaire.",
+    "Modalités de candidature : Postuler en ligne sur le portail officiel du cabinet : job.profil-sn.com"
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 86,
+   "niveau": "tres-bonne",
+   "pourquoi": [
+    "Intitulé dans tes recherches (assistante de direction)",
+    "Demande création de contenus, gestion administrative",
+    "2 ans d'expérience demandés",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Le wolof est mentionné : vérifier s'il est obligatoire"
    ],
    "exclu": null
   },
@@ -26121,49 +26175,6 @@
    "exclu": "Métier technique hors de ton profil (ingenieur)"
   },
   {
-   "id": "eacd22a1eddf",
-   "source": "Africarrières",
-   "url": "https://africarrieres.com/senegal/fr/emplois/charge-de-liaison-de-projet",
-   "titre": "Project Liaison Officer",
-   "entreprise": "UNESCO",
-   "lieu": "Dakar, Sénégal",
-   "date": "2026-12-10",
-   "contrat": "CDI",
-   "description": ">JOB DETAILS\r\nType of contract : Service Contract \n Level : SC6 \n Hiring Unit : Communication and Information Sector (CI) \n Duty Station : Dakar \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 25/12/2026 \n ORGANIZATIONAL CONTEXT\r\nThese include normative frameworks such as the 2019 Recommendation on Open Educational Resources (OER) and the 2021 Recommendation on Open Science, as well as initiatives supporting Open Access, Open Data and Free and Open Source Software (FOSS). Open Solutions are digital public goods shared under open licenses, enabling their reuse, adaptation and redistribution while respecting intellectual property rights. \n It supports multilingual, inclusive and interoperable knowledge infrastructures linking Open Access with Open Data, FOSS and OER.Long Description\r\nUnder the authority of Office Director, the direct supervision of the West Africa Advisor for Communication and Information (ACI) and in coordination with the Headquarters Project Manager and Project Coordinator, the incumbent will serve as the regional liaison and contribute to the planning, implementation, operational coordination, monitoring and reporting of regional activities against approved-workplan, while facilitating collaboration for the development of research outputs and associated knowledge products with project partners and technical expert consultants. \n MAIN TASKS AND SERVICES\r\n1. Liaison and stakeholders’ coordination \n Facilitate consultations on priorities, institutional readiness and participation in pilot activities; document partner feedback and follow up on agreed actions. Support inclusive participation, with attention to women, youth, persons with disabilities, mar",
-   "postuler": "Bouton « Postuler » sur la page de l'offre.",
-   "cat_site": [],
-   "date_limite": "2027-02-08",
-   "vu_le": "2026-12-14",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": null,
-   "senior": false,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": true,
-   "dakar": true,
-   "mode": "",
-   "type_contrat": "CDI",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [],
-   "competences": [],
-   "emails": [],
-   "telephones": [],
-   "score": 47,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "CDI",
-    "À Dakar ou à côté"
-   ],
-   "attention": [],
-   "exclu": null
-  },
-  {
    "id": "3461909fe00a",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-pulse-axian-group-nouvelles-opportunites-de-carriere-senegal-madagascar-session-fin-2026/",
@@ -28221,6 +28232,65 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
+   "id": "c181e3022c07",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/administrateur-comptable-52kx",
+   "titre": "Administrateur comptable",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-31",
+   "contrat": "CDD",
+   "description": "Administrateur comptable (H/F) \n Assure le soutien aux activités comptables et à l’administration financière du chantier, en veillant à la fiabilité des documents comptables, au suivi des dépenses, au traitement des factures et au respect des procédures comptables de l’entreprise. \n Missions \n Traiter et enregistrer les factures, les reçus, les paiements et les autres opérations financières. \n Tenir à jour les documents comptables et les registres financiers du chantier. \n Assurer le suivi de la petite caisse, des dépenses, des avances et des rapprochements de caisse. \n Vérifier les pièces justificatives avant le traitement des paiements et des remboursements. \n Participer à la vérification des factures fournisseurs et assurer le suivi des paiements. \n Préparer les rapports périodiques de dépenses et les synthèses financières. \n Coordonner avec l’équipe comptable du siège pour le reporting financier et les rapprochements comptables. \n Assurer le classement et l’archivage des documents comptables. \n Profil recherché \n Minimum 3 ans d’expérience en comptabilité ou en administration financière. \n Une expérience dans des projets EPC (ingénierie, approvisionnement et construction), de BTP ou en milieu industriel serait un atout. \n Bonne connaissance des principes comptables de base et des documents financiers. \n Bonne maîtrise de Microsoft Excel et des logiciels de comptabilité. \n Rigueur, précision, souci du détail et sens de l’organisation. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Compétences requises \n Administration financière \n Comptabilité \n Microsoft Excel \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-30",
+   "vu_le": "2026-12-31",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Traiter et enregistrer les factures, les reçus, les paiements et les autres opérations financières.",
+    "Tenir à jour les documents comptables et les registres financiers du chantier.",
+    "Assurer le suivi de la petite caisse, des dépenses, des avances et des rapprochements de caisse.",
+    "Vérifier les pièces justificatives avant le traitement des paiements et des remboursements.",
+    "Participer à la vérification des factures fournisseurs et assurer le suivi des paiements.",
+    "Préparer les rapports périodiques de dépenses et les synthèses financières."
+   ],
+   "competences": [
+    "Minimum 3 ans d’expérience en comptabilité ou en administration financière.",
+    "Une expérience dans des projets EPC (ingénierie, approvisionnement et construction), de BTP ou en milieu industriel serait un atout.",
+    "Bonne connaissance des principes comptables de base et des documents financiers.",
+    "Bonne maîtrise de Microsoft Excel et des logiciels de comptabilité.",
+    "Rigueur, précision, souci du détail et sens de l’organisation.",
+    "Administration financière"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 45,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office, gestion administrative",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": "Métier technique hors de ton profil (comptable)"
+  },
+  {
    "id": "e0206d6bd647",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/journalistes-hf-dn7s",
@@ -30025,6 +30095,51 @@
     "Publiée il y a 25 jours"
    ],
    "exclu": "Métier technique hors de ton profil (chauffeur)"
+  },
+  {
+   "id": "eacd22a1eddf",
+   "source": "Africarrières",
+   "url": "https://africarrieres.com/senegal/fr/emplois/charge-de-liaison-de-projet",
+   "titre": "Project Liaison Officer",
+   "entreprise": "UNESCO",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-03",
+   "contrat": "CDI",
+   "description": ">JOB DETAILS\r\nType of contract : Service Contract \n Level : SC6 \n Hiring Unit : Communication and Information Sector (CI) \n Duty Station : Dakar \n Work location : On site \n Duration of contract : 11 months \n Hiring open to : External candidates \n Application deadline (Midnight UTC±0 (UTC) Time) : 25/12/2026 \n ORGANIZATIONAL CONTEXT\r\nThese include normative frameworks such as the 2019 Recommendation on Open Educational Resources (OER) and the 2021 Recommendation on Open Science, as well as initiatives supporting Open Access, Open Data and Free and Open Source Software (FOSS). Open Solutions are digital public goods shared under open licenses, enabling their reuse, adaptation and redistribution while respecting intellectual property rights. \n It supports multilingual, inclusive and interoperable knowledge infrastructures linking Open Access with Open Data, FOSS and OER.Long Description\r\nUnder the authority of Office Director, the direct supervision of the West Africa Advisor for Communication and Information (ACI) and in coordination with the Headquarters Project Manager and Project Coordinator, the incumbent will serve as the regional liaison and contribute to the planning, implementation, operational coordination, monitoring and reporting of regional activities against approved-workplan, while facilitating collaboration for the development of research outputs and associated knowledge products with project partners and technical expert consultants. \n MAIN TASKS AND SERVICES\r\n1. Liaison and stakeholders’ coordination \n Facilitate consultations on priorities, institutional readiness and participation in pilot activities; document partner feedback and follow up on agreed actions. Support inclusive participation, with attention to women, youth, persons with disabilities, mar",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-02-08",
+   "vu_le": "2026-12-14",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": true,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDI",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 44,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDI",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Publiée il y a 28 jours"
+   ],
+   "exclu": null
   },
   {
    "id": "60dcdb834450",
@@ -32966,6 +33081,64 @@
     "Publiée il y a 37 jours"
    ],
    "exclu": "Poste de direction ou très expérimenté"
+  },
+  {
+   "id": "d2005a9b9cdf",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/magasinier-6gpv",
+   "titre": "Magasinier",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-31",
+   "contrat": "CDD",
+   "description": "Assure la gestion du magasin et des activités de stockage sur le chantier afin de garantir la bonne réception, l’inspection, le rangement, le suivi des stocks et la distribution des matériaux et équipements, conformément aux exigences et aux procédures du projet. \n Missions \n Réceptionner, inspecter et vérifier les matériaux, outils et équipements livrés par rapport aux bons de commande et aux bons de livraison. \n Enregistrer toutes les entrées et sorties de matériaux dans les registres de stock ou les systèmes de gestion des inventaires. \n Organiser et maintenir un stockage adéquat, en veillant à l’identification et à la préservation des matériaux. \n Surveiller les niveaux de stock et signaler les ruptures, les détériorations ou les écarts constatés. \n Mettre les matériaux et équipements à la disposition du personnel autorisé du chantier, sur présentation de demandes approuvées. \n Effectuer régulièrement des inventaires physiques et procéder au rapprochement avec les registres de stock. \n Veiller à la bonne manipulation, aux conditions de stockage et à la traçabilité des matériaux. \n Coordonner avec les équipes des achats, de la logistique et du chantier pour assurer le suivi des besoins en matériaux et des livraisons. \n Profil recherché \n Minimum 3 ans d’expérience en gestion d’entrepôt ou en magasinage, idéalement dans le cadre de projets EPC (ingénierie, approvisionnement et construction), de BTP ou industriels. \n Bonne connaissance de la gestion des stocks, du contrôle des inventaires et des procédures de réception des matériaux. \n Maîtrise des bons de livraison, des bons de commande et des procédures d’identification des matériaux. \n Bonne maîtrise de Microsoft Excel et des logiciels de gestion des stocks. \n Bon sens de l’organisation et souci du détail. \n Type de",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-30",
+   "vu_le": "2026-12-31",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 3,
+   "senior": false,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réceptionner, inspecter et vérifier les matériaux, outils et équipements livrés par rapport aux bons de commande et aux bons de livraison.",
+    "Enregistrer toutes les entrées et sorties de matériaux dans les registres de stock ou les systèmes de gestion des inventaires.",
+    "Organiser et maintenir un stockage adéquat, en veillant à l’identification et à la préservation des matériaux.",
+    "Surveiller les niveaux de stock et signaler les ruptures, les détériorations ou les écarts constatés.",
+    "Mettre les matériaux et équipements à la disposition du personnel autorisé du chantier, sur présentation de demandes approuvées.",
+    "Effectuer régulièrement des inventaires physiques et procéder au rapprochement avec les registres de stock."
+   ],
+   "competences": [
+    "Minimum 3 ans d’expérience en gestion d’entrepôt ou en magasinage, idéalement dans le cadre de projets EPC (ingénierie, approvisionnement et construction), de BTP ou industriels.",
+    "Bonne connaissance de la gestion des stocks, du contrôle des inventaires et des procédures de réception des matériaux.",
+    "Maîtrise des bons de livraison, des bons de commande et des procédures d’identification des matériaux.",
+    "Bonne maîtrise de Microsoft Excel et des logiciels de gestion des stocks.",
+    "Bon sens de l’organisation et souci du détail."
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 42,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "3 ans d'expérience demandés"
+   ],
+   "exclu": "Métier technique hors de ton profil (magasinier)"
   },
   {
    "id": "9343405a59a1",
@@ -43690,6 +43863,118 @@
    "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
+   "id": "e0b26be4c3cd",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/superviseur-instrumentation-us3k",
+   "titre": "Superviseur instrumentation",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-31",
+   "contrat": "CDD",
+   "description": "Superviseur instrumentation (H/F) \n Supervise l’installation des instruments et contribue à la préparation des activités de pré-mise en service. \n Missions \n Superviser les travaux de raccordement (hook-up), de pose des tubes et contrôler la qualité d’exécution. \n Coordonner les inspections de contrôle qualité (QC) et s’assurer que les installations sont prêtes pour les essais. \n Participer à la préparation des vérifications de boucles (loop checks) et au suivi de la levée des réserves (punch list). \n Assurer le reporting quotidien et la coordination des activités. \n Profil recherché \n Minimum 5 ans d’expérience en supervision des travaux d’instrumentation. \n Bonne connaissance des pratiques et procédures d’installation des instruments. \n Voir aussi : Créer un CV professionnel \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Senior · 5 ans et plus \n Compétences requises \n Contrôle qualité \n Instrumentation industrielle \n Supervision de chantier \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-30",
+   "vu_le": "2026-12-31",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Superviser les travaux de raccordement (hook-up), de pose des tubes et contrôler la qualité d’exécution.",
+    "Coordonner les inspections de contrôle qualité (QC) et s’assurer que les installations sont prêtes pour les essais.",
+    "Participer à la préparation des vérifications de boucles (loop checks) et au suivi de la levée des réserves (punch list).",
+    "Assurer le reporting quotidien et la coordination des activités."
+   ],
+   "competences": [
+    "Minimum 5 ans d’expérience en supervision des travaux d’instrumentation.",
+    "Bonne connaissance des pratiques et procédures d’installation des instruments.",
+    "Voir aussi : Créer un CV professionnel",
+    "Contrôle qualité",
+    "Instrumentation industrielle",
+    "Supervision de chantier"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande gestion de projet",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
+   "id": "440d2a41b419",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/controleur-des-materiaux-de-chantier-4ssn",
+   "titre": "Contrôleur des matériaux de chantier",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-31",
+   "contrat": "CDD",
+   "description": "Contrôleur des matériaux de chantier (H/F) \n Assure le contrôle de la réception, du suivi et de la distribution des matériaux sur le chantier afin de soutenir l’avancement des travaux et de limiter les pertes. \n Missions \n Réceptionner les matériaux, vérifier les quantités et les bordereaux de livraison, et signaler toute détérioration ou tout manquant. \n Tenir à jour le registre de suivi des matériaux et coordonner les priorités de livraison. \n Mettre les matériaux à la disposition des équipes sur les différentes zones de travaux, en veillant à la bonne tenue des documents justificatifs. \n Participer à l’étiquetage, au rangement par catégorie et à la préservation des matériaux. \n Profil recherché \n Minimum 5 ans d’expérience en gestion des matériaux ou en gestion d’entrepôt. \n Maîtrise des fonctions de base d’Excel. \n Rigueur, précision et sens de l’organisation. \n Date limite de candidature : 04 janvier 2027. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Confirmé · 3 à 5 ans \n Compétences requises \n Excel \n Gestion d'entrepôt \n Gestion des matériaux \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-31",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Réceptionner les matériaux, vérifier les quantités et les bordereaux de livraison, et signaler toute détérioration ou tout manquant.",
+    "Tenir à jour le registre de suivi des matériaux et coordonner les priorités de livraison.",
+    "Mettre les matériaux à la disposition des équipes sur les différentes zones de travaux, en veillant à la bonne tenue des documents justificatifs.",
+    "Participer à l’étiquetage, au rangement par catégorie et à la préservation des matériaux."
+   ],
+   "competences": [
+    "Minimum 5 ans d’expérience en gestion des matériaux ou en gestion d’entrepôt.",
+    "Maîtrise des fonctions de base d’Excel.",
+    "Rigueur, précision et sens de l’organisation.",
+    "Gestion d'entrepôt",
+    "Gestion des matériaux",
+    "Langues demandées"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 33,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
    "id": "97f71f5c9d82",
    "source": "Emploi Dakar",
    "url": "https://www.emploidakar.com/offre-demploi/directeurtrice-du-capital-humain/",
@@ -47046,6 +47331,62 @@
    "exclu": "Poste de direction ou très expérimenté (8 ans demandés)"
   },
   {
+   "id": "d25f7cf98f27",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/superviseur-electricite-ss4m",
+   "titre": "Superviseur électricité",
+   "entreprise": "Topwork",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-31",
+   "contrat": "CDD",
+   "description": "Superviseur électricité (H/F) \n Supervise les travaux d’installation électrique et contribue à la préparation des essais et de la mise en service. \n Missions \n Superviser l’installation des chemins de câbles et des conduits, le tirage des câbles, leur raccordement ainsi que les travaux de mise à la terre. \n Coordonner les équipes et définir les priorités en fonction du planning des travaux. \n Coordonner les activités de contrôle qualité (QC) afin d’organiser les inspections et de s’assurer que les installations sont prêtes pour les essais. \n Assurer le reporting quotidien de l’avancement des travaux et le suivi de la levée des réserves. \n Profil recherché \n Minimum 5 ans d’expérience en supervision de travaux électriques. \n Bonne connaissance des installations électriques industrielles et des règles de sécurité applicables aux travaux. \n Voir aussi : 11 Modèles de CV professionnels gratuits. \n Type de contrat : CDD \n Mode de travail : Présentiel \n Expérience : Senior · 5 ans et plus \n Compétences requises \n Contrôle qualité \n Installations électriques industrielles \n Supervision de travaux électriques \n Sécurité électrique \n Langues demandées \n Français · Professionnel",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-04",
+   "vu_le": "2026-12-31",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 5,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "CDD",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Superviser l’installation des chemins de câbles et des conduits, le tirage des câbles, leur raccordement ainsi que les travaux de mise à la terre.",
+    "Coordonner les équipes et définir les priorités en fonction du planning des travaux.",
+    "Coordonner les activités de contrôle qualité (QC) afin d’organiser les inspections et de s’assurer que les installations sont prêtes pour les essais.",
+    "Assurer le reporting quotidien de l’avancement des travaux et le suivi de la levée des réserves."
+   ],
+   "competences": [
+    "Minimum 5 ans d’expérience en supervision de travaux électriques.",
+    "Bonne connaissance des installations électriques industrielles et des règles de sécurité applicables aux travaux.",
+    "Voir aussi : 11 Modèles de CV professionnels gratuits.",
+    "Contrôle qualité",
+    "Installations électriques industrielles",
+    "Supervision de travaux électriques"
+   ],
+   "emails": [],
+   "telephones": [],
+   "score": 30,
+   "niveau": "faible",
+   "pourquoi": [
+    "CDD",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Poste de responsable : expérience souvent attendue"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+  },
+  {
    "id": "50c2b89a5ef1",
    "source": "Emploi.Africa",
    "url": "https://emploi.africa/fr/jobs/senior-operational-risk-internal-control-officer-rwa5",
@@ -48232,110 +48573,6 @@
    ],
    "attention": [],
    "exclu": "Poste de direction ou très expérimenté (8 ans demandés)"
-  },
-  {
-   "id": "cd57f5516405",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-topwork-controleur-des-materiaux-de-chantier-senegal-session-2026-2027/",
-   "titre": "Contrôleur des Matériaux de Chantier",
-   "entreprise": "Topwork",
-   "lieu": "Sénégal",
-   "date": "2026-12-29",
-   "contrat": "",
-   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Contrôleur(se) des Matériaux de Chantier (H/F) pour appuyer la gestion logistique d’un important chantier de construction au Sénégal. \n Placé(e) au cœur du suivi des approvisionnements, le/la titulaire du poste aura pour mission principale de contrôler la réception, d’assurer le suivi des stocks et de coordonner la distribution des matériaux auprès des équipes afin de soutenir le rythme d’avancement des travaux et de minimiser les pertes. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Contrôleur(se) des Matériaux de Chantier (H/F) \n Lieu d’affectation : Chantiers & Sites de Construction (Sénégal) \n Secteur d’activité : BTP & Construction / Logistique de Chantier / Gestion de Stocks & Entrepôt / Industrie \n Expérience requise : Minimum 5 ans d’expérience en gestion des matériaux ou en gestion d’entrepôt. \n Compétences informatiques : Maîtrise des fonctions de base du logiciel Excel . \n Date limite de candidature : Lundi 04 Janvier 2027 \n Missions principales : \n Réceptionner les matériaux, vérifier les quantités et les bordereaux de livraison, et signaler tout manquant ou détérioration. \n Tenir à jour le registre de suivi des matériaux et coordonner les priorités d’approvisionnement et de livraison. \n Mettre les matériaux à la disposition des équipes sur les différentes zones de travaux, en veillant à la conformité des documents justificatifs. \n Participer à l’étiquetage, au rangement méthodique par catégorie et à la bonne préservation des matériaux. \n Profil recherché : \n Rigueur, précision et fort sens de l’organisation. \n Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-internatio",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": "2027-01-04",
-   "vu_le": "2026-12-29",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": 5,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "Intérim",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Réceptionner les matériaux, vérifier les quantités et les bordereaux de livraison, et signaler tout manquant ou détérioration.",
-    "Tenir à jour le registre de suivi des matériaux et coordonner les priorités d’approvisionnement et de livraison.",
-    "Mettre les matériaux à la disposition des équipes sur les différentes zones de travaux, en veillant à la conformité des documents justificatifs.",
-    "Participer à l’étiquetage, au rangement méthodique par catégorie et à la bonne préservation des matériaux."
-   ],
-   "competences": [
-    "Maîtrise des fonctions de base du logiciel Excel .",
-    "Rigueur, précision et fort sens de l’organisation.",
-    "Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-internatio"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande Pack Office",
-    "Intérim"
-   ],
-   "attention": [],
-   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
-  },
-  {
-   "id": "b61e4a4f78d3",
-   "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-topwork-superviseur-instrumentation-senegal-session-2026-2027/",
-   "titre": "Superviseur Instrumentation",
-   "entreprise": "Topwork",
-   "lieu": "Sénégal",
-   "date": "2026-12-29",
-   "contrat": "",
-   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Superviseur(se) Instrumentation (H/F) pour le compte d’un projet industriel et pétrolier majeur au Sénégal. \n Placé(e) au cœur des opérations techniques de chantier, le/la titulaire du poste aura pour mission principale de superviser l’installation des équipements d’instrumentation, d’assurer le contrôle qualité des travaux de raccordement et de préparer les activités de pré-mise en service ( pre-commissioning ). \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Superviseur(se) Instrumentation (H/F) \n Lieu d’affectation : Chantiers & Sites Industriels (Sénégal) \n Secteur d’activité : Industrie / Oil & Gas / Énergie & Mines / Instrumentation & Automatisme / BTP & Construction \n Expérience requise : Minimum 5 ans d’expérience en supervision des travaux d’instrumentation. \n Missions principales : \n Superviser les travaux de raccordement ( hook-up ), de pose des tubes et contrôler la conformité et la qualité d’exécution. \n Coordonner les inspections de contrôle qualité ( QC – Quality Control ) et s’assurer que les installations sont prêtes pour les phases d’essais. \n Participer à la préparation des vérifications de boucles ( loop checks ) et assurer le suivi de la levée des réserves ( punch list ). \n Assurer la coordination des équipes techniques et le reporting quotidien des activités de chantier. \n Profil recherché : \n Solide expertise technique en procédures et pratiques d’installation d’instruments industriels. \n Rigueur, sens aigu de la sécurité sur chantier, autonomie et réactivité. \n Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-international.com \n Missions Principales & Responsa",
-   "postuler": "",
-   "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-29",
-   "domaines": [],
-   "stage": false,
-   "experience_ans": 5,
-   "senior": true,
-   "nationalite": {
-    "alerte": false,
-    "ouvert": false,
-    "extrait": ""
-   },
-   "grande_orga": false,
-   "dakar": false,
-   "mode": "",
-   "type_contrat": "Intérim",
-   "salaire": "",
-   "salaire_min": null,
-   "missions": [
-    "Superviser les travaux de raccordement ( hook-up ), de pose des tubes et contrôler la conformité et la qualité d’exécution.",
-    "Coordonner les inspections de contrôle qualité ( QC – Quality Control ) et s’assurer que les installations sont prêtes pour les phases d’essais.",
-    "Participer à la préparation des vérifications de boucles ( loop checks ) et assurer le suivi de la levée des réserves ( punch list ).",
-    "Assurer la coordination des équipes techniques et le reporting quotidien des activités de chantier."
-   ],
-   "competences": [
-    "Solide expertise technique en procédures et pratiques d’installation d’instruments industriels.",
-    "Rigueur, sens aigu de la sécurité sur chantier, autonomie et réactivité.",
-    "Modalités de candidature : Candidature en ligne sur le portail officiel : topwork-international.com"
-   ],
-   "emails": [],
-   "telephones": [],
-   "score": 28,
-   "niveau": "faible",
-   "pourquoi": [
-    "Demande gestion de projet",
-    "Intérim"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
   },
   {
    "id": "26a239b64b4a",
@@ -50366,56 +50603,43 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
-   "id": "8ac00eff4f1b",
+   "id": "d87c33d9faf8",
    "source": "Concours Sénégal",
-   "url": "https://concoursn.com/recrutement-topwork-superviseur-electricite-senegal-session-2026-2027/",
-   "titre": "Superviseur Électricité",
-   "entreprise": "Topwork",
+   "url": "https://concoursn.com/msf-recrute-01-directeur-trice-rh-f-h/",
+   "titre": "Directeur.trice RH F/H",
+   "entreprise": "MSF",
    "lieu": "Sénégal",
-   "date": "2026-12-29",
+   "date": "2026-12-31",
    "contrat": "",
-   "description": "Le cabinet international de recrutement et de travail temporaire Topwork recrute un(e) Superviseur(se) Électricité (H/F) pour le compte d’un important projet industriel et d’infrastructure au Sénégal. \n Placé(e) sur le terrain sous la responsabilité du Chef de Chantier / Responsable Électrique, le/la titulaire du poste aura pour mission principale de superviser les travaux d’installation électrique, de coordonner les équipes de montage et de préparer les phases d’essais et de mise en service. \n Fiche Synthétique de l’Offre \n Entreprise / Cabinet : Topwork International (Topwork Sénégal) \n Intitulé du poste : Superviseur(se) Électricité (H/F) \n Lieu d’affectation : Chantiers & Sites Industriels (Sénégal) \n Secteur d’activité : Industrie / Énergie & Mines / Oil & Gas / Électricité Industrielle / BTP & Construction \n Expérience requise : Minimum 5 ans d’expérience en supervision de travaux électriques. \n Missions principales : \n Superviser l’installation des chemins de câbles, des conduits, le tirage des câbles, leur raccordement ainsi que les travaux de mise à la terre. \n Coordonner les équipes de chantier et définir les priorités d’exécution en fonction du planning des travaux. \n Coordonner les activités de contrôle qualité (QC) afin d’organiser les inspections et de s’assurer que les installations sont prêtes pour les essais. \n Assurer le reporting quotidien de l’avancement des travaux et veiller au suivi de la levée des réserves. \n Profil recherché : \n Solide connaissance des installations électriques industrielles et des réglementations/normes de sécurité applicables aux travaux sous tension et sur chantier. \n Autonomie, réactivité, leadership et rigueur dans le suivi de la sécurité (HSE). \n Modalités de candidature : Candidature en ligne sur le portail officiel : top",
+   "description": "Médecins Sans Frontières, association médicale humanitaire internationale créée en 1971, apporte une assistance médicale à des populations dont la vie est menacée : principalement en cas de conflits armés, mais aussi d’épidémies, de pandémies, de catastrophes naturelles ou encore d’exclusion des soins. \n Dans le cadre d’un remplacement, le directorat opérationnel Médecins Sans Frontières de Paris (MSF OCP) recherche sa ou son prochain-e Directeur-trice des Ressources Humaines, pour une prise de poste au premier trimestre 2027. \n Contexte \n MSF OCP intervient dans une trentaine de pays à travers le monde en s’appuyant sur un collectif de plus de 15 000 personnes, recrutées dans les pays d’intervention, mobiles à l’international, engagées dans le cadre de partenariats, notamment avec des ministères de la Santé, ou rattachées aux sièges, dont environ 600 à Paris. Membre du Comité de direction, vous dirigez, avec deux adjoint-es, un département RH de plus de 120 personnes, réparti entre des fonctions de pilotage, des pôles d’expertise et des équipes RH de proximité, partenaires des opérations, et des managers au siège. \n La capacité d’action de MSF repose d’abord sur les personnes et les collectifs de travail qui la rendent possible. C’est pourquoi les orientations stratégiques 2026-2031 appellent la fonction RH à affirmer pleinement son rôle stratégique, au cœur de la mission sociale et du pilotage de l’organisation. Elle doit pouvoir éclairer les décisions, contribuer à la définition et à la projection des besoins, assurer la disponibilité des profils et des compétences critiques, prévenir les risques humains et garantir des environnements de vie et de travail sûrs et soutenables. \n Ce rôle s’exerce au rythme d’une organisation de réponse aux urgences, où la régulation de",
    "postuler": "",
    "cat_site": [],
    "date_limite": null,
-   "vu_le": "2026-12-29",
+   "vu_le": "2026-12-31",
    "domaines": [],
    "stage": false,
-   "experience_ans": 5,
+   "experience_ans": null,
    "senior": true,
    "nationalite": {
     "alerte": false,
     "ouvert": false,
     "extrait": ""
    },
-   "grande_orga": false,
+   "grande_orga": true,
    "dakar": false,
    "mode": "",
-   "type_contrat": "Intérim",
+   "type_contrat": "",
    "salaire": "",
    "salaire_min": null,
-   "missions": [
-    "Superviser l’installation des chemins de câbles, des conduits, le tirage des câbles, leur raccordement ainsi que les travaux de mise à la terre.",
-    "Coordonner les équipes de chantier et définir les priorités d’exécution en fonction du planning des travaux.",
-    "Coordonner les activités de contrôle qualité (QC) afin d’organiser les inspections et de s’assurer que les installations sont prêtes pour les essais.",
-    "Assurer le reporting quotidien de l’avancement des travaux et veiller au suivi de la levée des réserves."
-   ],
-   "competences": [
-    "Solide connaissance des installations électriques industrielles et des réglementations/normes de sécurité applicables aux travaux sous tension et sur chantier.",
-    "Autonomie, réactivité, leadership et rigueur dans le suivi de la sécurité (HSE).",
-    "Modalités de candidature : Candidature en ligne sur le portail officiel : top"
-   ],
+   "missions": [],
+   "competences": [],
    "emails": [],
    "telephones": [],
    "score": 25,
    "niveau": "faible",
-   "pourquoi": [
-    "Intérim"
-   ],
-   "attention": [
-    "Poste de responsable : expérience souvent attendue"
-   ],
-   "exclu": "Poste de direction ou très expérimenté (5 ans demandés)"
+   "pourquoi": [],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "1173e6254faa",
@@ -52145,6 +52369,53 @@
    "exclu": "Métier technique hors de ton profil (professeur)"
   },
   {
+   "id": "ebf9e8d71660",
+   "source": "Concours Sénégal",
+   "url": "https://concoursn.com/recrutement-fssa-directeur-executif-directrice-executive-dakar-session-2027/",
+   "titre": "Directeur Exécutif / Directrice Exécutive",
+   "entreprise": "FSSA",
+   "lieu": "Dakar, Sénégal",
+   "date": "2026-12-31",
+   "contrat": "",
+   "description": "La Fédération Sénégalaise des Sociétés d’Assurances (FSSA) recrute son/sa Directeur / Directrice Exécutif(ve) pour assurer la direction opérationnelle de l’organisation et piloter l’exécution des décisions de ses instances gouvernantes. \n Placé(e) au cœur de la gouvernance de la profession assurancielle au Sénégal, le/la titulaire du poste dirigera l’équipe de la Fédération, coordonnera les projets stratégiques, représentera l’institution auprès des autorités et des partenaires internationaux (dont la FANAF) et supervisera l’organisation de grands événements sectoriels tels que le Salon de l’Assurance . \n Fiche Synthétique de l’Offre \n Organisation / Employeur : Fédération Sénégalaise des Sociétés d’Assurances (FSSA) \n Cabinet chargé du recrutement : Profil RH ( profil.sn ) \n Intitulé du poste : Directeur Exécutif / Directrice Exécutive (H/F) \n Lieu d’affectation : Dakar (Sénégal) (avec déplacements nationaux et internationaux) \n Secteur d’activité : Assurance & Réassurance / Institutional Management / Direction Générale & Gouvernance \n Niveau d’études requis : Bac+5 au minimum ( Management, Gestion, Finance, Économie, Droit, Actuariat ou diplôme équivalent ). \n Expérience requise : Environ 10 ans d’expérience dans des fonctions de direction ou de management, avec encadrement effectif d’équipes. (Une expérience dans le secteur de l’assurance ou un environnement réglementé constitue un atout majeur) . \n Critère d’âge : 50 ans au plus . \n Langues : Excellente maîtrise du français ; l’ anglais professionnel est un atout. \n Date limite de candidature : Vendredi 15 Janvier 2027 \n Missions principales : \n Assurer la direction opérationnelle de la FSSA et le management des équipes. \n Piloter l’élaboration et l’exécution du budget, la trésorerie et la gestion des risques. \n Sec",
+   "postuler": "",
+   "cat_site": [],
+   "date_limite": "2027-01-15",
+   "vu_le": "2026-12-31",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": 10,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [
+    "Assurer la direction opérationnelle de la FSSA et le management des équipes.",
+    "Piloter l’élaboration et l’exécution du budget, la trésorerie et la gestion des risques."
+   ],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 13,
+   "niveau": "faible",
+   "pourquoi": [
+    "Demande Pack Office",
+    "À Dakar ou à côté"
+   ],
+   "attention": [
+    "Anglais avancé demandé"
+   ],
+   "exclu": "Poste de direction ou très expérimenté (10 ans demandés)"
+  },
+  {
    "id": "7e8aa29a0e04",
    "source": "Concours Sénégal",
    "url": "https://concoursn.com/recrutement-global-hiring-consultants-formateurs-dexperts-dakar-session-2026-2027/",
@@ -52190,19 +52461,19 @@
    "exclu": "Poste de direction ou très expérimenté"
   },
   {
-   "id": "9fad417c9d19",
-   "source": "Emploi Dakar",
-   "url": "https://www.emploidakar.com/offre-demploi/global-hiring-dakar-prestation-de-services-appel-a-candidatures-formateurs-experts/",
+   "id": "e3b0011a4eba",
+   "source": "Emploi.Africa",
+   "url": "https://emploi.africa/fr/jobs/formateurs-et-experts-rct6",
    "titre": "Formateurs et experts",
    "entreprise": "GLOBAL HIRING",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-23",
-   "contrat": "Prestation de Services",
-   "description": "Dans le cadre du développement de ses activités, un cabinet lance un appel à candidatures à destination de professionnels expérimentés, passionnés par la transmission des savoirs et le développement des compétences. \n Ils recherchent des profils capables de concevoir et d’animer des formations pratiques, interactives et andragogiques, axées sur le partage d’expériences, les mises en situation, les études de cas et l’acquisition de compétences directement applicables en milieu professionnel. \n Modules de formation recherchés \n Nous recherchons des formateurs spécialisés dans les domaines suivants : \n Communication interpersonnelle \n Leadership \n Communication des organisations \n Négociation commerciale \n Management d’équipe \n Finance \n Stratégie \n Gouvernance \n Diplomatie \n Intelligence artificielle (IA) \n Anglais professionnel \n Mandarin \n Profils recherchés \n Les candidats devront idéalement justifier : \n D’une expertise avérée dans le domaine de formation concerné ; \n D’une expérience professionnelle significative ; \n D’une expérience en animation de formations, coaching ou accompagnement professionnel; \n D’une bonne capacité de transmission et d’adaptation à différents publics ; \n D’une approche pédagogique orientée vers la pratique et les résultats. \n Dossier de candidature \n Les personnes intéressées sont invitées à transmettre un dossier comprenant : \n Un CV actualisé ; \n Les références professionnelles et expériences pertinentes en lien avec le module concerné ; \n Le lien vers leur profil LinkedIn ; \n Toute référence ou réalisation permettant d’apprécier leur expertise et leur expérience en formation. \n Modalités de soumission \n Les candidatures sont à transmettre par e-mail à : globalhiringsn@gmail.com \n Objet obligatoire : Candidature formateur – intitulé du mo",
-   "postuler": "",
+   "contrat": "Freelance",
+   "description": "Dans le cadre du développement de ses activités, un cabinet lance un appel à candidatures à destination de professionnels expérimentés, passionnés par la transmission des savoirs et le développement des compétences. \n Ils recherchent des profils capables de concevoir et d’animer des formations pratiques, interactives et andragogiques, axées sur le partage d’expériences, les mises en situation, les études de cas et l’acquisition de compétences directement applicables en milieu professionnel. \n Modules de formation recherchés \n Nous recherchons des formateurs spécialisés dans les domaines suivants : \n Communication interpersonnelle \n Leadership \n Communication des organisations \n Négociation commerciale \n Management d’équipe \n Finance \n Stratégie \n Gouvernance \n Diplomatie \n Intelligence artificielle (IA) \n Anglais professionnel \n Mandarin \n Profils recherchés \n Les candidats devront idéalement justifier : \n D’une expertise avérée dans le domaine de formation concerné ; \n D’une expérience professionnelle significative ; \n D’une expérience en animation de formations, coaching ou accompagnement professionnel; \n D’une bonne capacité de transmission et d’adaptation à différents publics ; \n D’une approche pédagogique orientée vers la pratique et les résultats. \n Dossier de candidature \n Les personnes intéressées sont invitées à transmettre un dossier comprenant : \n Un CV actualisé ; \n Les références professionnelles et expériences pertinentes en lien avec le module concerné ; \n Le lien vers leur profil LinkedIn ; \n Toute référence ou réalisation permettant d’apprécier leur expertise et leur expérience en formation. \n Modalités de soumission \n Les candidatures sont à transmettre par e-mail. \n Objet obligatoire : Candidature formateur – intitulé du module \n Type de contrat : Fre",
+   "postuler": "Bouton « Postuler » sur la page de l'offre.",
    "cat_site": [],
-   "date_limite": null,
-   "vu_le": "2026-12-23",
+   "date_limite": "2027-01-22",
+   "vu_le": "2026-12-31",
    "domaines": [],
    "stage": false,
    "experience_ans": null,
@@ -52227,9 +52498,7 @@
     "D’une bonne capacité de transmission et d’adaptation à différents publics ;",
     "D’une approche pédagogique orientée vers la pratique et les résultats."
    ],
-   "emails": [
-    "globalhiringsn@gmail.com"
-   ],
+   "emails": [],
    "telephones": [],
    "score": 9,
    "niveau": "faible",
