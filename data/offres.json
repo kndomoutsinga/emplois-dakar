@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T16:58:58Z",
+ "mis_a_jour": "2027-01-01T23:58:16Z",
  "sources": [
   {
    "nom": "Emploi Dakar",
@@ -4804,7 +4804,7 @@
    "titre": "Insight Sales-Customer Service",
    "entreprise": "AGL — Africa Global Logistics",
    "lieu": "Dakar, Sénégal",
-   "date": "2026-12-18",
+   "date": "2026-12-11",
    "contrat": "CDI",
    "description": "Fonction : COMMERCIAL & MARKETING/CSS (Customer Sales Support) \n Type de contrat : CDI \n Description du poste : \n1. MISSIONS:\nLe Commercial Insight Sales & Back Office a pour missions de contribue au développement et à la fidélisation du portefeuille clients. Il pilote les actions de prospection et de vente par téléphone et promeut les nouvelles offres (nouveaux produits et services). Il recommande des offres de transports et de prestations locales appropriée aux clients-prospects en fonction de leurs besoins-attentes et propose des solutions alternatives si cela est nécessaire. \nIl a également pour obligation de participer activement à la démarche Qualité, Hygiène, Sécurité et Environnement (QHSE) du Groupe, et de se conformer aux règles et procédures en vigueur dans l'exécution des tâches, notamment une application stricte des dispositions du code de bonne conduite. Ledit code étant transmis à chaque salarié.\n2. RESPONSABILITES:\n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les procédures opérationnelles spécifiques ; \n Echanger les informations commerciales avec le réseau AGL ; \n Suivre les demandes de cotations et d'informations formulées par les clients et prospects jusqu'à extinction des actions ; \n Participer aux relances des clients et prospects dans le cadre des demandes de cotations. \n Assurer le suivi et pilotage du produit groupage en interface avec l'agence expéditrice ; \n Communiquer périodiquement sur la liste clients et prospects groupage, l'actualité les concernant ; \n Communiquer les statistiques périodiques, reporting mensuel demandés par la hiérarchie ; \n Transmettre les informations commerciales aux équipes opérationnelles telles que les accords pris avec les clients et les pro",
    "postuler": "Bouton « Postuler » sur la page de l'offre.",
@@ -6839,7 +6839,7 @@
    "id": "3ff57c311de0",
    "source": "Senjob",
    "url": "https://senjob.com/sn/jobseekers/chef-fe--de-projet-systèmes-alimentaires-et-inclusion-économique_e_165584.html",
-   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion ...",
+   "titre": "Chef(fe) de projet Systèmes alimentaires et Inclusion économique",
    "entreprise": "acfrecrute",
    "lieu": "Dakar, Sénégal",
    "date": "2026-12-28",
@@ -47630,6 +47630,47 @@
     "Publiée il y a 35 jours"
    ],
    "exclu": "Métier technique hors de ton profil (developpeur)"
+  },
+  {
+   "id": "c24a20043219",
+   "source": "Senjob",
+   "url": "https://senjob.com/sn/jobseekers/acheteur-senior_e_165656.html",
+   "titre": "Acheteur Senior",
+   "entreprise": "boyasn",
+   "lieu": "Dakar (Seneg..., Sénégal",
+   "date": "2027-01-01",
+   "contrat": "",
+   "description": "L’Acheteur Senior sera chargé de l’ensemble des achats locaux et internationaux de biens, de matériels, d’équipements et de services pour le compte de Boya SA, afin de garantir la satisfaction des besoins opérationnels de l’entreprise. Ses responsabilités comprendront notamment la consultation des fournisseurs pour la sollicitation d’offres, l’analyse et l’évaluation des offres reçues, ainsi que la sélection d’une de ces offres fournisseurs ; il sera également chargé de l’évaluation des soumissions, en collaboration avec les services demandeurs, ainsi que de l’octroi/l’adjudication des commandes, en tenant compte des principes du meilleur rapport qualité-prix et du Coût Total de Possession (TCO). Il/Elle devra notamment veiller à l’obtention des meilleurs prix, meilleure qualité, à la disponibilité ou le meilleur délai de livraison des biens et services nécessaires aux opérations de Boya SA, tout en garantissant que les matériels et équipements soient disponibles dans les délais impartis, dans le respect des budgets alloués et conformément aux exigences réglementaires applicables, notamment les Politiques et Procédures d’Achat ainsi que le Code d’Ethique et de Déontologie de Boya SA.\nCoordonnées du recruteur\nDEPÔT DE CANDIDATURE :\n Cliquez sur le lien suivant pour déposer votre Candidature \n https://senjob.com/sn/soumission.php?jobid=MTY1NjU2",
+   "postuler": "Pour postuler : compte Senjob gratuit, bouton « Postuler » sur la page de l'offre.",
+   "cat_site": [],
+   "date_limite": "2027-01-08",
+   "vu_le": "2027-01-01",
+   "domaines": [],
+   "stage": false,
+   "experience_ans": null,
+   "senior": true,
+   "nationalite": {
+    "alerte": false,
+    "ouvert": false,
+    "extrait": ""
+   },
+   "grande_orga": false,
+   "dakar": true,
+   "mode": "",
+   "type_contrat": "",
+   "salaire": "",
+   "salaire_min": null,
+   "missions": [],
+   "competences": [],
+   "emails": [],
+   "telephones": [],
+   "score": 28,
+   "niveau": "faible",
+   "pourquoi": [
+    "À Dakar ou à côté"
+   ],
+   "attention": [],
+   "exclu": "Poste de direction ou très expérimenté"
   },
   {
    "id": "1105224a3dc8",
